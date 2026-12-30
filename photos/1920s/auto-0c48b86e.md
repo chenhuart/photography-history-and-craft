@@ -80,13 +80,42 @@ note: '一张 1920 年的纪实照片：悉尼环形码头（Circular Quay）与
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Circular Quay and ferries 1920》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Circular Quay and ferries 1920 by the attributed maker (c. 1920) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Circular Quay and ferries 1920 (the attributed maker, 1920) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1920 documentary photo of Circular Quay and ferries in Sydney. Record without credit, from City of Sydney
+  Archives (No. A-00006734), public domain via Wikimedia Commons; source: Circular Quay is the heart of Sydney''s tram and
+  ferry traffic.
+
+  Circular Quay in 1920 was the busiest water and land hub in Sydney Harbour: with ferries plying both sides of the harbour,
+  and trams running along the coast, it was the core scene of citizens'' daily commute. This photo comes from the municipal
+  archives and records the state of the city''s transportation infrastructure - the intersection of the harbor econo'
+why_here_zh: 《Circular Quay and ferries 1920》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Circular Quay and ferries 1920 (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Circular Quay and ferries 1920，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Circular Quay and ferries 1920 — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Circular_Quay_and_ferries_1920.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Circular Quay and ferries 1920](https://photo20c.chenhua.net/photos/1920s/auto-0c48b86e-d9c94ceb.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Circular Quay and ferries 1
 
 ## English
 
-Circular Quay and ferries 1920 by the attributed maker (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Circular Quay and ferries 1920 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1920 documentary photo of Circular Quay and ferries in Sydney. Record without credit, from City of Sydney Archives (No. A-00006734), public domain via Wikimedia Commons; source: Circular Quay is the heart of Sydney's tram and ferry traffic.
+Circular Quay in 1920 was the busiest water and land hub in Sydney Harbour: with ferries plying both sides of the harbour, and trams running along the coast, it was the core scene of citizens' daily commute. This photo comes from the municipal archives and records the state of the city's transportation infrastructure - the intersection of the harbor economy and modern urban life; the value of the photo is to record how a city works.
+Source: City of Sydney Archives Collection, public domain. When looking at this photo, first pay attention to the density of ferries and piers: the layers of boats, shores, and tram tracks illustrate the traffic rhythm of Sydney in 1920. The pier in the photo is not a scenery, but a place that the city passes through countless times every day; pay attention to the types of ships and traces of their shifts, which are the metronome of harbor life.

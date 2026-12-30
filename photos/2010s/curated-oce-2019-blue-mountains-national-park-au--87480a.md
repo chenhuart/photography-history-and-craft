@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 22 October 2019, 10:35
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Blue Mountains National Park (AU), Jamison Valley -- 2019 -- 1883-9
+  description: Jamison Valley , Blue Mountains National Park , New South Wales , Australia The Blue Mountains National Park
+    is located west of Sydney and is one of Australia’s most famous natural areas. Its history is closely linked to Aboriginal
+    culture,
 ---
 
 ## 中文

@@ -74,12 +74,42 @@ note: '一张约 1860–65 年的照片：《母亲与孩子》（Mother and Chi
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mother and Child》，作者或署名为作者不详（源站未著录），年代著录为c. 1860–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by the attributed maker, Mother and Child belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860–65，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Mother and Child (the attributed maker, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1860–65: Mother and Child. Record author unknown, Cleveland Museum of Art (No. 2002.31),
+  open under CC0. There is no description attached to the source site, and the picture is based on the title.
+
+  The "Madonna and Child"-style portrait of mother and child was not only a family record in 19th-century photography, but
+  also borrowed the subject matter tradition of painting: the mother holds her child in her arms and sits facing the camera,
+  which was a common posture in photo studios at the time. In the 1860s, when the wet plate process matured, middle-class
+  families began to ta'
+why_here_zh: 《Mother and Child》（作者不详（源站未著录），c. 1860–65）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mother and Child (作者不详（源站未著录）, c. 1860–65) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mother and Child，作者不详（源站未著录）
+- 年代/地区：c. 1860–65，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Mother and Child — 作者不详（源站未著录）'
+- 'Date/region: c. 1860–65 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.31
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860–65, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860–65，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mother and Child](https://photo19c.chenhua.net/photos/1860s/cle-1ead8db9-289771c6.jpg)
@@ -93,6 +123,7 @@ why_here_en: In the transregional contexts sequence, Mother and Child (the attri
 
 ## English
 
-Created around 1860 by the attributed maker, Mother and Child belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Mother and Child (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1860–65: Mother and Child. Record author unknown, Cleveland Museum of Art (No. 2002.31), open under CC0. There is no description attached to the source site, and the picture is based on the title.
+The "Madonna and Child"-style portrait of mother and child was not only a family record in 19th-century photography, but also borrowed the subject matter tradition of painting: the mother holds her child in her arms and sits facing the camera, which was a common posture in photo studios at the time. In the 1860s, when the wet plate process matured, middle-class families began to take photos in batches. Mothers and children became one of the most stable subjects in the imaging industry—this anonymous photo is one of tens of millions of similar group photos.
+When looking at this photo, first pay attention to the direction of the two people's gaze: the mother looks towards the camera and the child looks away. This was the norm for group photos in that era - the child couldn't sit still and the camera couldn't wait, so the photo recorded "a moment of tameness."
+Supplement: The picture shows a mother and child, and the characters’ intimate postures constitute the main body; when viewing, first look for the positional relationship between the two, and then look at the background processing.

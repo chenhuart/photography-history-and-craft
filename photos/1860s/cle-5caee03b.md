@@ -79,14 +79,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard》，作者或署名为Charles
   Marville，年代著录为1865–69。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1865 by Charles Marville, Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–69，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard
-  (Charles Marville, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photograph of a street scene in Paris taken between 1865 and 1869: rue Jean-de-Beauvais, looking from the
+  rue des Écoles to the boulevard. The record is signed by Charles Marville (1813–1879, French) - one of the most important
+  documentary photographers during the Haussmann transformation of Paris. Currently in the collection of the Cleveland Museum
+  of Art, accession number 2010.320, available under CC0.
+
+  The source website does not include a separate description of the scene; from the title, we can infer that the scene is
+  a street being renovated: the facades along the street, the sidewalk a'
+why_here_zh: 《Rue Jean-de-Beauvais. Vue prise de la rue des Écol》（Charles Marville，1865–69）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard (Charles Marville, 1865–69) adds a 纪实照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rue Jean-de-Beauvais. Vue prise de la ru，Charles Marville
+- 年代/地区：1865–69，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Rue Jean-de-Beauvais. Vue prise de la rue des Écol — Charles Marville'
+- 'Date/region: 1865–69 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2010.320
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–69, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–69，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard](https://photo19c.chenhua.net/photos/1860s/cle-5caee03b-61bd8d41.jpg)
@@ -101,6 +129,7 @@ why_here_en: In the transregional contexts sequence, Rue Jean-de-Beauvais. Vue p
 
 ## English
 
-Created around 1865 by Charles Marville, Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard (Charles Marville, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a street scene in Paris taken between 1865 and 1869: rue Jean-de-Beauvais, looking from the rue des Écoles to the boulevard. The record is signed by Charles Marville (1813–1879, French) - one of the most important documentary photographers during the Haussmann transformation of Paris. Currently in the collection of the Cleveland Museum of Art, accession number 2010.320, available under CC0.
+The source website does not include a separate description of the scene; from the title, we can infer that the scene is a street being renovated: the facades along the street, the sidewalk and the boulevard in the distance form a perspective. Marville was commissioned by the city of Paris starting in the 1860s to document old neighborhoods with photographs before they were demolished – and he photographed the very lanes that were about to be bulldozed by the Boulevard Haussmann project. Judging from the age, this picture is mostly an albumen print.
+Paris in the 1860s was the world's largest construction site: widened boulevards and unified street facades were promoted in the name of "improving sanitation and transportation." Marvell’s photo album is both a project archive and a silent protest—he preserves the very things that were demolished. This street scene is available for free use under a CC0 license.
+When looking at this photo, first look for the details of the facade: the arrangement of windows, balconies and store signs - that was the daily scale of Paris before the renovation; then look at the avenue at the end of the picture, where the construction is waiting.

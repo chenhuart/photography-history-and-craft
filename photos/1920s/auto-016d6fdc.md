@@ -81,13 +81,42 @@ note: '一张约 1920 年代的照片：纽约格林威治村 Webster Hall 的 D
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Drag Ball in Webster Hall--1920s》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Drag Ball in Webster Hall--1920s by the attributed maker (c. 1920) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Drag Ball in Webster Hall--1920s (the attributed maker, 1920) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo circa 1920s of a Drag Ball scene at Webster Hall in Greenwich Village, New York. Record without author,
+  open via Wikimedia Commons, public domain; source site description: Webster Hall hosted many Drag Balls in the 1920s. The
+  event was a great success and was one of the few venues at the time that allowed cross-dressers to dress openly. Such events
+  continued until the Great Depression.
+
+  During the Jazz Age in New York, underground and semi-underground culture flourished in Greenwich Village; the Drag Ball
+  was one of its most iconic events - a drag ball that served as both entertainment'
+why_here_zh: 《Drag Ball in Webster Hall--1920s》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Drag Ball in Webster Hall--1920s (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Drag Ball in Webster Hall--1920s，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Drag Ball in Webster Hall--1920s — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Drag_Ball_in_Webster_Hall--1920s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Drag Ball in Webster Hall--1920s](https://photo20c.chenhua.net/photos/1920s/auto-016d6fdc-a60dbd9e.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Drag Ball in Webster Hall--
 
 ## English
 
-Drag Ball in Webster Hall--1920s by the attributed maker (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Drag Ball in Webster Hall--1920s (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1920s of a Drag Ball scene at Webster Hall in Greenwich Village, New York. Record without author, open via Wikimedia Commons, public domain; source site description: Webster Hall hosted many Drag Balls in the 1920s. The event was a great success and was one of the few venues at the time that allowed cross-dressers to dress openly. Such events continued until the Great Depression.
+During the Jazz Age in New York, underground and semi-underground culture flourished in Greenwich Village; the Drag Ball was one of its most iconic events - a drag ball that served as both entertainment and a public space for marginalized groups in society at the time. As a dance hall and music venue, Webster Hall documents the golden age of this urban subculture.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the costumes and lighting on the dance floor: in the photos of drag parties in the 1920s, the exaggerated costumes and dim ballroom lights constitute an "unconventional normality" - the photos do not record spectacular scenes, but a group of people doing their daily routine on a specific occasion.

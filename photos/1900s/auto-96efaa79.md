@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 (File URL IIIF manifest
-  Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e
-  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1900: Interior of Cleveland City Hall - City Council meeting in progress,
+  from Digital Public Library (DPLA) Union Catalog, CP00517, in the public domain via Wikimedia Commons. Source station description:
+  The main floor and balcony were filled with men in suits, facing the speakers on the podium; thick brochures were placed
+  on the desks of legislators; City Hall was located in the Case Building at East 3rd Street and Superior Avenue.
+
+  This photo records the daily scenes of American city administration at the turn of the century: parliamentary meetings,
+  male legisl'
+why_here_zh: 《Cleveland City Hall, 1900-Interior, CP00517 - DPLA》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5 (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cleveland City Hall, 1900-Interior, CP00，File URL IIIF manifest Catalog
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cleveland City Hall, 1900-Interior, CP00517 - DPLA — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cleveland_City_Hall,_1900-Interior,_CP00517_-_DPLA_-_e2eea20d2b75114b5251054ec2e06271.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cleveland City Hall, 1900-Interior, CP](https://photo20c.chenhua.net/photos/1900s/auto-96efaa79-dae6c402.jpg)
@@ -111,6 +139,7 @@ DPLA 的收藏来自各地图书馆与档案馆的数字化。公有领域意味
 
 ## English
 
-Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e06271 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Cleveland City Hall, 1900-Interior, CP00517 - DPLA - e2eea20d2b75114b5251054ec2e (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: Interior of Cleveland City Hall - City Council meeting in progress, from Digital Public Library (DPLA) Union Catalog, CP00517, in the public domain via Wikimedia Commons. Source station description: The main floor and balcony were filled with men in suits, facing the speakers on the podium; thick brochures were placed on the desks of legislators; City Hall was located in the Case Building at East 3rd Street and Superior Avenue.
+This photo records the daily scenes of American city administration at the turn of the century: parliamentary meetings, male legislators in suits and ties, podiums and thick books (meeting minutes and agendas), forming a visual archive of the democratic system. The source website description specifically states that "at this time the City Hall was located in the Case Building" - indicating that the photo was taken before the City Hall moved to its new location. The Case Building was the temporary or early office of the Cleveland Municipal Government, which provides the photo with accurate architectural historical coordinates.
+DPLA's collections are digitized from libraries and archives across the country. Public domain means free research.
+When looking at this photo, first look for the spatial relationship between the podium, the balcony, and the members’ table and booklet, and then think about the details of the “temporary city hall”—the power space of a city also has its own history of relocation.

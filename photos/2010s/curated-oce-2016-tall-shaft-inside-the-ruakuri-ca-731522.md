@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Joe Ross from Lansing, Michigan
+  date_original: 2016-09-23 11:41
+  source_year: 2016
+  license: CC BY-SA 2.0
+  object_name: Tall Shaft Inside the Ruakuri Cave, Waitomo, New Zealand (50801994086)
+  description: 'A tall shaft within the cave. You can see mineral laden water dripping down the shaft. We toured the Ruakuri
+    Cave, which is part of the Waitomo Cave system. The name Waitomo comes from wai (water) and tomo (hole or shaft): There
+    are 300-plu'
 ---
 
 ## 中文

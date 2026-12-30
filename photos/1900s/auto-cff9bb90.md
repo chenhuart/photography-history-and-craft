@@ -89,13 +89,42 @@ note: '一帧约 1900 年的纪实照片：一页表格的影像——加利福�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Brands of the California ranches, ca.1840-1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Brands of the California ranches, ca.1840-1900 by the attributed maker (c. 1900) is a photographic print
-  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Brands of the California ranches, ca.1840-1900 (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photograph circa 1900: an image of a page of tables—early ranches in California and their registered
+  livestock brand symbols. Records from the Title Insurance and Trust and C.C. Pierce Photography Collection (1860–1960),
+  source Wikimedia Commons, public domain.
+
+  The source station description lists some of the entries in the table: Juan Avila''s El Niguel Ranch (1833), Maria Ygnacio
+  Verdugo''s Los Verdugos (1836), John Roland''s La Puente (1852), José Sepúlveda''s San Joaquin (1839), etc. - the ranch
+  name, owner and year of registration are arranged in rows, each row corresponding to'
+why_here_zh: 《Brands of the California ranches, ca.1840-1900》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Brands of the California ranches, ca.1840-1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Brands of the California ranches, ca.184，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Brands of the California ranches, ca.1840-1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Brands_of_the_California_ranches,_ca.1840-1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Brands of the California ranches, ca.1](https://photo20c.chenhua.net/photos/1900s/auto-cff9bb90-7a46ff67.jpg)
@@ -110,6 +139,7 @@ why_here_en: In the North America sequence, Brands of the California ranches, ca
 
 ## English
 
-Brands of the California ranches, ca.1840-1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Brands of the California ranches, ca.1840-1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: an image of a page of tables—early ranches in California and their registered livestock brand symbols. Records from the Title Insurance and Trust and C.C. Pierce Photography Collection (1860–1960), source Wikimedia Commons, public domain.
+The source station description lists some of the entries in the table: Juan Avila's El Niguel Ranch (1833), Maria Ygnacio Verdugo's Los Verdugos (1836), John Roland's La Puente (1852), José Sepúlveda's San Joaquin (1839), etc. - the ranch name, owner and year of registration are arranged in rows, each row corresponding to a brand symbol facsimile). Brand is the identity of the pasture era: after the livestock are mixed, the brand ownership is the property right.
+In the mid-to-late 19th century, California ranchers used brand symbols to register livestock, and this set of forms was still being recorded and compiled at the beginning of the 20th century; for title insurance agencies, the brand file was part of the title file. The value of this photo lies in converting a set of text files into images.
+Looking at this photo, first look for the column of brand symbols: the marks on each ranch are different - that is the property rights of livestock written on paper; then look at the year column: 1833, 1836, 1852 - the chronological scale of the ranching era.

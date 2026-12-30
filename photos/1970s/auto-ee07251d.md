@@ -84,12 +84,42 @@ note: '一帧 1976 年的影像：航天飞机原型机「企业号」驶出帕�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Shuttle Enterprise - GPN-2000-001363》，作者或署名为NASA，年代著录为1976。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Shuttle Enterprise - GPN-2000-001363 (NASA, c. 1976) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1976，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1976 image of the space shuttle prototype "Enterprise" leaving Palmdale Manufacturing, framed with the
+  cast of "Star Trek", number GPN-2000-001363, NASA work, public domain. Source website records list those present: NASA Administrator
+  Fletcher, "Star Trek" actors DeForest Kelly ("Bones" McCoy), George Takei (Sulu), James Doohan (Scott), Nichelle Nichols
+  (Uhura) and Leonard Nimoy, etc.
+
+  The name Enterprise comes from the TV series: NASA put the name of the prototype to a public vote around 1976. "Star Trek"''s
+  "Enterprise" won, and the crew immediately attended the factory ceremony. This is a'
+why_here_zh: 《The Shuttle Enterprise - GPN-2000-001363》（NASA，1976）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Shuttle Enterprise - GPN-2000-001363，NASA
+- 年代/地区：1976，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Shuttle Enterprise - GPN-2000-001363 — NASA'
+- 'Date/region: 1976 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Shuttle_Enterprise_-_GPN-2000-001363.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1976, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1976，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Shuttle Enterprise - GPN-2000-0013](https://photo20c.chenhua.net/photos/1970s/auto-ee07251d-eda8d736.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the transregional contexts sequence, The Shuttle Enterprise - GP
 
 ## English
 
-The Shuttle Enterprise - GPN-2000-001363 (NASA, c. 1976) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, The Shuttle Enterprise - GPN-2000-001363 (NASA, 1976) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1976 image of the space shuttle prototype "Enterprise" leaving Palmdale Manufacturing, framed with the cast of "Star Trek", number GPN-2000-001363, NASA work, public domain. Source website records list those present: NASA Administrator Fletcher, "Star Trek" actors DeForest Kelly ("Bones" McCoy), George Takei (Sulu), James Doohan (Scott), Nichelle Nichols (Uhura) and Leonard Nimoy, etc.
+The name Enterprise comes from the TV series: NASA put the name of the prototype to a public vote around 1976. "Star Trek"'s "Enterprise" won, and the crew immediately attended the factory ceremony. This is a famous convergence of space agencies and pop culture - a test aircraft that never flew became first a prop of science fiction and then a symbol of spaceflight.
+When looking at this image, first look for the ratio between the actors and the real machine: the fictional spaceship and the real prototype stand side by side, who is more "futuristic"?
+Supplement: In the picture, the prototype aircraft stands side by side with the cast and crew. The body proportions are unique, and the background is the manufacturing plant; frame number GPN-2000-001363, from NASA archive images.

@@ -72,12 +72,42 @@ note: '一张约 1882 至 1887 年间的纪实照片「Judging at the Horseshow 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Judging at the Horseshow at Jhansi》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1882 and attributed to Raja Deen Dayal, Judging at the Horseshow at Jhansi uses photographic
-  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Judging at the Horseshow at Jhansi (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo "Judging at the Horseshow at Jhansi", circa 1882-1887: Judging scene at the Horseshow
+  in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.11),
+  open to CC0.
+
+  The British Indian garrison in the 19th century held horse shows regularly, and horse judging was an important part of the
+  officers'' social season; Deen Dayal recorded multiple moments of such occasions - judges, mounts, riders - and compiled
+  them into a set of sellable station images. Horse show photos were one of the most popular categories in the'
+why_here_zh: 《Judging at the Horseshow at Jhansi》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Judging at the Horseshow at Jhansi (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Judging at the Horseshow at Jhansi，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Judging at the Horseshow at Jhansi — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.11
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Judging at the Horseshow at Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-418cac02-e1115b05.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the South Asia sequence, Judging at the Horseshow at Jhansi (Raj
 
 ## English
 
-Dated around 1882 and attributed to Raja Deen Dayal, Judging at the Horseshow at Jhansi uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Judging at the Horseshow at Jhansi (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo "Judging at the Horseshow at Jhansi", circa 1882-1887: Judging scene at the Horseshow in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.11), open to CC0.
+The British Indian garrison in the 19th century held horse shows regularly, and horse judging was an important part of the officers' social season; Deen Dayal recorded multiple moments of such occasions - judges, mounts, riders - and compiled them into a set of sellable station images. Horse show photos were one of the most popular categories in the photo album market at that time, because they included animals, uniforms and social scenes at the same time. When looking at this photo, first look for the action of "judging": the judge leans over to check the posture of the horse, and the positional relationship between the horse leader and the onlookers. The order of a horse show unfolds in these body movements; whose horse is being checked and who is recording are all part of the process of this social ceremony. The order of a horse show is all in body movements - horse judging is a social event and a ritual of the residence in that era. Whose horse is being inspected and who is taking notes are all part of the social ritual.

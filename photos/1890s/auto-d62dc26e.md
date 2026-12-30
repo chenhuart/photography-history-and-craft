@@ -81,14 +81,42 @@ note: '一张 1895 年 6 月的工程纪实照片：图上题注为「Lock 3, Fo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1895 and attributed to the attributed maker, Photograph with caption "Lock 3, Foundation. June
-  (18)95." - NARA - 282353 uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353
-  (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A construction documentary photo from June 1895: The caption on the picture is "Lock 3, Foundation" - the
+  foundation project of Lock No. 3. Record from the National Archives and Archives of the United States (NARA), accession
+  number 282353, unknown photographer, open via Wikimedia Commons, public domain.
+
+  The foundation of the ship lock is the most unmistakeable part of the entire project: the lock chamber must bear load in
+  the water-bearing strata, and every step of foundation excavation, cushioning and masonry has been documented with images
+  as evidence. Such photos and the same group numbers'
+why_here_zh: 《Photograph with caption "Lock 3, Foundation. June 》（作者不详（源站未著录），1895）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 28 (作者不详（源站未著录）, 1895) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph with caption "Lock 3, Foundat，作者不详（源站未著录）
+- 年代/地区：1895，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph with caption "Lock 3, Foundation. June  — 作者不详（源站未著录）'
+- 'Date/region: 1895 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_3,_Foundation._June_(18)95.%22_-_NARA_-_282353.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph with caption "Lock 3, Found](https://photo19c.chenhua.net/photos/1890s/auto-d62dc26e-9f3039a9.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Photograph with caption "Lo
 
 ## English
 
-Dated around 1895 and attributed to the attributed maker, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Photograph with caption "Lock 3, Foundation. June (18)95." - NARA - 282353 (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A construction documentary photo from June 1895: The caption on the picture is "Lock 3, Foundation" - the foundation project of Lock No. 3. Record from the National Archives and Archives of the United States (NARA), accession number 282353, unknown photographer, open via Wikimedia Commons, public domain.
+The foundation of the ship lock is the most unmistakeable part of the entire project: the lock chamber must bear load in the water-bearing strata, and every step of foundation excavation, cushioning and masonry has been documented with images as evidence. Such photos and the same group numbers (No. 2 and 5 lock walls, etc.) constitute a set of project files numbered by part, which was the standard recording method of canal and waterway construction at the end of the 19th century - construction site photos are not art, but traces of management; each photo corresponds to an acceptable part. The specific location of the project shall be subject to the original records in the archives.
+When looking at this photo, first look for the layers of the foundation pit and cushion, and then look at the traces of the outline of the lock chamber - the point of the basic photo is not that it is "spectacular", but that each layer can withstand looking back.

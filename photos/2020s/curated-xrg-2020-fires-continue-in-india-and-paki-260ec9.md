@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 12 November 2020
+  source_year: 2020
+  license: Public domain
+  object_name: Fires Continue in India and Pakistan (MODIS 2020-11-15)
+  description: Hazy skies covered much of northern India through October and mid-November 2020. The Moderate Resolution Imaging
+    Spectroradiometer (MODIS) on board NASA’s Terra satellite acquired a true-color image that gave a snapshot of the continuing
+    ha
 ---
 
 ## 中文

@@ -68,13 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f76ff5b31a7030734ab5293b053c7c3126cbc32e86a029512109242b250f0d26
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《超文本编辑系统控制台》，作者或署名为Gregory Lloyd，年代著录为1969-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1969 and attributed to Gregory Lloyd, HypertextEditingSystemConsoleBrownUniv1969.jpg uses photographic
-  print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为1969-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of the Hypertext Editing System console at Brown University in October 1969: Recorded attribution
+  to Gregory Lloyd, via Wikimedia Commons, licensed under CC BY 2.0. The screen shows the console of an early hypertext editing
+  system - buttons, indicator lights and input and output devices are lined up; early editing machines solidified parameters
+  and operations into processes: the concept of presets is thirty years earlier than the graphical interface - editors do
+  not drag sliders, but enter instructions and parameters, and the system executes according to the established process; the
+  es'
+why_here_zh: 《超文本编辑系统控制台》（Gregory Lloyd，1969-10）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969-10) adds a 彩色照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：超文本编辑系统控制台，Gregory Lloyd
+- 年代/地区：1969-10，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: HypertextEditingSystemConsoleBrownUniv1969.jpg — Gregory Lloyd'
+- 'Date/region: 1969-10 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:HypertextEditingSystemConsoleBrownUniv1969.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 1969-10, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the North America sequence, HypertextEditingSystemConsoleBrownUn
 
 ## English
 
-Dated around 1969 and attributed to Gregory Lloyd, HypertextEditingSystemConsoleBrownUniv1969.jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, HypertextEditingSystemConsoleBrownUniv1969.jpg (Gregory Lloyd, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Hypertext Editing System console at Brown University in October 1969: Recorded attribution to Gregory Lloyd, via Wikimedia Commons, licensed under CC BY 2.0. The screen shows the console of an early hypertext editing system - buttons, indicator lights and input and output devices are lined up; early editing machines solidified parameters and operations into processes: the concept of presets is thirty years earlier than the graphical interface - editors do not drag sliders, but enter instructions and parameters, and the system executes according to the established process; the essence of "presets" is to write human experience into machine processes. Presets and export: Save repeated adjustments and call them up with one click next time; today’s export presets are the same, but the presets are the starting point and not the end point - the light conditions of each picture are different, and you still need to go through it with the naked eye before exporting; what is solidified is the process, what cannot be solidified is the judgment.
+In this photo, we first look at the control panel: what operation each button corresponds to - physical evidence of the solidification process; then look at the input and output area - what "human-computer interaction" looked like in 1969. The idea of ​​a hypertext editing system later came to fruition in the era of the World Wide Web - the idea of ​​"links and nodes" was twenty years earlier than it was implemented.

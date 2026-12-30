@@ -147,6 +147,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Newell Reinvention from Ravenswood, Borough of Queens. New York City
+  date_original: Taken on 27 May 2026, 08:32
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Newell Reinvention, Temporary Platform Review - Flickr - Newell Reinvention
+  description: Part of the album titled NYC Subway www.ipernity.com/newell_reinvention
 ---
 
 ## 中文

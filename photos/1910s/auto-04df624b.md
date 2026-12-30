@@ -79,13 +79,41 @@ note: 一张约 1911 至 1912 年间拍摄的纪实照片：罗阿尔德·阿蒙
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Amundsen''s expedition at the South Pole by the attributed maker (c. 1912) is a photographic print work in
-  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo taken circa 1911-1912: Another camp on the way to the South Pole for Roald Amundsen''s
+  expedition. Source: Photographs and Prints Division, Library of Congress, cph.3b17881, public domain via Wikimedia Commons.
+  The Amundsen Expedition completed the first human mission to reach the South Pole between 1910 and 1912, about five weeks
+  before Scott and his team; most of the photos of the camps along the way were taken by the team members, recording igloos,
+  dog sleds and supply lines. Such images were mostly used to show the public the details of the expedition at the time, and
+  we'
+why_here_zh: 《Amundsen's expedition at the South Pole》（作者不详（源站未著录），1912）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Amundsen's expedition at the South Pole (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 极地 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Amundsen's expedition at the South Pole，作者不详（源站未著录）
+- 年代/地区：1912，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Amundsen''s expedition at the South Pole — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17881u.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-04df624b-a004d621.jpg)
@@ -94,6 +122,4 @@ why_here_en: In the transregional contexts sequence, Amundsen's expedition at th
 
 ## English
 
-Amundsen's expedition at the South Pole by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken circa 1911-1912: Another camp on the way to the South Pole for Roald Amundsen's expedition. Source: Photographs and Prints Division, Library of Congress, cph.3b17881, public domain via Wikimedia Commons. The Amundsen Expedition completed the first human mission to reach the South Pole between 1910 and 1912, about five weeks before Scott and his team; most of the photos of the camps along the way were taken by the team members, recording igloos, dog sleds and supply lines. Such images were mostly used to show the public the details of the expedition at the time, and were later developed into postcards or printed in books. The Library of Congress's inclusion of this photograph in the Photography and Printing Division is a sign that it has been preserved as a public archive. Looking at this photo, first look for the layout of the camp and the shape of the igloo, and then look at the positions of the dogs and sleds - Amundsen's expedition was famous for his dog sledding and skiing tactics, and this logistics system was the key to his victory.

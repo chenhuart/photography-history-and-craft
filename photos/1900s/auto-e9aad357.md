@@ -87,12 +87,42 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的街道。记录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Sanfranciscoearthquake1906》，作者或署名为U.S. National Archives，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Sanfranciscoearthquake1906 (U.S. National Archives, c. 1906) is a photographic print work from North America,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Sanfranciscoearthquake1906 (U.S. National Archives, 1906) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1906 documentary photo of the streets of San Francisco after the Great Earthquake. Record attributed to
+  the U.S. National Archives (Still Picture Records LICON Series), sourced from Wikimedia Commons, public domain; source notes:
+  View from the tower of the Union Ferry Building - Market Street between Sacramento Street and Third Street, the city is
+  still smoldering.
+
+  The earthquake and subsequent fires of April 18, 1906, devastated the center of San Francisco; this photograph captures
+  a very specific perspective: the Ferry Building tower at the beginning of Market Street, from which the smoke'
+why_here_zh: 《Sanfranciscoearthquake1906》（U.S. National Archives，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sanfranciscoearthquake1906 (U.S. National Archives, 1906) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sanfranciscoearthquake1906，U.S. National Archives
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sanfranciscoearthquake1906 — U.S. National Archives'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sanfranciscoearthquake1906.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sanfranciscoearthquake1906](https://photo20c.chenhua.net/photos/1900s/auto-e9aad357-89e9e827.jpg)
@@ -107,6 +137,7 @@ why_here_en: In the North America sequence, Sanfranciscoearthquake1906 (U.S. Nat
 
 ## English
 
-Sanfranciscoearthquake1906 (U.S. National Archives, c. 1906) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Sanfranciscoearthquake1906 (U.S. National Archives, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1906 documentary photo of the streets of San Francisco after the Great Earthquake. Record attributed to the U.S. National Archives (Still Picture Records LICON Series), sourced from Wikimedia Commons, public domain; source notes: View from the tower of the Union Ferry Building - Market Street between Sacramento Street and Third Street, the city is still smoldering.
+The earthquake and subsequent fires of April 18, 1906, devastated the center of San Francisco; this photograph captures a very specific perspective: the Ferry Building tower at the beginning of Market Street, from which the smoke and debris of the aftermath of the disaster form a "cross-section" of the city. The Union Ferry Building was a San Francisco landmark at the time, and its tower was one of the few vantage points available after the disaster. Looking at this photo, first look for the direction of Market Street: the street still maintains a straight line amid the ruins - the resilience of the city's skeleton; then look at the smoke pillars and remaining walls: the traces after the fire are more complete than those of the earthquake.
+Cataloged in the National Archives' LICON series, this photograph is in the public domain; it is an image of the city for understanding the disaster of 1906.
+When looking at this photo, first look for the perspective of the Ferry Building Tower: Looking from a high position, the width of the street and the distribution of ruins are clearly visible; then look at the remaining facades on both sides of Market Street - which buildings are still there.

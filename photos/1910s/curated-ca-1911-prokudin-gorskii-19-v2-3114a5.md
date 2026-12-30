@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sergei Prokudin-Gorskii
+  date_original: 1911 date QS:P571,+1911-00-00T00:00:00Z/9
+  source_year: 1911
+  license: Public domain
+  object_name: Prokudin-Gorskii-19-v2
+  description: A picture of Alim Khan (1880-1944), Emir of Bukhara , taken in 1911. This is one of the earliest color photographs
+    in existence and was originally taken by Sergei Mikhailovich Prokudin-Gorskii as part of his work to document the Russian
+    Emp
 ---
 
 ## 中文

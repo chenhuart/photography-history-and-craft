@@ -78,12 +78,41 @@ note: '一帧 2012 年 3 月 3 日在近地轨道拍摄的航天影像：画面�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《从国际空间站看下去》，作者或署名为NASA，年代著录为2012-03-03。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2012 and attributed to NASA, 从国际空间站看下去 uses photographic print to address selected themes imagery
-  in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012-03-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 从国际空间站看下去 (NASA, 2012) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image taken in low-Earth orbit on March 3, 2012: There are no national boundaries or
+  place names in the picture, only clouds and sea surface. The record is signed NASA, and the source is also NASA. The original
+  image belongs to the Earth observation record of the crew of Expedition 30, a U.S. government work, and in the public domain.
+
+  Earth observation on the International Space Station is a routine task: the crew photographs target areas in orbit according
+  to a schedule, and the images are used for disaster monitoring, agricultural assessment and environmental research. B'
+why_here_zh: 《从国际空间站看下去》（NASA，2012-03-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 从国际空间站看下去 (NASA, 2012-03-03) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：从国际空间站看下去，NASA
+- 年代/地区：2012-03-03，太空
+- 媒介/来源：航天影像，NASA
+key_facts_en:
+- 'Title/creator: 从国际空间站看下去 — NASA'
+- 'Date/region: 2012-03-03 — 太空'
+- 'Medium/source: 航天影像 — NASA'
+sources_extra:
+- title: NASA source page
+  url: https://images.nasa.gov/details/iss030e119777
+- title: License / rights reference
+  url: https://www.nasa.gov/nasa-brand-center/images-and-media/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012-03-03, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012-03-03，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![从国际空间站看下去](https://photo21c.chenhua.net/photos/2010s/2012-earth-9fa9235f.jpg)
@@ -97,6 +126,7 @@ why_here_en: In the transregional contexts sequence, 从国际空间站看下去
 
 ## English
 
-Dated around 2012 and attributed to NASA, 从国际空间站看下去 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, 从国际空间站看下去 (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image taken in low-Earth orbit on March 3, 2012: There are no national boundaries or place names in the picture, only clouds and sea surface. The record is signed NASA, and the source is also NASA. The original image belongs to the Earth observation record of the crew of Expedition 30, a U.S. government work, and in the public domain.
+Earth observation on the International Space Station is a routine task: the crew photographs target areas in orbit according to a schedule, and the images are used for disaster monitoring, agricultural assessment and environmental research. But the public significance of such images goes beyond their purpose—viewed from orbit, all boundaries disappear, and what remains is the common surface of the entire planet. The images in contemporary images that most closely resemble the "common history of mankind" often come from places furthest away from human beings: so far away that no one can be seen, yet they are all about people.
+Don't look for the place name when looking at this image - you can't find it; look at the direction of the clouds and the color scale of the sea surface, the "weather" is the real protagonist of the picture.
+Supplement: There are no national boundaries or place names in the picture, only clouds and the color scale of the sea surface. When viewing, first look for the direction of the cloud systems, and then look at the distribution of depth of the sea surface.

@@ -79,14 +79,41 @@ note: 一张 1917 年 5 月 28 日拍摄的照片，玻璃干版底片，编号 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《059 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, c. 1917) is a photographic print
-  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
-  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph taken on May 28, 1917, glass plate negative, No. 059, by the Swedish photographer Sven Gustav
+  Hellström. The scene was taken in the summer garden of the Pattersson family at "Viking Villa", 141 Linnaeus Strasse, Novo
+  Bellevue, Malmö. The inscription on the paper reads "The day after Pentecost 1917". From left to right: Gustav Lindahl and
+  his fiancée Doris Pettersson, her brother Gersta Pettersson, Marta Berivar - she is the fiancée of the camera owner Helström.
+  This type of family photos belong to the records of middle-class families in Northern Europe from the late 19th century
+  t'
+why_here_zh: 《059 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：059 glass plate photograph by Sven Gusta，Sven Gustaf Hellström
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 059 glass plate photograph by Sven Gustaf Hellströ — Sven Gustaf Hellström'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:059_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![059 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-454e9bf3-c1dade81.jpg)
@@ -95,6 +122,4 @@ why_here_en: In the transregional contexts sequence, 059 glass plate photograph 
 
 ## English
 
-059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, c. 1917) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 059 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph taken on May 28, 1917, glass plate negative, No. 059, by the Swedish photographer Sven Gustav Hellström. The scene was taken in the summer garden of the Pattersson family at "Viking Villa", 141 Linnaeus Strasse, Novo Bellevue, Malmö. The inscription on the paper reads "The day after Pentecost 1917". From left to right: Gustav Lindahl and his fiancée Doris Pettersson, her brother Gersta Pettersson, Marta Berivar - she is the fiancée of the camera owner Helström. This type of family photos belong to the records of middle-class families in Northern Europe from the late 19th century to the early 20th century: garden gatherings, group photos, and seasonal inscriptions. The photos are both memories and family archives. The glass dry plates are small in size, mostly shot informally, and exposed and developed under domestic conditions - the clarity of the photo is not important, what is important is the presence. The photographer Helström himself is in the frame, and this photo is therefore part of his personal archive. The number 059 indicates that it comes from a consecutively numbered series of negatives. When looking at this photo, first look for the order and posture differences of the characters, and then look at the plants and the outline of the residence in the garden background - that is the natural state of family images, and it is also the key to the photo inscription to allow future generations to recognize each person.

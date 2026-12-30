@@ -81,12 +81,42 @@ note: '一件 1945 年 2 月 13 日的纸品实物：一封 V-Mail 航空信纸�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纸品实物文献《一封 V-Mail 航空信纸》，作者或署名为作者不详（源站未著录），年代著录为1945-02-13。它来自史密森尼 国家邮政博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 一封 V-Mail 航空信纸 (the attributed maker, c. 1945) is a photographic print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纸品实物样本，年代著录为1945-02-13，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 一封 V-Mail 航空信纸 (the attributed maker, 1945) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An actual paper artifact from February 13, 1945: a V-Mail airmail letter. Image from the Smithsonian''s National
+  Postal Museum, released under CC0; no credit is given. V-Mail (Victory Mail) was the military mail microfilm system during
+  World War II: letters from home were photographed on film, transported by plane to the front or rear, and then enlarged
+  and sealed upon arrival at the shore.
+
+  This physical object is preserved in the form of paper: the layout and text of the letter paper and the unique microfilm
+  mark of V-Mail form the main body; the original note reads: In order to save transport'
+why_here_zh: 《一封 V-Mail 航空信纸》（作者不详（源站未著录），1945-02-13）为跨地域序列提供一件纸品实物样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 一封 V-Mail 航空信纸 (作者不详（源站未著录）, 1945-02-13) adds a 纸品实物 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：一封 V-Mail 航空信纸，作者不详（源站未著录）
+- 年代/地区：1945-02-13，跨地域
+- 媒介/来源：纸品实物，National Postal Museum
+key_facts_en:
+- 'Title/creator: 一封 V-Mail 航空信纸 — 作者不详（源站未著录）'
+- 'Date/region: 1945-02-13 — 跨地域'
+- 'Medium/source: 纸品实物 — National Postal Museum'
+sources_extra:
+- title: National Postal Museum source page
+  url: https://www.si.edu/openaccess
+- title: License / rights reference
+  url: https://n2t.net/ark:/65665/hm8d5128757-b2d6-4c9b-9a16-199a2100035c
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纸品实物 sample to the 跨地域 sequence, dated 1945-02-13, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纸品实物样本，年代著录为1945-02-13，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一封 V-Mail 航空信纸](https://photo20c.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the transregional contexts sequence, 一封 V-Mail 航空信纸 
 
 ## English
 
-一封 V-Mail 航空信纸 (the attributed maker, c. 1945) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 一封 V-Mail 航空信纸 (the attributed maker, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An actual paper artifact from February 13, 1945: a V-Mail airmail letter. Image from the Smithsonian's National Postal Museum, released under CC0; no credit is given. V-Mail (Victory Mail) was the military mail microfilm system during World War II: letters from home were photographed on film, transported by plane to the front or rear, and then enlarged and sealed upon arrival at the shore.
+This physical object is preserved in the form of paper: the layout and text of the letter paper and the unique microfilm mark of V-Mail form the main body; the original note reads: In order to save transportation capacity, letters from home were microfilmed into film, flown across the ocean, and then enlarged and printed when they reached the shore. This thin paper is stained at both ends - the waiting on the front line and the reply from the back line.
+In February 1945, as World War II entered its final stage, the V-Mail system was put into operation on a large scale, compressing tens of millions of family letters into film for transportation; this piece of letter paper was therefore a physical archive of the history of war communications—half of the war was the front line, and the other half was the people waiting for a reply; what we received were letters, not battles.
+When looking at this physical object, first look for the formatting characteristics of V-Mail—micromarking and printing; a piece of paper is the end of war communication technology and the starting point of countless family communications.

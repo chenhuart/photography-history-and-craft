@@ -75,12 +75,42 @@ note: '一张约 1857 年拍于法国的照片：画面主体是罗马时期遗�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Roman Aqueduct, Beaunant, France》，作者或署名为F. Chabrol，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1857 by F. Chabrol, Roman Aqueduct, Beaunant, France belongs to the visual tradition of Europe
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Roman Aqueduct, Beaunant, France (F. Chabrol, 1857) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken in France around 1857: the subject of the picture is the Roman Aqueduct, Beaunant, a remnant
+  of the ancient water diversion project in southern France. Record signed by F. Chabrol (French photographer), now in the
+  collection of the Cleveland Museum of Art, No. 1995.233, open under CC0; the source site is not otherwise attached, and
+  the content of the picture is based on the title of the museum collection.
+
+  In France in the 1850s, ancient Roman ruins were one of the most popular subjects: after the advent of collodion wet plates
+  in 1851, light field photography became possible, and'
+why_here_zh: 《Roman Aqueduct, Beaunant, France》（F. Chabrol，c. 1857）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Roman Aqueduct, Beaunant, France (F. Chabrol, c. 1857) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Roman Aqueduct, Beaunant, France，F. Chabrol
+- 年代/地区：c. 1857，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Roman Aqueduct, Beaunant, France — F. Chabrol'
+- 'Date/region: c. 1857 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1995.233
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1857, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1857，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Roman Aqueduct, Beaunant, France](https://photo19c.chenhua.net/photos/1850s/cle-63d9ffec-ee5edb25.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the Europe sequence, Roman Aqueduct, Beaunant, France (F. Chabro
 
 ## English
 
-Created around 1857 by F. Chabrol, Roman Aqueduct, Beaunant, France belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Roman Aqueduct, Beaunant, France (F. Chabrol, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken in France around 1857: the subject of the picture is the Roman Aqueduct, Beaunant, a remnant of the ancient water diversion project in southern France. Record signed by F. Chabrol (French photographer), now in the collection of the Cleveland Museum of Art, No. 1995.233, open under CC0; the source site is not otherwise attached, and the content of the picture is based on the title of the museum collection.
+In France in the 1850s, ancient Roman ruins were one of the most popular subjects: after the advent of collodion wet plates in 1851, light field photography became possible, and it became common for photographers and scholars to work together to record the arches and aqueducts of the Gallic era. The Pont de Beaune aqueduct is a remnant of Roman engineering in the Gallic period. It used layers of stone arches to divert water. It was partially demolished at the turn of the century. The 19th-century images therefore have both artistic and documentary value. The wet plate photo has flat tones and sharp details. The volume of the stone arch relies on the level of light rather than the contrast between light and dark.
+Looking at this photo, first count the number of layers and spans of the stone arches, and then look for the skyline: how the ancient aqueduct was photographed as a "landscape" is itself a specimen of the 19th century's attitude towards photography.

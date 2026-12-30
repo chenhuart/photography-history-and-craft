@@ -145,6 +145,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Andrew Mercer (www.baldwhiteguy.co.nz)
+  date_original: '2020-06-06 11:34:47'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Brisbane Anti-Racism Protest - 6 June 2020 - AndrewMercer - DSC05236
+  description: Anti-Racism Protest in Brisbane, Queensland, Australia. 6 June 2020. This protest was in support of Black Lives
+    Matter and associated protests in the United States following the killing of George Floyd - but also highlighted parallel
+    issues
 ---
 
 ## 中文

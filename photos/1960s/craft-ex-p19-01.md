@@ -70,13 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ee84db4dad6a10344175d3c5328316b6aef3d3e565a761323701de9a5d987b75
 description_zh: 本页是一件收录于北美图像序列的摄影文献《四十年代的影棚肖像》，作者或署名为Columbia Pictures Corp.，年代著录为c.1940s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1963 and attributed to Columbia Pictures Corp., Melvyn Douglas vintage 1940s studio portrait.jpg
-  uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为c.1940s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., 1963)
-  serves as a photography example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A studio portrait of actor Melvin Douglas from the 1940s: Attribution to Columbia Pictures Corp., from Wikimedia
+  Commons (date circa 1963), from Wikimedia Commons, Public Domain. The picture shows Douglas under studio lighting: the warm
+  brown tone of silver salt printing - the color mixing in that era was a liquid formula: gold and chrome tones made the photos
+  browner, and the tone not only showed a sense of age but was also conducive to archival preservation; Hollywood star photos
+  have a complete industrial process: studio lighting, background selection, color grading, distribution, and the p'
+why_here_zh: 《四十年代的影棚肖像》（Columbia Pictures Corp.，c.1940s）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., c.1940s) adds a 摄影 sample to the 北美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：四十年代的影棚肖像，Columbia Pictures Corp.
+- 年代/地区：c.1940s，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Melvyn Douglas vintage 1940s studio portrait.jpg — Columbia Pictures Corp.'
+- 'Date/region: c.1940s — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Melvyn_Douglas_vintage_1940s_studio_portrait.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated c.1940s, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +113,5 @@ why_here_en: In the North America sequence, Melvyn Douglas vintage 1940s studio 
 
 ## English
 
-Dated around 1963 and attributed to Columbia Pictures Corp., Melvyn Douglas vintage 1940s studio portrait.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Melvyn Douglas vintage 1940s studio portrait.jpg (Columbia Pictures Corp., 1963) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A studio portrait of actor Melvin Douglas from the 1940s: Attribution to Columbia Pictures Corp., from Wikimedia Commons (date circa 1963), from Wikimedia Commons, Public Domain. The picture shows Douglas under studio lighting: the warm brown tone of silver salt printing - the color mixing in that era was a liquid formula: gold and chrome tones made the photos browner, and the tone not only showed a sense of age but was also conducive to archival preservation; Hollywood star photos have a complete industrial process: studio lighting, background selection, color grading, distribution, and the portrait is the "official face" of the star. Color grading comparison exercise: The comparison of brown tones and neutral grays in studio portraits in the 1940s illustrates that color grading is a choice of mood - for the same negative, brown tones show age and gray tones show contemporary times. The comparison allows you to clearly see the role of color grading.
+This portrait first looks at the tone: the concentration of warm brown - the fingerprint of the pharmaceutical formula; and then looks at the lighting: how the Rembrandt-style lighting of Hollywood studios shapes the face - the star image project of that era.

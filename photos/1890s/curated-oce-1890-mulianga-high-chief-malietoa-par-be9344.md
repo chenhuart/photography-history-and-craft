@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Burton Brothers photography studio
+  date_original: 1890s date QS:P,+1890-00-00T00:00:00Z/8
+  source_year: 1890
+  license: Public domain
+  object_name: Mulianga, High Chief, Malietoa Party, Samoa 2
+  description: Mulianga, High Chief, Malietoa Party, Samoa.
 ---
 
 ## 中文

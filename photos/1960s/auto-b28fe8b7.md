@@ -84,13 +84,42 @@ note: '一张 1961 年的航天影像：美国海军陆战队直升机回收队�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Shepard Hoisted from Mercury Capsule -》，作者或署名为作者不详（源站未著录），年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1961 by the attributed maker, Shepard Hoisted from Mercury Capsule - belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Shepard Hoisted from Mercury Capsule - (the attributed maker, 1961) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image from 1961: A U.S. Marine Corps helicopter recovery team hoisted astronaut Alan Shepard from
+  the Mercury spacecraft - On May 5, 1961, Shepard became the first American in space. The Liberty 7 Mercury spacecraft performed
+  a suborbital flight of 15 minutes and 22 seconds; after splashing down in the Atlantic Ocean, the spacecraft was lifted
+  back by a helicopter. Image number GPN-2000-001025, author unknown (source not documented), open via Wikimedia Commons,
+  public domain.
+
+  Shepard''s Redstone 3 mission was America''s first manned spaceflight: a fifteen-minute, twenty-two-second suborb'
+why_here_zh: 《Shepard Hoisted from Mercury Capsule -》（作者不详（源站未著录），1961）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Shepard Hoisted from Mercury Capsule - (作者不详（源站未著录）, 1961) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Shepard Hoisted from Mercury Capsule -，作者不详（源站未著录）
+- 年代/地区：1961，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Shepard Hoisted from Mercury Capsule - — 作者不详（源站未著录）'
+- 'Date/region: 1961 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Shepard_Hoisted_from_Mercury_Capsule_-_GPN-2000-001025.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Shepard Hoisted from Mercury Capsule -](https://photo20c.chenhua.net/photos/1960s/auto-b28fe8b7-5ff6bfb8.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Shepard Hoisted from Mercur
 
 ## English
 
-Created around 1961 by the attributed maker, Shepard Hoisted from Mercury Capsule - belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Shepard Hoisted from Mercury Capsule - (the attributed maker, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1961: A U.S. Marine Corps helicopter recovery team hoisted astronaut Alan Shepard from the Mercury spacecraft - On May 5, 1961, Shepard became the first American in space. The Liberty 7 Mercury spacecraft performed a suborbital flight of 15 minutes and 22 seconds; after splashing down in the Atlantic Ocean, the spacecraft was lifted back by a helicopter. Image number GPN-2000-001025, author unknown (source not documented), open via Wikimedia Commons, public domain.
+Shepard's Redstone 3 mission was America's first manned spaceflight: a fifteen-minute, twenty-two-second suborbital flight that allowed the United States to catch up with the Soviet Union. The scene of the recovery at sea belongs to the climax frame of the mission file-the astronauts are lifted out of the cockpit, which means the beginning of a new era of human spaceflight.
+When looking at this image, first look at the sling and cockpit: the position where Shepard was hoisted, and the state of the sea surface - the fifteen-minute space flight ended with this hoist; the recovery team was a Marine Corps helicopter crew, and hoisting was a standard procedure after splashdown, and the fifteen-and-a-half-minute flight ended here.

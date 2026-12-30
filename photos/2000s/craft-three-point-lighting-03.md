@@ -68,14 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 35d4e72ab5470feb4abe02c4c3fe4c552976d90990526f1007ef9a00b66204db
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光人像样张》，作者或署名为James Jeffrey，年代著录为2007-10-23 22:19:51。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2007 by James Jeffrey, Example portrait with three-point lighting, by James Jeffrey.jpg belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2007-10-23 22:19:51，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Example portrait with three-point lighting, by James Jeffrey.jpg (James
-  Jeffrey, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A decent photo of a person with three-point lighting taken by James Jeffrey on October 23, 2007: Documented
+  source Wikimedia Commons, licensed CC BY 2.0. The picture shows an example portrait of three-point lighting - the original
+  picture description records the configuration: 300 watts of main light plus 150 watts of contour light; the main light sets
+  the tone, the fill light fills in the darkness, and the contour light separates the background: the light ratio of the main
+  light and the fill light determines the contrast. The contour light lifts the subject out of the background. The three li'
+why_here_zh: 《三点布光人像样张》（James Jeffrey，2007-10-23 22:19:51）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007-10-23 22:19:51) adds a
+  彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：三点布光人像样张，James Jeffrey
+- 年代/地区：2007-10-23 22:19:51，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Example portrait with three-point lighting, by Jam — James Jeffrey'
+- 'Date/region: 2007-10-23 22:19:51 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Example_portrait_with_three-point_lighting,_by_James_Jeffrey.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-10-23 22:19:51, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +111,5 @@ why_here_en: In the transregional contexts sequence, Example portrait with three
 
 ## English
 
-Created around 2007 by James Jeffrey, Example portrait with three-point lighting, by James Jeffrey.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Example portrait with three-point lighting, by James Jeffrey.jpg (James Jeffrey, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A decent photo of a person with three-point lighting taken by James Jeffrey on October 23, 2007: Documented source Wikimedia Commons, licensed CC BY 2.0. The picture shows an example portrait of three-point lighting - the original picture description records the configuration: 300 watts of main light plus 150 watts of contour light; the main light sets the tone, the fill light fills in the darkness, and the contour light separates the background: the light ratio of the main light and the fill light determines the contrast. The contour light lifts the subject out of the background. The three lights each perform their own duties. If one of them is missing, the picture will collapse. This is the smallest and complete solution for portrait lighting. The relationship between the light positions is clear from the back and front perspectives - the way to learn lighting is to alternately "look at the light position map and the sample". The light is the cause and the shadow is the result.
+For three-point lighting, first look for a triangle: the main light, fill light, and outline light form a triangle around the subject - the light ratio determines the contrast, and the outline light determines the separation; then look at the light and shade of the sample: the face on the main light side is the bright part, and the dark part on the fill light side retains the details - the control of the light ratio is the control of emotions. The wattage ratio of the three-point lighting (300:150) shows that the outline light does not need to be too strong: its task is to "outline" rather than "illuminate", and it would put the cart before the horse if it steals the spotlight from the main light.

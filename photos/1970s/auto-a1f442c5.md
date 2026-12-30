@@ -85,14 +85,42 @@ note: '一帧 1975 年 7 月的航天影像：阿波罗-联盟测试计划期间
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)》，作者或署名为NASA，年代著录为1975-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, c. 1975) is a photographic print
-  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)
-  (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A space image from July 1975: American astronaut Stafford meets Soviet cosmonaut Leonov at the hatch during
+  the Apollo-Soyuz test program, number AST-03-191, taken between July 17 and 19. The source station record stated: Leonov
+  was in the Soyuz orbital module, Stafford was in the Apollo docking module, and Leonov was holding a camera in his hand.
+  Record attribution NASA, public domain.
+
+  The "visit" after the docking is completed is the most watched part of this mission: for the first time, people from the
+  two systems entered each other''s cabins in orbit. Leonov was the Soviet Union''s first ext'
+why_here_zh: 《Cosmonaut Lenov and Astronaut Stafford during ASTP》（NASA，1975-07）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, 1975-07) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cosmonaut Lenov and Astronaut Stafford d，NASA
+- 年代/地区：1975-07，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cosmonaut Lenov and Astronaut Stafford during ASTP — NASA'
+- 'Date/region: 1975-07 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cosmonaut_Lenov_and_Astronaut_Stafford_during_ASTP_visit_%28ast-3-191%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191)](https://photo20c.chenhua.net/photos/1970s/auto-a1f442c5-15c19b90.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Cosmonaut Lenov and Astrona
 
 ## English
 
-Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, c. 1975) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Cosmonaut Lenov and Astronaut Stafford during ASTP visit (ast-3-191) (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from July 1975: American astronaut Stafford meets Soviet cosmonaut Leonov at the hatch during the Apollo-Soyuz test program, number AST-03-191, taken between July 17 and 19. The source station record stated: Leonov was in the Soyuz orbital module, Stafford was in the Apollo docking module, and Leonov was holding a camera in his hand. Record attribution NASA, public domain.
+The "visit" after the docking is completed is the most watched part of this mission: for the first time, people from the two systems entered each other's cabins in orbit. Leonov was the Soviet Union's first extravehicular activity astronaut, and Stafford later directed the Apollo-Soyuz test program. The two captured in this image are both "first time" holders in their respective systems. The fact that the camera is in Leonov's hand shows that the recording goes both ways.
+When looking at this image, first look for the width of the hatch: two people and a camera, squeezed into the seam of two countries’ spaceships—the physical dimensions of a handshake in space.

@@ -76,13 +76,42 @@ note: '一张 1849–50 年的盐纸照片：源站法文题名「Vue générale
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Vue générale prise à l'angle sud-ouest, Philoe》，作者或署名为Maxime Du Camp，年代著录为1849–50。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1849 by Maxime Du Camp, Vue générale prise à l''angle sud-ouest, Philoe belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1849–50，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph of salt paper from 1849–50: Source French title “Vue générale prise à l’angle sud-ouest, Philoe”
+  (Panorama of Philae from the southwest corner) – A panoramic view of Philae from the southwest corner, the remains of the
+  temple on the island of Philae on the Nile River in Egypt. Record signed to Maxime Du Camp (French, 1822–1894), author of
+  Egyptian-Nubian visual records of his travels to the East in 1849–50, now in the collection of the Cleveland Museum of Art
+  (no. 2022.19), open to CC0.
+
+  The salt paper method is one of the earliest commercialized routes in the paper-based printing'
+why_here_zh: 《Vue générale prise à l'angle sud-ouest, Philoe》（Maxime Du Camp，1849–50）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849–50) adds a 盐纸 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Vue générale prise à l'angle sud-ouest, ，Maxime Du Camp
+- 年代/地区：1849–50，跨地域
+- 媒介/来源：盐纸，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Vue générale prise à l''angle sud-ouest, Philoe — Maxime Du Camp'
+- 'Date/region: 1849–50 — 跨地域'
+- 'Medium/source: 盐纸 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.19
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1849–50, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1849–50，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Vue générale prise à l'angle sud-ouest, Philoe](https://photo19c.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Vue générale prise à l'a
 
 ## English
 
-Created around 1849 by Maxime Du Camp, Vue générale prise à l'angle sud-ouest, Philoe belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Vue générale prise à l'angle sud-ouest, Philoe (Maxime Du Camp, 1849) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of salt paper from 1849–50: Source French title “Vue générale prise à l’angle sud-ouest, Philoe” (Panorama of Philae from the southwest corner) – A panoramic view of Philae from the southwest corner, the remains of the temple on the island of Philae on the Nile River in Egypt. Record signed to Maxime Du Camp (French, 1822–1894), author of Egyptian-Nubian visual records of his travels to the East in 1849–50, now in the collection of the Cleveland Museum of Art (no. 2022.19), open to CC0.
+The salt paper method is one of the earliest commercialized routes in the paper-based printing process: the paper is dipped in salt and then exposed with a sensitizer. The image is grown directly on the paper base. It is low-cost but the printed photos can only be stored for a few years before they begin to deteriorate. The Nile trip in the late 1840s was the golden scene for this type of photography - travelers took photos for documentation and curiosity, and the photos became illustrations for travel notes. Du Camp's collection of travel images, published together with text, is a representative example of early "photographic books".
+Looking at this photo, first look for the outline of the temple building and the light of the Nile: The Temple of Isis in Philae had not yet moved entirely to the opposite bank of Abu Simbel in the mid-19th century (that was the migration caused by the dam project in the 1960s and 1970s), so this panoramic view of the southwest corner is what it looked like earlier.

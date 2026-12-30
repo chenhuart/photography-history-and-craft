@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Anaïs Chaine
+  date_original: '2012-03-03 07:24:22'
+  source_year: 2012
+  license: CC BY-SA 3.0
+  object_name: Kimbra Auckland New Zealand Anais Chaine Photography
+  description: Kimbra Auckland New Zealand Anais Chaine Photography
 ---
 
 ## 中文

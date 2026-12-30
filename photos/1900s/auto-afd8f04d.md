@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613》，作者或署名为American
   Colony，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (American Colony, c. 1900) is a photographic
-  print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613
-  (American Colony, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo of the watermelon market in Jerusalem, circa 1900-1920. Record from the American Colony
+  (Jerusalem) Photography Department, Library of Congress, matpc.05613, public domain.
+
+  The original website records classified it into the category of "costumes, people, etc." and titled it "Watermelon Market."
+  The Photographic Department of the American Colony, a religious society established in Jerusalem at the end of the 19th
+  century, has taken extensive photographs of Jerusalem street scenes since the 1890s and has one of the most important collections
+  of images of the Holy Land. The m'
+why_here_zh: 《Watermelon market. Jerusalem. approximately 1900 t》（American Colony，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (American Colony, 1900) adds a 纪实照片 sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Watermelon market. Jerusalem. approximat，American Colony
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Watermelon market. Jerusalem. approximately 1900 t — American Colony'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Watermelon_market._Jerusalem._approximately_1900_to_1920._matpc.05613.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Watermelon market. Jerusalem. approxim](https://photo20c.chenhua.net/photos/1900s/auto-afd8f04d-f6a7f2fc.jpg)
@@ -101,6 +129,5 @@ why_here_en: In the West Asia and North Africa sequence, Watermelon market. Jeru
 
 ## English
 
-Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (American Colony, c. 1900) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Watermelon market. Jerusalem. approximately 1900 to 1920. matpc.05613 (American Colony, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the watermelon market in Jerusalem, circa 1900-1920. Record from the American Colony (Jerusalem) Photography Department, Library of Congress, matpc.05613, public domain.
+The original website records classified it into the category of "costumes, people, etc." and titled it "Watermelon Market." The Photographic Department of the American Colony, a religious society established in Jerusalem at the end of the 19th century, has taken extensive photographs of Jerusalem street scenes since the 1890s and has one of the most important collections of images of the Holy Land. The market is the most vivid slice of urban life: watermelon stalls, pedestrians, transactions. When looking at this photo, first look for the distribution of stalls and people, and then pay attention to the details of the clothing - the diverse people of Jerusalem at the turn of the century (Arabs, Jews, Europeans) met in the same market. The American Colony Photography Department was run by members of the society, and its photographs were sold in large quantities to tourists and publications in the early 20th century, one of the beginnings of the commercialization of the city's image of Jerusalem. The value of these photos lies in recording the daily life of the Holy Land city. The watermelon market recurs in Jerusalem’s summer images because it is a seasonal symbol of the city. The photographs of the American Colony were later widely used in publications and postcards, and the commercial circulation of images of the Holy Land almost coincided with the history of these photographs.

@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: between 1890 and 1922 date QS:P571,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1922-00-00T00:00:00Z/9
+  source_year: 1890
+  license: Public domain
+  object_name: Still life with Flowers, G70
+  description: Coloured image of multi coloured flower arrangement against a pink/mauve background on a darker mauve table.
+    RECTO Printed in black ink at top of plate 'A Garland of fair flowers' '10' Handwritten in blue ink in lower left corner
+    of plate ;
 ---
 
 ## 中文

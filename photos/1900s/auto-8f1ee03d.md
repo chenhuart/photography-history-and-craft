@@ -86,13 +86,42 @@ note: '一张约 1900 至 1910 年代的家庭肖像：一对夫妇与三个幼�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 54740 Family portrait, 1900-1910》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to State Library of Queensland, StateLibQld 1 54740 Family portrait, 1900-1910
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 54740 Family portrait, 1900-1910 (State Library of Queensland,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A family portrait, circa 1900s-1910s, of a couple posing with three young children, all wearing berets, from
+  the collection of the John Oxley Library, State Library of Queensland, Australia, accession number StateLibQld 1 54740,
+  in the public domain via Wikimedia Commons. The source website description only gives the relationship between the characters
+  and clothing characteristics, and the shooting location and author are unknown.
+
+  Family portraits are the most ubiquitous subject in the history of photography, and the common family photo by the turn
+  of the century had become commonplace: a comp'
+why_here_zh: 《StateLibQld 1 54740 Family portrait, 1900-1910》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 54740 Family portrait, 1900-1910 (State Library of Queensland, 1900) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 54740 Family portrait, 190，State Library of Queensland
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 54740 Family portrait, 1900-1910 — State Library of Queensland'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_54740_Family_portrait,_1900-1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 54740 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-8f1ee03d-67666125.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 54740 Family 
 
 ## English
 
-Dated around 1900 and attributed to State Library of Queensland, StateLibQld 1 54740 Family portrait, 1900-1910 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, StateLibQld 1 54740 Family portrait, 1900-1910 (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A family portrait, circa 1900s-1910s, of a couple posing with three young children, all wearing berets, from the collection of the John Oxley Library, State Library of Queensland, Australia, accession number StateLibQld 1 54740, in the public domain via Wikimedia Commons. The source website description only gives the relationship between the characters and clothing characteristics, and the shooting location and author are unknown.
+Family portraits are the most ubiquitous subject in the history of photography, and the common family photo by the turn of the century had become commonplace: a composition with the couple in the center and the children side by side was the standard format at the time. The detail that all three children wear berets comes from the source account, which suggests the uniformity of clothing - it may be a formal dress for going out, or it may be a deliberately neat arrangement of the family. The State Library of Queensland's collection makes it an important source of Australian family photographic history, many of which come from donations or published records of family albums.
+Public domain means free to copy and quote.
+When looking at this photo, first look for the arrangement of the couple and their three children, and then look at the three identical berets - the details of the family portrait hide the family story beyond the photo.

@@ -80,13 +80,42 @@ note: '一张约 1910 年的新闻照片：齐柏林伯爵肖像。记录署名 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Count Zeppelin LCCN2014696067》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin LCCN2014696067 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Count Zeppelin LCCN2014696067 (Bain News Service, publisher, 1910) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A press photo circa 1910: Portrait of Graf Zeppelin. Attribution to Bain News Service, Library of Congress,
+  glass negative 5×7 inches, public domain.
+
+  Count Zeppelin became an international celebrity due to his airship career around 1910. He visited the United States frequently
+  and attracted media attention. As the earliest professional news photo agency in the United States, BeIN Photo Agency took
+  a large number of portraits and event photos for him. This batch of photos records the process of European aviation celebrities
+  entering the American public eye - the star-making technique of the air'
+why_here_zh: 《Count Zeppelin LCCN2014696067》（Bain News Service, publisher，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Count Zeppelin LCCN2014696067 (Bain News Service, publisher, 1910) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Count Zeppelin LCCN2014696067，Bain News Service, publisher
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Count Zeppelin LCCN2014696067 — Bain News Service, publisher'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Count_Zeppelin_LCCN2014696067.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Count Zeppelin LCCN2014696067](https://photo20c.chenhua.net/photos/1910s/auto-e18447fc-52bda013.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Count Zeppelin LCCN20146960
 
 ## English
 
-Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin LCCN2014696067 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Count Zeppelin LCCN2014696067 (Bain News Service, publisher, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo circa 1910: Portrait of Graf Zeppelin. Attribution to Bain News Service, Library of Congress, glass negative 5×7 inches, public domain.
+Count Zeppelin became an international celebrity due to his airship career around 1910. He visited the United States frequently and attracted media attention. As the earliest professional news photo agency in the United States, BeIN Photo Agency took a large number of portraits and event photos for him. This batch of photos records the process of European aviation celebrities entering the American public eye - the star-making technique of the airship era: inventors were photographed as stars, and the stars' faces were repeatedly used by newspapers.
+Source: Library of Congress BeIN Press Collection, public domain. When looking at this photo, first pay attention to the composition and background of the portrait: a formal standing posture and a simple background are standard configurations for celebrity portraits - the function of the photo is not to record personality, but to establish a public image that can be used repeatedly by newspapers; pay attention to his gestures and props, which are the design of the character's self-presentation.

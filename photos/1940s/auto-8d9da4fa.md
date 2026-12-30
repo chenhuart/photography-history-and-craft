@@ -83,12 +83,42 @@ note: '一张 1945 年 1 月的伦敦纪实照片：巴特西（Battersea）V-2 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《London V2 Frissell2》，作者或署名为Toni Frissell，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'London V2 Frissell2 by Toni Frissell (c. 1945) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, London V2 Frissell2 (Toni Frissell, 1945) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of London in January 1945: a girl stands among the rubble at the scene of the V-2 rocket
+  attack in Battersea, with a Union Jack flying above her head. The source notes state that this corresponds to the V-2 rocket
+  bombing of Battersea, London, on January 27, 1945: 17 people were killed, 20 houses destroyed, and dozens more damaged.
+  Recorded by Toni Frissell, image from the Prints and Photographs Division of the Library of Congress (cph.3g04327), public
+  domain via Wikimedia Commons.
+
+  V-2 rockets were the world''s first practical ballistic missiles. They were launched from the'
+why_here_zh: 《London V2 Frissell2》（Toni Frissell，1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: London V2 Frissell2 (Toni Frissell, 1945) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：London V2 Frissell2，Toni Frissell
+- 年代/地区：1945，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: London V2 Frissell2 — Toni Frissell'
+- 'Date/region: 1945 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:London_V2_Frissell2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![London V2 Frissell2](https://photo20c.chenhua.net/photos/1940s/auto-8d9da4fa-aba69c95.jpg)
@@ -101,6 +131,6 @@ V-2 火箭是世界上第一种实用化的弹道导弹，1944 年 9 月起从�
 
 ## English
 
-London V2 Frissell2 by Toni Frissell (c. 1945) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, London V2 Frissell2 (Toni Frissell, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of London in January 1945: a girl stands among the rubble at the scene of the V-2 rocket attack in Battersea, with a Union Jack flying above her head. The source notes state that this corresponds to the V-2 rocket bombing of Battersea, London, on January 27, 1945: 17 people were killed, 20 houses destroyed, and dozens more damaged. Recorded by Toni Frissell, image from the Prints and Photographs Division of the Library of Congress (cph.3g04327), public domain via Wikimedia Commons.
+V-2 rockets were the world's first practical ballistic missiles. They were launched from the Low Countries to London in September 1944. There was no early warning or interception; the citizens of London persisted in their lives amid continuous bombing. Frisell was an American photojournalist stationed in Europe during the war. Her lens recorded the scene after the V-2 disaster. The juxtaposition of the girl and the flag is a rare symbolic composition in disaster images. The flag and the rubble are in the same frame, and fear and perseverance are in the same frame.
+When looking at this photo, first look at the characters and the flag: the position of the girl in the ruins, the orientation of the flag - one photo captures fear and persistence at the same time.

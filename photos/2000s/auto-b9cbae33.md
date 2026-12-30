@@ -82,12 +82,42 @@ note: '一帧 2000 年 9 月的航天影像：STS-106 任务中「亚特兰蒂�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity-Zarya-Zvezda STS-106 (2)》，作者或署名为NASA，年代著录为2000-09-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2000 by NASA, Unity-Zarya-Zvezda STS-106 (2) belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2000-09-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace images from September 2000: a panoramic view of the space station taken when "Atlantis"
+  approached the International Space Station during the STS-106 mission. The source station record states: The top is the
+  Progress cargo spacecraft docked with the Russian service module "Zvezda", which is connected to the Russian functional
+  cargo module "Zaya", and the bottom is the American Node 1 "Unity". The record is signed NASA, public domain.
+
+  This image captures the "nascent growth" of the space station: the four compartments are already in place, and the cargo
+  spacecraft is leanin'
+why_here_zh: 《Unity-Zarya-Zvezda STS-106 (2)》（NASA，2000-09-18）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000-09-18) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Unity-Zarya-Zvezda STS-106 (2)，NASA
+- 年代/地区：2000-09-18，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Unity-Zarya-Zvezda STS-106 (2) — NASA'
+- 'Date/region: 2000-09-18 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Unity-Zarya-Zvezda_STS-106_%282%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000-09-18, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000-09-18，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Unity-Zarya-Zvezda STS-106 (2)](https://photo21c.chenhua.net/photos/2000s/auto-b9cbae33-75c130ed.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the transregional contexts sequence, Unity-Zarya-Zvezda STS-106 
 
 ## English
 
-Created around 2000 by NASA, Unity-Zarya-Zvezda STS-106 (2) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Unity-Zarya-Zvezda STS-106 (2) (NASA, 2000) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace images from September 2000: a panoramic view of the space station taken when "Atlantis" approached the International Space Station during the STS-106 mission. The source station record states: The top is the Progress cargo spacecraft docked with the Russian service module "Zvezda", which is connected to the Russian functional cargo module "Zaya", and the bottom is the American Node 1 "Unity". The record is signed NASA, public domain.
+This image captures the "nascent growth" of the space station: the four compartments are already in place, and the cargo spacecraft is leaning on them to deliver supplies. In September 2000, not long after the first batch of long-term expedition crews arrived, the space station was still in the "parallel assembly and testing" stage. From Atlantis' perspective, the space station is a string of metal beads - each with the name of a country written on it.
+All four modules were docked into orbit in 2000, but many more modules were launched later. This image records the "adolescence" of the space station: the skeleton is complete, but the flesh and blood is not yet abundant.
+When looking at this image, first look for the names of the four cabin sections: Dawn, Stars, Unity, and Progress - the space history of four countries is squeezed into one photo.

@@ -84,13 +84,42 @@ note: '一张约 1900 年的日本明信片：京都知恩院（Chionin）石阶
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的明信片文献《Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)》，作者或署名为Scan by NYPL，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Scan by NYPL, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) uses
-  photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东亚序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A Japanese postcard circa 1900: View of the Chionin-in Temple steps in Kyoto, Scan by NYPL, public domain
+  via Wikimedia Commons, accession number Hades-2360229-4044028 (cropped). This is a cropped variation of the same postcard
+  image, originating from another Chion-in postcard record.
+
+  Chion-in Temple is the headquarters of the Pure Land Sect in Kyoto, and its stone steps are a classic view of Kyoto temples;
+  the cropped version shows that the image was recomposed during the digital editing process - the source site retains both
+  the full-size and cropped versions, which is a common practice in d'
+why_here_zh: 《Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropp》（Scan by NYPL，1900）为东亚序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) adds a 明信片 sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Chionin, Kyoto (NYPL Hades-2360229-40440，Scan by NYPL
+- 年代/地区：1900，东亚
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropp — Scan by NYPL'
+- 'Date/region: 1900 — 东亚'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Chionin,_Kyoto_(NYPL_Hades-2360229-4044028)_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 明信片 sample to the 东亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped)](https://photo20c.chenhua.net/photos/1900s/auto-8c26d5bc-338a7f8e.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-40440
 
 ## English
 
-Dated around 1900 and attributed to Scan by NYPL, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-4044028) (cropped) (Scan by NYPL, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Japanese postcard circa 1900: View of the Chionin-in Temple steps in Kyoto, Scan by NYPL, public domain via Wikimedia Commons, accession number Hades-2360229-4044028 (cropped). This is a cropped variation of the same postcard image, originating from another Chion-in postcard record.
+Chion-in Temple is the headquarters of the Pure Land Sect in Kyoto, and its stone steps are a classic view of Kyoto temples; the cropped version shows that the image was recomposed during the digital editing process - the source site retains both the full-size and cropped versions, which is a common practice in digital archives to facilitate the use of different purposes. Postcard images were highly stylized at the turn of the century: the stone steps, mountain gates, and cherry blossom season landscapes of the same temple were repeatedly photographed and published by different publishers. This card belongs to the circulation form of such mass-produced landscape images.
+The New York Public Library's Asia Digital Collection makes it globally searchable. Public domain means free to copy.
+When looking at this cropped version, first pay attention to the difference between the composition and the full-frame version - cropping changes the perspective and the focus of the narrative; then look for the relationship between the stone steps and the architecture.

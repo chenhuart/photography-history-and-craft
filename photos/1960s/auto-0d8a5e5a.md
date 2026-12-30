@@ -83,13 +83,42 @@ note: '一张 1960 年 11 月的纪实照片：以色列赫尔兹利亚（Herzli
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959》，作者或署名为לא ידוע，年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1960 by לא ידוע, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from November 1960 of a kindergarten in the Nof Yam neighborhood of Herzliya, Israel,
+  featuring Zehava Len of the Working Mothers organization. The author of the record is unknown (the source site is undocumented).
+  The image is from the Beit HaRishonim Archives in Herzliya (no. 37959). It is open to the public domain through Wikimedia
+  Commons.
+
+  In Israel in the 1960s, women entered the labor market on a large scale, and the "Working Mothers Organization" promoted
+  childcare facilities - kindergartens were part of this infrastructure. Novyam is a neighborhood in Herzliya, and'
+why_here_zh: 《Nof Yam Herzliya kindergarten 1960 Beit HaRishonim》（לא ידוע，1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Nof Yam Herzliya kindergarten 1960 Beit ，לא ידוע
+- 年代/地区：1960，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nof Yam Herzliya kindergarten 1960 Beit HaRishonim — לא ידוע'
+- 'Date/region: 1960 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nof_Yam_Herzliya_kindergarten_1960_Beit_HaRishonim_37959.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Nof Yam Herzliya kindergarten 1960 Bei](https://photo20c.chenhua.net/photos/1960s/auto-0d8a5e5a-53bd7538.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Nof Yam Herzliya kindergart
 
 ## English
 
-Created around 1960 by לא ידוע, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Nof Yam Herzliya kindergarten 1960 Beit HaRishonim 37959 (לא ידוע, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from November 1960 of a kindergarten in the Nof Yam neighborhood of Herzliya, Israel, featuring Zehava Len of the Working Mothers organization. The author of the record is unknown (the source site is undocumented). The image is from the Beit HaRishonim Archives in Herzliya (no. 37959). It is open to the public domain through Wikimedia Commons.
+In Israel in the 1960s, women entered the labor market on a large scale, and the "Working Mothers Organization" promoted childcare facilities - kindergartens were part of this infrastructure. Novyam is a neighborhood in Herzliya, and the photos record the scene of a kindergarten in the neighborhood: Zehava Lane attended on behalf of the Working Mothers Organization, explaining that this is a project jointly built by the community and organizations, and that the childcare facilities are promoted by public forces.
+Let’s first look at the kindergarten scene when looking at this photo: children’s activities, adults’ positions—a neighborhood kindergarten in 1960 is a community slice of the history of child care in Israel; the participation of the Working Mothers Organization shows that child care is a public policy issue, and the photo is stored in the city archives.

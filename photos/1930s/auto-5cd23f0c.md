@@ -81,12 +81,44 @@ note: '一张 1935 年 5 月 27 日的纪实照片：胡佛水坝（当时称 Bo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Hoover Dam 1935》，作者或署名为U.S. National Archives，年代著录为1935-05-27。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Hoover Dam 1935 (U.S. National Archives, c. 1935) is a photographic print work from North America, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1935-05-27，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Hoover Dam 1935 (U.S. National Archives, 1935) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A May 27, 1935 documentary photo of Hoover Dam (then called Boulder Dam) looking downstream from the Arizona
+  side. Image from the U.S. National Archives (No. 31-al21-244), Boulder Canyon. Unattributed record, released via Wikimedia
+  Commons, public domain.
+
+  The main body of the picture is a panoramic view of the dam: the dam body, canyon and reservoir constitute the scene; the
+  series number of the National Archives (31-al21) indicates that this is a systematic project record photo with an accurate
+  date, so the photo is an image part of the construction log.
+
+  In 1935, the Hoover Dam was nearing co'
+why_here_zh: 《Hoover Dam 1935》（U.S. National Archives，1935-05-27）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hoover Dam 1935 (U.S. National Archives, 1935-05-27) adds a 纪实照片 sample to the 北美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hoover Dam 1935，U.S. National Archives
+- 年代/地区：1935-05-27，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hoover Dam 1935 — U.S. National Archives'
+- 'Date/region: 1935-05-27 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hoover_Dam_1935.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1935-05-27, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1935-05-27，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hoover Dam 1935](https://photo20c.chenhua.net/photos/1930s/auto-5cd23f0c-de103c10.jpg)
@@ -101,6 +133,7 @@ why_here_en: In the North America sequence, Hoover Dam 1935 (U.S. National Archi
 
 ## English
 
-Hoover Dam 1935 (U.S. National Archives, c. 1935) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Hoover Dam 1935 (U.S. National Archives, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A May 27, 1935 documentary photo of Hoover Dam (then called Boulder Dam) looking downstream from the Arizona side. Image from the U.S. National Archives (No. 31-al21-244), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is a panoramic view of the dam: the dam body, canyon and reservoir constitute the scene; the series number of the National Archives (31-al21) indicates that this is a systematic project record photo with an accurate date, so the photo is an image part of the construction log.
+In 1935, the Hoover Dam was nearing completion (it was completed in 1936, and filling began in 1935); the collections of the National Archives and the Hoover Presidential Library record the entire construction process. This collection of photos is both an engineering archive and a visual history of the New Deal, the largest public project of the Great Depression.
+The dam began to fill with water in 1935. The water inlet tower and the dam body are the core of the picture. The collections of the National Archives and the Hoover Presidential Library cover the entire construction process. This batch of photos is both an engineering archive and a visual history of the New Deal, and is characterized by precise dates. When looking at this photo, first look for the relationship between the dam body and the canyon - the scale of the concrete dam in the canyon; the dam in a photo is physical evidence of the country's capabilities in that era.

@@ -81,12 +81,42 @@ note: '一张约 1870 年的摄影影像，题名《Heavenly Peace Street in Gua
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Heavenly Peace Street in Guanzhou》，作者或署名为A Chan，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Heavenly Peace Street in Guanzhou (A Chan, c. 1870) is a photographic print work from China, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Heavenly Peace Street in Guanzhou (A Chan, 1870) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from about 1870, titled "Heavenly Peace Street in Guanzhou", recorded and signed by
+  A Chan (a Chinese photographer, active in the 1870s and 1880s, documented or described as Ya Zhen); source is the Cleveland
+  Museum of Art (collection number 2026.74), CC0 1.0 open.
+
+  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
+  Guanzhou in the title is the English translation of the place name, and Heavenly Peace Street is the English translation
+  of the street name - which city and street it corresponds to. The sourc'
+why_here_zh: 《Heavenly Peace Street in Guanzhou》（A Chan，c. 1870）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Heavenly Peace Street in Guanzhou (A Chan, c. 1870) adds a 纪实照片 sample to the 中国 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Heavenly Peace Street in Guanzhou，A Chan
+- 年代/地区：c. 1870，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Heavenly Peace Street in Guanzhou — A Chan'
+- 'Date/region: c. 1870 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.74
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Heavenly Peace Street in Guanzhou](https://photo19c.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)
@@ -103,6 +133,8 @@ why_here_en: In the China sequence, Heavenly Peace Street in Guanzhou (A Chan, 1
 
 ## English
 
-Heavenly Peace Street in Guanzhou (A Chan, c. 1870) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, Heavenly Peace Street in Guanzhou (A Chan, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from about 1870, titled "Heavenly Peace Street in Guanzhou", recorded and signed by A Chan (a Chinese photographer, active in the 1870s and 1880s, documented or described as Ya Zhen); source is the Cleveland Museum of Art (collection number 2026.74), CC0 1.0 open.
+The source site does not provide a description of the scene. The confirmable information comes from the title and author: Guanzhou in the title is the English translation of the place name, and Heavenly Peace Street is the English translation of the street name - which city and street it corresponds to. The source site does not provide a description, so no actual reference is made here. In the mid-to-late 19th century, Chinese photo studios in Guangzhou and other South China treaty ports and Hong Kong were quite mature. Local photographers not only photographed street scenes and customs, but also provided pictures for Chinese and foreign buyers. Street and industry themes were common categories at the time.
+In port cities in the 1870s, such photos were often used for both recording and sales purposes, and were a direct product of the rise of South China's imaging industry.
+The museum has collected several photos of China from the 1870s in the same batch, which can be used as a reference.
+When looking at this photo, first look for the signboards, camouflage and clothing of pedestrians on the street, and then pay attention to the architectural style - the street scenes in the same city captured by Chinese photographers are the most direct visual evidence of urban life at that time.

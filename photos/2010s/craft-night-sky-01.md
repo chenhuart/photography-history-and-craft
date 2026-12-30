@@ -74,12 +74,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f0bfef6d889923e802d2ea66a3bd3453b602072ca7241b0c6a5465faf88dbe88
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Åbyfjorden 银河》，作者或署名为W.carter，年代著录为2019-10-29 19:03:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2019 and attributed to W.carter, Stars and Milky Way over Åbyfjorden 1.jpg uses photographic
-  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2019-10-29 19:03:21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of the Milky Way taken on the night of October 29, 2019: a long exposure of the Milky Way above Åbyfjorden,
+  Norway, photographed by W.carter, licensed under CC0; the title of the source site is "Stars and Milky Way above Åbyfjorden".
+
+  The original note reads "parameter combination template for night sky exposure": high sensitivity, wide aperture and starry
+  sky tracking. The Milky Way rises from the horizon, and the long exposure protected by the dark sky records the star points
+  and airglow together - light pollution is the biggest enemy of night sky photography, and the dark sky is a re'
+why_here_zh: 《Åbyfjorden 银河》（W.carter，2019-10-29 19:03:21）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019-10-29 19:03:21) adds a 彩色照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Åbyfjorden 银河，W.carter
+- 年代/地区：2019-10-29 19:03:21，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Stars and Milky Way over Åbyfjorden 1.jpg — W.carter'
+- 'Date/region: 2019-10-29 19:03:21 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2019-10-29 19:03:21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -97,6 +124,8 @@ why_here_en: In the Europe sequence, Stars and Milky Way over Åbyfjorden 1.jpg 
 
 ## English
 
-Dated around 2019 and attributed to W.carter, Stars and Milky Way over Åbyfjorden 1.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Stars and Milky Way over Åbyfjorden 1.jpg (W.carter, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Milky Way taken on the night of October 29, 2019: a long exposure of the Milky Way above Åbyfjorden, Norway, photographed by W.carter, licensed under CC0; the title of the source site is "Stars and Milky Way above Åbyfjorden".
+The original note reads "parameter combination template for night sky exposure": high sensitivity, wide aperture and starry sky tracking. The Milky Way rises from the horizon, and the long exposure protected by the dark sky records the star points and airglow together - light pollution is the biggest enemy of night sky photography, and the dark sky is a resource. The exposure where the galactic center rises from the horizon is a gift from dark sky resources to photographers.
+Norway's fjord areas have short summer nights and low light pollution, which is the window period for taking photos of the Milky Way.
+When looking at this picture of the Milky Way, first look for the dark sky: Are there any star areas flooded by light pollution in the picture? The section where the center of the Milky Way rises from the horizon is where the dark sky resources are most concentrated.
+The Milky Way rises above the water of the fjord, and the water reflects the starlight - the addition of the foreground and the water gives the Milky Way a reference, and the purity of the dark sky is also visible in the reflection.

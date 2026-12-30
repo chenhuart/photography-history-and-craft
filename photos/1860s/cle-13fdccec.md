@@ -75,12 +75,42 @@ note: '一张 1860 年代的照片：《卡尔纳克：荷鲁斯巨塔》（Karn
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Karnak, Les Pylônes d'Horus》，作者或署名为Henri Béchard，年代著录为1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Karnak, Les Pylônes d'Horus (Henri Béchard, c. 1860) is a photographic print work from West Asia and North
-  Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Karnak, Les Pylônes d'Horus (Henri Béchard, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from the 1860s: Karnak, Les Pylônes d Horus. Attributed to French photographer Henri Béchard, Cleveland
+  Museum of Art (No. 2018.252), open CC0. There is no description attached to the source site, and the picture is based on
+  the title.
+
+  The Great Tower of Horus (first pylon) at Karnak is the first gate tower of the Temple of Amun in Luxor. Since the mid-19th
+  century, Egyptian archeology and tourism have driven the photography industry. French photographers such as Bechard have
+  left a large number of photo albums with the themes of Karnak and Luxor, which are sold to European readers. Th'
+why_here_zh: 《Karnak, Les Pylônes d'Horus》（Henri Béchard，1860s）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Karnak, Les Pylônes d'Horus (Henri Béchard, 1860s) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Karnak, Les Pylônes d'Horus，Henri Béchard
+- 年代/地区：1860s，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Karnak, Les Pylônes d''Horus — Henri Béchard'
+- 'Date/region: 1860s — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2018.252
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Karnak, Les Pylônes d'Horus](https://photo19c.chenhua.net/photos/1860s/cle-13fdccec-cfae8ef3.jpg)
@@ -94,6 +124,7 @@ why_here_en: In the West Asia and North Africa sequence, Karnak, Les Pylônes d'
 
 ## English
 
-Karnak, Les Pylônes d'Horus (Henri Béchard, c. 1860) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Karnak, Les Pylônes d'Horus (Henri Béchard, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from the 1860s: Karnak, Les Pylônes d Horus. Attributed to French photographer Henri Béchard, Cleveland Museum of Art (No. 2018.252), open CC0. There is no description attached to the source site, and the picture is based on the title.
+The Great Tower of Horus (first pylon) at Karnak is the first gate tower of the Temple of Amun in Luxor. Since the mid-19th century, Egyptian archeology and tourism have driven the photography industry. French photographers such as Bechard have left a large number of photo albums with the themes of Karnak and Luxor, which are sold to European readers. The giant tower is the "opening" of the temple sequence, and it is also the first impression of Karnak from the tourist's perspective - the temple complex unfolds in sequence with the tower gate, getting deeper and deeper as you go inside.
+When looking at this photo, first measure the size of the giant tower: the square in front of the tower and the fallen columns are different in scale from today's - the album photos from the 1860s served the function of "archiving the distance", and the details of the sculptures on the tower can still be identified in the photos.
+Supplement: The picture shows the giant tower of Horus in Karnak, with the tower door and sculptures forming the main body. When viewing, first look for the size of the tower, and then look at the distribution of the reliefs.

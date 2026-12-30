@@ -72,12 +72,42 @@ note: '一张约 1882 至 1887 年间的纪实照片「Elephant Battery on March
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Elephant Battery on March at Jhansi》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Elephant Battery on March at Jhansi by Raja Deen Dayal (c. 1882) is a photographic print work in the regional
-  visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Elephant Battery on March at Jhansi (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo "Elephant Battery on March at Jhansi" from about 1882 to 1887: a scene of the Elephant
+  Battery marching in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum
+  of Art (no. 2023.121.6), open CC0.
+
+  In the artillery establishment of British India in the 19th century, there was indeed an "artillery unit" that used elephants
+  to transport heavy artillery. Jhansi was an important garrison, and many of its military images have been preserved. Deen
+  Dayal photographed drills, ceremonies and equipment for officers and officials, and is the'
+why_here_zh: 《Elephant Battery on March at Jhansi》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Elephant Battery on March at Jhansi (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Elephant Battery on March at Jhansi，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Elephant Battery on March at Jhansi — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.6
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Elephant Battery on March at Jhansi](https://photo19c.chenhua.net/photos/1880s/cle-2f8a21aa-45c8a28d.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the South Asia sequence, Elephant Battery on March at Jhansi (Ra
 
 ## English
 
-Elephant Battery on March at Jhansi by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Elephant Battery on March at Jhansi (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo "Elephant Battery on March at Jhansi" from about 1882 to 1887: a scene of the Elephant Battery marching in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (no. 2023.121.6), open CC0.
+In the artillery establishment of British India in the 19th century, there was indeed an "artillery unit" that used elephants to transport heavy artillery. Jhansi was an important garrison, and many of its military images have been preserved. Deen Dayal photographed drills, ceremonies and equipment for officers and officials, and is the main source of such photos. The elephant team carrying heavy artillery was in decline at the end of the 19th century, and this type of image is therefore a living fossil of military history. When looking at this photo, first look for the relationship between elephants and artillery: the formation of the elephant team carrying the artillery team, and the cooperation between humans and elephants. This combination of "animal heavy weapons" only appeared in a specific colonial military context - the photo records the daily life of a disappearing army. The daily life of a disappearing army is completely recorded by the camera - this is the value of the image of a living fossil. The combination of elephants and cannons only appears in colonial military contexts—this photo therefore serves as a solitary record.

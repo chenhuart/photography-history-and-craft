@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Train wreck at Hammond Circus Train Wreck, at Hammond, Indiana June 22, 1918》，作者或署名为East
   Oregonian Newspaper，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by East Oregonian Newspaper, Train wreck at Hammond Circus Train Wreck, at Hammond, Indiana
-  June 22, 1918 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as
-  a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Train wreck at Hammond Circus Train Wreck, at Hammond, Indiana June 22, 1918 (East
-  Oregonian Newspaper, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A press photo from June 22, 1918, showing the scene of the Hammond Circus Train Wreck in Hammond, Indiana.
+  Photo caption from the East Oregonian newspaper, open to the public domain via Wikimedia Commons; source site description:
+  A sleeper car train full of passengers was hit by a high-speed returning empty Pullman train near Gary, killing about a
+  hundred people. The photo shows the wreckage of the victims.
+
+  On June 22, 1918, an American passenger train collided with another high-speed empty train in Hammond, Indiana, causing
+  heavy casualties. This was a typical scene of major accident reportin'
+why_here_zh: 《Train wreck at Hammond Circus Train Wreck, at Hamm》（East Oregonian Newspaper，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Train wreck at Hammond Circus Train Wreck, at Hammond, Indiana June 22 (East Oregonian Newspaper, 1918) adds
+  a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Train wreck at Hammond Circus Train Wrec，East Oregonian Newspaper
+- 年代/地区：1918，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Train wreck at Hammond Circus Train Wreck, at Hamm — East Oregonian Newspaper'
+- 'Date/region: 1918 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Train_wreck_at_Hammond_Circus_Train_Wreck,_at_Hammond,_Indiana_June_22,_1918.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Train wreck at Hammond Circus Train Wr](https://photo20c.chenhua.net/photos/1910s/auto-b894dff2-dd4e094b.png)
@@ -105,6 +133,6 @@ why_here_en: In the North America sequence, Train wreck at Hammond Circus Train 
 
 ## English
 
-Created around 1918 by East Oregonian Newspaper, Train wreck at Hammond Circus Train Wreck, at Hammond, Indiana June 22, 1918 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Train wreck at Hammond Circus Train Wreck, at Hammond, Indiana June 22, 1918 (East Oregonian Newspaper, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from June 22, 1918, showing the scene of the Hammond Circus Train Wreck in Hammond, Indiana. Photo caption from the East Oregonian newspaper, open to the public domain via Wikimedia Commons; source site description: A sleeper car train full of passengers was hit by a high-speed returning empty Pullman train near Gary, killing about a hundred people. The photo shows the wreckage of the victims.
+On June 22, 1918, an American passenger train collided with another high-speed empty train in Hammond, Indiana, causing heavy casualties. This was a typical scene of major accident reporting in the railway era: newspaper photographers rushed to the scene immediately, and photos of the wreckage were published in the newspaper as news captions.
+Source DPLA Digital Collection (Newspaper Images), public domain. When looking at this photo, first pay attention to the stacking of wreckage and the distribution of rescuers: the accident report photos in 1918 still had the simple purpose of "journalistic evidence" - to record the scene and explain the losses without exaggerating. This photo was in the formative period of photojournalism ethics.

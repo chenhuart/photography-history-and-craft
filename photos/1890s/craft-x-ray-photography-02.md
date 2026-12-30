@@ -70,13 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98a09be8110515bd2489114f9fafcee038f4cdd761a1b971d5dc13094e2cb2e1
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《霰弹伤手 X 光（1896）》，作者或署名为Mihajlo Pupin，年代著录为1896-03-02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1896 by Mihajlo Pupin, X-Ray of a hand injured by shot-gun.jpg belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1896-03-02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, X-Ray of a hand injured by shot-gun.jpg (Mihajlo Pupin, 1896) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An X-ray of a shotgun-wounded hand taken by Mihailo Pupin on March 2, 1896: Record source Wikimedia Commons,
+  Public Domain. The image shows the bones of the hand and the scattered shadows of projectiles - the discovery of X-rays
+  was used in clinical diagnosis the following year: Pupin used new rays to examine gunshot wound patients. For the first
+  time, the position of projectiles in soft tissue could be determined without cutting into the body, giving surgeons "see-through
+  eyes". This frame is a landmark step for medical imaging from demonstration to application: Roentgen''s X-ray was just a
+  no'
+why_here_zh: 《霰弹伤手 X 光（1896）》（Mihajlo Pupin，1896-03-02）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: X-Ray of a hand injured by shot-gun.jpg (Mihajlo Pupin, 1896-03-02) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：霰弹伤手 X 光（1896），Mihajlo Pupin
+- 年代/地区：1896-03-02，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: X-Ray of a hand injured by shot-gun.jpg — Mihajlo Pupin'
+- 'Date/region: 1896-03-02 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:X-Ray_of_a_hand_injured_by_shot-gun.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1896-03-02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the transregional contexts sequence, X-Ray of a hand injured by 
 
 ## English
 
-Created around 1896 by Mihajlo Pupin, X-Ray of a hand injured by shot-gun.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, X-Ray of a hand injured by shot-gun.jpg (Mihajlo Pupin, 1896) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An X-ray of a shotgun-wounded hand taken by Mihailo Pupin on March 2, 1896: Record source Wikimedia Commons, Public Domain. The image shows the bones of the hand and the scattered shadows of projectiles - the discovery of X-rays was used in clinical diagnosis the following year: Pupin used new rays to examine gunshot wound patients. For the first time, the position of projectiles in soft tissue could be determined without cutting into the body, giving surgeons "see-through eyes". This frame is a landmark step for medical imaging from demonstration to application: Roentgen's X-ray was just a novel phenomenon at first, and Pupin's pellet film proved that it can change treatment decisions;
+In this picture, we first look for the projectile: white high-density dots are scattered among the bone shadows - each dot is a foreign body to be removed; then look at the outline of the hand - the entrance to the wound is already visible, and the rays turn the diagnosis into "looking at the picture and talking". Only two months passed between Roentgen's first hand and this radiograph of the injured hand. The speed of X-ray clinicalization proves that the value of a new tool begins the moment it is used.

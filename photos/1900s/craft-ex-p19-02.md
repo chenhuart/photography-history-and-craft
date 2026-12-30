@@ -69,14 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e67b66b0a84f2489e21a7b3bd1f3beb4de414ad6c9e12ddf739985f13af9433d
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《老铁路相册细节》，作者或署名为whatsthatpicture from Hanwell, London, U，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305 by whatsthatpicture
-  from Hanwell, London, UK (c. 1900) is a photography work in the regional visual tradition tradition of Europe. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone ( (whatsthatpicture
-  from Hanwell, London, U, 1900) serves as a photography example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'Detail of a railway album from around 1900: A photograph of a signal building believed to have been taken
+  at Harrow & Wealdstone, England, uploaded by London Hanwell''s whatsthatpicture, sourced from Wikimedia Commons and licensed
+  under CC BY 2.0. The picture shows the sepia tone of old photos - the signal building is the nerve center of the railway
+  system, where switches and approaches are controlled. The railway company has left a large number of archival photos for
+  it: each signal building is an inconspicuous but deadly small building on the route map; this "Old Railway Album" binds
+  the scat'
+why_here_zh: 《老铁路相册细节》（whatsthatpicture from Hanwel，1900）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & We (whatsthatpicture from Hanwell, Lond,
+  1900) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：老铁路相册细节，whatsthatpicture from Hanwell,
+- 年代/地区：1900，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vintage Railway Album- 3 (detail) - signal box pos — whatsthatpicture from Hanwell, Lond'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vintage_Railway_Album-_3_(detail)_-_signal_box_possibly_at_Harrow_%26_Wealdstone_(4728309305).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![老铁路相册细节](https://upload.wikimedia.org/wikipedia/commons/c/cf/Vintage_Railway_Album-_3_%28detail%29_-_signal_box_possibly_at_Harrow_%26_Wealdstone_%284728309305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -87,6 +112,5 @@ why_here_en: In the Europe sequence, Vintage Railway Album- 3 (detail) - signal 
 
 ## English
 
-Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone (4728309305 by whatsthatpicture from Hanwell, London, UK (c. 1900) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Vintage Railway Album- 3 (detail) - signal box possibly at Harrow & Wealdstone ( (whatsthatpicture from Hanwell, London, U, 1900) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Detail of a railway album from around 1900: A photograph of a signal building believed to have been taken at Harrow & Wealdstone, England, uploaded by London Hanwell's whatsthatpicture, sourced from Wikimedia Commons and licensed under CC BY 2.0. The picture shows the sepia tone of old photos - the signal building is the nerve center of the railway system, where switches and approaches are controlled. The railway company has left a large number of archival photos for it: each signal building is an inconspicuous but deadly small building on the route map; this "Old Railway Album" binds the scattered images into volumes according to lines and stations. It is a typical form of private railway archives, and the collecting tradition of railway fans continues. The tones of the albumen and salt paper era were dominated by sepia: the chemical properties of the early printing process gave the photos a warm period color.
+In this photo, we first look at the uniformity of sepia - batch differences in printing paper and liquid chemicals will leave traces in the hue; and then look at the structure of the signal building - the framing of railway archives always puts "facility" at the center.

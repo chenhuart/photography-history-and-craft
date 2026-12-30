@@ -86,14 +86,42 @@ note: '一张 1920 年 6 月 13 日的立体照片：法国菲尼斯泰尔省朗
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《La procession - Plaque de verascope -》，作者或署名为Bibliothèque nationale de France，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by Bibliothèque nationale de France, La procession - Plaque de verascope - belongs to
-  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, La procession - Plaque de verascope - (Bibliothèque nationale de France,
-  1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A stereoscopic photograph of June 13, 1920: a Catholic religious procession in Landéda, Finistere, France.
+  Image is a Verascope plaque de verascope, digitized by the Bibliothèque nationale de France in collaboration with the digitisation
+  project (document collection GMBrst001), open via Wikimedia Commons, and in the public domain.
+
+  The picture records the procession: the queue of the religious ceremony, the crowd and the village space constitute the
+  scene; the shape of the three-dimensional glass plate means double image recording, and it must be viewed with a stereoscope
+  to restore the depth.'
+why_here_zh: 《La procession - Plaque de verascope -》（Bibliothèque nationale de Fr，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: La procession - Plaque de verascope - (Bibliothèque nationale de France, 1920) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：La procession - Plaque de verascope -，Bibliothèque nationale de Fran
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: La procession - Plaque de verascope - — Bibliothèque nationale de France'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:La_procession_-_Plaque_de_verascope_-_Land%C3%A9da_-_13_juin_1920_-_btv1b10108637b_(2_of_2).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![La procession - Plaque de verascope -](https://photo20c.chenhua.net/photos/1920s/auto-dcb5d0c2-074dd200.jpg)
@@ -108,6 +136,7 @@ Verascope 是十九世纪末起的便携立体相机系统，专产立体照片�
 
 ## English
 
-Created around 1920 by Bibliothèque nationale de France, La procession - Plaque de verascope - belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, La procession - Plaque de verascope - (Bibliothèque nationale de France, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A stereoscopic photograph of June 13, 1920: a Catholic religious procession in Landéda, Finistere, France. Image is a Verascope plaque de verascope, digitized by the Bibliothèque nationale de France in collaboration with the digitisation project (document collection GMBrst001), open via Wikimedia Commons, and in the public domain.
+The picture records the procession: the queue of the religious ceremony, the crowd and the village space constitute the scene; the shape of the three-dimensional glass plate means double image recording, and it must be viewed with a stereoscope to restore the depth.
+Verascope is a portable stereo camera system from the end of the 19th century, specializing in producing stereoscopic photos for stereoscopic viewing; the religious procession (indulgence) in Brittany is a local annual event. Such photos have both recording and tourist commemorative functions, and are visual archives of local religious life.
+When looking at this photo, first think about viewing it in three dimensions: after the two images are merged into one, the sense of depth of the parade will pop out - something that a flat photo cannot give; the way of viewing itself is the history of craftsmanship, and the stereoscope is the "VR" in the home.

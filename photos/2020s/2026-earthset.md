@@ -80,12 +80,42 @@ note: '一帧 2026 年 4 月的影像：猎户座飞船掠过月球边缘时拍�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《猎户座上的「地落」》，作者或署名为NASA，年代著录为2026-04-06。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2026 by NASA, 猎户座上的「地落」 belongs to the visual tradition of transregional contexts and is rendered
-  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2026-04-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 猎户座上的「地落」 (NASA, 2026) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from April 2026: "Groundfall" captured when the Orion spacecraft passed by the edge of the moon
+  - the earth is sinking below the lunar horizon. The record is signed NASA, the source is also NASA, a U.S. government work,
+  public domain. NASA''s description says that it echoes the famous "Earthrise".
+
+  "Earthrise" is the rise of the Earth as seen by the Apollo 8 crew from lunar orbit in 1968; "Earthset" is its mirror image
+  - the sinking of the Earth. More than half a century has passed, the equipment has been changed, and the people have changed
+  a whole generation, but the direction of gaze'
+why_here_zh: 《猎户座上的「地落」》（NASA，2026-04-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 猎户座上的「地落」 (NASA, 2026-04-06) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：猎户座上的「地落」，NASA
+- 年代/地区：2026-04-06，太空
+- 媒介/来源：航天影像，NASA
+key_facts_en:
+- 'Title/creator: 猎户座上的「地落」 — NASA'
+- 'Date/region: 2026-04-06 — 太空'
+- 'Medium/source: 航天影像 — NASA'
+sources_extra:
+- title: NASA source page
+  url: https://images.nasa.gov/details/art002e021278
+- title: License / rights reference
+  url: https://www.nasa.gov/nasa-brand-center/images-and-media/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2026-04-06, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2026-04-06，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![猎户座上的「地落」](https://photo21c.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg)
@@ -101,6 +131,8 @@ why_here_en: In the transregional contexts sequence, 猎户座上的「地落」
 
 ## English
 
-Created around 2026 by NASA, 猎户座上的「地落」 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 猎户座上的「地落」 (NASA, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from April 2026: "Groundfall" captured when the Orion spacecraft passed by the edge of the moon - the earth is sinking below the lunar horizon. The record is signed NASA, the source is also NASA, a U.S. government work, public domain. NASA's description says that it echoes the famous "Earthrise".
+"Earthrise" is the rise of the Earth as seen by the Apollo 8 crew from lunar orbit in 1968; "Earthset" is its mirror image - the sinking of the Earth. More than half a century has passed, the equipment has been changed, and the people have changed a whole generation, but the direction of gaze has not changed: looking at the earth from the moon is still the most commonly used "mirror" for mankind. NASA's reshooting of this set of mirrors in 2026 is tantamount to reigniting Apollo's legacy.
+When looking at this image, first look for the moon horizon: the earth is "sinking" behind the moon horizon - rising and setting are two shots of the same scene.
+Supplement: In the picture, the earth is sinking to the moon horizon, and the edge of the moon and the blue color of the earth form the main body; when viewing, first find the position of the moon horizon, and then look at the color scale of the earth.
+The contrast between the dark part of the moon without reflected light and the bright part of the earth is the classic language of Apollo-style composition - one frame of photo contains the boundary between two worlds.

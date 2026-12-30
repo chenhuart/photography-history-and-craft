@@ -84,14 +84,42 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Internet Archive Book Images，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1912 by Internet Archive Book Images, Cairo, Jerusalem, and Damascus- (1912) belongs to the
-  visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images,
-  1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph circa 1912: a frame from a travel guide to Cairo, Jerusalem and Damascus. Attribution of record
+  Internet Archive Book Images (book scan), text by D. S. Margoliouth, illustrations by W. S. S. Tyrwhitt, published by Dodd,
+  Mead, New York, 1912, public domain.
+
+  This illustrated book is one of the representative works of "Oriental themes" in the Western publishing industry at the
+  turn of the century: the author based on the textual research of Oriental scholars and the observations of travelers, combined
+  with Tyrwhitt''s illustrations, to export knowledge of Egypt and the Levant to the p'
+why_here_zh: 《Cairo, Jerusalem, and Damascus- (1912)》（Internet Archive Book Images，1912）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images, 1912) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cairo, Jerusalem, and Damascus- (1912)，Internet Archive Book Images
+- 年代/地区：1912，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cairo, Jerusalem, and Damascus- (1912) — Internet Archive Book Images'
+- 'Date/region: 1912 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cairo,_Jerusalem,_and_Damascus-_(1912)_(14596594577).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-e1cb536d-39739e9e.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and D
 
 ## English
 
-Created around 1912 by Internet Archive Book Images, Cairo, Jerusalem, and Damascus- (1912) belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Internet Archive Book Images, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1912: a frame from a travel guide to Cairo, Jerusalem and Damascus. Attribution of record Internet Archive Book Images (book scan), text by D. S. Margoliouth, illustrations by W. S. S. Tyrwhitt, published by Dodd, Mead, New York, 1912, public domain.
+This illustrated book is one of the representative works of "Oriental themes" in the Western publishing industry at the turn of the century: the author based on the textual research of Oriental scholars and the observations of travelers, combined with Tyrwhitt's illustrations, to export knowledge of Egypt and the Levant to the public readers. Scans from the Internet Archive put images of the book into public digital archives—the paper book became searchable data and the image gained a second life.
+Source: Internet Archive book scan, public domain. When looking at this photo, first pay attention to the version characteristics of the scanned image: the digitized illustrations of the book bear the plate-making traces and paper background of the original book - digital preservation does not eliminate the medium, it just changes its way of existence; pay attention to the scanned corners and page numbers, which are the physical traces of the paper book remaining in the digital space.

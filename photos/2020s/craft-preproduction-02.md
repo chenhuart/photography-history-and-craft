@@ -71,13 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3826de163c212702f6321b2a80d15eb21c959dadcf814ee34447be789323ef8f
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《火山口勘察队》，作者或署名为NASA/Milan Loiacono，年代著录为6 November 2025, 20:36:14 (upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2025 and attributed to NASA/Milan Loiacono, Location Scouting (crater-052025-loiacono-2854).jpg
-  uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为6 November 2025, 20:36:14 (upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 2025)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo uploaded on November 6, 2025: The CRATER team was hiking to survey the crater site in Costa Rica,
+  photographed by NASA/Milan Loiacono, public domain; the title of the source site is "Site Survey (crater-052025-loiacono-2854)".
+
+  The reading of the original note is "the scientific research version of the preliminary preparation": selecting observation
+  points for atmospheric research - the on-site visit is the scientific research version of the preliminary preparation for
+  shooting. In the early stage, prepare what you will shoot in advance: the storyboard sketch is a preview of the picture'
+why_here_zh: 《火山口勘察队》（NASA/Milan Loiacono，6 November 2025, 20:36:14 (upload date)）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 6 November 2025, 20:36:14 (upload date))
+  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：火山口勘察队，NASA/Milan Loiacono
+- 年代/地区：6 November 2025, 20:36:14 (upload date)，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Location Scouting (crater-052025-loiacono-2854).jp — NASA/Milan Loiacono'
+- 'Date/region: 6 November 2025, 20:36:14 (upload date) — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Location_Scouting_(crater-052025-loiacono-2854).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 6 November 2025, 20:36:14 (upload date), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +120,7 @@ why_here_en: In the North America sequence, Location Scouting (crater-052025-loi
 
 ## English
 
-Dated around 2025 and attributed to NASA/Milan Loiacono, Location Scouting (crater-052025-loiacono-2854).jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Location Scouting (crater-052025-loiacono-2854).jpg (NASA/Milan Loiacono, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo uploaded on November 6, 2025: The CRATER team was hiking to survey the crater site in Costa Rica, photographed by NASA/Milan Loiacono, public domain; the title of the source site is "Site Survey (crater-052025-loiacono-2854)".
+The reading of the original note is "the scientific research version of the preliminary preparation": selecting observation points for atmospheric research - the on-site visit is the scientific research version of the preliminary preparation for shooting. In the early stage, prepare what you will shoot in advance: the storyboard sketch is a preview of the picture, and the survey team is a preview of the scene; the CRATER team hikes to survey the crater for the shooting plan of the planetary simulation site - a good photo is half decided before the shutter is pressed.
+Look at the storyboards and prioritize first: which frames must be shot and which frames can be discarded - the list is not a restriction, it is to sort the ideas in advance so that there is room for surprises on site; the survey team took this path of rehearsal.
+The survey team marched in the rock crust area of ​​the volcano, and the undulations of the terrain and the distribution of vegetation were captured in the mirror - the on-site feeling of the on-site visit was directly recorded, and the scientific research version prepared in the early stage had a picture correspondence.

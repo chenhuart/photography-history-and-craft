@@ -142,6 +142,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Martin Falbisoner
+  date_original: '2020-02-09 16:04:56'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Facades of Handelskade, Willemstad, Curaçao - February 2020
+  description: Dutch colonial architecture - including Penha Building from 1708 - on Handelskade, a historic waterfront in
+    the district of Punda, Willemstad , the capital of Curaçao .
 ---
 
 ## 中文

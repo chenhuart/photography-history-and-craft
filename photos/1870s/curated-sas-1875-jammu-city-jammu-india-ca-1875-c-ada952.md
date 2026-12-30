@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 1875/1940
+  source_year: 1875
+  license: Public domain
+  object_name: Jammu City, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-006)
+  description: Jammu City, Jammu, India, ca.1875-ca.1940 Photograph of an elevated viewpoint over looking the city of Jammu.
+    The city is built into a hillside.; This belongs to a series of Church of Scotland Foreign Missions Committee lantern
+    slides relat
 ---
 
 ## 中文

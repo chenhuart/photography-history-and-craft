@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d0b68faf83d82013232e613fac16acea1d656af397ca14c890d62f5eb84556ab
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《俯拍工作区》，作者或署名为Jeff Sheldon ugmonk，年代著录为2017-05-30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2017 by Jeff Sheldon ugmonk, Overhead desktop workspace (Unsplash).jpg belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-05-30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An overhead photo of a desktop workspace posted on May 30, 2017, by Jeff Sheldon (ugmonk), licensed under
+  CC0, uploaded via Unsplash via Wikimedia Commons.
+
+  The original note reads as "a physical metaphor for a file management system": an overhead shot of a desktop workspace -
+  computers, mobile phones and notes are all in place, with order taking precedence over efficiency. The overhead perspective
+  turns the desktop into a plan view: the boundaries and location of each item are clearly visible, which is the core image
+  of organization. The same is true for file management - fixed location, fixed'
+why_here_zh: 《俯拍工作区》（Jeff Sheldon ugmonk，2017-05-30）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017-05-30) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：俯拍工作区，Jeff Sheldon ugmonk
+- 年代/地区：2017-05-30，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Overhead desktop workspace (Unsplash).jpg — Jeff Sheldon ugmonk'
+- 'Date/region: 2017-05-30 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Overhead_desktop_workspace_(Unsplash).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-30, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Overhead desktop workspace 
 
 ## English
 
-Created around 2017 by Jeff Sheldon ugmonk, Overhead desktop workspace (Unsplash).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Overhead desktop workspace (Unsplash).jpg (Jeff Sheldon ugmonk, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An overhead photo of a desktop workspace posted on May 30, 2017, by Jeff Sheldon (ugmonk), licensed under CC0, uploaded via Unsplash via Wikimedia Commons.
+The original note reads as "a physical metaphor for a file management system": an overhead shot of a desktop workspace - computers, mobile phones and notes are all in place, with order taking precedence over efficiency. The overhead perspective turns the desktop into a plan view: the boundaries and location of each item are clearly visible, which is the core image of organization. The same is true for file management - fixed location, fixed format, retrieval, only when you can find it can you talk about management.
+Date prefix plus topic keywords is the minimum feasible solution, and confusing naming equals no naming.
+The same is true for file management - fixed location, fixed format, searchable, only when you can find it can you talk about management; date prefix plus topic keywords is the minimum feasible solution, and confusing naming equals no naming.
+Looking at this overhead picture, first look for the "partitions": where are the computer area, writing area, and miscellaneous area? The partition logic of the physical desktop is the directory logic of the digital file library.

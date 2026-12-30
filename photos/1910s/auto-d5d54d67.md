@@ -80,14 +80,42 @@ note: '一张约 1913 年的照片：刊于《To the South Pole》书中的第 2
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《To the South Pole. Captain Scott's own》，作者或署名为Edward Ratcliffe Garth Russell Evans，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1913 by Edward Ratcliffe Garth Russell Evans, To the South Pole. Captain Scott''s own belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell
-  Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo circa 1913: Illustration on page 254 of the book To the South Pole. Record association Edward Evans
+  (member of Scott''s expedition), organizer Leonard Huxley, photographer Herbert Ponting and Captain Robert Falcon Scott,
+  Biodiversity Heritage Library scan (no. BHL48505442), public domain.
+
+  This book is based on Captain Scott''s diary, compiled by Huxley, and tells the story of the Antarctic expedition of 1910–1913;
+  images of Ponting''s expedition form the bulk of the illustrations in the book. After the expedition reached the South Pole,
+  all members of the expedition died on the way back.'
+why_here_zh: 《To the South Pole. Captain Scott's own》（Edward Ratcliffe Garth Russe，1913）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evan, 1913) adds a 纪实照片 sample to the
+  极地 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：To the South Pole. Captain Scott's own，Edward Ratcliffe Garth Russell
+- 年代/地区：1913，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: To the South Pole. Captain Scott''s own — Edward Ratcliffe Garth Russell Evan'
+- 'Date/region: 1913 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:To_the_South_Pole._Captain_Scott%27s_own_story_told_from_his_journals_(Page_254)_BHL48505442.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1913, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-d5d54d67-e7a5f5c0.jpg)
@@ -100,6 +128,6 @@ why_here_en: In the transregional contexts sequence, To the South Pole. Captain 
 
 ## English
 
-Created around 1913 by Edward Ratcliffe Garth Russell Evans, To the South Pole. Captain Scott's own belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, To the South Pole. Captain Scott's own (Edward Ratcliffe Garth Russell Evans, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1913: Illustration on page 254 of the book To the South Pole. Record association Edward Evans (member of Scott's expedition), organizer Leonard Huxley, photographer Herbert Ponting and Captain Robert Falcon Scott, Biodiversity Heritage Library scan (no. BHL48505442), public domain.
+This book is based on Captain Scott's diary, compiled by Huxley, and tells the story of the Antarctic expedition of 1910–1913; images of Ponting's expedition form the bulk of the illustrations in the book. After the expedition reached the South Pole, all members of the expedition died on the way back. The images published with the book became the official visual text for the public to understand the expedition - every frame on the book page has been edited and selected, and the images here assume the dual functions of narrative and commemoration: they are witnesses of the expedition and illustrations of the obituary.
+Source: Biodiversity Heritage Library book page scan, public domain. When looking at this photo, first pay attention to the page layout: the arrangement of the illustrations and the main text shows that the image assumes a narrative function in the book - it is not an independent work, but is guided by the text to be viewed. Compared with the text on page 254, the image testifies to the diary, and the intertextuality of pictures and text is the core structure of this book.

@@ -142,6 +142,16 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Te Arawhata
+  date_original: '2023-09-23'
+  source_year: 2023
+  license: CC BY 4.0
+  object_name: The Room of Views, New Zealand Liberation Museum, Te Arawhata
+  description: The Room of Views, showcasing wartime photography, at the New Zealand Liberation Museum, Te Arawhata, Le Quesnoy,
+    France.
 ---
 
 ## 中文

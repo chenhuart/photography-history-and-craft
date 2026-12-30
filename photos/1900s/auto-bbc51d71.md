@@ -81,13 +81,42 @@ note: '一张 1900 年的纪实照片：演员 Harriet Bosse 在斯特林堡戏�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Harriet Bosse Strindberg To Damascus 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Harriet Bosse Strindberg To Damascus 1900 uses photographic
-  print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Harriet Bosse Strindberg To Damascus 1900 (the attributed maker,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1900 documentary photo of actor Harriet Bosse on stage in Strindberg''s play To Damascus. The author of
+  the record is unknown. The image is scanned from Michael Meyer''s biography of Strindberg, written and published in 1900.
+  It is open to the public domain through Wikimedia Commons.
+
+  The original recording explains the scene: Bosse plays the role of "Lady" in the play, taken at the premiere of the Royal
+  Theater in Stockholm in 1900. Harriet Bosse and Strindberg later married, and this photo documents the beginning of her
+  artistic career. Stage photography is the basic material of theater histo'
+why_here_zh: 《Harriet Bosse Strindberg To Damascus 1900》（作者不详（源站未著录），1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Harriet Bosse Strindberg To Damascus 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Harriet Bosse Strindberg To Damascus 190，作者不详（源站未著录）
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Harriet Bosse Strindberg To Damascus 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Harriet_Bosse_Strindberg_To_Damascus_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Harriet Bosse Strindberg To Damascus 1](https://photo20c.chenhua.net/photos/1900s/auto-bbc51d71-d7033d62.jpg)
@@ -98,6 +127,5 @@ why_here_en: In the West Asia and North Africa sequence, Harriet Bosse Strindber
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Harriet Bosse Strindberg To Damascus 1900 uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Harriet Bosse Strindberg To Damascus 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 documentary photo of actor Harriet Bosse on stage in Strindberg's play To Damascus. The author of the record is unknown. The image is scanned from Michael Meyer's biography of Strindberg, written and published in 1900. It is open to the public domain through Wikimedia Commons.
+The original recording explains the scene: Bosse plays the role of "Lady" in the play, taken at the premiere of the Royal Theater in Stockholm in 1900. Harriet Bosse and Strindberg later married, and this photo documents the beginning of her artistic career. Stage photography is the basic material of theater history: the actors' makeup, posture and scenery are all in one frame. When looking at this photo, first pay attention to the posture and clothing of the characters, and then think about the premiere setting of "To Damascus" - the premiere venue of Strindberg's late drama. To Damascus, a forerunner of Strindberg's late Expressionism, did not cause a stir when it premiered. This stage photo therefore has a double value: it records the beginning of an actress, and it also records the premiere of a play that was later revalued. The format of stage photos matured around 1900: frontal or three-quarter profile poses, details of costumes, and hints of theater settings all served to allow the audience to identify the characters. The value of this photo is that it records a definite moment at the premiere.

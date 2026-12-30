@@ -83,12 +83,43 @@ note: '一张约 1936 年的纪实照片：桑给巴尔市场中的香蕉摊。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Zanzibar 1900 to 1920》，作者或署名为Matson Photo Service，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Zanzibar 1900 to 1920 (Matson Photo Service, c. 1936) is a photographic print work from Sub-Saharan Africa,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Zanzibar 1900 to 1920 (Matson Photo Service, 1936) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1936, of a banana stall in a Zanzibar market. From the Matson Photo Service Collection
+  (Library of Congress no. matpc.07422). Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main part of the picture is a market and a banana stand: stalls, fruits and possible traders form the scene; Mattson''s
+  imaging system is famous for systematically recording markets in the Middle East and East Africa. This photo is a record
+  of Zanzibar. The image and the published description jointly preserve the form of the market.
+
+  Zanzibar, circa 1936, was an East African'
+why_here_zh: 《Zanzibar 1900 to 1920》（Matson Photo Service，1936）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zanzibar 1900 to 1920 (Matson Photo Service, 1936) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zanzibar 1900 to 1920，Matson Photo Service
+- 年代/地区：1936，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zanzibar 1900 to 1920 — Matson Photo Service'
+- 'Date/region: 1936 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zanzibar_1900_to_1920.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zanzibar 1900 to 1920](https://photo20c.chenhua.net/photos/1930s/auto-54f2ff83-7824f20e.jpg)
@@ -103,6 +134,7 @@ why_here_en: In the Sub-Saharan Africa sequence, Zanzibar 1900 to 1920 (Matson P
 
 ## English
 
-Zanzibar 1900 to 1920 (Matson Photo Service, c. 1936) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Sub-Saharan Africa sequence, Zanzibar 1900 to 1920 (Matson Photo Service, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1936, of a banana stall in a Zanzibar market. From the Matson Photo Service Collection (Library of Congress no. matpc.07422). Unattributed record, released via Wikimedia Commons, public domain.
+The main part of the picture is a market and a banana stand: stalls, fruits and possible traders form the scene; Mattson's imaging system is famous for systematically recording markets in the Middle East and East Africa. This photo is a record of Zanzibar. The image and the published description jointly preserve the form of the market.
+Zanzibar, circa 1936, was an East African trading port, with cloves and bananas being the main export products; market photos record the daily economy of the Indian Ocean trading city; Matson Photo Service's collection covers Asia and Africa, and these photos are an important image archive of the social history of East Africa during the colonial era.
+When looking at this photo, first look for the furnishings and characters of the banana stall - the economics of the market are in the photo; the market in a photo is the terminal node of the Indian Ocean trade network.

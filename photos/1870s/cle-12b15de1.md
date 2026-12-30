@@ -75,12 +75,42 @@ note: '一张 1879 年的纪实照片：「Untitled (Portrait of a Woman)」—�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Portrait of a Woman)》，作者或署名为Etienne Carjat，年代著录为1879。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1879 by Etienne Carjat, Untitled (Portrait of a Woman) belongs to the visual tradition of
-  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1879，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (Portrait of a Woman) (Etienne Carjat, 1879) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1879 documentary photograph: "Untitled (Portrait of a Woman)" - an untitled portrait of a woman. Recorded
+  as Etienne Carjat (French, 1828–1906), Source: Cleveland Museum of Art, Accession No. 2017.8.2, Open CC0 1.0. The source
+  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  Carjat is a famous portrait photographer and cartoonist in Paris. His studio has long been engaged in portraits of celebrities.
+  His clients include poets, actors and dignitaries. His portraits were made into prints and wide'
+why_here_zh: 《Untitled (Portrait of a Woman)》（Etienne Carjat，1879）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Portrait of a Woman) (Etienne Carjat, 1879) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (Portrait of a Woman)，Etienne Carjat
+- 年代/地区：1879，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Portrait of a Woman) — Etienne Carjat'
+- 'Date/region: 1879 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2017.8.2
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1879, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1879，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Portrait of a Woman)](https://photo19c.chenhua.net/photos/1870s/cle-12b15de1-757e2039.jpg)
@@ -93,6 +123,6 @@ Carjat 是巴黎著名的肖像摄影师与漫画家，工作室长期经营名�
 
 ## English
 
-Created around 1879 by Etienne Carjat, Untitled (Portrait of a Woman) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Untitled (Portrait of a Woman) (Etienne Carjat, 1879) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1879 documentary photograph: "Untitled (Portrait of a Woman)" - an untitled portrait of a woman. Recorded as Etienne Carjat (French, 1828–1906), Source: Cleveland Museum of Art, Accession No. 2017.8.2, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Carjat is a famous portrait photographer and cartoonist in Paris. His studio has long been engaged in portraits of celebrities. His clients include poets, actors and dignitaries. His portraits were made into prints and widely circulated in magazines. He was one of the pioneers of "media images" in Paris in the 19th century. Most of the French photos in the late 1870s were albumen prints or albumen paper-based prints: studio lighting, plain background, and bust composition from the chest up were standard formats—the value of the photo was not to record the appearance, but to manage a "posture of being looked at."
+When looking at this photo, first look at the light and background: which side of the face receives the light, and how the background "cuts" the character out - Carjat's portrait tradition is to use a face as a stage to light; then pay attention to the character's hands or accessories, which are often clues to the photographer's personality.

@@ -144,6 +144,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: 1937-02
+  source_year: 1937
+  license: CC BY-SA 4.0
+  object_name: Filipino crew of fifty-five boys cutting and loading lettuce. Imperial Valley, California
+  description: 'TMS ID: 23062 TMS Object Number: 016206-E Universal Unique Identifier (UUID): 68f9b970-83be-0136-fb89-3186781b993b'
 ---
 
 ## 中文

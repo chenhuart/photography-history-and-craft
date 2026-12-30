@@ -82,12 +82,42 @@ note: '一张约 1900 年的幻灯片影像：印度孟买的维多利亚终点�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Victoria Terminus, Bombay (c. 1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Victoria Terminus, Bombay (c. 1900) uses photographic
-  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Victoria Terminus, Bombay (c. 1900) (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A slide image circa 1900: Victoria Terminus (now Chatrapati Shivaji Terminus) in Mumbai, India. Recording
+  the unrecorded photographer, the source website indicates that this is one of the slides in a personal collection. The same
+  group also includes entries related to Northern Ireland, missionary work and the Young Men''s Christian Association (YMCA);
+  the handwritten caption on the slide is "Bombay G.I.P Ry Station" (Mumbai-Pinde-Shivaji Railway Station). Open domain via
+  Wikimedia Commons.
+
+  Completed in 1888, the station is a masterpiece of Victorian Gothic style mixed with native Indian decorat'
+why_here_zh: 《Victoria Terminus, Bombay (c. 1900)》（作者不详（源站未著录），1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Victoria Terminus, Bombay (c. 1900) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Victoria Terminus, Bombay (c. 1900)，作者不详（源站未著录）
+- 年代/地区：1900，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Victoria Terminus, Bombay (c. 1900) — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Victoria_Terminus,_Bombay_(c._1900).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Victoria Terminus, Bombay (c. 1900)](https://photo20c.chenhua.net/photos/1900s/auto-2effa03f-da2fb0e4.jpg)
@@ -100,6 +130,6 @@ why_here_en: In the South Asia sequence, Victoria Terminus, Bombay (c. 1900) (th
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Victoria Terminus, Bombay (c. 1900) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Victoria Terminus, Bombay (c. 1900) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A slide image circa 1900: Victoria Terminus (now Chatrapati Shivaji Terminus) in Mumbai, India. Recording the unrecorded photographer, the source website indicates that this is one of the slides in a personal collection. The same group also includes entries related to Northern Ireland, missionary work and the Young Men's Christian Association (YMCA); the handwritten caption on the slide is "Bombay G.I.P Ry Station" (Mumbai-Pinde-Shivaji Railway Station). Open domain via Wikimedia Commons.
+Completed in 1888, the station is a masterpiece of Victorian Gothic style mixed with native Indian decoration and is now a World Heritage Site. Lantern slides were the medium for viewing images in families and communities at the turn of the century: images were projected onto the wall with a slide projector and accompanied by oral explanations—this was how the "Around the World" tour was completed for those who had returned from the trip. This slide is therefore not only an image of the station, but also a history of a private collection: a collector kept the Mumbai station in the same box as religious and YMCA memories.
+When looking at this photo, first read the pointed arches and domes of the station facade - the Gothic skeleton is decorated with Indian patterns; then think about the age of the slide: this is how Bombay was seen in the living room around 1900.

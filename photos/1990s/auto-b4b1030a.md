@@ -85,13 +85,42 @@ note: '一帧 1990 年 4 月 24 日的航天影像：肯尼迪航天中心 1 号
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Windows of Firing Room 1 at KSC during STS-31 launch》，作者或署名为NASA，年代著录为1990-04-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Windows of Firing Room 1 at KSC during STS-31 launch (NASA, c. 1990) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Windows of Firing Room 1 at KSC during STS-31 launch (NASA, 1990) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image from April 24, 1990: In front of the large window of Launch Control Room 1 at the Kennedy Space
+  Center, members of the launch team watched the "Discovery" take off, STS-31 mission, record signed NASA, public domain.
+  The source station record states: The tenth launch of Discovery at 8:34 a.m. on April 24, 1990, starting the five-day Hubble
+  deployment mission; a ray of morning light highlighted the red and white stripes of the hanging Stars and Stripes.
+
+  The launch control room is where the "launch people" are: the engineer is not on the launch pad, but watching from the window
+  in a'
+why_here_zh: 《Windows of Firing Room 1 at KSC during STS-31 laun》（NASA，1990-04-24）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Windows of Firing Room 1 at KSC during STS-31 launch (NASA, 1990-04-24) adds a 航天影像 sample to the 太空 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Windows of Firing Room 1 at KSC during S，NASA
+- 年代/地区：1990-04-24，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Windows of Firing Room 1 at KSC during STS-31 laun — NASA'
+- 'Date/region: 1990-04-24 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Windows_of_Firing_Room_1_at_KSC_during_STS-31_launch.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-24, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-24，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Windows of Firing Room 1 at KSC during STS-31 launch](https://photo20c.chenhua.net/photos/1990s/auto-b4b1030a-ea025a89.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Windows of Firing Room 1 at
 
 ## English
 
-Windows of Firing Room 1 at KSC during STS-31 launch (NASA, c. 1990) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Windows of Firing Room 1 at KSC during STS-31 launch (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from April 24, 1990: In front of the large window of Launch Control Room 1 at the Kennedy Space Center, members of the launch team watched the "Discovery" take off, STS-31 mission, record signed NASA, public domain. The source station record states: The tenth launch of Discovery at 8:34 a.m. on April 24, 1990, starting the five-day Hubble deployment mission; a ray of morning light highlighted the red and white stripes of the hanging Stars and Stripes.
+The launch control room is where the "launch people" are: the engineer is not on the launch pad, but watching from the window in a control room several kilometers away. The composition of this image is very interesting - the window frames the rocket, the morning light frames the national flag, and the human presence appears as "back and profile." Launching is never a ceremony for one person, it is the externalization of the results of dozens of people in the control room.
+When looking at this image, first look for the window and the flag: people indoors see things outside, and things outside the window are determined by people indoors - this layer of "seeing and being seen" is the meaning of mission control.
+Supplement: The large control room window in the picture frames the launch scene, and the morning light highlights the hanging Stars and Stripes; the frame is from NASA archives.

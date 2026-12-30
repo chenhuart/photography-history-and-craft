@@ -71,14 +71,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 44eb8cf95c3d2cde68dcbf080d3d243d460260ce8bbbf56aa94d7acac91acc20
 description_zh: 本页是一件收录于北美图像序列的锡版文献《联邦军士兵塞缪尔·史密斯锡版照》，作者或署名为unattributed，年代著录为between 1863 and 1865 date QS:P571,+1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to unattributed, Sgt. Samuel Smith, African American soldier in Union uniform
-  with wife and two daughters.j uses photographic print to address selected themes imagery in the visual culture of North
-  America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为北美序列补充一件锡版样本，年代著录为between 1863 and 1865 date QS:P571,+1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Sgt. Samuel Smith, African American soldier in Union uniform with wife and two
-  d (unattributed, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A tintype portrait of Samuel Smith, an African-American soldier in the Union Army, with his wife and daughter,
+  taken between 1863 and 1865: Unattributed record, Wikimedia Commons, Public Domain. In the picture, Smith is wearing a Union
+  Army uniform, with his wife and two daughters in the frame. During the Civil War, tintype photos were the main form of taking
+  photos of soldiers and their families: they were cheap, durable, and easy to carry. The tinplate process involves applying
+  wet collodion to a thin iron sheet and exposing and developing it on the spot to obtain a positive image that can b'
+why_here_zh: 《联邦军士兵塞缪尔·史密斯锡版照》（unattributed，between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P）为北美序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sgt. Samuel Smith, African American soldier in Union uniform with wife (unattributed, between 1863 and 1865 date
+  QS:P571,+1863-00-00T00:00:00Z/8,P) adds a 锡版 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：联邦军士兵塞缪尔·史密斯锡版照，unattributed
+- 年代/地区：between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P，北美
+- 媒介/来源：锡版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sgt. Samuel Smith, African American soldier in Uni — unattributed'
+- 'Date/region: between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P — 北美'
+- 'Medium/source: 锡版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sgt._Samuel_Smith,_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 锡版 sample to the 北美 sequence, dated between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -90,6 +115,5 @@ why_here_en: In the North America sequence, Sgt. Samuel Smith, African American 
 
 ## English
 
-Dated around 1863 and attributed to unattributed, Sgt. Samuel Smith, African American soldier in Union uniform with wife and two daughters.j uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Sgt. Samuel Smith, African American soldier in Union uniform with wife and two d (unattributed, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A tintype portrait of Samuel Smith, an African-American soldier in the Union Army, with his wife and daughter, taken between 1863 and 1865: Unattributed record, Wikimedia Commons, Public Domain. In the picture, Smith is wearing a Union Army uniform, with his wife and two daughters in the frame. During the Civil War, tintype photos were the main form of taking photos of soldiers and their families: they were cheap, durable, and easy to carry. The tinplate process involves applying wet collodion to a thin iron sheet and exposing and developing it on the spot to obtain a positive image that can be viewed directly without the need for a negative. It was a popular portraiture process from the 1850s to the 1900s and was known as the "people's wet plate." For an African-American soldier in the Civil War, leaving a formal photo with his family during the war was in itself a declaration of family identity and dignity.
+Let’s first look at the composition of this photo: the family’s position and gaze direction – the frontal composition of the tintype photo was the standard portrait grammar of that era; then look at the unique metallic luster of the shadow surface, which is an ID card with a tin base.

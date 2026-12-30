@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 93068 Winton residents in uniform, Townsville, 1940》，作者或署名为State Library
   of Queensland，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1940 by State Library of Queensland, StateLibQld 1 93068 Winton residents in uniform, Townsville,
-  1940 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as
-  a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 93068 Winton residents in uniform, Townsville, 1940 (State
-  Library of Queensland, 1940) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo of Brisbane in 1940: three residents of Winton pose in Townsville wearing military uniforms.
+  The source record lists the three people from left to right: Bill Collyer, Eric Bryce (later chairman of the Winton County
+  Council), and Gordon Kennedy (later chairman of the Winton Historical Society). Records held by the John Oxley Library,
+  State Library of Queensland, open via Wikimedia Commons, public domain.
+
+  In 1940, Australia was in the midst of the mobilization period for World War II. The small Queensland town of Winton is
+  famous for its story of "airlifting children," but t'
+why_here_zh: 《StateLibQld 1 93068 Winton residents in uniform, T》（State Library of Queensland，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 93068 Winton residents in uniform, Townsville, 1940 (State Library of Queensland, 1940) adds a
+  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 93068 Winton residents in ，State Library of Queensland
+- 年代/地区：1940，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 93068 Winton residents in uniform, T — State Library of Queensland'
+- 'Date/region: 1940 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_93068_Winton_residents_in_uniform,_Townsville,_1940.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 93068 Winton residents i](https://photo20c.chenhua.net/photos/1940s/auto-e8ded802-582ca2e6.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 93068 Winton 
 
 ## English
 
-Created around 1940 by State Library of Queensland, StateLibQld 1 93068 Winton residents in uniform, Townsville, 1940 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, StateLibQld 1 93068 Winton residents in uniform, Townsville, 1940 (State Library of Queensland, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Brisbane in 1940: three residents of Winton pose in Townsville wearing military uniforms. The source record lists the three people from left to right: Bill Collyer, Eric Bryce (later chairman of the Winton County Council), and Gordon Kennedy (later chairman of the Winton Historical Society). Records held by the John Oxley Library, State Library of Queensland, open via Wikimedia Commons, public domain.
+In 1940, Australia was in the midst of the mobilization period for World War II. The small Queensland town of Winton is famous for its story of "airlifting children," but this photo records a more direct scene of mobilization: small town residents put on military uniforms and became part of the local society during the war. The subsequent identities of the three figures (county chairman, historical society president) illustrate their public roles in the community—the military uniform photos serve as both recruitment records and local profiles.
+When looking at this photo, let’s first look at the military uniforms and characters: the uniforms, accessories and positions of the three people - a group photo of small town residents in military uniforms is a chronicle of the history of local mobilization.

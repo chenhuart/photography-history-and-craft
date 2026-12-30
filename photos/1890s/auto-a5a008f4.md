@@ -90,14 +90,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from 》，作者或署名为William
   Kennedy Dickson，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the Nation (William Kennedy
-  Dickson, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and
-  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
-  return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper,
-  from  (William Kennedy Dickson, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'An 1890 photo of a cyanotype (blueprint /cyanotype): Portrait of Thomas Edison. Recorded by William Kennedy
+  Laurie Dickson, the original film is in the collection of the National Portrait Gallery, numbered NPG 2004.51; the gallery
+  has explicitly released this digital image under CC0, and it is now available through Wikimedia Commons.
+
+  William Dickson was Edison''s assistant and a pioneer of cinematography: he participated in the development of the Kinetoscope
+  at the West Orange Laboratory around 1891 and is regarded as a key figure in the history of film. This frame is produced
+  using the cyanoty'
+why_here_zh: 《Thomas Edison by William Kennedy Laurie Dickson, 1》（William Kennedy Dickson，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on pa (William Kennedy Dickson, 1890) adds a
+  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Thomas Edison by William Kennedy Laurie ，William Kennedy Dickson
+- 年代/地区：1890，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Thomas Edison by William Kennedy Laurie Dickson, 1 — William Kennedy Dickson'
+- 'Date/region: 1890 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Thomas_Edison_by_William_Kennedy_Laurie_Dickson,_1890,_cyanotype_on_paper,_from_the_National_Portrait_Gallery_-_NPG-NPG_2004_51Edison-000005.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Thomas Edison by William Kennedy Lauri](https://photo19c.chenhua.net/photos/1890s/auto-a5a008f4-686628e4.jpg)
@@ -110,6 +138,6 @@ why_here_en: In the transregional contexts sequence, Thomas Edison by William Ke
 
 ## English
 
-Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from the Nation (William Kennedy Dickson, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Thomas Edison by William Kennedy Laurie Dickson, 1890, cyanotype on paper, from  (William Kennedy Dickson, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1890 photo of a cyanotype (blueprint /cyanotype): Portrait of Thomas Edison. Recorded by William Kennedy Laurie Dickson, the original film is in the collection of the National Portrait Gallery, numbered NPG 2004.51; the gallery has explicitly released this digital image under CC0, and it is now available through Wikimedia Commons.
+William Dickson was Edison's assistant and a pioneer of cinematography: he participated in the development of the Kinetoscope at the West Orange Laboratory around 1891 and is regarded as a key figure in the history of film. This frame is produced using the cyanotype process - a monochromatic photo of Prussian blue. The exposure relies on the reaction of ultraviolet rays and iron salts. It is mostly used for copying patterns and artistic photography. Taking a portrait of the inventor Edison is equivalent to taking a photo of "Prometheus in the electrical age". In 1890, Edison was at his peak: experimenting with the phonograph, electric light, and motion pictures. In the portrait, he was in the formative period of the "King of Inventions" narrative.
+When looking at this portrait, first look at the level of blue tones: the blue of cyanotype is not ink, but the exposure depth - light and dark are all in a single color; then look at the figure's posture and hands: Edison's hands are often emphasized by the camera, which is the inventor's body language; finally, look at the background: whether it is a laboratory or a studio set, which will indicate the shooting occasion.

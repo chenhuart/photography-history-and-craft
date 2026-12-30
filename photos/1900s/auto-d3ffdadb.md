@@ -79,13 +79,42 @@ note: '一张约 1900 年的纪实照片：蒸汽机车「Burrawa」号。记录
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《F a steam locomotive, 'Burrawa'》，作者或署名为Clyde works in Granville, NSW，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Clyde works in Granville, NSW, F a steam locomotive, 'Burrawa' uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of the steam locomotive "Burrawa" circa 1900. The record is signed to Clyde Works, Granville,
+  NSW, Australia - that is, the Clyde Engineering factory. Source: Wikimedia Commons, public domain; the source website description
+  only indicates the name and age of the locomotive.
+
+  Clyde Works is a historic rolling stock manufacturer in New South Wales. The "Burrawa" recorded in this photo is the steam
+  locomotive produced by the factory. The turn of the century was the mature period of steam locomotives: the names of the
+  locomotives were often taken from local, tribal or auspicious'
+why_here_zh: 《F a steam locomotive, 'Burrawa'》（Clyde works in Granville, NS，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：F a steam locomotive, 'Burrawa'，Clyde works in Granville, NSW
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: F a steam locomotive, ''Burrawa'' — Clyde works in Granville, NSW'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:F_a_steam_locomotive,_%27Burrawa%27.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![F a steam locomotive, 'Burrawa'](https://photo20c.chenhua.net/photos/1900s/auto-d3ffdadb-6ab638a8.jpg)
@@ -98,6 +127,6 @@ Clyde Works 是新南威尔士历史悠久的机车车辆制造厂，这张照�
 
 ## English
 
-Dated around 1900 and attributed to Clyde works in Granville, NSW, F a steam locomotive, 'Burrawa' uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, F a steam locomotive, 'Burrawa' (Clyde works in Granville, NSW, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the steam locomotive "Burrawa" circa 1900. The record is signed to Clyde Works, Granville, NSW, Australia - that is, the Clyde Engineering factory. Source: Wikimedia Commons, public domain; the source website description only indicates the name and age of the locomotive.
+Clyde Works is a historic rolling stock manufacturer in New South Wales. The "Burrawa" recorded in this photo is the steam locomotive produced by the factory. The turn of the century was the mature period of steam locomotives: the names of the locomotives were often taken from local, tribal or auspicious words, "Burrawa" is an example. When looking at this photo, first look for the nameplate and name on the side of the locomotive - the identity of the locomotive is engraved on the body; then look at the structure of the wheels, connecting rods and boiler - they are the standard components of railway machines in the steam power era.
+Around 1900, Australia's railway network was still expanding, with local manufacturers supplying locomotives; this photo is available in the public domain via the Powerhouse Museum album on Flickr. When looking at this photo, first count the wheels: the number and arrangement of the wheels determine the speed and traction distribution of the locomotive; then look for the chimney and steam drum - the iconic outline of the steam locomotive is in the upper half of the picture.

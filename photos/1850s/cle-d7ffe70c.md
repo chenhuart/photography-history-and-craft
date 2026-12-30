@@ -78,14 +78,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Figure 45: Contraction électrique forte des triangulaires des lèvres et des sour》，作者或署名为Guillaume-Benjamin-Amand
   Duchenne，年代著录为c. 1856, printed 1862。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: d (Guillaume-Benjamin-Amand
-  Duchenne, c. 1856) is a photographic print work from transregional contexts, placed within regional visual tradition and
-  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
-  return to the source page for title, medium and collection details.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1856, printed 1862，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the transregional contexts sequence, Figure 45: Contraction électrique forte des triangulaires des lèvres
-  et des sour (Guillaume-Benjamin-Amand Duchenne, 1856) serves as a photographic print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.'
+description_en: 'A photo taken around 1856 and printed in 1862: the title records the identity of the plate - "Figure 45:
+  Strong electrical contraction of the deltoid muscles of the lips and eyebrows: pain and spasm". The main subject of the
+  picture is a record of an experiment using electrical stimulation of facial muscles. Recorded as Guillaume-Benjamin-Amand
+  Duchenne, de Boulogne (1806–1875), French neurologist, Cleveland Museum of Art, No. 2018.7, open to CC0.
+
+  Deschanel is an unavoidable name in the history of neurology: he used electric current to stimulate muscles to map facial
+  expressions, and used this'
+why_here_zh: '《Figure 45: Contraction électrique forte des triang》（Guillaume-Benjamin-Amand Duc，c. 1856, printed 1862）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
+why_here_en: 'Figure 45: Contraction électrique forte des triangulaires des lèvres e (Guillaume-Benjamin-Amand Duchenne, c.
+  1856, printed 1862) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Figure 45: Contraction électrique forte ，Guillaume-Benjamin-Amand Duche'
+- 年代/地区：c. 1856, printed 1862，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Figure 45: Contraction électrique forte des triang — Guillaume-Benjamin-Amand Duchenne'
+- 'Date/region: c. 1856, printed 1862 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2018.7
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1856, printed 1862, for comparison with related works across
+  periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1856, printed 1862，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Figure 45: Contraction électrique forte des triangulaires des lèvres e](https://photo19c.chenhua.net/photos/1850s/cle-d7ffe70c-d778413f.jpg)
@@ -98,6 +127,6 @@ why_here_en: 'In the transregional contexts sequence, Figure 45: Contraction él
 
 ## English
 
-Figure 45: Contraction électrique forte des triangulaires des lèvres et des sourciliers: d (Guillaume-Benjamin-Amand Duchenne, c. 1856) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Figure 45: Contraction électrique forte des triangulaires des lèvres et des sour (Guillaume-Benjamin-Amand Duchenne, 1856) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken around 1856 and printed in 1862: the title records the identity of the plate - "Figure 45: Strong electrical contraction of the deltoid muscles of the lips and eyebrows: pain and spasm". The main subject of the picture is a record of an experiment using electrical stimulation of facial muscles. Recorded as Guillaume-Benjamin-Amand Duchenne, de Boulogne (1806–1875), French neurologist, Cleveland Museum of Art, No. 2018.7, open to CC0.
+Deschanel is an unavoidable name in the history of neurology: he used electric current to stimulate muscles to map facial expressions, and used this to promote the diagnosis of facial nerve diseases; these "maps" are both medical archives and one of the earliest evidences of photography intervention science. Using photos instead of hand-drawn illustrations makes the experiment "reproducible" - every frame is data that can be quoted. Most of these types of plates are albumen prints, with flat tones, intended to make details readable rather than beautiful.
+Look at this plate first for the contraction of facial muscles: Deschanel's shot is not pretty, but honest - pain and spasms are solidified into medical facts numbered 45, here the photo is an extension of the stethoscope.

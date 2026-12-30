@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 27feb70f9f06c77826fa6878250151fa2c785512bec99dd134b97c8389517987
 description_zh: 本页是一件收录于跨地域图像序列的锡版文献《青年男子锡版小照》，作者或署名为Unknown author，年代著录为ca 1860s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA - 9cf40397 by Unknown author
-  (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件锡版样本，年代著录为ca 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s
-  - DPLA  (Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A small tintype photograph from around the 1860s: a portrait of a young man, measuring only about 1.5 x 1
+  inches. The record''s title suggests that the subject may have been Edwin Brown; the record is attributed to an unknown
+  author. It is in the public domain via Wikimedia Commons through the Digital Public Library (DPLA). This kind of miniaturized
+  tinplate is a product of the popularization of craftsmanship: the smaller the iron plate, the lower the cost. It can be
+  put in a wallet or carried as a keepsake. The small size and low price are the reasons for the popularity of tinplates.
+  The deman'
+why_here_zh: 《青年男子锡版小照》（Unknown author，ca 1860s）为跨地域序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tintype photographic portrait of young man, likely Edwin Brown, ca 186 (Unknown author, ca 1860s) adds a 锡版 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：青年男子锡版小照，Unknown author
+- 年代/地区：ca 1860s，跨地域
+- 媒介/来源：锡版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Tintype photographic portrait of young man, likely — Unknown author'
+- 'Date/region: ca 1860s — 跨地域'
+- 'Medium/source: 锡版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tintype_photographic_portrait_of_young_man,_likely_Edwin_Brown,_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 锡版 sample to the 跨地域 sequence, dated ca 1860s, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![青年男子锡版小照](https://upload.wikimedia.org/wikipedia/commons/d/df/Tintype_photographic_portrait_of_young_man%2C_likely_Edwin_Brown%2C_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -88,6 +113,5 @@ why_here_en: In the transregional contexts sequence, Tintype photographic portra
 
 ## English
 
-Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA - 9cf40397 by Unknown author (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Tintype photographic portrait of young man, likely Edwin Brown, ca 1860s - DPLA  (Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A small tintype photograph from around the 1860s: a portrait of a young man, measuring only about 1.5 x 1 inches. The record's title suggests that the subject may have been Edwin Brown; the record is attributed to an unknown author. It is in the public domain via Wikimedia Commons through the Digital Public Library (DPLA). This kind of miniaturized tinplate is a product of the popularization of craftsmanship: the smaller the iron plate, the lower the cost. It can be put in a wallet or carried as a keepsake. The small size and low price are the reasons for the popularity of tinplates. The demand for "portable photos" has allowed portraits to be moved from the wall to the pocket. The tinplate is coated with wet collodion on the iron sheet, which is then sensitized, exposed, and developed on the spot. The positive image is directly visible without the need for a negative, and the shadow surface has a silver-gray metallic luster. When shooting, the characters must remain still for a few seconds of exposure, and the small format actually amplifies the solemnity of this stillness.
+In this small photo, first look at the proportion of the face in the frame: in such a small frame, the face almost fills the frame - the composition of the miniature portrait has no room for environment; then look at the details of the collar and hairstyle - the process resolution is limited, but the outline is still neat.

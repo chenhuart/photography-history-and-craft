@@ -82,12 +82,42 @@ note: '一张约 1900 年的纪实照片：印度加尔各答（Calcutta）的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Horse tram calcutta》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Horse tram calcutta uses photographic print to address
-  selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its
-  composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Horse tram calcutta (the attributed maker, 1900) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1900 of a horse-drawn tram in Calcutta, India. The author of the record is
+  unknown, and the source is Wikimedia Commons, public domain; the source website description only notes the subject of the
+  scene and a link to a web page reviewing the history of Kolkata''s trams.
+
+  Horse-drawn trams were the form of urban public transportation before electrification: carriages were pulled along tracks
+  by horse power and ran along fixed routes. They were the start of transportation in major cities in the mid-to-late 19th
+  century. Kolkata, as an important port and administrativ'
+why_here_zh: 《Horse tram calcutta》（作者不详（源站未著录），1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Horse tram calcutta (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Horse tram calcutta，作者不详（源站未著录）
+- 年代/地区：1900，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Horse tram calcutta — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Horse_tram_calcutta.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Horse tram calcutta](https://photo20c.chenhua.net/photos/1900s/auto-d327d0da-287c001f.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the South Asia sequence, Horse tram calcutta (the attributed mak
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Horse tram calcutta uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Horse tram calcutta (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900 of a horse-drawn tram in Calcutta, India. The author of the record is unknown, and the source is Wikimedia Commons, public domain; the source website description only notes the subject of the scene and a link to a web page reviewing the history of Kolkata's trams.
+Horse-drawn trams were the form of urban public transportation before electrification: carriages were pulled along tracks by horse power and ran along fixed routes. They were the start of transportation in major cities in the mid-to-late 19th century. Kolkata, as an important port and administrative center in British India, had this type of rail transportation at the turn of the century; this photo records the stage before it was replaced by electric trams - the web page cited by the source site is a farewell history of the tram legacy. When looking at this photo, first look at the combination of carriages and horses: the power is at the front of the picture, and the track extends under the feet - the first generation form of urban transportation.
+Kolkata around 1900 was one of the largest cities in South Asia. Trams, horse-drawn carriages and street crowds formed the daily scene of the colonial port city. This photo is in the public domain and can be used freely.
+Looking at this photo, first look for the connection between the horse and the carriage - that is the technical core of the entire picture; then count the pedestrians on both sides of the track: the birth of urban transportation always changes the streets first, and then the city.

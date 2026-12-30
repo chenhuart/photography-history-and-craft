@@ -73,12 +73,43 @@ note: '一张 1886 年的纪实照片「Maharaja of Rewa in Prayer」：雷瓦�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa in Prayer》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Maharaja of Rewa in Prayer by Raja Deen Dayal (c. 1886) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1886 documentary photo "Maharaja of Rewa in Prayer": the posture of the prince of Rewa during prayer.
+  Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.21), open to
+  CC0.
+
+  Rewa is a large state in the central part of present-day Madhya Pradesh; Deen Dayal took several portraits and ceremonial
+  images of the Maharaja of Rewa in the 1880s. In 1886, a set of images of the prince was compiled into a book - a single
+  portrait, a prayer portrait, a photo with the chief, and a photo with his classmates. These photos are not only realistic
+  recor'
+why_here_zh: 《Maharaja of Rewa in Prayer》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maharaja of Rewa in Prayer，Raja Deen Dayal
+- 年代/地区：1886，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Maharaja of Rewa in Prayer — Raja Deen Dayal'
+- 'Date/region: 1886 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2016.266.21
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maharaja of Rewa in Prayer](https://photo19c.chenhua.net/photos/1880s/cle-134b9d7e-fc078a78.jpg)
@@ -89,6 +120,5 @@ why_here_en: In the transregional contexts sequence, Maharaja of Rewa in Prayer 
 
 ## English
 
-Maharaja of Rewa in Prayer by Raja Deen Dayal (c. 1886) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Maharaja of Rewa in Prayer (Raja Deen Dayal, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1886 documentary photo "Maharaja of Rewa in Prayer": the posture of the prince of Rewa during prayer. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.21), open to CC0.
+Rewa is a large state in the central part of present-day Madhya Pradesh; Deen Dayal took several portraits and ceremonial images of the Maharaja of Rewa in the 1880s. In 1886, a set of images of the prince was compiled into a book - a single portrait, a prayer portrait, a photo with the chief, and a photo with his classmates. These photos are not only realistic records, but also "credentials" for both the prince and the British official to keep. The theme of prayer was a rare category in Indian images of the 19th century - most palace photos chose formal attire, and a picture of a praying prince provided another side besides the image of power. When looking at this photo, first look at the body posture: orientation, gestures and the angle of the head. All the information of the prayer image is in this body language, not the background. The praying prince is far away from the ritual spectacle - his body language becomes another archive besides the image of power.

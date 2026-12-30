@@ -142,6 +142,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Didier Descouens
+  date_original: Taken on 8 December 2021
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Isognathus allamandae MHNT CUT 2010 0 497 Santarém Pará, Brazil, male ventral
+  description: Isognathus allamandae - Ventral side
 ---
 
 ## 中文

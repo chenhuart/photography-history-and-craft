@@ -84,12 +84,42 @@ note: '一张 1903 年的黑白纪实照片：莱特兄弟「飞行者号」（W
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《First flight3》，作者或署名为John T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1903 and attributed to John T. Daniels, First flight3 uses photographic print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, First flight3 (John T. Daniels, 1903) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1903 black-and-white documentary photo of the first successful flight of the Wright Brothers'' Wright Flyer
+  over Kitty Hawk, attributed to John T. Daniels, public domain. The source station account gives the full figures of the
+  flight: At 10:35 a.m. on December 17, 1903, the machine flew 120 feet (36.6 meters) in 12 seconds; Orville Wright was prone
+  on the lower wing, operating the wing-tilt mechanism, and Wilbur Wright ran beside him to maintain balance.
+
+  It was the first powered, sustained, controlled flight in human history - a distance of 120 feet, which later became the
+  starting unit of a'
+why_here_zh: 《First flight3》（John T. Daniels，1903）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: First flight3 (John T. Daniels, 1903) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：First flight3，John T. Daniels
+- 年代/地区：1903，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: First flight3 — John T. Daniels'
+- 'Date/region: 1903 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:First_flight3.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1903, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![First flight3](https://photo20c.chenhua.net/photos/1900s/auto-4e7fa37a-e81bc93b.jpg)
@@ -102,6 +132,6 @@ why_here_en: In the transregional contexts sequence, First flight3 (John T. Dani
 
 ## English
 
-Dated around 1903 and attributed to John T. Daniels, First flight3 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, First flight3 (John T. Daniels, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1903 black-and-white documentary photo of the first successful flight of the Wright Brothers' Wright Flyer over Kitty Hawk, attributed to John T. Daniels, public domain. The source station account gives the full figures of the flight: At 10:35 a.m. on December 17, 1903, the machine flew 120 feet (36.6 meters) in 12 seconds; Orville Wright was prone on the lower wing, operating the wing-tilt mechanism, and Wilbur Wright ran beside him to maintain balance.
+It was the first powered, sustained, controlled flight in human history - a distance of 120 feet, which later became the starting unit of aviation history. Aviation exploration at the turn of the century was completed by a small number of experimenters, and the recording methods were mainly photography and notes; this photo (and the same series) is therefore a starting point document in the history of technology and imaging. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first find two people: one prone to control and one running to balance - the first flight is not to sit in the machine, but to use the body to balance it.

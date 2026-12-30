@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sergei Prokudin-Gorskii
+  date_original: '1909'
+  source_year: 1909
+  license: Public domain
+  object_name: Russian peasant girls in front of a traditional wooden house in Kirillov
+  description: Young Russian peasant women in front of traditional wooden house, in a rural area along the Sheksna River near
+    the small town of Kirillov . Early color photograph from Russia, created by Sergei Mikhailovich Prokudin-Gorskii as part
+    of his w
 ---
 
 ## 中文

@@ -76,13 +76,42 @@ note: '一张 1875–77 年的照片：「Switzerland. Grindelwald, Upper Glacie
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine》，作者或署名为Adolphe Braun，年代著录为1875–77。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1875 by Adolphe Braun, Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine belongs
-  to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1875–77，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875)
-  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph from 1875–77: "Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine" - Grindelwald,
+  Switzerland: Upper Glacier, Source of the Lutschine River. Recorded as Adolphe Braun (French, 1812–1877), from Cleveland
+  Museum of Art, Collection No. 1992.237, open CC0 1.0. The source station is recorded in a simplified form, and the pictures
+  are described in accordance with the title and the conventions of this batch of photos.
+
+  Grindelwald is located in the Bernese Oberland of Switzerland and has been an Alpine "pilgrimage" destination since the
+  18th century. The location of the Uppe'
+why_here_zh: 《Switzerland. Grindelwald, Upper Glacier, Source of》（Adolphe Braun，1875–77）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875–77) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Switzerland. Grindelwald, Upper Glacier,，Adolphe Braun
+- 年代/地区：1875–77，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Switzerland. Grindelwald, Upper Glacier, Source of — Adolphe Braun'
+- 'Date/region: 1875–77 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.237
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1875–77, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1875–77，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine](https://photo19c.chenhua.net/photos/1870s/cle-a45dc671-c4365a8f.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the Europe sequence, Switzerland. Grindelwald, Upper Glacier, So
 
 ## English
 
-Created around 1875 by Adolphe Braun, Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine (Adolphe Braun, 1875) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1875–77: "Switzerland. Grindelwald, Upper Glacier, Source of the Lutschine" - Grindelwald, Switzerland: Upper Glacier, Source of the Lutschine River. Recorded as Adolphe Braun (French, 1812–1877), from Cleveland Museum of Art, Collection No. 1992.237, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Grindelwald is located in the Bernese Oberland of Switzerland and has been an Alpine "pilgrimage" destination since the 18th century. The location of the Upper Glacier and the source of the Lucina River belongs to the category of "glacier photography" - the 1870s was the era when Alpine tourism images emerged. Glaciers were captured by the camera as "the sublimity of nature": ice tongues, glacial moraine and the source of meltwater are both landscapes and geographical evidence. Braun's imaging career spans art reproduction and landscape photography, and these mountain frames are often marketed through printmaking. Most of the photos taken at that time were albumen prints: in a silvery-brown tone, the reflection of the ice surface and the roughness of the rock wall were presented by the strong contrast of the shadows.
+When looking at this photo, first read the shape of the glacier: where the ice tongue hangs down, and where the moraine piles up the lateral moraines - the highlight of the glacier image is "solid time": every crack is a year; then look at the direction of the meltwater confluence, which explains the source and path, and also explains the hydrologic logic of this picture.

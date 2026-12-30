@@ -73,14 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96075a4638e222b45b33e6a9176488aaa35149b9418f37270511fc2c3b5ce0dc
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《卑尔根的朋友》，作者或署名为Giuseppe Milo from Lisbon, Portugal，年代著录为2015-08-13 19:35。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2015 and attributed to Giuseppe Milo from Lisbon, Portugal, Friends - Bergen, Norway - Black
-  and white street photography (21278482230).jpg uses photography to address selected themes imagery in the visual culture
-  of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为2015-08-13 19:35，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Friends - Bergen, Norway - Black and white street photography (21278482230).jpg (Giuseppe
-  Milo from Lisbon, Portugal, 2015) serves as a photography example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A black-and-white street photo taken in Bergen, Norway, on the evening of August 13, 2015: Friends on the
+  Street, photographed by Giuseppe Milo from Lisbon, licensed under CC BY 2.0; the source site is titled "Black-and-white
+  Street Photography."
+
+  The original note points out the technique of this photo: after taking away the color, light and shade invite the friend
+  out of the background. Fog is a natural soft cover, and black and white give way to tones - Bergen''s friends are left with
+  only shapes and light in black and white. Black and white is not about removing colors, but about redistribut'
+why_here_zh: 《卑尔根的朋友》（Giuseppe Milo from Lisbon, P，2015-08-13 19:35）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Friends - Bergen, Norway - Black and white street photography (2127848 (Giuseppe Milo from Lisbon, Portugal,
+  2015-08-13 19:35) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：卑尔根的朋友，Giuseppe Milo from Lisbon, Por
+- 年代/地区：2015-08-13 19:35，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Friends - Bergen, Norway - Black and white street  — Giuseppe Milo from Lisbon, Portugal'
+- 'Date/region: 2015-08-13 19:35 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Friends_-_Bergen,_Norway_-_Black_and_white_street_photography_(21278482230).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2015-08-13 19:35, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -98,6 +124,8 @@ why_here_en: In the Europe sequence, Friends - Bergen, Norway - Black and white 
 
 ## English
 
-Dated around 2015 and attributed to Giuseppe Milo from Lisbon, Portugal, Friends - Bergen, Norway - Black and white street photography (21278482230).jpg uses photography to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Friends - Bergen, Norway - Black and white street photography (21278482230).jpg (Giuseppe Milo from Lisbon, Portugal, 2015) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black-and-white street photo taken in Bergen, Norway, on the evening of August 13, 2015: Friends on the Street, photographed by Giuseppe Milo from Lisbon, licensed under CC BY 2.0; the source site is titled "Black-and-white Street Photography."
+The original note points out the technique of this photo: after taking away the color, light and shade invite the friend out of the background. Fog is a natural soft cover, and black and white give way to tones - Bergen's friends are left with only shapes and light in black and white. Black and white is not about removing colors, but about redistributing tones: in the color world, things are distinguished by hue, but in black and white, they are all layered by brightness.
+Bergen is foggy and rainy. This kind of weather is troublesome for color photography, but it is a free softbox for black and white photography.
+Black and white is not about removing color, it is about redistributing tones: in the color world, things are distinguished by hue, but in black and white, they are all layered by brightness - fog suppresses the distant scenery into gray and the characters into black.
+When looking at this photo, first look for the layering of tones: the fog suppresses the distant scenery into gray and the characters into black - black and white photography compares the layers of gray scale, and the tones solo after the color fades.

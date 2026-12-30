@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9c037a1e4e2361ad7021802a8b10784be50f26fc3b45250ac055b97578ea5265
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Argus Sandmar 100mm 镜头》，作者或署名为책읽는달팽，年代著录为2023-10-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2023 by 책읽는달팽, Argus Sandmar 100mm Telephoto Lens.jpg belongs to the visual tradition of Europe
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2023-10-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A lens photo taken on October 3, 2023: Argus Sandmar 100mm telephoto lens, recorded with signature 책읽는달팽,
+  licensed under CC BY-SA 4.0; the title of the source site is "Argus Sandmar 100mm telephoto lens".
+
+  The original note reads "witness of postwar German production": produced in Germany during the Allied occupation after World
+  War II. A telephoto lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance
+  closer and flattens the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation"
+  - to separate th'
+why_here_zh: 《Argus Sandmar 100mm 镜头》（책읽는달팽，2023-10-03）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023-10-03) adds a 彩色照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Argus Sandmar 100mm 镜头，책읽는달팽
+- 年代/地区：2023-10-03，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Argus Sandmar 100mm Telephoto Lens.jpg — 책읽는달팽'
+- 'Date/region: 2023-10-03 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Argus_Sandmar_100mm_Telephoto_Lens.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2023-10-03, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the Europe sequence, Argus Sandmar 100mm Telephoto Lens.jpg (책
 
 ## English
 
-Created around 2023 by 책읽는달팽, Argus Sandmar 100mm Telephoto Lens.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Argus Sandmar 100mm Telephoto Lens.jpg (책읽는달팽, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A lens photo taken on October 3, 2023: Argus Sandmar 100mm telephoto lens, recorded with signature 책읽는달팽, licensed under CC BY-SA 4.0; the title of the source site is "Argus Sandmar 100mm telephoto lens".
+The original note reads "witness of postwar German production": produced in Germany during the Allied occupation after World War II. A telephoto lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance closer and flattens the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation" - to separate the subject from the cluttered background. The origin of this 100mm lens is a footnote to the post-war German optical industry.
+When looking at this lens, first identify the era: Sandmar 100mm was produced in Germany during the Allied occupation. The isolation charm of telephoto and post-war industrial history are all in this lens. 100mm is the entry-level focal length of a standard telephoto, and the sense of isolation is enough. Sandmar was produced in Germany during the post-war occupation, making this lens both an optical device and a footnote of the times.
+The lens body and nameplate are fully displayed in the picture - a physical record of production in Germany during the post-war occupation. The dual identity of this lens as both optical equipment and a footnote of the times can be seen.

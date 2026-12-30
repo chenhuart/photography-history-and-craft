@@ -83,13 +83,43 @@ note: '一张 1929 年的纪实照片：肯尼亚内罗毕的锡克教儿童。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Sikh children in Nairobi, Kenya, 1929》，作者或署名为作者不详（源站未著录），年代著录为1929。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Sikh children in Nairobi, Kenya, 1929 (the attributed maker, c. 1929) is a photographic print work from Sub-Saharan
-  Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1929，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Sikh children in Nairobi, Kenya, 1929 (the attributed maker, 1929) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1929 documentary photo of Sikh children in Nairobi, Kenya. Image from Gurinder Singh Mann and Amarjit Singh
+  Chandan''s study Global Sikhism: The Early Years (1900–1950), unattributed, 1929, public domain via Wikimedia Commons.
+
+  The picture is a group portrait or group photo of children: the children’s faces and clothing constitute the main body;
+  the photo was digitally leaked from research works, indicating that it has been included in the academic system and has
+  become image evidence of community history.
+
+  By the end of the 1920s, Punjabi immigrants had established themselves in towns and citi'
+why_here_zh: 《Sikh children in Nairobi, Kenya, 1929》（作者不详（源站未著录），1929）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sikh children in Nairobi, Kenya, 1929 (作者不详（源站未著录）, 1929) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sikh children in Nairobi, Kenya, 1929，作者不详（源站未著录）
+- 年代/地区：1929，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sikh children in Nairobi, Kenya, 1929 — 作者不详（源站未著录）'
+- 'Date/region: 1929 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sikh_children_in_Nairobi,_Kenya,_1929.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1929, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1929，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sikh children in Nairobi, Kenya, 1929](https://photo20c.chenhua.net/photos/1920s/auto-d352ba92-23bf12f7.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the Sub-Saharan Africa sequence, Sikh children in Nairobi, Kenya
 
 ## English
 
-Sikh children in Nairobi, Kenya, 1929 (the attributed maker, c. 1929) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Sub-Saharan Africa sequence, Sikh children in Nairobi, Kenya, 1929 (the attributed maker, 1929) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1929 documentary photo of Sikh children in Nairobi, Kenya. Image from Gurinder Singh Mann and Amarjit Singh Chandan's study Global Sikhism: The Early Years (1900–1950), unattributed, 1929, public domain via Wikimedia Commons.
+The picture is a group portrait or group photo of children: the children’s faces and clothing constitute the main body; the photo was digitally leaked from research works, indicating that it has been included in the academic system and has become image evidence of community history.
+By the end of the 1920s, Punjabi immigrants had established themselves in towns and cities along the East African railway, and the Sikh community in Nairobi gradually built temples and markets. These photos are part of the image archive of the diaspora in South Asia, recording the early existence of the immigrant community in Africa - the children in the photos are the second generation of the community.
+When looking at this photo, we first look at the details of the children's clothing - how the headscarves and clothing materials retain the original shape in the East African climate, which is the most visible part of the immigrant identity; the citation of research works gives the anonymous photo an academic life.

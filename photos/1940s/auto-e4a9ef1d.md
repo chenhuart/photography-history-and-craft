@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, Engl》，作者或署名为Ministry
   of Information Photo Division，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c by Ministry of
-  Information Photo Division (c. 1945) is a photographic print work in the regional visual tradition tradition of Europe.
-  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
-  how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, Engl (Ministry
-  of Information Photo Division, 1945) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo of London, circa August 15, 1945: Crowds gather at the junction of Whitehall and Downing
+  Street to await official confirmation as news of Japan''s surrender arrives - soldiers and civilians mingling, awaiting
+  final confirmation from the radio and government. Record from the Ministry of Information Photo Division. Image is in the
+  Imperial War Museum Collection (no. D 25639) and is in the public domain via Wikimedia Commons.
+
+  Japan announced its surrender on August 14, 1945, but it was officially signed on September 2. When the news came, crowds
+  on the streets of London greeted'
+why_here_zh: 《Britain Hears News of End of Jap War- Celebrating 》（Ministry of Information Phot，1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Britain Hears News of End of Jap War- Celebrating Victory in Japan, Lo (Ministry of Information Photo Divis,
+  1945) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Britain Hears News of End of Jap War- Ce，Ministry of Information Photo '
+- 年代/地区：1945，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Britain Hears News of End of Jap War- Celebrating  — Ministry of Information Photo Divis'
+- 'Date/region: 1945 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Britain_Hears_News_of_End_of_Jap_War-_Celebrating_Victory_in_Japan,_London,_England,_UK,_c_15_August_1945_D25639.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c 15 August 1945 D25639](https://photo20c.chenhua.net/photos/1940s/auto-e4a9ef1d-0d46e347.jpg)
@@ -109,6 +137,6 @@ why_here_en: In the Europe sequence, Britain Hears News of End of Jap War- Celeb
 
 ## English
 
-Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, England, UK, c by Ministry of Information Photo Division (c. 1945) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Britain Hears News of End of Jap War- Celebrating Victory in Japan, London, Engl (Ministry of Information Photo Division, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of London, circa August 15, 1945: Crowds gather at the junction of Whitehall and Downing Street to await official confirmation as news of Japan's surrender arrives - soldiers and civilians mingling, awaiting final confirmation from the radio and government. Record from the Ministry of Information Photo Division. Image is in the Imperial War Museum Collection (no. D 25639) and is in the public domain via Wikimedia Commons.
+Japan announced its surrender on August 14, 1945, but it was officially signed on September 2. When the news came, crowds on the streets of London greeted "Victory Against Japan Day" (V-J Day) with anticipation and cheers. It is this kind of waiting that is recorded by the intelligence photography team: Whitehall is the center of the government, where the crowd listens to the news and confirms each other - the last chapter of the war started with a group of people standing waiting for the broadcast - before the news is confirmed, the waiting itself is the prelude to the celebration.
+When looking at this photo, first look at the state of the crowd: the waiting expressions, the density of the street - a group of people standing at the intersection of Whitehall Street, London in August 1945.

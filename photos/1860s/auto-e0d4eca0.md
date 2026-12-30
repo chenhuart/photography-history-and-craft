@@ -81,13 +81,42 @@ note: '一张约 1860 年的照片：《阿尔弗雷德·达里蒙》肖像。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Darimon, Alfred, Reutlinger, BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by Charles Reutlinger, Darimon, Alfred, Reutlinger, BNF Gallica belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph circa 1860: Portrait of Alfred Dalimon. Record signed by German-born Parisian photographer Charles
+  Reutlinger, collected by the National Library of France (digitized by Gallica), open to the public domain via Wikimedia
+  Commons. The source record states: Darimon (1819–1902), French politician and journalist.
+
+  Reutlinger was the leading portrait photographer in Paris during the Second Empire, with clients ranging from political,
+  literary and social circles. His studio was famous for its background curtains and lighting control, and was a representative
+  of the "industrialization of po'
+why_here_zh: 《Darimon, Alfred, Reutlinger, BNF Gallica》（Charles Reutlinger，1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Darimon, Alfred, Reutlinger, BNF Gallica，Charles Reutlinger
+- 年代/地区：1860，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Darimon, Alfred, Reutlinger, BNF Gallica — Charles Reutlinger'
+- 'Date/region: 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Darimon,_Alfred,_Reutlinger,_BNF_Gallica.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Darimon, Alfred, Reutlinger, BNF Galli](https://photo19c.chenhua.net/photos/1860s/auto-e0d4eca0-b93ab950.jpg)
@@ -101,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Darimon, Alfred, Reutlinger
 
 ## English
 
-Created around 1860 by Charles Reutlinger, Darimon, Alfred, Reutlinger, BNF Gallica belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Darimon, Alfred, Reutlinger, BNF Gallica (Charles Reutlinger, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1860: Portrait of Alfred Dalimon. Record signed by German-born Parisian photographer Charles Reutlinger, collected by the National Library of France (digitized by Gallica), open to the public domain via Wikimedia Commons. The source record states: Darimon (1819–1902), French politician and journalist.
+Reutlinger was the leading portrait photographer in Paris during the Second Empire, with clients ranging from political, literary and social circles. His studio was famous for its background curtains and lighting control, and was a representative of the "industrialization of portraiture" at that time. As a journalist and politician, Darimon's images were standard images of the elite circles of that era.
+When looking at this photo, first pay attention to the pose and background: the usual formula for portraits in Paris in the 1860s was three-quarters sideways, holding handrails or documents, and dark curtains—the more standard the formula, the more it indicates that photography has entered the process of shaping public identity.
+Supplement: The picture is a portrait of Alfred Darimon, and the clothing and posture of the photo constitute the main body; when viewing, look for the facial description first, and then look at the clothing details.

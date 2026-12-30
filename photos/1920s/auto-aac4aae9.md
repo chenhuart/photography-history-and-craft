@@ -84,13 +84,42 @@ note: '一张约 1920 年的纪实照片：沙龙平原（Sharon）犹太复国�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Zionist colonies on Sharon. Ben Shemen》，作者或署名为Matson Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Zionist colonies on Sharon. Ben Shemen by Matson Collection (c. 1920) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo, circa 1920, of children playing in the kindergarten of Ben Shemen, a Zionist agricultural
+  settlement in Sharon. Photograph from the Matson Photography Collection of G. Eric and Edith Matson (Library of Congress,
+  no. matpc.15197, negatives are glass dry plates), open to the public domain via Wikimedia Commons.
+
+  The picture records the scene of children''s play in the kindergarten: children are playing in the facility, with the venue
+  and facilities forming the background; the photo was published in the catalog of the U.S. Library of Congress and is part
+  of the Systematic Image'
+why_here_zh: 《Zionist colonies on Sharon. Ben Shemen》（Matson Collection，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zionist colonies on Sharon. Ben Shemen，Matson Collection
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zionist colonies on Sharon. Ben Shemen — Matson Collection'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zionist_colonies_on_Sharon._Ben_Shemen,_Kindergarten._Children_at_play_LOC_matpc.15197.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zionist colonies on Sharon. Ben Shemen](https://photo20c.chenhua.net/photos/1920s/auto-aac4aae9-23f4a599.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Zionist colonies on Sharon.
 
 ## English
 
-Zionist colonies on Sharon. Ben Shemen by Matson Collection (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Zionist colonies on Sharon. Ben Shemen (Matson Collection, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1920, of children playing in the kindergarten of Ben Shemen, a Zionist agricultural settlement in Sharon. Photograph from the Matson Photography Collection of G. Eric and Edith Matson (Library of Congress, no. matpc.15197, negatives are glass dry plates), open to the public domain via Wikimedia Commons.
+The picture records the scene of children's play in the kindergarten: children are playing in the facility, with the venue and facilities forming the background; the photo was published in the catalog of the U.S. Library of Congress and is part of the Systematic Image Archive of the Middle East in the 1920s.
+The Mattson Collection is an important archive of Middle Eastern images in the 1920s, systematically recording the construction scene of the Jewish community in Palestine; Ben Shemen is an early agricultural immigrant community, and its kindergarten is an integral part of the reproduction of immigrant society - the big words of immigrant narratives, in the end, all fall on specific courtyards and childhood.
+When looking at this photo, first look at the children's games and venues: the daily nature of the games and the history of the immigration cause are superimposed in the same picture. The simplicity of the photo is exactly the value of the archive.

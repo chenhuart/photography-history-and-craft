@@ -79,14 +79,42 @@ note: '一张约 1900 年前拍摄的照片：「Pilgrimage to Palestine Chapter
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Pilgrimage to Palestine Chapter 4 (19)》，作者或署名为И. П. Ювачёв，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, c. 1900) is a photographic print work from West Asia
-  and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo taken about 1900 years ago: "Pilgrimage to Palestine Chapter 4 (19)" - Pilgrimage to Palestine Chapter
+  4 (19), with the caption Smyrna (present-day Izmir). Record attribution И. П. Ювачёв (Yuvachev), public domain via Wikimedia
+  Commons.
+
+  "Pilgrimage to Palestine" was an important travel theme in the Orthodox Christian world at the end of the nineteenth century:
+  Russian pilgrims traveled to the Holy Land via Constantinople and ports in Asia Minor, and the towns, churches, and landscapes
+  along the way were documented by painters and photographers. Such images belong to a pilgrimage docume'
+why_here_zh: 《Pilgrimage to Palestine Chapter 4 (19)》（И. П. Ювачёв，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pilgrimage to Palestine Chapter 4 (19)，И. П. Ювачёв
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Pilgrimage to Palestine Chapter 4 (19) — И. П. Ювачёв'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Pilgrimage_to_Palestine_Chapter_4_(19).jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pilgrimage to Palestine Chapter 4 (19)](https://photo20c.chenhua.net/photos/1900s/auto-0fa1ed75-3df3bf58.jpg)
@@ -99,6 +127,6 @@ why_here_en: In the West Asia and North Africa sequence, Pilgrimage to Palestine
 
 ## English
 
-Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, c. 1900) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Pilgrimage to Palestine Chapter 4 (19) (И. П. Ювачёв, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken about 1900 years ago: "Pilgrimage to Palestine Chapter 4 (19)" - Pilgrimage to Palestine Chapter 4 (19), with the caption Smyrna (present-day Izmir). Record attribution И. П. Ювачёв (Yuvachev), public domain via Wikimedia Commons.
+"Pilgrimage to Palestine" was an important travel theme in the Orthodox Christian world at the end of the nineteenth century: Russian pilgrims traveled to the Holy Land via Constantinople and ports in Asia Minor, and the towns, churches, and landscapes along the way were documented by painters and photographers. Such images belong to a pilgrimage document: a body of work organized into chapters, with photographs as illustrations, turning a "journey to the Holy Land" into a readable visual narrative; Smyrna was an important port on this route.
+When looking at this photo, first pay attention to the port or street scene elements in the picture: ships, docks, streets and people - the 19th picture in a set of pilgrim albums records the middle station of a long journey; the value of the photo lies in visualizing the route. Boats, piers, streets and people - the 19th picture in a set of pilgrim albums, records the middle station of a long journey; the value of the photos lies in visualizing the route and allowing readers to "walk" on the road.

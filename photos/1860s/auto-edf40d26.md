@@ -83,12 +83,42 @@ note: '一张 1868 年的蛋白照片：《阿根廷的潘帕斯人》（Gaucho 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Gaucho1868b》，作者或署名为Eugenio Courret，年代著录为1868。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gaucho1868b by Eugenio Courret (c. 1868) is a photographic print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1868，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gaucho1868b (Eugenio Courret, 1868) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1868 albumen: Gaucho of the Argentine Republic. Recorded and signed by Eugenio Courret, collected by the
+  Photographic Prints Division of the Library of Congress, open to the public domain through Wikimedia Commons; this is a
+  restored version: cropped, damaged and scratched, partially repaired on the character''s clothing, and adjusted histogram
+  and color.
+
+  The Cooley brothers were a family of French-Peruvian photographers in Lima and Paris in the late 19th century. Their images
+  covered many countries in South America. This "Pampas" was produced with an albumen print, which was the mainstream'
+why_here_zh: 《Gaucho1868b》（Eugenio Courret，1868）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gaucho1868b (Eugenio Courret, 1868) adds a 纪实照片 sample to the 中南美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gaucho1868b，Eugenio Courret
+- 年代/地区：1868，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gaucho1868b — Eugenio Courret'
+- 'Date/region: 1868 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gaucho1868b.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1868, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1868，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gaucho1868b](https://photo19c.chenhua.net/photos/1860s/auto-edf40d26-6524a35c.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the transregional contexts sequence, Gaucho1868b (Eugenio Courre
 
 ## English
 
-Gaucho1868b by Eugenio Courret (c. 1868) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Gaucho1868b (Eugenio Courret, 1868) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1868 albumen: Gaucho of the Argentine Republic. Recorded and signed by Eugenio Courret, collected by the Photographic Prints Division of the Library of Congress, open to the public domain through Wikimedia Commons; this is a restored version: cropped, damaged and scratched, partially repaired on the character's clothing, and adjusted histogram and color.
+The Cooley brothers were a family of French-Peruvian photographers in Lima and Paris in the late 19th century. Their images covered many countries in South America. This "Pampas" was produced with an albumen print, which was the mainstream printing process from the 1850s to the 1880s. The image is warm and has soft details. Restoration notes recorded on the source site confirm that today's clarity comes in part from digital refinishing.
+When looking at this photo, first pay attention to the repair marks on the clothing and accessories: the cleaner the restored version, the more important it is to remember that the damage on the original negative is also a history of circulation - the image of the Gauchos was photographed in 1868, which itself was the eve of the construction of national identity.
+Supplement: The picture is an albumen photo of the Argentine Pampas, a restored version of the image; when viewing, first look for the pose of the character, and then look at the clothing and background.

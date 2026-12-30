@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jon Gudorf Photography
+  date_original: 2011-01-03 17:38
+  source_year: 2011
+  license: CC BY-SA 2.0
+  object_name: Buddhist golden stupa below hills. Bagan, Burma (35680031780)
+  description: Buddhist golden stupa below hills. Bagan, Burma
 ---
 
 ## 中文

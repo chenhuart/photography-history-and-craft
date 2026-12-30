@@ -78,12 +78,42 @@ note: '一张约 1870 年的摄影影像，题名《Portrait of a Man at Nanking
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Man at Nanking Tombs/Stone Warriors》，作者或署名为Lai Fong，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by Lai Fong, Portrait of a Man at Nanking Tombs/Stone Warriors belongs to the visual
-  tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Portrait of a Man at Nanking Tombs/Stone Warriors (Lai Fong, 1870) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image circa 1870, titled "Portrait of a Man at Nanking Tombs / Stone Warriors" (Stone Man
+  and Stone Beast at Xiaoling Tomb in the Ming Dynasty), recorded and signed by Lai Fong (Lai Fong, owner of Afang Photography
+  Studio, circa 1839–1890), a Chinese photographer active in Guangzhou and Hong Kong; source is the Cleveland Museum of Art
+  (collection number 2026.69.a), CC0 1.0 open.
+
+  The source site does not provide a description of the scene, but the confirmable information comes from the title and author:
+  Lai Fang was one of the most famous Chinese photographers in South China in t'
+why_here_zh: 《Portrait of a Man at Nanking Tombs/Stone Warriors》（Lai Fong，c. 1870）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Man at Nanking Tombs/Stone Warriors (Lai Fong, c. 1870) adds a 纪实照片 sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of a Man at Nanking Tombs/Stone，Lai Fong
+- 年代/地区：c. 1870，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of a Man at Nanking Tombs/Stone Warriors — Lai Fong'
+- 'Date/region: c. 1870 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.69.a
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of a Man at Nanking Tombs/Stone Warriors](https://photo19c.chenhua.net/photos/1870s/cle-c034ba81-279c25ec.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the China sequence, Portrait of a Man at Nanking Tombs/Stone War
 
 ## English
 
-Created around 1870 by Lai Fong, Portrait of a Man at Nanking Tombs/Stone Warriors belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Portrait of a Man at Nanking Tombs/Stone Warriors (Lai Fong, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image circa 1870, titled "Portrait of a Man at Nanking Tombs / Stone Warriors" (Stone Man and Stone Beast at Xiaoling Tomb in the Ming Dynasty), recorded and signed by Lai Fong (Lai Fong, owner of Afang Photography Studio, circa 1839–1890), a Chinese photographer active in Guangzhou and Hong Kong; source is the Cleveland Museum of Art (collection number 2026.69.a), CC0 1.0 open.
+The source site does not provide a description of the scene, but the confirmable information comes from the title and author: Lai Fang was one of the most famous Chinese photographers in South China in the 19th century. He took a large number of photos of Chinese landscapes, people, and objects for foreign institutions and individuals, and his works were circulated at home and abroad. "Nanking Tombs" refers to the Shinto stone carvings in the Ming Xiaoling Tomb area in Jingjing - stone figures and stone animals are listed on both sides of the tomb passage, which is part of the regulations of the Ming Dynasty mausoleums.
+In the 1870s, such photos of historic sites were mostly targeted at Chinese and foreign visitors and collectors, and they were among the early major themes of Chinese landscape images.
+When looking at this photo, first look for the volume and weathered surface of the Shinto stone carvings, and then look at whether there are any figures in the composition - early Chinese landscapes were still based on human scale and were often photographed for the export market.

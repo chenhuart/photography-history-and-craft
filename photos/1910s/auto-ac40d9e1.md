@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wellman airship - props of airship 1910? LCCN2002722165》，作者或署名为George Grantham Bain
   Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by George Grantham Bain Collection, Wellman airship - props of airship 1910? LCCN2002722165
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham
-  Bain Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A press photo circa 1910: Related images of the Wellman airship. The record is signed by George Grantham
+  Bain Collection (Bein Press Collection), collected by the Library of Congress (No. LCCN2002722165), and is in the public
+  domain; the title of the source record itself contains a question mark (props of airship 1910?), and the content is uncertain.
+
+  Walter Wellman was a famous American balloon explorer and polar expedition planner in the early 20th century. He once planned
+  to fly across the North Pole by balloon and airship. His adventures were repeatedly exaggerated by the media and became
+  a'
+why_here_zh: 《Wellman airship - props of airship 1910? LCCN20027》（George Grantham Bain Collect，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wellman airship - props of airship 1910?，George Grantham Bain Collectio
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wellman airship - props of airship 1910? LCCN20027 — George Grantham Bain Collection'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wellman_airship_-_props_of_airship_1910%3F_LCCN2002722165.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wellman airship - props of airship 1910? LCCN2002722165](https://photo20c.chenhua.net/photos/1910s/auto-ac40d9e1-752292c8.jpg)
@@ -105,6 +133,6 @@ Walter Wellman 是 20 世纪初美国著名的气球探险家与极地点探险�
 
 ## English
 
-Created around 1910 by George Grantham Bain Collection, Wellman airship - props of airship 1910? LCCN2002722165 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Wellman airship - props of airship 1910? LCCN2002722165 (George Grantham Bain Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo circa 1910: Related images of the Wellman airship. The record is signed by George Grantham Bain Collection (Bein Press Collection), collected by the Library of Congress (No. LCCN2002722165), and is in the public domain; the title of the source record itself contains a question mark (props of airship 1910?), and the content is uncertain.
+Walter Wellman was a famous American balloon explorer and polar expedition planner in the early 20th century. He once planned to fly across the North Pole by balloon and airship. His adventures were repeatedly exaggerated by the media and became a representative figure of the "flight craze". The specific scene of this photo is difficult to confirm due to doubtful documentation, but it belongs to the "Flying News" image stream provided by BeIN for American newspapers, which records the continued public attention to aviation adventure in that era.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first maintain the uncertainty mark given by the description: the question mark in the title means that even the Library of Congress cannot confirm the content - this reminds us that the loss of context in early news photos is a common problem, and the image needs documentation to anchor it; in front of the question mark, speculation should stop.

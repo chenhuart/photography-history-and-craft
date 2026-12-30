@@ -86,14 +86,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Manuel García y Rodríguez - Interior Courtyard, Seville - c 1920 - Museo CarmenT》，作者或署名为Manuel
   García y Rodríguez，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by Manuel García y Rodríguez, Manuel García y Rodríguez - Interior Courtyard, Seville
-  - c 1920 - Museo CarmenThyssen Mál belongs to the visual tradition of Europe and is rendered in photographic print. It can
-  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Manuel García y Rodríguez - Interior Courtyard, Seville - c 1920 - Museo CarmenT (Manuel
-  García y Rodríguez, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'An image circa 1920: Patio interior, Sevilla. Image associated with Manuel García y Rodríguez, Museum Carmen
+  Thyssen, Malaga, Spain. Unattributed record, released via Wikimedia Commons, public domain.
+
+  The picture is of a Seville-style inner court: patios, arcades, ceramic tiles and plants form a closed courtyard world;
+  the photo makes this private internal space public for museums and the public to read - the inner court is the private domain
+  of the family in Spanish architecture, and the image makes it a public heritage.
+
+  García y Rodríguez (1883–1967) was a Spanish photographer, famous for hi'
+why_here_zh: 《Manuel García y Rodríguez - Interior Courtyard, Se》（Manuel García y Rodríguez，1920）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Manuel García y Rodríguez - Interior Courtyard, Seville - c 1920 - Mus (Manuel García y Rodríguez, 1920) adds
+  a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Manuel García y Rodríguez - Interior Cou，Manuel García y Rodríguez
+- 年代/地区：1920，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Manuel García y Rodríguez - Interior Courtyard, Se — Manuel García y Rodríguez'
+- 'Date/region: 1920 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Manuel_Garc%C3%ADa_y_Rodr%C3%ADguez_-_Interior_Courtyard,_Seville_-_c_1920_-_Museo_CarmenThyssen_M%C3%A1laga.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Manuel García y Rodríguez - Interior C](https://photo20c.chenhua.net/photos/1920s/auto-e236b4d5-0ba43019.jpg)
@@ -108,6 +137,7 @@ García y Rodríguez（1883–1967）是西班牙摄影师，以塞维利亚的�
 
 ## English
 
-Created around 1920 by Manuel García y Rodríguez, Manuel García y Rodríguez - Interior Courtyard, Seville - c 1920 - Museo CarmenThyssen Mál belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Manuel García y Rodríguez - Interior Courtyard, Seville - c 1920 - Museo CarmenT (Manuel García y Rodríguez, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image circa 1920: Patio interior, Sevilla. Image associated with Manuel García y Rodríguez, Museum Carmen Thyssen, Malaga, Spain. Unattributed record, released via Wikimedia Commons, public domain.
+The picture is of a Seville-style inner court: patios, arcades, ceramic tiles and plants form a closed courtyard world; the photo makes this private internal space public for museums and the public to read - the inner court is the private domain of the family in Spanish architecture, and the image makes it a public heritage.
+García y Rodríguez (1883–1967) was a Spanish photographer, famous for his images of Seville’s customs. The inner courtyard is the core space of Seville’s architecture, with patios, ceramic tiles and plants forming a closed courtyard world. His photos record the most private public aspects of the city.
+When looking at this image, first look at the centripetal nature of the courtyard: all doors and windows open inward, and light falls from above - the sense of order in southern European courtyards. Photos spread faster than words; the secret of the inner courtyard is to let light be the only visitor.

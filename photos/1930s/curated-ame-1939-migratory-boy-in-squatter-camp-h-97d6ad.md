@@ -153,6 +153,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: 1939-08
+  source_year: 1939
+  license: Public domain
+  object_name: Migratory boy in squatter camp. Has come to Yakima Valley for the third year to pick hops. Mother "You'd be
+    surprised what that boy can pick." Washington, Yakim
+  description: 'TMS ID: 24779 TMS Object Number: 020345-E Universal Unique Identifier (UUID): 4237c770-9760-0136-61ba-025706d15eb4'
 ---
 
 ## 中文

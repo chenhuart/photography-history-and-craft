@@ -89,14 +89,42 @@ note: '一帧 1981 年的航天影像：「哥伦比亚号」完成任务首次�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1981 and attributed to NASA, The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB
-  after landing to complete  uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after
-  landing to (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A space image from 1981: "Columbia" landed on the Rogers Dry Lake bed at Edwards Air Force Base after completing
+  its first orbital flight, numbered ECN-14697, the source station record date is April 14, 1981, the record is signed NASA
+  Armstrong Flight Research Center, public domain. Source station records state: Technicians then towed the space shuttle
+  back to the Dryden Flight Research Center for post-flight processing and preparation for the next mission.
+
+  The landing of STS-1 was not on a runway but on a dry lake bed: Early tests of the space shuttle were based on landing on
+  a desert lake be'
+why_here_zh: 《The Space Shuttle Columbia on Rogers Dry lakebed a》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after  (NASA, 1981) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Space Shuttle Columbia on Rogers Dry，NASA
+- 年代/地区：1981，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Space Shuttle Columbia on Rogers Dry lakebed a — NASA'
+- 'Date/region: 1981 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Space_Shuttle_Columbia_on_Rogers_Dry_lakebed_at_Edwards_AFB_after_landing_to_complete_its_first_orbital_mission_on_April_14,_1981_(ECN-14697).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Space Shuttle Columbia on Rogers D](https://photo20c.chenhua.net/photos/1980s/auto-1aa9ce00-7c77168b.jpg)
@@ -110,6 +138,7 @@ STS-1 的着陆不在跑道而在干湖床：航天飞机早期测试以降落�
 
 ## English
 
-Dated around 1981 and attributed to NASA, The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to complete  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, The Space Shuttle Columbia on Rogers Dry lakebed at Edwards AFB after landing to (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1981: "Columbia" landed on the Rogers Dry Lake bed at Edwards Air Force Base after completing its first orbital flight, numbered ECN-14697, the source station record date is April 14, 1981, the record is signed NASA Armstrong Flight Research Center, public domain. Source station records state: Technicians then towed the space shuttle back to the Dryden Flight Research Center for post-flight processing and preparation for the next mission.
+The landing of STS-1 was not on a runway but on a dry lake bed: Early tests of the space shuttle were based on landing on a desert lake bed, and the landing quality of unpowered gliding was checked one by one by the trailer and ground teams. This image captures the "first" landing - the belly of the aircraft landed, the landing gear deployed, and humanity's first space shuttle completed its first return.
+When looking at this image, first look at the desolation of the lake bed and the integrity of the fuselage: the first landing, the ground is emptier than the sky.
+Supplement: In the picture, the space shuttle is located in the middle of a dry lake bed, surrounded by open desert beaches, and the thermal glazed tiles on the fuselage are dark in color; the frame is from NASA Armstrong file number ECN-14697.

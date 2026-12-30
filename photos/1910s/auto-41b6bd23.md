@@ -76,13 +76,40 @@ note: 一张约 1913 年拍摄的纪实照片：巴拿马运河加通船闸，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Panama Canal Gatun Locks 1913》，作者或署名为Isthmian Historical Society，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1913 by Isthmian Historical Society, Panama Canal Gatun Locks 1913 belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo of the Gatun Locks of the Panama Canal, circa 1913, from the Isthmian Historical Society
+  Collection. Source: Library of Congress, accession number pan.6a24002, public domain via Wikimedia Commons. The Gatun Locks
+  are the largest lock group in the Panama Canal project. They allow ships to cross the isthmus through three levels of water
+  level rise and fall, which is a concentrated expression of the technical difficulty of the entire canal. In 1913, the canal
+  was nearing completion, and the locks were a symbol of the engineering achievements at that time. The Isthmian Historic'
+why_here_zh: 《Panama Canal Gatun Locks 1913》（Isthmian Historical Society，1913）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913) adds a 纪实照片 sample to the 中南美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Panama Canal Gatun Locks 1913，Isthmian Historical Society
+- 年代/地区：1913，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Panama Canal Gatun Locks 1913 — Isthmian Historical Society'
+- 'Date/region: 1913 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Panama_Canal_Gatun_Locks_1913.JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1913, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Panama Canal Gatun Locks 1913](https://photo20c.chenhua.net/photos/1910s/auto-41b6bd23-8cfae98c.jpg)
@@ -91,6 +118,4 @@ why_here_en: In the transregional contexts sequence, Panama Canal Gatun Locks 19
 
 ## English
 
-Created around 1913 by Isthmian Historical Society, Panama Canal Gatun Locks 1913 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Panama Canal Gatun Locks 1913 (Isthmian Historical Society, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the Gatun Locks of the Panama Canal, circa 1913, from the Isthmian Historical Society Collection. Source: Library of Congress, accession number pan.6a24002, public domain via Wikimedia Commons. The Gatun Locks are the largest lock group in the Panama Canal project. They allow ships to cross the isthmus through three levels of water level rise and fall, which is a concentrated expression of the technical difficulty of the entire canal. In 1913, the canal was nearing completion, and the locks were a symbol of the engineering achievements at that time. The Isthmian Historical Society is a local historical collection institution in Panama. Their image collection records key stages of the canal's construction and was later digitized by the Library of Congress. The Gatun Lake where the ship lock is located is formed by impounding water from the dam. The lake level is about 26 meters higher than the sea level. The three-level ship locks rise step by step and then drop step by step. Ships crossing the isthmus rely on this set of water ladders. Most of these photos are silver salt prints, which are a common form of engineering archival photography. Looking at this photo, first look for the giant concrete structure of the ship lock and the layout of the gates, and then look at the height relationship between the water surface and the lock chamber - that is a visualization of the principle of ship lock operation and a sense of scale for this century-old project.

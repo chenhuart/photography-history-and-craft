@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: fin du 19e siècle ?
+  source_year: null
+  license: Public domain
+  object_name: Bonny (2)
+  description: Bonny . [Nigeria] Carte postale ancienne, sans indication d'auteur, d'éditeur ou de date. Collection particulière
 ---
 
 ## 中文

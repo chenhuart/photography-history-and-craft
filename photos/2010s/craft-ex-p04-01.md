@@ -68,13 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e1169668a7b5c64f738962af2f036afe0449e90ecd5272413938b331239bec61
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《夜骑者》，作者或署名为Sascha Kohlmann，年代著录为8 November 2014, 00:39:45 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Man On Bike Night (98372045).jpeg by Sascha Kohlmann (c. 2014) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为8 November 2014, 00:39:45 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 2014) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of a night rider taken by Sascha Kohlmann on November 8, 2014: Record source Wikimedia Commons, licensed
+  under CC BY-SA 3.0. The picture shows a cyclist at night: the slow shutter pulls the wheels and the background into a strip
+  of light, but the frame structure is still clear - a textbook example of the same frame of movement and trajectory; the
+  exposure of night riding is usually on the second level: a tripod stabilizes the camera, the cyclist and the strip of light
+  are framed together, the frame structure is a solidified point, the strip of light is a flowing line, and "motion" and'
+why_here_zh: 《夜骑者》（Sascha Kohlmann，8 November 2014, 00:39:45 (UTC)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 8 November 2014, 00:39:45 (UTC)) adds a 彩色照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：夜骑者，Sascha Kohlmann
+- 年代/地区：8 November 2014, 00:39:45 (UTC)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Man On Bike Night (98372045).jpeg — Sascha Kohlmann'
+- 'Date/region: 8 November 2014, 00:39:45 (UTC) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Man_On_Bike_Night_(98372045).jpeg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 November 2014, 00:39:45 (UTC), for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Man On Bike Night (98372045
 
 ## English
 
-Man On Bike Night (98372045).jpeg by Sascha Kohlmann (c. 2014) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Man On Bike Night (98372045).jpeg (Sascha Kohlmann, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a night rider taken by Sascha Kohlmann on November 8, 2014: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The picture shows a cyclist at night: the slow shutter pulls the wheels and the background into a strip of light, but the frame structure is still clear - a textbook example of the same frame of movement and trajectory; the exposure of night riding is usually on the second level: a tripod stabilizes the camera, the cyclist and the strip of light are framed together, the frame structure is a solidified point, the strip of light is a flowing line, and "motion" and "stillness" are reconciled in the same frame. Slow motion exercise: A second-level shutter pulls the motion into a strip of light, but the frame structure is still clear - the motion and the trajectory are in the same frame; the night rider and the trajectory of the Los Angeles car lights are two forms: the former has a clear background with the main body as a strip, and the latter the entire screen becomes a calligraphy of light.
+The slow shutter sample is first divided into two layers: the frame structure is a solid point, and the light strip is a flowing line—the dots and lines are in the same frame, and the slow shutter shot is correct; look at the direction of the light strip in the background—the track of the car lights is the calligraphy of the night. The technical key point of night riding photography is the balance of "focus tracking and slow shutter speed": the clear frame requires the subject to be relatively stationary, and the light band requires the background to move - the two are in the same frame, which all depends on the choice of shutter timing.

@@ -76,14 +76,40 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 83ba31040ada4cd4a5e71345d42b52e777587597bedcbbccd0a2aafedd549f7d
 description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《索尼 Cyber-shot DSC-S650》，作者或署名为Alistair Paterson from Dunedin, New Zeal，年代著录为2010-09-13
   15:25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2010 and attributed to Alistair Paterson from Dunedin, New Zealand, Sony Cyber-shot DSC-S650
-  face 2010-09-13.jpg uses photographic print to address selected themes imagery in the visual culture of East Asia. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2010-09-13 15:25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New
-  Zeal, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A camera photo taken on September 13, 2010: the front of the Sony Cyber-shot DSC-S650, taken by Alistair
+  Paterson from Dunedin, New Zealand, licensed under CC BY-SA 2.0; the title of the source site is "Sony Cyber-shot DSC-S650
+  face".
+
+  The original note reads it as a visual entrance to metadata: the shooting parameters on the camera screen are the visual
+  entrance to metadata - EXIF ​​records shutter, aperture, ISO and time. Metadata lives in the file header: shooting parameters,
+  time, location, copyright information; without metadata, the time and location of the photo are all guesswork. The sc'
+why_here_zh: 《索尼 Cyber-shot DSC-S650》（Alistair Paterson from Duned，2010-09-13 15:25）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New, 2010-09-13 15:25) adds a 彩色照片
+  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：索尼 Cyber-shot DSC-S650，Alistair Paterson from Dunedin
+- 年代/地区：2010-09-13 15:25，东亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sony Cyber-shot DSC-S650 face 2010-09-13.jpg — Alistair Paterson from Dunedin, New'
+- 'Date/region: 2010-09-13 15:25 — 东亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2010-09-13 15:25, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -101,6 +127,8 @@ why_here_en: In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13
 
 ## English
 
-Dated around 2010 and attributed to Alistair Paterson from Dunedin, New Zealand, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the East Asia sequence, Sony Cyber-shot DSC-S650 face 2010-09-13.jpg (Alistair Paterson from Dunedin, New Zeal, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A camera photo taken on September 13, 2010: the front of the Sony Cyber-shot DSC-S650, taken by Alistair Paterson from Dunedin, New Zealand, licensed under CC BY-SA 2.0; the title of the source site is "Sony Cyber-shot DSC-S650 face".
+The original note reads it as a visual entrance to metadata: the shooting parameters on the camera screen are the visual entrance to metadata - EXIF ​​records shutter, aperture, ISO and time. Metadata lives in the file header: shooting parameters, time, location, copyright information; without metadata, the time and location of the photo are all guesswork. The screen is the first place to read it. File renaming and EXIF ​​cleaning will cause it to be lost.
+The screen of this consumer-grade card machine is the first place where ordinary people come into contact with EXIF.
+When looking at this frontal photo, first look for the parameter display on the screen, and then think about the file header: shooting parameters, time, copyright - metadata is the identity file of the photo. If you lose it, the photo will become anonymous.
+The frontal composition of the card camera gives a clear view of the screen and button layout - the interface of consumer-grade cameras is dense with information, which is where ordinary people come into contact with EXIF ​​readings for the first time.

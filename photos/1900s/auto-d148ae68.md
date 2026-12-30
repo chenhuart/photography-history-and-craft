@@ -85,13 +85,42 @@ note: '一帧约 1900 年的照片：标题为「Suffern 夫妇裁缝」（Mr. &
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mr. & Mrs. S. Suffern Tailor LCCN20146》，作者或署名为Bain News Service, publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Bain News Service, publisher, Mr. & Mrs. S. Suffern Tailor LCCN20146 uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph from about 1900: titled "Mr. & Mrs. S. Suffern Tailor", the scene records a couple working as
+  tailors. Record from Bain News Service, source Wikimedia Commons, public domain; source listing indicates this is a glass
+  negative, no larger than 5 × 7 inches, numbered LCCN2014687136.
+
+  Glass negatives were the standard medium for news and documentary photography at the turn of the century: photographers
+  shot images on glass, and photo printers mass-printed news photos from the negatives. Bain News Service is one of the companies
+  that supplies news photos to newspapers and periodicals. Th'
+why_here_zh: 《Mr. & Mrs. S. Suffern Tailor LCCN20146》（Bain News Service, publisher，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher, 1900) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mr. & Mrs. S. Suffern Tailor LCCN20146，Bain News Service, publisher
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mr. & Mrs. S. Suffern Tailor LCCN20146 — Bain News Service, publisher'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mr._%26_Mrs._S._Suffern_Tailor_LCCN2014687136.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mr. & Mrs. S. Suffern Tailor LCCN20146](https://photo20c.chenhua.net/photos/1900s/auto-d148ae68-3f696ac4.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Mr. & Mrs. S. Suffern Tailo
 
 ## English
 
-Dated around 1900 and attributed to Bain News Service, publisher, Mr. & Mrs. S. Suffern Tailor LCCN20146 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Mr. & Mrs. S. Suffern Tailor LCCN20146 (Bain News Service, publisher, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from about 1900: titled "Mr. & Mrs. S. Suffern Tailor", the scene records a couple working as tailors. Record from Bain News Service, source Wikimedia Commons, public domain; source listing indicates this is a glass negative, no larger than 5 × 7 inches, numbered LCCN2014687136.
+Glass negatives were the standard medium for news and documentary photography at the turn of the century: photographers shot images on glass, and photo printers mass-printed news photos from the negatives. Bain News Service is one of the companies that supplies news photos to newspapers and periodicals. The circulation method of this photo is the typical path of photojournalism at that time: negatives are archived and printed for distribution. Glass pieces within 5×7 inches are mostly used for journalistic and archival purposes rather than large-scale works in portrait galleries. When looking at this photo, first pay attention to the texture and edges of the negative: the tones on the glass negative are more delicate than those on photographic paper, and the edges often retain traces of initial grinding.
+Around 1900, images of professional groups in American cities were extensively recorded by photo studios and news organizations, and the faces of ordinary professionals were preserved through news circulation. This negative is cataloged by the Library of Congress and is in the public domain.
+When looking at this photo, first look at the occupational information given in the title - how the couple who work as tailors are juxtaposed in the picture; then look for the archive traces where the film number LCCN2014687136 is located: this is the certificate that it has entered the public collection.

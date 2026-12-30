@@ -81,13 +81,42 @@ note: '一张 1918 年 11 月 11 日的纪实照片：美国陆军第 64 团（�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《US 64th regiment celebrate the Armistice》，作者或署名为U.S. Army，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'US 64th regiment celebrate the Armistice by U.S. Army (c. 1918) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, US 64th regiment celebrate the Armistice (U.S. Army, 1918) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from November 11, 1918: U.S. Army 64th Regiment (7th Infantry Division) celebrates the
+  news of the armistice. Record from the U.S. National Archives, public domain via Wikimedia Commons; Source: Soldiers celebrating
+  the Armistice, dated November 11, 1918.
+
+  On the morning of November 11, 1918, the Allied Powers and Germany signed an armistice agreement, ending World War I; U.S.
+  troops in France gathered to celebrate when news of the armistice came. The 64th Regiment is part of the 7th Division of
+  the New York National Guard. This photo records the moment when ordinary soldier'
+why_here_zh: 《US 64th regiment celebrate the Armistice》（U.S. Army，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: US 64th regiment celebrate the Armistice (U.S. Army, 1918) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：US 64th regiment celebrate the Armistice，U.S. Army
+- 年代/地区：1918，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: US 64th regiment celebrate the Armistice — U.S. Army'
+- 'Date/region: 1918 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:US_64th_regiment_celebrate_the_Armistice.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![US 64th regiment celebrate the Armisti](https://photo20c.chenhua.net/photos/1910s/auto-aee0e73c-0ff85737.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, US 64th regiment celebrate 
 
 ## English
 
-US 64th regiment celebrate the Armistice by U.S. Army (c. 1918) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, US 64th regiment celebrate the Armistice (U.S. Army, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from November 11, 1918: U.S. Army 64th Regiment (7th Infantry Division) celebrates the news of the armistice. Record from the U.S. National Archives, public domain via Wikimedia Commons; Source: Soldiers celebrating the Armistice, dated November 11, 1918.
+On the morning of November 11, 1918, the Allied Powers and Germany signed an armistice agreement, ending World War I; U.S. troops in France gathered to celebrate when news of the armistice came. The 64th Regiment is part of the 7th Division of the New York National Guard. This photo records the moment when ordinary soldiers greeted the armistice at the rear of the battlefield - the end of war images is often a scene without trenches: cheers replaced alert.
+Sourced from the collection of the U.S. National Archives, public domain. When looking at this photo, first look for the expressions and body language of the characters: instead of the tightness of combat equipment, there is relaxation and gathering. The transition from fighting to celebration happens in the same troops. This is the most touching part of the photo. Pay attention to whether anyone is still wearing combat equipment. That is evidence that the war is not far away.

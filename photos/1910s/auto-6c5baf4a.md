@@ -79,14 +79,40 @@ note: 一张 1912 年拍摄的纪实照片：一架莱特双翼机停在多米�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1912 by the attributed maker, Wright biplane on the runway at the Dominguez Hills Air Meet
-  1912 CHS-14212 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212
-  (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo taken in 1912: a Wright biplane parked on the runway of the Domiguez Airfield. The aircraft
+  is in the center of the frame, a fragile structure of wood and canvas, with two propellers connected to the engine by bicycle
+  chains. Five men were running toward the plane, on a dirt runway marked with wide chalk lines and a large scoreboard in
+  the background. Author unknown, source from Southern California Historical Society collection, open via Wikimedia Commons,
+  public domain. The 1912 Domiguez Air Field was an important venue for early aviation activities in California. Such air'
+why_here_zh: 《Wright biplane on the runway at the Dominguez Hill》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS- (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wright biplane on the runway at the Domi，作者不详（源站未著录）
+- 年代/地区：1912，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wright biplane on the runway at the Dominguez Hill — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wright_biplane_on_the_runway_at_the_Dominguez_Hills_Air_Meet_1912_CHS-14212.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wright biplane on the runway at the Do](https://photo20c.chenhua.net/photos/1910s/auto-6c5baf4a-7bf25534.jpg)
@@ -95,6 +121,4 @@ why_here_en: In the transregional contexts sequence, Wright biplane on the runwa
 
 ## English
 
-Created around 1912 by the attributed maker, Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Wright biplane on the runway at the Dominguez Hills Air Meet 1912 CHS-14212 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken in 1912: a Wright biplane parked on the runway of the Domiguez Airfield. The aircraft is in the center of the frame, a fragile structure of wood and canvas, with two propellers connected to the engine by bicycle chains. Five men were running toward the plane, on a dirt runway marked with wide chalk lines and a large scoreboard in the background. Author unknown, source from Southern California Historical Society collection, open via Wikimedia Commons, public domain. The 1912 Domiguez Air Field was an important venue for early aviation activities in California. Such air shows were both competitions and advertisements; the Wright brothers' aircraft featured chain drives and forward elevators, and this photo records the physical form of this mechanical configuration. Looking at this photo, first look for the structural details of the aircraft's wings and chain drive, and then look at the way the five men ran towards the aircraft - it was a standard action for ground staff to push and stabilize the aircraft, and it was also the source of the sense of liveness in early aviation sports.

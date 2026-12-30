@@ -85,12 +85,42 @@ note: '一张 1936 年 3 月 6 日的纪实照片：《移民母亲》（Migrant
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《移民母亲》，作者或署名为Dorothea Lange，年代著录为1936-03-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '移民母亲 by Dorothea Lange (c. 1936) is a photographic print work in the regional visual tradition tradition
-  of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936-03-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 移民母亲 (Dorothea Lange, 1936) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from March 6, 1936: "Migrant Mother." Photograph by Dorothea Lange, a Farm Security Administration
+  (FSA) project; source site description: Shows Florence Thompson with her children, described by the Library of Congress
+  as "Poor pea picker, California. Mother of seven months old. Age 32. Nipomo, California." Record from Wikimedia Commons,
+  public domain.
+
+  The main subject of the picture is mother and child: Florence Thompson''s portrait with her children, the mother turns her
+  face away, and the child cuddles; Lange''s photo uses close-up and character relationships to form the m'
+why_here_zh: 《移民母亲》（Dorothea Lange，1936-03-06）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 移民母亲 (Dorothea Lange, 1936-03-06) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：移民母亲，Dorothea Lange
+- 年代/地区：1936-03-06，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 移民母亲 — Dorothea Lange'
+- 'Date/region: 1936-03-06 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1936-03-06, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936-03-06，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![移民母亲](https://photo20c.chenhua.net/photos/1930s/commons-1936-migrant-95b09023.jpg)
@@ -105,6 +135,7 @@ why_here_en: In the North America sequence, 移民母亲 (Dorothea Lange, 1936) 
 
 ## English
 
-移民母亲 by Dorothea Lange (c. 1936) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, 移民母亲 (Dorothea Lange, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from March 6, 1936: "Migrant Mother." Photograph by Dorothea Lange, a Farm Security Administration (FSA) project; source site description: Shows Florence Thompson with her children, described by the Library of Congress as "Poor pea picker, California. Mother of seven months old. Age 32. Nipomo, California." Record from Wikimedia Commons, public domain.
+The main subject of the picture is mother and child: Florence Thompson's portrait with her children, the mother turns her face away, and the child cuddles; Lange's photo uses close-up and character relationships to form the most famous portrait of the Great Depression - the macro figure of the Great Depression, here transformed into a face and several children with their faces turned away.
+In March 1936, Lange clicked the shutter at a pea-picking camp in California; it later became the cover of an entire era—but no one knew the day the shutter was clicked; the honest statement of the original note deserves to be preserved: the photo became famous later, and it was just another record at the time.
+When looking at this photo, you first look at the mother's averted face - the tension between refusing to be seen and being forced to be seen; the mother in this photo is the silent majority of that era, and is also the most famous unknown person in the history of photography.

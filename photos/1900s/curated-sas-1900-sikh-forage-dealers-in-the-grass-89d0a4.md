@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: H. C. White Co.
+  date_original: circa late 19th or early 20th century
+  source_year: null
+  license: Public domain
+  object_name: Sikh forage dealers in the grassmarket of Amritsar, India, by H. C. White Co
+  description: Sikh forage dealers in the grassmarket of Amritsar, India, by H. C. White Co. [Title not known] H. C. White
+    Co. Not Known Object Number 1996.0009.WX14113 Date [Date not indicated] Place Asia - India - Punjab - none - Amritsar
+    Dimensions 4 3
 ---
 
 ## 中文

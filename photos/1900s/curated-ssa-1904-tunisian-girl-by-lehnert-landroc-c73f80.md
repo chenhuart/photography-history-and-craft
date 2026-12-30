@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lehnert & Landrock
+  date_original: between 1904 and 1913 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1904-00-00T00:00:00Z/9,P1326,+1913-00-00T00:00:00Z/9
+  source_year: 1904
+  license: Public domain
+  object_name: Tunisian girl by Lehnert & Landrock, ca. 1908
+  description: Tunisian girl, head-and-shoulders portrait, facing front.
 ---
 
 ## 中文

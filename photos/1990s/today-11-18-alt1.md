@@ -54,12 +54,41 @@ event_group_size: 18
 event_audit_review_status: ai_heuristic
 image_sha256: de53a6e9ca2bc1acea310f9604bcb0a30a03de1ff54e49f25df057b3bf438844
 description_zh: 本页是一件收录于世界图像序列的摄影文献《得克萨斯农工大学 · 影像 1》，作者或署名为NASA，年代著录为1999-11-18。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '得克萨斯农工大学 · 影像 1 by NASA (c. 1999) is a photography work in the regional visual tradition tradition of the
-  world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1999-11-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 得克萨斯农工大学 · 影像 1 (NASA, 1999) serves as a photography example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to "Texas A&M University". Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This picture is not directly related to the 1999-11-18 "Texas A&M University" theme: Judging from the file name, it is a
+  portrait of astronaut Michael E. Fossum released by NASA. Attribution of record NASA, source Wikimedia Commons, public domain.
+
+  It belongs to the space agency''s archival images: NASA takes official portraits of registered astronauts for mission records
+  and public records. The relationship between the image and the subject can only be marked'
+why_here_zh: 《得克萨斯农工大学 · 影像 1》（NASA，1999-11-18）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 得克萨斯农工大学 · 影像 1 (NASA, 1999-11-18) adds a 摄影 sample to the 世界 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：得克萨斯农工大学 · 影像 1，NASA
+- 年代/地区：1999-11-18，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 得克萨斯农工大学 · 影像 1 — NASA'
+- 'Date/region: 1999-11-18 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Michael_E._Fossum.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1999-11-18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -78,6 +107,10 @@ why_here_en: In the the world sequence, 得克萨斯农工大学 · 影像 1 (NA
 
 ## English
 
-得克萨斯农工大学 · 影像 1 by NASA (c. 1999) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the the world sequence, 得克萨斯农工大学 · 影像 1 (NASA, 1999) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Historical images related to "Texas A&M University". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This picture is not directly related to the 1999-11-18 "Texas A&M University" theme: Judging from the file name, it is a portrait of astronaut Michael E. Fossum released by NASA. Attribution of record NASA, source Wikimedia Commons, public domain.
+It belongs to the space agency's archival images: NASA takes official portraits of registered astronauts for mission records and public records. The relationship between the image and the subject can only be marked as "contemporaneous background image": the subject anchor is the event at Texas A&M University on November 18, 1999, and the image is a record of people in the aerospace system - both are in the context of American public institutions at the turn of the century, but have no direct connection, and are presented as relevant background images retrieved.
+When looking at this picture, we first think about the accident of archives: the official portrait of an astronaut and the theme of an agricultural and industrial university are included in the same day - the arrangement of institutional archives. This juxtaposition reminds readers to pay attention to the source and context, and also reminds us that retrieval and archiving may be misplaced.
+This is a historical image related to the theme "Texas A&M University" on November 18, 1999. The image itself is not a 1999 campus photo, but a NASA archive photo: from the file name, it is inferred that it is of Michael E. Fossum, a NASA astronaut and Texas A&M University alumnus. Attribution of record NASA, source Wikimedia Commons, public domain.
+Fossum is an A&M alumnus-turned-astronaut: This NASA portrait documents the connection between A&M education and space missions. The relationship between the image and the theme is in "alumni of the same university": the theme anchor records the agricultural and industrial theme of 1999-11-18. The image is the archive image of the alumni (astronaut) - the connection between the university and the aerospace industry.
+Looking at this picture, first look for the composition of the astronaut portrait: the standard style of NASA archives; then think about the alumni network: the connection between A&M University’s engineering education and NASA’s selection tradition.

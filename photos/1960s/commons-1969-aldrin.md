@@ -81,12 +81,42 @@ note: '一帧 1969 年 7 月的航天影像：阿波罗 11 号登月期间，登
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《面罩里映着拍照的人》，作者或署名为Neil A. Armstrong，年代著录为1969-07-20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 面罩里映着拍照的人 (Neil A. Armstrong, c. 1969) is a photographic print work from transregional contexts, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969-07-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 面罩里映着拍照的人 (Neil A. Armstrong, 1969) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from July 1969: During the Apollo 11 moon landing, lunar module pilot Buzz Aldrin walked on
+  the lunar surface, close to the legs of the Eagle lunar module. Credited to Neil Armstrong - photo taken by him, source
+  Wikimedia Commons, public domain.
+
+  The source standing record states that this is an image of the lunar surface next to the legs of the lunar module: the gold-plated
+  mask is an integral part of the astronaut''s helmet. It blocks strong light and debris, and is like a convex mirror - Armstrong
+  holding the camera is reflected in the mask, and the person being photographed is'
+why_here_zh: 《面罩里映着拍照的人》（Neil A. Armstrong，1969-07-20）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 面罩里映着拍照的人 (Neil A. Armstrong, 1969-07-20) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：面罩里映着拍照的人，Neil A. Armstrong
+- 年代/地区：1969-07-20，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 面罩里映着拍照的人 — Neil A. Armstrong'
+- 'Date/region: 1969-07-20 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969-07-20, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969-07-20，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![面罩里映着拍照的人](https://photo20c.chenhua.net/photos/1960s/commons-1969-aldrin-ba21857c.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the transregional contexts sequence, 面罩里映着拍照的人
 
 ## English
 
-面罩里映着拍照的人 (Neil A. Armstrong, c. 1969) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 面罩里映着拍照的人 (Neil A. Armstrong, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from July 1969: During the Apollo 11 moon landing, lunar module pilot Buzz Aldrin walked on the lunar surface, close to the legs of the Eagle lunar module. Credited to Neil Armstrong - photo taken by him, source Wikimedia Commons, public domain.
+The source standing record states that this is an image of the lunar surface next to the legs of the lunar module: the gold-plated mask is an integral part of the astronaut's helmet. It blocks strong light and debris, and is like a convex mirror - Armstrong holding the camera is reflected in the mask, and the person being photographed is in the mask of the person photographing others, becoming part of the picture. Two people, one camera, the furthest division of labor that mankind has ever gone through is compressed into this image.
+When looking at this image, first look for the reflection in the mask: apart from the grand narrative, it is all about this specific division of labor - one person walks, and another person shoots.
+Supplement: The gold-plated mask in the picture reflects the figure holding the camera, and the dust on the moon and the lunar module legs are visible; the frame is from the Wikimedia Commons archive image.

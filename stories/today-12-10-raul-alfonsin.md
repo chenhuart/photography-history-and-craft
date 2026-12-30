@@ -41,6 +41,9 @@ chapters:
     caption: 劳尔·阿方辛 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 73
+quality_reviewed: '2026-12-30'
 ---
 
 劳尔·里卡多·阿方辛（西班牙语：Raúl Ricardo Alfonsín，西班牙语发音：[raˈul alfons'in] ；1927年3月13日—2009年3月31日）是阿根廷的律师和政治家，1983年12月10日至1989年7月8日担任阿根廷总统。 出生于布宜诺斯艾利斯省查斯科穆斯，在国立拉普拉塔大学修习法律，并毕业于布宜诺斯艾利斯大学。他与激进公民联盟（UCR）有联系，在党分裂后加入里卡多·巴尔宾的派别。

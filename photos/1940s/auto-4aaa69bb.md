@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Broadcasting records over the radio, 1940s》，作者或署名为Archives of the Finnish Broadcasting
   Com，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Company Yle, c. 1940) is
-  a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting
-  Com, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo from the 1940s of a radio announcer sitting at a console with records on the turntable
+  playing. The record comes from the Finnish Broadcasting Corporation (Yle) archives. The source site notes that the photo
+  is estimated to be within ten years. The image is in the public domain via Wikimedia Commons.
+
+  In the golden age of radio in the 1940s, record broadcasts, live programs and wartime news broadcasts constituted the daily
+  life of radio stations, and the images of broadcasts and consoles are physical evidence of the history of the media - the
+  announcer sat between the microp'
+why_here_zh: 《Broadcasting records over the radio, 1940s》（Archives of the Finnish Broa，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcastin, 1940) adds a 纪实照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Broadcasting records over the radio, 194，Archives of the Finnish Broadc
+- 年代/地区：1940，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Broadcasting records over the radio, 1940s — Archives of the Finnish Broadcastin'
+- 'Date/region: 1940 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Broadcasting_records_over_the_radio,_1940s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Broadcasting records over the radio, 1](https://photo20c.chenhua.net/photos/1940s/auto-4aaa69bb-53e18756.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Broadcasting records over t
 
 ## English
 
-Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Company Yle, c. 1940) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Broadcasting records over the radio, 1940s (Archives of the Finnish Broadcasting Com, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from the 1940s of a radio announcer sitting at a console with records on the turntable playing. The record comes from the Finnish Broadcasting Corporation (Yle) archives. The source site notes that the photo is estimated to be within ten years. The image is in the public domain via Wikimedia Commons.
+In the golden age of radio in the 1940s, record broadcasts, live programs and wartime news broadcasts constituted the daily life of radio stations, and the images of broadcasts and consoles are physical evidence of the history of the media - the announcer sat between the microphone and the turntable, and the sound has since entered thousands of households. This batch of photos preserved in the Yle Archives records the early form of public broadcasting in Northern Europe: simple technology, but not without a sense of ritual.
+When looking at this photo, first look at the console: the record on the turntable, the position of the microphone - an announcer's station, which is the smallest panorama of the radio station in the 1940s - the sound industry started here - the broadcast studio is the smallest site of the radio station - the sound industry starts here.

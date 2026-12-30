@@ -89,14 +89,42 @@ note: '一张约 1900 年的纪实照片：华盛顿州盖恩斯堡（Gettysburg
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900》，作者或署名为Axtell，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 2 by Axtell (c.
-  1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900
-  (Axtell, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo, circa 1900, of a log-loading scene at the Hall and Bishop Logging Company''s camp in
+  Gettysburg, Clallam County, Washington. Record signed Axtell, source Wikimedia Commons, public domain; the source site description
+  indicates the caption on the photo: "Loading logs, Hall and Bishop camp, Gettysburg, Clallam Co., Wn. No. 106 Axtell Photo",
+  and indicates the subject headings: logging, lumber industry, railroad, steam locomotive.
+
+  The temperate rainforests of northwestern Washington were being exploited on a large scale by the logging industry at the
+  turn of the century: loggin'
+why_here_zh: 《Loading logs at Hall and Bishop Logging Co camp, G》（Axtell，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washingto (Axtell, 1900) adds a 纪实照片 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Loading logs at Hall and Bishop Logging ，Axtell
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Loading logs at Hall and Bishop Logging Co camp, G — Axtell'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Loading_logs_at_Hall_and_Bishop_Logging_Co_camp,_Gettysburg,_Washington,_ca_1900_(INDOCC_249).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Loading logs at Hall and Bishop Loggin](https://photo20c.chenhua.net/photos/1900s/auto-dd42e382-22d6aa9c.jpg)
@@ -111,6 +139,7 @@ Axtell 是当地摄影者，这批营地照片属于记录华盛顿州伐木业�
 
 ## English
 
-Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (INDOCC 2 by Axtell (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Loading logs at Hall and Bishop Logging Co camp, Gettysburg, Washington, ca 1900 (Axtell, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of a log-loading scene at the Hall and Bishop Logging Company's camp in Gettysburg, Clallam County, Washington. Record signed Axtell, source Wikimedia Commons, public domain; the source site description indicates the caption on the photo: "Loading logs, Hall and Bishop camp, Gettysburg, Clallam Co., Wn. No. 106 Axtell Photo", and indicates the subject headings: logging, lumber industry, railroad, steam locomotive.
+The temperate rainforests of northwestern Washington were being exploited on a large scale by the logging industry at the turn of the century: logging camps at Gettysburg (today's Port Angeles) were spread out along the coast, and logs were transported to sawmills via slides and railroads. This photo records the moment of loading trucks at the camp: wood, machinery and manpower are in the same frame. When looking at this photo, first look for the size of the logs: the thick and long trunks are a direct representation of the rainforest resources; then look at the method of shipment - manual lifting or mechanical hoisting, which determines the center of gravity of the picture.
+Axtell was a local photographer and these camp photos are among the early images documenting Washington state’s logging industry; the photos were digitized by the library and are now in the public domain.
+Looking at this photo, first measure the proportion of logs to people - the scale of the tree is the scale of this development movement; then look for the railway and steam locomotive: the blood of the logging camp is the track.

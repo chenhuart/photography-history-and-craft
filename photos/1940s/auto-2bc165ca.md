@@ -84,14 +84,42 @@ note: '一张 1943 年 6 月的纪实照片：纽约州奥斯威戈（Oswego）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Factory workers going home at 4 p.m.8d45280v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Factory workers going home at 4 p.m.8d45280v (Marjory Collins, c. 1943) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from June 1943: Oswego, New York, factory workers were returning home from get off work
+  at 4 p.m., and people were streaming out of the factory. The record is signed by Marjory Collins and belongs to the U.S.
+  Farm Security Administration (FSA) Documentary Project. The image is held by the Prints and Photographs Division of the
+  Library of Congress (digit number fsa.8d45280) and is open to the public domain through Wikimedia Commons.
+
+  Most wartime factories in the United States in 1943 had a shift system, and getting off work at 4 p.m. meant the handover
+  between the day shift'
+why_here_zh: 《Factory workers going home at 4 p.m.8d45280v》（Marjory Collins，1943）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Factory workers going home at 4 p.m.8d45，Marjory Collins
+- 年代/地区：1943，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Factory workers going home at 4 p.m.8d45280v — Marjory Collins'
+- 'Date/region: 1943 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Factory_workers_going_home_at_4_p.m.8d45280v.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1943, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Factory workers going home at 4 p.m.8d](https://photo20c.chenhua.net/photos/1940s/auto-2bc165ca-c8c55fb8.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Factory workers going home 
 
 ## English
 
-Factory workers going home at 4 p.m.8d45280v (Marjory Collins, c. 1943) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Factory workers going home at 4 p.m.8d45280v (Marjory Collins, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from June 1943: Oswego, New York, factory workers were returning home from get off work at 4 p.m., and people were streaming out of the factory. The record is signed by Marjory Collins and belongs to the U.S. Farm Security Administration (FSA) Documentary Project. The image is held by the Prints and Photographs Division of the Library of Congress (digit number fsa.8d45280) and is open to the public domain through Wikimedia Commons.
+Most wartime factories in the United States in 1943 had a shift system, and getting off work at 4 p.m. meant the handover between the day shift and the night shift. Oswego, an industrial city on the shores of Lake Ontario, was densely populated due to wartime orders. Collins's photos record the daily rhythm of wartime labor: factories, shifts, and the way home. They belong to the same "wartime home front" image sequence as the mass for female workers in New York and the night shift in the dock, and together they constitute a visual archive of American wartime society.
+When looking at this photo, first look at the direction of the flow of people: where are the people going after get off work and what are they wearing? The clocks of industrial cities during wartime are written on the footsteps of workers.

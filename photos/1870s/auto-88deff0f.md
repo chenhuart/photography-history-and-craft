@@ -85,14 +85,42 @@ note: '一张 1870 年的东南亚纪实照片：仰光（Rangoon）木材厂中
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Werkende olifanten in een timmerwerkplaats, Rangoon, unie van Myanmar (vroeger B》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to Rijksmuseum, Werkende olifanten in een timmerwerkplaats, Rangoon, unie
-  van Myanmar (vroeger Birma) uses photographic print to address selected themes imagery in the visual culture of Southeast
-  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
-  region and period.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Werkende olifanten in een timmerwerkplaats, Rangoon, unie van Myanmar (vroeger
-  B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photograph of Southeast Asia from 1870: Elephants at work in a timber mill in Rangoon. Document
+  from the Rijksmuseum of the Netherlands (no. RP-F-00-6672-3), photo with handwritten inscription "Elephants working in Timber-yards
+  - Rangoon." on front, released under CC0.
+
+  The source record states: The picture is of a working elephant in a Yangon lumber factory, with a handwritten inscription
+  explaining the content; the photo belongs to the album collection of the Rijksmuseum of the Netherlands. In the 1870s, Yangon
+  was the main port of British Burma, and the teak trade was the local'
+why_here_zh: 《Werkende olifanten in een timmerwerkplaats, Rangoo》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Werkende olifanten in een timmerwerkplaats, Rangoon, unie van Myanmar  (Rijksmuseum, 1870) adds a 纪实照片 sample
+  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Werkende olifanten in een timmerwerkplaa，Rijksmuseum
+- 年代/地区：1870，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Werkende olifanten in een timmerwerkplaats, Rangoo — Rijksmuseum'
+- 'Date/region: 1870 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Werkende_olifanten_in_een_timmerwerkplaats,_Rangoon,_unie_van_Myanmar_(vroeger_Birma),_RP-F-00-6672-3.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Werkende olifanten in een timmerwerkpl](https://photo19c.chenhua.net/photos/1870s/auto-88deff0f-be9837a8.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Southeast Asia sequence, Werkende olifanten in een timmerwer
 
 ## English
 
-Dated around 1870 and attributed to Rijksmuseum, Werkende olifanten in een timmerwerkplaats, Rangoon, unie van Myanmar (vroeger Birma) uses photographic print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Southeast Asia sequence, Werkende olifanten in een timmerwerkplaats, Rangoon, unie van Myanmar (vroeger B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Southeast Asia from 1870: Elephants at work in a timber mill in Rangoon. Document from the Rijksmuseum of the Netherlands (no. RP-F-00-6672-3), photo with handwritten inscription "Elephants working in Timber-yards - Rangoon." on front, released under CC0.
+The source record states: The picture is of a working elephant in a Yangon lumber factory, with a handwritten inscription explaining the content; the photo belongs to the album collection of the Rijksmuseum of the Netherlands. In the 1870s, Yangon was the main port of British Burma, and the teak trade was the local pillar industry. Elephants took on the heavy lifting and dragging work in the lumber yard. This was a typical sight of Southeast Asian forestry at that time: elephants took on the heavy lifting and dragging work in the lumber yard, and they did not retire until the emergence of internal combustion engine tractors. The value of such photos lies in "labor history": in the early stages of industrialization, animals and machines worked together, and the photos preserve this page - and also preserve visual evidence of labor conditions.
+Looking at this photo, first look for the relationship between elephants and wood: how the elephant's trunk operates wood, and the cooperation between elephants and people; then look at the scale of the lumber yard - the stacked wood and the site are the entrance to the teak trade.

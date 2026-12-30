@@ -69,13 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bc7e67bc8d775b9cf7569efb69a56696a8e35afd391cbf8574b897fbee4c3c34
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《C2RMF 修复版蒙娜丽莎》，作者或署名为Leonardo da Vinci，年代著录为between 1503 and 1506 date QS:P,+1503-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1503 and attributed to Leonardo da Vinci, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
-  uses photography to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为between 1503 and 1506 date QS:P,+1503-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) serves
-  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A photographic image of the Mona Lisa restored by the French Center for Research on the Restoration of Museums
+  (C2RMF). The original painting was painted around 1503-1506 and is attributed to Leonardo da Vinci. Source: Wikimedia Commons,
+  public domain. The picture shows the appearance of the Mona Lisa in the Louvre Museum after restoration and cleaning - the
+  yellowed old varnish and later repaint layers have been removed, and the image is brighter and more transparent than the
+  version before restoration. Retouching and alteration have been indistinguishable from classical times: cleaning can r'
+why_here_zh: 《C2RMF 修复版蒙娜丽莎》（Leonardo da Vinci，between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：C2RMF 修复版蒙娜丽莎，Leonardo da Vinci
+- 年代/地区：between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mona Lisa, by Leonardo da Vinci, from C2RMF retouc — Leonardo da Vinci'
+- 'Date/region: between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +113,5 @@ why_here_en: In the Europe sequence, Mona Lisa, by Leonardo da Vinci, from C2RMF
 
 ## English
 
-Dated around 1503 and attributed to Leonardo da Vinci, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg uses photography to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg (Leonardo da Vinci, 1503) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image of the Mona Lisa restored by the French Center for Research on the Restoration of Museums (C2RMF). The original painting was painted around 1503-1506 and is attributed to Leonardo da Vinci. Source: Wikimedia Commons, public domain. The picture shows the appearance of the Mona Lisa in the Louvre Museum after restoration and cleaning - the yellowed old varnish and later repaint layers have been removed, and the image is brighter and more transparent than the version before restoration. Retouching and alteration have been indistinguishable from classical times: cleaning can remove centuries of oil and varnish, but crossing a certain line becomes alteration—C2RMF’s restored versions of the Mona Lisa and the Fitzgerald portraits both ask the same question: where is the boundary between restoration and tampering. Ethical discussions have existed since ancient times, but technology has only made the boundaries more blurred - when algorithms can complete "repairs" with one click, intention and notification carry more weight.
+This picture first considers the comparison of the two versions: what was removed before restoration and what was preserved - restoration is not to make it new, but to return it to a state close to when it was made. Every step must be based on evidence.

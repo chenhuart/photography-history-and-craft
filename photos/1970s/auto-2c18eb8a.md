@@ -83,12 +83,42 @@ note: '一帧 1972 年 12 月的航天影像：著名的「蓝色弹珠」——
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Blue Marble 4463x4163》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Blue Marble 4463x4163 (NASA, c. 1972) is a photographic print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1972，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Blue Marble 4463x4163 (NASA, 1972) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from December 1972: the famous "blue marble" - a panoramic view of the Earth taken by the Apollo
+  17 crew on its way to the moon on December 7, 1972, about 29,400 kilometers from the earth. The picture covers Africa, Antarctica
+  and the Arabian Peninsula. No. AS17-148-22727, NASA work, public domain.
+
+  This is the earth taken during the last manned mission to the moon: the spacecraft was heading towards the moon, and photography
+  became a convenient record. In the decades since, no mission has been able to capture the entire Earth from this distance,
+  making this image the swansong of'
+why_here_zh: 《The Blue Marble 4463x4163》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Blue Marble 4463x4163 (NASA, 1972) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Blue Marble 4463x4163，NASA
+- 年代/地区：1972，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Blue Marble 4463x4163 — NASA'
+- 'Date/region: 1972 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Blue_Marble_4463x4163.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Blue Marble 4463x4163](https://photo20c.chenhua.net/photos/1970s/auto-2c18eb8a-66d024a9.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the transregional contexts sequence, The Blue Marble 4463x4163 (
 
 ## English
 
-The Blue Marble 4463x4163 (NASA, c. 1972) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, The Blue Marble 4463x4163 (NASA, 1972) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 1972: the famous "blue marble" - a panoramic view of the Earth taken by the Apollo 17 crew on its way to the moon on December 7, 1972, about 29,400 kilometers from the earth. The picture covers Africa, Antarctica and the Arabian Peninsula. No. AS17-148-22727, NASA work, public domain.
+This is the earth taken during the last manned mission to the moon: the spacecraft was heading towards the moon, and photography became a convenient record. In the decades since, no mission has been able to capture the entire Earth from this distance, making this image the swansong of the "Earth Portrait" and a frequently cited image in the era of environmental movements. The specific attribution of the source and photographer has different opinions in the archives, and the records are retained according to NASA descriptions.
+When looking at this image, first look for the white arc edge of the South Pole: it is the quietest and farthest side of the planet. For the first time in the photo, it appears that "you can see it all at a glance."
+Supplement: The blue sphere is in the center of the picture, the white arc of Antarctica is below, and the outline of Africa is clear; frame number AS17-148-22727, from NASA archives.

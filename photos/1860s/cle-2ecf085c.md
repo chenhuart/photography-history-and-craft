@@ -76,13 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Femmes musulmanes Syriennes à Beyrouth, Costume de Ville》，作者或署名为Félix Bonfils，年代著录为c.
   1867–78。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Femmes musulmanes Syriennes à Beyrouth, Costume de Ville by Félix Bonfils (c. 1867) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1867–78，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils,
-  1867) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph circa 1867–78: Muslim Women in Beirut: Urban Dress. Attributed to Félix Bonfils (1831–1885),
+  Cleveland Museum of Art (No. 2021.207), open CC0. There is no description attached to the source site, and the picture is
+  based on the title.
+
+  Bonfils was the founder of the Lebanese photography family: he opened a photo studio in Beirut in 1867, and his studio images
+  were famous for their "Oriental Genres" - photographing clothing and people classified by city, occupation, and religion
+  to provide the European market with the imagination of the "Near East." This "urban outfit" is one of his'
+why_here_zh: 《Femmes musulmanes Syriennes à Beyrouth, Costume de》（Félix Bonfils，c. 1867–78）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils, c. 1867–78) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Femmes musulmanes Syriennes à Beyrouth, ，Félix Bonfils
+- 年代/地区：c. 1867–78，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Femmes musulmanes Syriennes à Beyrouth, Costume de — Félix Bonfils'
+- 'Date/region: c. 1867–78 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.207
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1867–78, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1867–78，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Femmes musulmanes Syriennes à Beyrouth, Costume de Ville](https://photo19c.chenhua.net/photos/1860s/cle-2ecf085c-d2eb30fe.jpg)
@@ -96,6 +125,7 @@ why_here_en: In the transregional contexts sequence, Femmes musulmanes Syriennes
 
 ## English
 
-Femmes musulmanes Syriennes à Beyrouth, Costume de Ville by Félix Bonfils (c. 1867) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Femmes musulmanes Syriennes à Beyrouth, Costume de Ville (Félix Bonfils, 1867) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1867–78: Muslim Women in Beirut: Urban Dress. Attributed to Félix Bonfils (1831–1885), Cleveland Museum of Art (No. 2021.207), open CC0. There is no description attached to the source site, and the picture is based on the title.
+Bonfils was the founder of the Lebanese photography family: he opened a photo studio in Beirut in 1867, and his studio images were famous for their "Oriental Genres" - photographing clothing and people classified by city, occupation, and religion to provide the European market with the imagination of the "Near East." This "urban outfit" is one of his series of Beirut Muslim women and belongs to the category of "costume study".
+When looking at this photo, first read the layering of clothing materials and headscarves: Bonfils's clothing photos are "ethnographic slides" of the 19th century, rich in details but with an alien perspective - the value and bias of typography coexist, and you need to see both sides when reading the pictures.
+Supplement: The picture shows the urban attire of Beirut Muslim women, and the clothing and the characters form the main body; when viewing, look for the shape of the clothing first, and then the posture of the characters.

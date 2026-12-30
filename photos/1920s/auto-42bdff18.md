@@ -85,13 +85,42 @@ note: '一张 1921 年 1 月 27 日的新闻照片：法国布尔歇（Le Bourge
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Le Bourget - expérience de parachute -》，作者或署名为Agence de presse Meurisse，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1921 by Agence de presse Meurisse, Le Bourget - expérience de parachute - belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1921，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Le Bourget - expérience de parachute - (Agence de presse Meurisse, 1921)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A press photo from January 27, 1921: Parachute trials in Le Bourget, France - Ms. Carmen Soler with parachute
+  inventor Captain Orlée. Attribution to Meurisse News Agency, Bibliothèque Nationale de France (no. Meurisse, 86420), public
+  domain.
+
+  In the 1920s, parachutes transitioned from military equipment to civilian and performance use; Le Bourget was the center
+  of French aeronautical activity, and this photo records Ms. Soler''s experiment with her inventor. Women often appeared
+  as performers and experimental participants in the early history of aviation. This photo is an example of one of them:'
+why_here_zh: 《Le Bourget - expérience de parachute -》（Agence de presse Meurisse，1921）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Le Bourget - expérience de parachute - (Agence de presse Meurisse, 1921) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Le Bourget - expérience de parachute -，Agence de presse Meurisse
+- 年代/地区：1921，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Le Bourget - expérience de parachute - — Agence de presse Meurisse'
+- 'Date/region: 1921 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Le_Bourget_-_exp%C3%A9rience_de_parachute_-_Mme_Carmen_Soler_et_le_capitaine_Orrlees,_inventeur_du_parachute_-_btv1b9038118n.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1921, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1921，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Le Bourget - expérience de parachute -](https://photo20c.chenhua.net/photos/1920s/auto-42bdff18-bef19a88.jpg)
@@ -104,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Le Bourget - expérience de
 
 ## English
 
-Created around 1921 by Agence de presse Meurisse, Le Bourget - expérience de parachute - belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Le Bourget - expérience de parachute - (Agence de presse Meurisse, 1921) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from January 27, 1921: Parachute trials in Le Bourget, France - Ms. Carmen Soler with parachute inventor Captain Orlée. Attribution to Meurisse News Agency, Bibliothèque Nationale de France (no. Meurisse, 86420), public domain.
+In the 1920s, parachutes transitioned from military equipment to civilian and performance use; Le Bourget was the center of French aeronautical activity, and this photo records Ms. Soler's experiment with her inventor. Women often appeared as performers and experimental participants in the early history of aviation. This photo is an example of one of them: the early history of aviation, but also the history of gender breakthroughs.
+Source: Meurisse Image Archive of the Bibliothèque Nationale de France, public domain. When looking at this photo, first pay attention to the test equipment and the posture of the characters: the folded state of the parachute and the positional relationship between the two people indicate that this is a preparation scene before and after the test - the photo records a technical verification and a public performance; pay attention to the ground equipment and the crowd, which is the public nature of the test.

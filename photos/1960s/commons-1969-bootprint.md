@@ -81,12 +81,42 @@ note: '一帧 1969 年 7 月的航天影像：奥尔德林在月面留下的靴�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《一个脚印》，作者或署名为NASA，年代著录为1969-07-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1969 by NASA, 一个脚印 belongs to the visual tradition of transregional contexts and is rendered
-  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969-07-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 一个脚印 (NASA, 1969) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from July 1969: Aldrin’s boot prints on the moon. The source record shows that it was taken
+  during the first hour or so of the lunar landing on July 20, 1969. The boot print itself is related to the investigation
+  of lunar soil mechanics - step on it to see if the lunar soil can bear it, and then take a photo. Attribution of record
+  NASA, source Wikimedia Commons, public domain.
+
+  There is no wind or running water on the moon, and the footprints will not be smoothed out: without an atmosphere, there
+  will be no engraving by the weather. The boot prints will probably stay there for a l'
+why_here_zh: 《一个脚印》（NASA，1969-07-21）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 一个脚印 (NASA, 1969-07-21) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：一个脚印，NASA
+- 年代/地区：1969-07-21，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 一个脚印 — NASA'
+- 'Date/region: 1969-07-21 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969-07-21, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969-07-21，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一个脚印](https://photo20c.chenhua.net/photos/1960s/commons-1969-bootprint-d0bcc059.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the transregional contexts sequence, 一个脚印 (NASA, 1969) s
 
 ## English
 
-Created around 1969 by NASA, 一个脚印 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 一个脚印 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from July 1969: Aldrin’s boot prints on the moon. The source record shows that it was taken during the first hour or so of the lunar landing on July 20, 1969. The boot print itself is related to the investigation of lunar soil mechanics - step on it to see if the lunar soil can bear it, and then take a photo. Attribution of record NASA, source Wikimedia Commons, public domain.
+There is no wind or running water on the moon, and the footprints will not be smoothed out: without an atmosphere, there will be no engraving by the weather. The boot prints will probably stay there for a long time until they are changed by subsequent missions or meteorite impacts. For such a big event as the moon landing, the quietest evidence left behind is this - big events and small events are originally on the same axis.
+When looking at this image, first count the edges of the boot prints: without weathering, there will be no blur. The quieter the world, the more completely the prints are preserved.
+Supplement: The edges of the boot prints in the picture are clear, the graininess of the lunar soil is visible, and there are no signs of weathering; the frame is from the Wikimedia Commons archive image.

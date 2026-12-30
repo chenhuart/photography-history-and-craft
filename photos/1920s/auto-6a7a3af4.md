@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920》，作者或署名为State Library
   of Queensland，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 180935 Children playing in
-  the paddock at Amiens, 1920 uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920
-  (State Library of Queensland, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1920 documentary photo of children playing in a fenced-in open space in the Soldier Settlement in Amiens,
+  France. Record from the John Oxley Library, State Library of Queensland (No. StateLibQld 1 180935), public domain via Wikimedia
+  Commons; source description: A hut is a row of exterior facilities at the rear of a settlement dwelling.
+
+  After World War I, towns along the Somme River in northern France were completely destroyed in the war, and various countries
+  carried out plans to resettle soldiers and reorganize land; the Soldier Settlement in Amiens is one example. This photo
+  records the s'
+why_here_zh: 《StateLibQld 1 180935 Children playing in the paddo》（State Library of Queensland，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 180935 Children playing in，State Library of Queensland
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 180935 Children playing in the paddo — State Library of Queensland'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_180935_Children_playing_in_the_paddock_at_Amiens,_1920.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920](https://photo20c.chenhua.net/photos/1920s/auto-6a7a3af4-5a38c36d.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 180935 Childr
 
 ## English
 
-Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, StateLibQld 1 180935 Children playing in the paddock at Amiens, 1920 (State Library of Queensland, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1920 documentary photo of children playing in a fenced-in open space in the Soldier Settlement in Amiens, France. Record from the John Oxley Library, State Library of Queensland (No. StateLibQld 1 180935), public domain via Wikimedia Commons; source description: A hut is a row of exterior facilities at the rear of a settlement dwelling.
+After World War I, towns along the Somme River in northern France were completely destroyed in the war, and various countries carried out plans to resettle soldiers and reorganize land; the Soldier Settlement in Amiens is one example. This photo records the scene of children playing in the resettlement area - where life begins again after the war: children playing on top of the ruins is evidence of the simplest reconstruction.
+Sourced from the photo archives of the State Library of Queensland, public domain. When looking at this photo, first pay attention to the rows of huts in the background and the positions of the children: the temporary nature of the resettlement area contrasts with the innocence of the children, indicating that the photo records daily life during reconstruction-above the ruins, life is still going on; pay attention to the simple structure of the huts, which is a typical form of resettlement housing.

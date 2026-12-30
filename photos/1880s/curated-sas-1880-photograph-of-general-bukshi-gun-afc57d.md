@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bourne and Shepherd
+  date_original: ca.1880
+  source_year: 1880
+  license: Public domain
+  object_name: Photograph of General Bukshi Gunda Singh of Patiala State, Commander in Chief (Sirdar) of the Patiala state
+    forces, Bourne and Shepherd, ca.1880
+  description: 'Photograph of General Bukshi Gunda Singh of Patiala State [alt. spelt as ''Bakshi''], Commander in Chief (
+    Sirdar ) of the Patiala state forces, Bourne and Shepherd, ca.1880. Bonhams description for the auction-lot: A group of
+    photographs of '
 ---
 
 ## 中文

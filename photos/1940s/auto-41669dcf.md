@@ -84,12 +84,42 @@ note: '一张 1944 年 6 月的诺曼底纪实照片： USS LST-543 成为第一
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《80-G-285176- Normandy Invasion, Mulberries, June 1944》，作者或署名为U.S. Navy，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1944 and attributed to U.S. Navy, 80-G-285176- Normandy Invasion, Mulberries, June 1944 uses
-  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Normandy in June 1944: USS LST-543 became the first landing ship to unload at the
+  Loebnitz dock on the coast of Normandy, a component of the American "Mulberry" artificial harbor. Record from Official U.S.
+  Navy Photography (No. 80-G-285176), public domain via Wikimedia Commons.
+
+  There was no large port in Normandy for direct use, so the Allies built two "mulberry" artificial ports: concrete breakwaters
+  and pontoon piers (Phoenix components) assembled on the seabed, allowing ships to unload directly on the prefabricated piers.
+  Loebnitz Marina is one such unit. The record s'
+why_here_zh: 《80-G-285176- Normandy Invasion, Mulberries, June 1》（U.S. Navy，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) adds a 纪实照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：80-G-285176- Normandy Invasion, Mulberri，U.S. Navy
+- 年代/地区：1944，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 80-G-285176- Normandy Invasion, Mulberries, June 1 — U.S. Navy'
+- 'Date/region: 1944 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:80-G-285176-_Normandy_Invasion,_Mulberries,_June_1944.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![80-G-285176- Normandy Invasion, Mulber](https://photo20c.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)
@@ -102,6 +132,6 @@ why_here_en: In the Europe sequence, 80-G-285176- Normandy Invasion, Mulberries,
 
 ## English
 
-Dated around 1944 and attributed to U.S. Navy, 80-G-285176- Normandy Invasion, Mulberries, June 1944 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 80-G-285176- Normandy Invasion, Mulberries, June 1944 (U.S. Navy, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Normandy in June 1944: USS LST-543 became the first landing ship to unload at the Loebnitz dock on the coast of Normandy, a component of the American "Mulberry" artificial harbor. Record from Official U.S. Navy Photography (No. 80-G-285176), public domain via Wikimedia Commons.
+There was no large port in Normandy for direct use, so the Allies built two "mulberry" artificial ports: concrete breakwaters and pontoon piers (Phoenix components) assembled on the seabed, allowing ships to unload directly on the prefabricated piers. Loebnitz Marina is one such unit. The record significance of this photo lies in the "first ship": from the beach battle to the unloading at the dock, the Allied logistics chain extended to the artificial port within a few days after D-Day, and the pontoon dock continued to be spliced ​​and extended between tides.
+Looking at this photo, first look for the pier structure: how the pontoon dock is put together on the sea, and the berthing posture of the LST - the birth of a man-made port, just in this photo - without a pier, no matter how many troops are landed, they will still be piled on the beach.

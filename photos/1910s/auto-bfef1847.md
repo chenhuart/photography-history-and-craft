@@ -83,13 +83,42 @@ note: '一张 1914 至 1918 年间的纪实照片：英国桑德兰船厂，工�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Shipbuilding Industry in Britain, 1914-1918 Q20117》，作者或署名为Horace Nicholls，年代著录为1914。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Shipbuilding Industry in Britain, 1914-1918 Q20117 by Horace Nicholls (c. 1914) is a photographic print
-  work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1914，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1914 to 1918: Workers at Sunderland Shipyard, England, dismantled the slipway support
+  piers in preparation for the launch of a standard cargo ship (version Q20117). Record signed by official wartime photographer
+  Horace Nicholls, Imperial War Museum, public domain; a series of shots of the same scene Q20115 and Q20116.
+
+  During the war, British shipyards built cargo ships in batches based on the standard ship plan. Sunderland''s slipway photos
+  recorded the processes before and after launching with consecutive numbers - the removal of the slipway support piers was
+  just one'
+why_here_zh: 《The Shipbuilding Industry in Britain, 1914-1918 Q2》（Horace Nicholls，1914）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) adds a 纪实照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Shipbuilding Industry in Britain, 19，Horace Nicholls
+- 年代/地区：1914，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Shipbuilding Industry in Britain, 1914-1918 Q2 — Horace Nicholls'
+- 'Date/region: 1914 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Shipbuilding_Industry_in_Britain,_1914-1918_Q20117.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1914, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1914，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Shipbuilding Industry in Britain, 1914-1918 Q20117](https://photo20c.chenhua.net/photos/1910s/auto-bfef1847-f0005fd9.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the Europe sequence, The Shipbuilding Industry in Britain, 1914-
 
 ## English
 
-The Shipbuilding Industry in Britain, 1914-1918 Q20117 by Horace Nicholls (c. 1914) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, The Shipbuilding Industry in Britain, 1914-1918 Q20117 (Horace Nicholls, 1914) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1914 to 1918: Workers at Sunderland Shipyard, England, dismantled the slipway support piers in preparation for the launch of a standard cargo ship (version Q20117). Record signed by official wartime photographer Horace Nicholls, Imperial War Museum, public domain; a series of shots of the same scene Q20115 and Q20116.
+During the war, British shipyards built cargo ships in batches based on the standard ship plan. Sunderland's slipway photos recorded the processes before and after launching with consecutive numbers - the removal of the slipway support piers was just one of the moments. This kind of systematic shooting allows the collection of photos to become an image-based industrial archive, which is closer to the real rhythm of the production site than a single photo.
+Source: Imperial War Museum War Photography Archives (No. Q 20117), public domain. To look at this photo, first compare it with the same group of photos: the subtle changes in the workers' movements indicate that this is a continuous shot - one photo is a record, and a group of continuous shots is time. This is the most unique way to view this batch of wartime industrial photos.

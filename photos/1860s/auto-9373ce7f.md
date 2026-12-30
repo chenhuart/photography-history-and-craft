@@ -81,13 +81,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Camp of Confederate Prisoners at Belle》，作者或署名为Timothy H. O'Sullivan / Mathew Benjamin
   ，年代著录为1863。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to Timothy H. O'Sullivan / Mathew Benjamin Brady, Camp of Confederate Prisoners
-  at Belle uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1863，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benjamin
-  , 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An 1863 panorama: Confederate Prisoner of War Camp at Belle Plaine (May 12, 1863). Recorded as Sullivan/Brady,
+  donated to Wikimedia Commons by the Metropolitan Museum of Art, CC0. The source site description identifies it as panorama
+  photography.
+
+  Belle Plaine was a logistical port on the Potomac River in Virginia where Union troops were transferring troops and supplies
+  in the spring of 1863, and a prisoner of war camp was located nearby—hence the intertwining of prisoner of war images with
+  supply line photography. Panoramic photography uses multiple frames to stitch together to expand a wide f'
+why_here_zh: 《Camp of Confederate Prisoners at Belle》（Timothy H. O'Sullivan / Math，1863）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benj, 1863) adds a 纪实照片 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Camp of Confederate Prisoners at Belle，Timothy H. O'Sullivan / Mathew
+- 年代/地区：1863，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Camp of Confederate Prisoners at Belle — Timothy H. O''Sullivan / Mathew Benj'
+- 'Date/region: 1863 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Camp_of_Confederate_Prisoners_at_Belle_Plain,_May_12,_1863_MET_DP70599.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1863, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1863，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Camp of Confederate Prisoners at Belle](https://photo19c.chenhua.net/photos/1860s/auto-9373ce7f-ddcd796c.jpg)
@@ -101,6 +130,7 @@ why_here_en: In the North America sequence, Camp of Confederate Prisoners at Bel
 
 ## English
 
-Dated around 1863 and attributed to Timothy H. O'Sullivan / Mathew Benjamin Brady, Camp of Confederate Prisoners at Belle uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Camp of Confederate Prisoners at Belle (Timothy H. O'Sullivan / Mathew Benjamin , 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1863 panorama: Confederate Prisoner of War Camp at Belle Plaine (May 12, 1863). Recorded as Sullivan/Brady, donated to Wikimedia Commons by the Metropolitan Museum of Art, CC0. The source site description identifies it as panorama photography.
+Belle Plaine was a logistical port on the Potomac River in Virginia where Union troops were transferring troops and supplies in the spring of 1863, and a prisoner of war camp was located nearby—hence the intertwining of prisoner of war images with supply line photography. Panoramic photography uses multiple frames to stitch together to expand a wide field of view. It was a common method used during the Civil War to record large scenes such as camps and battlefields; this frame is used as a standing shot of a prisoner of war camp.
+When looking at this photo, first look for the tent queue and personnel distribution: The significance of the panorama is to shoot the "camp" as a system - the residence, queue, and guard positions are all within one frame, and the prisoner of war system obtains its spatial form from this.
+Supplement: The picture is a panoramic view of the Belle Plaine Confederate Prisoner of War Camp, with the barracks and characters forming the scene; when viewing, first look for the layout of the barracks, and then look at the activities of the characters.

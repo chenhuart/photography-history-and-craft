@@ -41,6 +41,9 @@ chapters:
     caption: 加拿大联合教会 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 67
+quality_reviewed: '2026-12-30'
 ---
 
 加拿大联合教会（英语：United Church of Canada；法语：Église unie du Canada），为主流新教（Oldline Protestant）教会之一，是加拿大最大的新教派别，也是加拿大天主教会之后第二大的加拿大基督教教会，教会体制是长老制，亦是主要的主流新教教会，在加拿大有200万名会员，其中40万是固定教会成员。 加拿大联合教会参与普世教会协会、世界改革宗联会以及世界循道卫理宗协会，并和美国联合基督教会达成共融。加拿大联合教会重视和不同信仰传统的对话，以及参与普世教会合一运动。

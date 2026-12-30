@@ -80,13 +80,42 @@ note: '一张 1906 年的纪实照片：「Market Street, San Francisco, in ruin
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Market Street, San Francisco, in ruins》，作者或署名为The H.C. White Company，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Market Street, San Francisco, in ruins by The H.C. White Company (c. 1906) is a photographic print work in
-  the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Market Street, San Francisco, in ruins (The H.C. White Company, 1906) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1906: "Market Street, San Francisco, in ruins" - Market Street in San Francisco
+  after the disaster. Transcript by H.C. White Company, public domain via Wikimedia Commons; photo from The New York Times
+  image archive (released through its online store).
+
+  The earthquake and subsequent fire on April 18, 1906, destroyed the central business district of San Francisco. Market Street
+  was the main axis of the city. Most of the post-disaster images were produced by news photography agencies and professional
+  photography companies - H.C. White Company was a documentary photography'
+why_here_zh: 《Market Street, San Francisco, in ruins》（The H.C. White Company，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Market Street, San Francisco, in ruins (The H.C. White Company, 1906) adds a 纪实照片 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Market Street, San Francisco, in ruins，The H.C. White Company
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Market Street, San Francisco, in ruins — The H.C. White Company'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Market_Street,_San_Francisco,_in_ruins_(1906).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Market Street, San Francisco, in ruins](https://photo20c.chenhua.net/photos/1900s/auto-0fd59fdf-5d3b4b65.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the North America sequence, Market Street, San Francisco, in rui
 
 ## English
 
-Market Street, San Francisco, in ruins by The H.C. White Company (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Market Street, San Francisco, in ruins (The H.C. White Company, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1906: "Market Street, San Francisco, in ruins" - Market Street in San Francisco after the disaster. Transcript by H.C. White Company, public domain via Wikimedia Commons; photo from The New York Times image archive (released through its online store).
+The earthquake and subsequent fire on April 18, 1906, destroyed the central business district of San Francisco. Market Street was the main axis of the city. Most of the post-disaster images were produced by news photography agencies and professional photography companies - H.C. White Company was a documentary photography company at the turn of the century, famous for its disaster, news and landscape images. Such photos belong to the archives of disaster news: the width of the ruins, the disorientation and the beginnings of reconstruction, photographed one by one for newspapers.
+When looking at this photo, first pay attention to the direction of the street and the level of ruins on both sides: the original commercial facade of Market Street is still there - the highlight of disaster photos is the "contrast": what was burned and what is still standing; in one photo, the axis of a city is broken and reconnected. The highlight of disaster photos is "contrast": what was burned and what is still standing; in one photo, the axis of a city is broken and reconnected - the rebirth of Market Street is recorded from here.

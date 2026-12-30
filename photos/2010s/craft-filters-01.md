@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: be7f7be34674383cde24f31a5789d377fbe497ac77ac1a6899082349602c4df4
 description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《ND400 六秒长曝》，作者或署名为See-ming Lee from Hong Kong SAR, China，年代著录为2013-04-16 15:11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2013 by See-ming Lee from Hong Kong SAR, China, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ
-  (8653839299).jpg belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a
-  landscape image within regional visual tradition: begin with composition, light and surface, then check the source page
-  for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2013-04-16 15:11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming
-  Lee from Hong Kong SAR, China, 2013) serves as a photographic print example of landscape imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A long exposure photo taken on April 16, 2013: a six-second long exposure with ND400 minus 13 stops, taken
+  by See-ming Lee from Hong Kong, licensed under CC BY 2.0; the "6-sec ND400" in the source site number records the filter
+  and duration of this exposure.
+
+  The original positioning is "the ticket to long exposure during the day": the sea surface is turned into fog during the
+  day - the ND filter makes long exposure possible, the six-second ND400 is used to turn the water into fog, and slow shutter
+  speed is also possible during the day. ND400 reduces the exposure by about 13 stops, and can expo'
+why_here_zh: 《ND400 六秒长曝》（See-ming Lee from Hong Kong ，2013-04-16 15:11）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (86538 (See-ming Lee from Hong Kong SAR, Ch,
+  2013-04-16 15:11) adds a 彩色照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ND400 六秒长曝，See-ming Lee from Hong Kong SA
+- 年代/地区：2013-04-16 15:11，东亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wu Kai Sha Serenity (6-sec ND400 LE) - SML.2013041 — See-ming Lee from Hong Kong SAR, Ch'
+- 'Date/region: 2013-04-16 15:11 — 东亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wu_Kai_Sha_Serenity_(6-sec_ND400_LE)_-_SML.20130416.6D.00721.SQ_(8653839299).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2013-04-16 15:11, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +121,7 @@ ND400 约减 13 档曝光，正午的海面也能曝出丝滑的雾面——没�
 
 ## English
 
-Created around 2013 by See-ming Lee from Hong Kong SAR, China, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, Wu Kai Sha Serenity (6-sec ND400 LE) - SML.20130416.6D.00721.SQ (8653839299).jpg (See-ming Lee from Hong Kong SAR, China, 2013) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A long exposure photo taken on April 16, 2013: a six-second long exposure with ND400 minus 13 stops, taken by See-ming Lee from Hong Kong, licensed under CC BY 2.0; the "6-sec ND400" in the source site number records the filter and duration of this exposure.
+The original positioning is "the ticket to long exposure during the day": the sea surface is turned into fog during the day - the ND filter makes long exposure possible, the six-second ND400 is used to turn the water into fog, and slow shutter speed is also possible during the day. ND400 reduces the exposure by about 13 stops, and can expose the sea surface to a silky matte surface at noon. The original note also mentions the use of polarizers: suppress reflections, increase saturation, and rotate the front frame to find the strongest effect - but one or two stops of light will be lost, and the effect on the sky and water will be uneven.
+ND400 reduces the exposure by about 13 stops, and can expose the sea surface at noon to a silky matte surface - without an ND filter, the same daytime exposure can only be a ball of white; the ND filter makes long exposure during the day possible.
+Looking at this photo, first look for the degree of fog on the water surface: the ripples are smoothed out into a foggy surface by a six-second exposure - without an ND filter, the same daytime exposure can only turn into a ball of white.

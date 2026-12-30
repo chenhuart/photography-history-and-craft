@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)》，作者或署名为Bill
   Ingalls，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2022 by Bill Ingalls, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010)
-  (Bill Ingalls, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A January 2022 image: NASA Ground Systems Engineer Carl Reis monitors progress at the Mission Operations
+  Center in Baltimore during the deployment of the Webb Space Telescope''s second primary mirror wing, Saturday, January 8,
+  2022, Record Attribution Bill Ingalls, NASA Works, Public Domain.
+
+  The list value of institutional photography is reflected here: the names of engineers are recorded in the image archives
+  - people in every position in the deployment chain are "present" in this way; presence is the archive''s recognition of
+  individuals. The expansion of Webb''s main mirror wings is remotely m'
+why_here_zh: 《James Webb Space Telescope Second Primary Mirror D》（Bill Ingalls，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201 (Bill Ingalls, 2022) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：James Webb Space Telescope Second Primar，Bill Ingalls
+- 年代/地区：2022，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: James Webb Space Telescope Second Primary Mirror D — Bill Ingalls'
+- 'Date/region: 2022 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Second_Primary_Mirror_Deployment_(NHQ202201080010).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![James Webb Space Telescope Second Prim](https://photo21c.chenhua.net/photos/2020s/auto-344c1abb-c0272527.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the transregional contexts sequence, James Webb Space Telescope 
 
 ## English
 
-Created around 2022 by Bill Ingalls, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, James Webb Space Telescope Second Primary Mirror Deployment (NHQ202201080010) (Bill Ingalls, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A January 2022 image: NASA Ground Systems Engineer Carl Reis monitors progress at the Mission Operations Center in Baltimore during the deployment of the Webb Space Telescope's second primary mirror wing, Saturday, January 8, 2022, Record Attribution Bill Ingalls, NASA Works, Public Domain.
+The list value of institutional photography is reflected here: the names of engineers are recorded in the image archives - people in every position in the deployment chain are "present" in this way; presence is the archive's recognition of individuals. The expansion of Webb's main mirror wings is remotely monitored by ground engineers. They are the telescope's "hands" on Earth: the telemetry data on the screen is feedback on the position of the mirror wings; the speed of feedback determines the accuracy of control.
+To see this image, first look for the monitoring screen: a screen is connected to a mirror 1.5 million kilometers away - the "feel" of engineering is given by data; the feel is the engineer's "sixth sense", and data is its medium. The touch is the engineer’s sixth sense, and data is its medium and evidence.

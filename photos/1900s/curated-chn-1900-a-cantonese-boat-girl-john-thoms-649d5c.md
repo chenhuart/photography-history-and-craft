@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: John Thomson
+  date_original: Taken in 1869
+  source_year: 1869
+  license: Public domain
+  object_name: A Cantonese boat girl. John Thomson. China, 1869. The Wellcome Collection, London
+  description: A Cantonese boat girl. John Thomson. China, 1869. The picture is housed in the Wellcome Collection and is on
+    display. The original black&white picture is ©Wellcome Trust.
 ---
 
 ## 中文

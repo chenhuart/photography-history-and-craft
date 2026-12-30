@@ -82,14 +82,42 @@ note: '一张约 1900 年的纪实照片：昆士兰州温顿地区医院（Wint
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 97292 Winton District Hospital, ca. 1900》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to State Library of Queensland, StateLibQld 1 97292 Winton District Hospital,
-  ca. 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 97292 Winton District Hospital, ca. 1900 (State Library
-  of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photograph circa 1900: Winton District Hospital, Queensland. Record from the John Oxley Library,
+  State Library of Queensland, Australia, available in the public domain via Wikimedia Commons, accession number StateLibQld
+  1 97292.
+
+  The source station records explain the history: Winton Hospital was originally built in 1880, and the old buildings were
+  gradually replaced by the current building. The isolation ward on the east side no longer exists. Regional hospitals were
+  the end of colonial public health care: medical facilities in inland towns were often maintained jointly by commun'
+why_here_zh: 《StateLibQld 1 97292 Winton District Hospital, ca. 》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 97292 Winton District Hospital, ca. 1900 (State Library of Queensland, 1900) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 97292 Winton District Hosp，State Library of Queensland
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 97292 Winton District Hospital, ca.  — State Library of Queensland'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_97292_Winton_District_Hospital,_ca._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 97292 Winton District Ho](https://photo20c.chenhua.net/photos/1900s/auto-b54fe954-206616f1.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 97292 Winton 
 
 ## English
 
-Dated around 1900 and attributed to State Library of Queensland, StateLibQld 1 97292 Winton District Hospital, ca. 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, StateLibQld 1 97292 Winton District Hospital, ca. 1900 (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: Winton District Hospital, Queensland. Record from the John Oxley Library, State Library of Queensland, Australia, available in the public domain via Wikimedia Commons, accession number StateLibQld 1 97292.
+The source station records explain the history: Winton Hospital was originally built in 1880, and the old buildings were gradually replaced by the current building. The isolation ward on the east side no longer exists. Regional hospitals were the end of colonial public health care: medical facilities in inland towns were often maintained jointly by communities and local governments. Looking at this photo, first look for the architectural form and surrounding environment - the isolation and self-sufficiency of the hospital; then think about the whereabouts of the "isolation ward", which is a dual clue to the history of medicine and architecture. The district hospital in Winton, a pastoral town in outback Queensland, was established in the 1880s and is a node in the outback public health network. Such hospital images document how remote communities built their own medical facilities, as well as the history of additions to the buildings themselves. The history of district hospital additions is a microcosm of public health care in the Outback: from the original huts to subdivided wards, each expansion corresponded to growth in population and demand. The juxtaposition of old and new buildings in this photo captures this growth.

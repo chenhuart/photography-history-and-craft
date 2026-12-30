@@ -68,12 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8036a6ff5359ce64735e1c630c663c4b055ea0cf986455b0e61b11de4673f590
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《帝国大厦全景 HDR》，作者或署名为Daniel Schwen，年代著录为2008-05-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Empire State Building pano.jpg (Daniel Schwen, c. 2008) is a photographic print work from North America, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2008-05-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Empire State Building pano.jpg (Daniel Schwen, 2008) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A panoramic HDR mosaic of the Empire State Building taken by Daniel Schwen on May 26, 2008: Recorded via
+  Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows a panoramic image of the Empire State Building - multi-frame
+  synthesis and panoramic splicing: the bracketed exposure sequence suppresses the highlights and shadows, and the panoramic
+  splicing expands the field of view. Simultaneous suppression of the sky and the ground is a common practice for urban themes
+  and sunrise and sunset. The light ratio and field of view that cannot be accommodated in a single frame are solved at th'
+why_here_zh: 《帝国大厦全景 HDR》（Daniel Schwen，2008-05-26）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Empire State Building pano.jpg (Daniel Schwen, 2008-05-26) adds a 彩色照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：帝国大厦全景 HDR，Daniel Schwen
+- 年代/地区：2008-05-26，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Empire State Building pano.jpg — Daniel Schwen'
+- 'Date/region: 2008-05-26 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Empire_State_Building_pano.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-05-26, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +111,5 @@ why_here_en: In the North America sequence, Empire State Building pano.jpg (Dani
 
 ## English
 
-Empire State Building pano.jpg (Daniel Schwen, c. 2008) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Empire State Building pano.jpg (Daniel Schwen, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A panoramic HDR mosaic of the Empire State Building taken by Daniel Schwen on May 26, 2008: Recorded via Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows a panoramic image of the Empire State Building - multi-frame synthesis and panoramic splicing: the bracketed exposure sequence suppresses the highlights and shadows, and the panoramic splicing expands the field of view. Simultaneous suppression of the sky and the ground is a common practice for urban themes and sunrise and sunset. The light ratio and field of view that cannot be accommodated in a single frame are solved at the same time with "multi-frame". High dynamic range synthesis: The light ratio that cannot be captured in a single frame is synthesized using a bracketed exposure sequence; but be careful of halos and noise amplification - the bright edges at the junction of the sky and the ground are flaws in synthesis, and HDR traces are often first exposed at the edges.
+HDR first checks the halo: good HDR makes the light ratio disappear without a trace, and the flaw is the bright circle at the edge; then look at the seams of the panorama - the misalignment of the splicing is another flaw; finally look at the overall picture - urban-themed HDR is prone to "false brightness", and natural tones are the success of the synthesis. The Empire State Building is the anchor of the New York skyline. Panoramic HDR transforms it from "a building" to "a city" - the expansion of perspective is also the expansion of narrative.

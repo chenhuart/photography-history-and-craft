@@ -83,12 +83,42 @@ note: '一帧 1972 年 12 月的航天影像：「蓝色弹珠」的另一个存
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The Earth seen from Apollo 17》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1972 and attributed to NASA, The Earth seen from Apollo 17 uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1972，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Earth seen from Apollo 17 (NASA, 1972) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace images from December 1972: Another archived version of "The Blue Marble". The source
+  site description also gives multilingual labels (including Arabic "الگُلَّة الزرقاء" and English The Blue Marble): December
+  7, 1972 The Apollo 17 crew was on its way to the moon, about 29,400 meters away from the earth. Kilometers of Earth, covering
+  Africa, Antarctica and the Arabian Peninsula, public domain. According to the archives, the photographer was either Shemet
+  or Evans.
+
+  The appearance of multilingual labels is information in itself: this photo of the Earth has long transcended th'
+why_here_zh: 《The Earth seen from Apollo 17》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Earth seen from Apollo 17 (NASA, 1972) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Earth seen from Apollo 17，NASA
+- 年代/地区：1972，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Earth seen from Apollo 17 — NASA'
+- 'Date/region: 1972 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Earth seen from Apollo 17](https://photo20c.chenhua.net/photos/1970s/auto-ff97f9c4-16eaa544.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the transregional contexts sequence, The Earth seen from Apollo 
 
 ## English
 
-Dated around 1972 and attributed to NASA, The Earth seen from Apollo 17 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, The Earth seen from Apollo 17 (NASA, 1972) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace images from December 1972: Another archived version of "The Blue Marble". The source site description also gives multilingual labels (including Arabic "الگُلَّة الزرقاء" and English The Blue Marble): December 7, 1972 The Apollo 17 crew was on its way to the moon, about 29,400 meters away from the earth. Kilometers of Earth, covering Africa, Antarctica and the Arabian Peninsula, public domain. According to the archives, the photographer was either Shemet or Evans.
+The appearance of multilingual labels is information in itself: this photo of the Earth has long transcended the English-speaking world and has become a public image cited in various languages-how a frame of mission images gained the status of "global currency", the labels are evidence.
+When looking at this image, first look for the relationship between the label and the picture: the language is lined up outside the picture, and the picture is unified within the picture - the universality of earth photos lies here.
+Supplement: The multilingual label in the picture is located on the side of the image, the blue sphere is in the center, and the cloud system and land masses are clear; the frame is from NASA archive images, taken on December 7, 1972, and is a multilingual archived version.

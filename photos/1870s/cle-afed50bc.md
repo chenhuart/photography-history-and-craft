@@ -77,12 +77,42 @@ note: '一张约 1878 至 1880 年的蛋白印相照片，题名《Cabulese》�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Cabulese》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1878 and attributed to John Burke, Cabulese uses albumen print to address selected themes imagery
-  in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Cabulese (John Burke, 1878) serves as a albumen print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print, circa 1878-1880, titled Cabulese, signed John Burke, with cross-regional attribution, now
+  in the collection of the Cleveland Museum of Art (Acquisition No. 2024.6.vv), open under CC0 1.0.
+
+  The source website does not provide a description of the scene, and the confirmed information focuses on the title and craftsmanship:
+  Burke was an Irish photographer based in India, and he took pictures with the army on many expeditions to Afghanistan in
+  the late 1870s; "Cabulese" is usually understood as the subject matter of people or groups related to the Kabul area, which
+  was a common na'
+why_here_zh: 《Cabulese》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cabulese (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Cabulese，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Cabulese — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.vv
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cabulese](https://photo19c.chenhua.net/photos/1870s/cle-afed50bc-d9753119.jpg)
@@ -97,6 +127,7 @@ why_here_en: In the transregional contexts sequence, Cabulese (John Burke, 1878)
 
 ## English
 
-Dated around 1878 and attributed to John Burke, Cabulese uses albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Cabulese (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print, circa 1878-1880, titled Cabulese, signed John Burke, with cross-regional attribution, now in the collection of the Cleveland Museum of Art (Acquisition No. 2024.6.vv), open under CC0 1.0.
+The source website does not provide a description of the scene, and the confirmed information focuses on the title and craftsmanship: Burke was an Irish photographer based in India, and he took pictures with the army on many expeditions to Afghanistan in the late 1870s; "Cabulese" is usually understood as the subject matter of people or groups related to the Kabul area, which was a common naming method for South Asian landscape photos at the time. Albumen prints are developed using egg white and silver chloride combined with a paper base. They have fine tones and soft layers. They were the mainstream process for commercial and archival photos of that era.
+Photographs from 1878 to 1880: After the Second Anglo-Afghan War, a large number of British photographic records in India entered museum collections, and Burke's army photos are one of them. CC0 means the photo can be copied and reused freely.
+When looking at this photo, don't rush to find the "plot" - the source site does not provide a description of the picture - instead, you might as well pay attention to the unique soft tones and paper texture of the albumen print, and then use the title as a coordinate: this is a frame in the South Asian imaging archives of the late 1870s.

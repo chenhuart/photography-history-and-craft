@@ -84,14 +84,42 @@ note: '一帧 1990 年 4 月 25 日的航天影像：STS-31 任务中哈勃空�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery》，作者或署名为NASA，年代著录为1990-04-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1990 by NASA, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard
-  Discovery (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A spaceflight image from April 25, 1990: Predeployment procedures for the Hubble Space Telescope on the STS-31
+  mission, STS031-76-023. The source standing record states: The telescope grasped by the end effector of the robotic arm
+  is held in the "wing-attached deployment position", the solar wing bistable box has been unlocked, the deployment rod has
+  begun to extend the solar wing, and the handle of the secondary deployment mechanism is visible. Record attribution NASA,
+  public domain.
+
+  The pre-deployment procedure is a series of "releases": locks, latches, and cable connections are released one'
+why_here_zh: 《STS-31 Hubble Space Telescope (HST) pre-deployment》（NASA，1990-04-25）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard D (NASA, 1990-04-25) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-31 Hubble Space Telescope (HST) pre-，NASA
+- 年代/地区：1990-04-25，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-31 Hubble Space Telescope (HST) pre-deployment — NASA'
+- 'Date/region: 1990-04-25 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-31_Hubble_Space_Telescope_%28HST%29_pre-deployment_procedures_aboard_Discovery.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-25, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-25，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery](https://photo20c.chenhua.net/photos/1990s/auto-a21c35b7-a89380cf.jpg)
@@ -105,6 +133,7 @@ why_here_en: In the transregional contexts sequence, STS-31 Hubble Space Telesco
 
 ## English
 
-Created around 1990 by NASA, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, STS-31 Hubble Space Telescope (HST) pre-deployment procedures aboard Discovery (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from April 25, 1990: Predeployment procedures for the Hubble Space Telescope on the STS-31 mission, STS031-76-023. The source standing record states: The telescope grasped by the end effector of the robotic arm is held in the "wing-attached deployment position", the solar wing bistable box has been unlocked, the deployment rod has begun to extend the solar wing, and the handle of the secondary deployment mechanism is visible. Record attribution NASA, public domain.
+The pre-deployment procedure is a series of "releases": locks, latches, and cable connections are released one by one, with checklists for each step. This image captures the middle of the unchaining process - the box is open, the wings are spread, the handles are visible, and the mechanical movements are interlocking. There are no "one-time actions" in a space mission, only "small actions" broken down into dozens of steps.
+When looking at this image, first look for the handle: a small mechanical part that determines whether the two solar wings can be opened or not - the success or failure of a complex system is often tied to the most inconspicuous parts.
+Supplement: The details of the unfolding rod and handle in the picture are clear, the solar wings are half-expanded, and the robotic arm stabilizes the mirror body; frame number STS031-76-023, from NASA archive images.

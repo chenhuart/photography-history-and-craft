@@ -79,14 +79,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Driedup Lake and Island of the Tomb, Togluckabad》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
   published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1865 by Louis-Théophile Marie Rousselet, The Driedup Lake and Island of the Tomb, Togluckabad
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile
-  Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photograph of an Indian landscape taken between 1865 and 1868 and published in 1869 and 1870: The Driedup
+  Lake and Island of the Tomb, Togluckabad. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently
+  in the collection of the Cleveland Museum of Art, accession number 2022.58.25, open under CC0.
+
+  The source site does not attach a separate description of the scene; from the title, we can tell that the scene is a dry
+  lake and a mausoleum on an island in the middle of the lake: the lake bed, island and tomb buildings constitute the historical
+  landscape of Togluckaba'
+why_here_zh: 《The Driedup Lake and Island of the Tomb, Togluckab》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Driedup Lake and Island of the Tomb,，Louis-Théophile Marie Roussele
+- 年代/地区：1865–68, published 1869–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Driedup Lake and Island of the Tomb, Togluckab — Louis-Théophile Marie Rousselet'
+- 'Date/region: 1865–68, published 1869–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.58.25
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
+  periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Driedup Lake and Island of the Tomb, Togluckabad](https://photo19c.chenhua.net/photos/1860s/cle-ba5793b0-d676448f.jpg)
@@ -101,6 +130,7 @@ why_here_en: In the transregional contexts sequence, The Driedup Lake and Island
 
 ## English
 
-Created around 1865 by Louis-Théophile Marie Rousselet, The Driedup Lake and Island of the Tomb, Togluckabad belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The Driedup Lake and Island of the Tomb, Togluckabad (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of an Indian landscape taken between 1865 and 1868 and published in 1869 and 1870: The Driedup Lake and Island of the Tomb, Togluckabad. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently in the collection of the Cleveland Museum of Art, accession number 2022.58.25, open under CC0.
+The source site does not attach a separate description of the scene; from the title, we can tell that the scene is a dry lake and a mausoleum on an island in the middle of the lake: the lake bed, island and tomb buildings constitute the historical landscape of Togluckabad in the southern suburbs of Delhi - the remains of the old capital of the Tughluq Dynasty. Judging from the age, this picture is mostly an albumen print. The word "dry" in the title suggests the shrinkage of water bodies, which itself is a record of environmental history.
+In the 1860s, the ruins of Delhi's old city were photographed as "ruins of an empire": water and the rise and fall of buildings coexisted, and the photos had both archaeological and romantic interest. This photo can be used freely under a CC0 license.
+Looking at this photo, first look for signs of drying up on the lake bed: how the cracked or salty ground records the water level; then look at the size of the mausoleum on the island - after the water recedes, the building becomes an isolated island on the land. The power of the composition comes from this contrast.

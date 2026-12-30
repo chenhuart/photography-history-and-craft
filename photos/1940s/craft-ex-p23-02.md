@@ -68,13 +68,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1d6581b397016109c61f39316188870735471dba640b3b6cc14ebd08c36beee6
 description_zh: 本页是一件收录于北美图像序列的摄影文献《1946年的印书现场》，作者或署名为Conrad Poirier，年代著录为5 April 1946 date QS:P571,+1946-04-05T00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, c. 1946) is a photography work from North America,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为5 April 1946 date QS:P571,+1946-04-05T00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, 1946) serves as
-  a photography example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A photograph of the Bibliothèque du Québec issue of a book printed on April 5, 1946: recorded attribution
+  to Conrad Poirier, from the Bibliothèque et Archives du Québec (no. BAnQ P48S1P13332), from Wikimedia Commons, in the public
+  domain. The picture shows the book printing process at the printing site - from page to book: typesetting, loading on the
+  machine, printing, and binding. The last hundred meters of the picture book is to turn the page into a readable book. This
+  special photo from the Quebec Library records the scene of the post-war printing industry. It is a first-hand archive of
+  the'
+why_here_zh: 《1946年的印书现场》（Conrad Poirier，5 April 1946 date QS:P571,+1946-04-05T00:00:00Z/11）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, 5 April 1946 date QS:P571,+1946-04-05T00:00:00Z/11)
+  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1946年的印书现场，Conrad Poirier
+- 年代/地区：5 April 1946 date QS:P571,+1946-04-05T00:00:00Z/11，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Feature. Printing a Book BAnQ P48S1P13332.jpg — Conrad Poirier'
+- 'Date/region: 5 April 1946 date QS:P571,+1946-04-05T00:00:00Z/11 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Feature._Printing_a_Book_BAnQ_P48S1P13332.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 5 April 1946 date QS:P571,+1946-04-05T00:00:00Z/11, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +113,5 @@ why_here_en: In the North America sequence, Feature. Printing a Book BAnQ P48S1P
 
 ## English
 
-Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, c. 1946) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Feature. Printing a Book BAnQ P48S1P13332.jpg (Conrad Poirier, 1946) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the Bibliothèque du Québec issue of a book printed on April 5, 1946: recorded attribution to Conrad Poirier, from the Bibliothèque et Archives du Québec (no. BAnQ P48S1P13332), from Wikimedia Commons, in the public domain. The picture shows the book printing process at the printing site - from page to book: typesetting, loading on the machine, printing, and binding. The last hundred meters of the picture book is to turn the page into a readable book. This special photo from the Quebec Library records the scene of the post-war printing industry. It is a first-hand archive of the "photo book" process chain. The rhythm of the machine and the cooperation of the workers are all in the picture. The earliest form of compiling photos into albums - sorting and numbering has been the language of books since then; the Swedish fortress photo album in 1861 and the book printing site in 1946 are both the craft sites of "photos turned into books": from album pages to printing presses, the carrier is changing, but the action of "sorting" has not changed.
+In this photo, we first look at the printing press and paper flow - the rhythm of printing speed and precision; then we look at binding and cutting - the last process determines the feel of the finished book.

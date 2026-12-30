@@ -79,12 +79,41 @@ note: '一张约 1940 至 1945 年的纪实照片：马格迪尔（Magdiel）学
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《PikiWiki Israel 6890 School of Magdiel》，作者或署名为אין מידע，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'PikiWiki Israel 6890 School of Magdiel by אין מידע (c. 1940) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1940-1945, of children taking recess in the courtyard of the Magdiel school. The
+  author of the record is unknown (the source site is not documented). The image is included in PikiWiki (Israel Free Image
+  Collection Project), forwarded by the city of Holon (Hod Hasharon), and is open to the public domain through Wikimedia Commons.
+
+  In the 1940s, Israel (Palestine) was on the eve of World War II and the founding of the state: new immigrants continued
+  to influx, and schools were the core facilities of the community. Kibbutz and community schools such as Magdir were respon'
+why_here_zh: 《PikiWiki Israel 6890 School of Magdiel》（אין מידע，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：PikiWiki Israel 6890 School of Magdiel，אין מידע
+- 年代/地区：1940，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: PikiWiki Israel 6890 School of Magdiel — אין מידע'
+- 'Date/region: 1940 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_6890_School_of_Magdiel.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![PikiWiki Israel 6890 School of Magdiel](https://photo20c.chenhua.net/photos/1940s/auto-fa8ded18-8a1757df.jpg)
@@ -97,6 +126,6 @@ why_here_en: In the transregional contexts sequence, PikiWiki Israel 6890 School
 
 ## English
 
-PikiWiki Israel 6890 School of Magdiel by אין מידע (c. 1940) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, PikiWiki Israel 6890 School of Magdiel (אין מידע, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1940-1945, of children taking recess in the courtyard of the Magdiel school. The author of the record is unknown (the source site is not documented). The image is included in PikiWiki (Israel Free Image Collection Project), forwarded by the city of Holon (Hod Hasharon), and is open to the public domain through Wikimedia Commons.
+In the 1940s, Israel (Palestine) was on the eve of World War II and the founding of the state: new immigrants continued to influx, and schools were the core facilities of the community. Kibbutz and community schools such as Magdir were responsible for educating and cultivating the children of new immigrants. This batch of photos entered public circulation through contemporary digital projects, recording the daily life of Israeli community education at that time - courtyards, recess and children's rest.
+To look at this photo, first look at the scene in the courtyard: the distribution of children, the postures of recess activities - a campus photo is the tomorrow list of a community - the children at recess are the tomorrow of the post-war community - the rest time in the courtyard is the most common and precious scene of that era.

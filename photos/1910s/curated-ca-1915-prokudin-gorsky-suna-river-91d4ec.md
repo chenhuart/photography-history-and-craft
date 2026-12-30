@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown, digital rendering for the Library of Congress by Walter Frankhauser / WalterStudio
+  date_original: '1915'
+  source_year: 1915
+  license: Public domain
+  object_name: Prokudin-Gorsky.Suna River
+  description: 'Original Description: Study near the Kivach waterfall . Suna River . Prokudin-Gorskii, reclined on boulders,
+    near rapids. Prokudin-Gorsky''s camera design required a camera operator to take three individual negatives after each
+    other. Given '
 ---
 
 ## 中文

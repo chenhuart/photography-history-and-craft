@@ -77,14 +77,40 @@ note: 一张约 1890 至 1910 年间拍摄的纪实照片：从西马德雷别�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《View of orange groves near a homestead》，作者或署名为Pierce, C.C. , 1861-1946，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: View of orange groves near a homestead (Pierce, C.C. , 1861-1946, c. 1910) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, View of orange groves near a homestead (Pierce, C.C. , 1861-1946, 1910)
-  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photograph taken circa 1890-1910: View of Pasadena''s orange groves and farmhouses from Villa
+  Madre Occidental. Author: C.C. Pierce, Source: Southern California Historical Society Collection, Public Domain via Wikimedia
+  Commons. The source station records record: A narrow road winds on the left side of the picture. There are low dark shrubs
+  on the left side of the road and light trees on the right side. Pasadena prospered rapidly due to the development of the
+  California Railway and the citrus growing industry from the late 19th century to the early 20th century. Orange groves are'
+why_here_zh: 《View of orange groves near a homestead》（Pierce, C.C. , 1861-1946，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of orange groves near a homestead (Pierce, C.C. , 1861-1946, 1910) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of orange groves near a homestead，Pierce, C.C. , 1861-1946
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: View of orange groves near a homestead — Pierce, C.C. , 1861-1946'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:View_of_orange_groves_near_a_homestead_in_Pasadena_from_Sierra_Madre_Villa,_ca.1890-1910_(CHS-97).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of orange groves near a homestead](https://photo20c.chenhua.net/photos/1910s/auto-583dea18-bb551b5d.jpg)
@@ -93,6 +119,4 @@ why_here_en: In the transregional contexts sequence, View of orange groves near 
 
 ## English
 
-View of orange groves near a homestead (Pierce, C.C. , 1861-1946, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, View of orange groves near a homestead (Pierce, C.C. , 1861-1946, 1910) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph taken circa 1890-1910: View of Pasadena's orange groves and farmhouses from Villa Madre Occidental. Author: C.C. Pierce, Source: Southern California Historical Society Collection, Public Domain via Wikimedia Commons. The source station records record: A narrow road winds on the left side of the picture. There are low dark shrubs on the left side of the road and light trees on the right side. Pasadena prospered rapidly due to the development of the California Railway and the citrus growing industry from the late 19th century to the early 20th century. Orange groves are a representative agricultural landscape in Southern California, attracting residents from the East Coast to come to buy homes and vacation. Most of these landscape photos are silver salt prints, which are a common theme at the intersection of landscape photography and real estate promotion. When looking at this photo, first look for the winding direction of the road and the difference in vegetation on both sides, and then look at the horizon and building outlines in the distant view - that is the landscape of Pasadena in the Orange Park era, and it is also one of the ways in which the image of Southern California's "Sunshine Paradise" is constructed through images.

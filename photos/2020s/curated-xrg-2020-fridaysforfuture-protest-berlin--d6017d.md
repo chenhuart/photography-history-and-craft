@@ -142,6 +142,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Leonhard Lenz
+  date_original: '2020-10-16 16:22:03'
+  source_year: 2020
+  license: CC0
+  object_name: FridaysForFuture protest Berlin 2020-10-16 32
+  description: Fahrraddemonstration und Abschlusskundgebung auf dem Platz der Republik von Fridays for Future am 16. Oktober
+    2020.
 ---
 
 ## 中文

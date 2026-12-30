@@ -87,14 +87,42 @@ note: '一张约 1900 至 1920 年的纪实照片：洛杉矶威尼斯海滩（V
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Several people stroll by the Dance Hall on the Amusement
-  Pier at Venice Beach, ca.1900-192 uses photographic print to address selected themes imagery in the visual culture of Europe.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c (the
-  attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo from about 1900 to 1920: Several passers-by walk by the Dance Hall on the Entertainment
+  Pier in Venice Beach, Los Angeles. The author of the record is unknown, sourced from Wikimedia Commons, public domain, stored
+  in the University of Southern California Digital Library; the source site notes: There is a handwritten annotation "Dance
+  Hall / Venice" on the back of the photo, and the picture is a street view of Los Angeles.
+
+  Venice Beach at the turn of the century was the earliest coastal amusement area in Los Angeles: piers, dance halls, carousels
+  and seaside huts constituted'
+why_here_zh: 《Several people stroll by the Dance Hall on the Amu》（作者不详（源站未著录），1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Several people stroll by the Dance Hall on the Amusement Pier at Venic (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Several people stroll by the Dance Hall ，作者不详（源站未著录）
+- 年代/地区：1900，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Several people stroll by the Dance Hall on the Amu — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Several_people_stroll_by_the_Dance_Hall_on_the_Amusement_Pier_at_Venice_Beach,_ca.1900-1920.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Several people stroll by the Dance Hal](https://photo20c.chenhua.net/photos/1900s/auto-fb56b9d4-91a5e0ea.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the Europe sequence, Several people stroll by the Dance Hall on 
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, ca.1900-192 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Several people stroll by the Dance Hall on the Amusement Pier at Venice Beach, c (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1900 to 1920: Several passers-by walk by the Dance Hall on the Entertainment Pier in Venice Beach, Los Angeles. The author of the record is unknown, sourced from Wikimedia Commons, public domain, stored in the University of Southern California Digital Library; the source site notes: There is a handwritten annotation "Dance Hall / Venice" on the back of the photo, and the picture is a street view of Los Angeles.
+Venice Beach at the turn of the century was the earliest coastal amusement area in Los Angeles: piers, dance halls, carousels and seaside huts constituted the "entertainment pier" culture; the dance hall (Dance Hall) was the core building of this type of amusement area - weekend dances and bands attracted the whole city's residents. When looking at this photo, first look for the ballroom building: the facade sign and entrance; then look at the postures of pedestrians - the gait and clothing of the people passing by the ballroom are part of daily leisure life on the seaside.
+Venice Beach undergoing its transformation from amusement park to industrial port from 1900 to 1920; this photo is preserved in the public domain by the USC Digital Library. Note: The source site record marks the region field as "Europe", but the screen content is clearly Venice Beach, Los Angeles - this is a misalignment at the metadata level, and the text is subject to the screen content.
+When looking at this photo, first look for the dance hall sign: the handwritten "Dance Hall / Venice" on the back is evidence of its identity; then look at the relationship between the pier and the sea - the spatial logic of the entertainment pier.

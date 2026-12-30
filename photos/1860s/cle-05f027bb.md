@@ -75,12 +75,42 @@ note: '一张 1865 年的照片：《切斯特的桥街》（Bridge Street, Ches
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bridge Street, Chester》，作者或署名为Augustus Kelham，年代著录为1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Bridge Street, Chester (Augustus Kelham, c. 1865) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Bridge Street, Chester (Augustus Kelham, 1865) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1865 photograph: Bridge Street, Chester. Recorded as Augustus Kelham (1819–1897), Cleveland Museum of
+  Art (No. 1996.246), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+
+  Kelham was a photographer from Chester, England. He left a batch of local street scene images from the 1850s and 1960s,
+  which belong to the archives of early professional photography in Britain. Bridge Street in Chester is adjacent to the River
+  Dee Bridge. Medieval "streets" (streets often refer to paved streets in England) were the main thoroughfares in the city;
+  the'
+why_here_zh: 《Bridge Street, Chester》（Augustus Kelham，1865）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bridge Street, Chester (Augustus Kelham, 1865) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bridge Street, Chester，Augustus Kelham
+- 年代/地区：1865，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Bridge Street, Chester — Augustus Kelham'
+- 'Date/region: 1865 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.246
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bridge Street, Chester](https://photo19c.chenhua.net/photos/1860s/cle-05f027bb-6c09b616.jpg)
@@ -94,6 +124,7 @@ why_here_en: In the transregional contexts sequence, Bridge Street, Chester (Aug
 
 ## English
 
-Bridge Street, Chester (Augustus Kelham, c. 1865) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Bridge Street, Chester (Augustus Kelham, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1865 photograph: Bridge Street, Chester. Recorded as Augustus Kelham (1819–1897), Cleveland Museum of Art (No. 1996.246), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+Kelham was a photographer from Chester, England. He left a batch of local street scene images from the 1850s and 1960s, which belong to the archives of early professional photography in Britain. Bridge Street in Chester is adjacent to the River Dee Bridge. Medieval "streets" (streets often refer to paved streets in England) were the main thoroughfares in the city; the photos record the streets in the Victorian era, not the medieval ruins themselves.
+When looking at this photo, first look for the facades and signboards along the street: British street scene photos from 1865 often include shops, residences, and pedestrians. Streets are cross-sections of urban life—the value of this type of image lies in the fact that it treats "streets" as recording objects rather than backgrounds.
+Supplement: The picture shows Bridge Street in Chester, with streets and building facades forming the main body; when viewing, first look for the direction of the street, and then look at the arrangement of the building facades - a street scene in a British town in 1865.

@@ -71,14 +71,38 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8e3f3cd22345712df35d9f6846c3e3787c5976b1b83805580d2a49f4e4d1cd84
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorChecker Passport 细部》，作者或署名为Wolfgang Lonien from Moerfelden-Walldorf，年代著录为2013-02-21
   18:54。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2013 and attributed to Wolfgang Lonien from Moerfelden-Walldorf, Germany, X-Rite ColorChecker
-  Passport (detail).jpg uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-02-21 18:54，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, X-Rite ColorChecker Passport (detail).jpg (Wolfgang Lonien from Moerfelden-Walldorf,
-  2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A detailed photo of the X-Rite ColorChecker Passport taken by Wolfgang Lonien from Moerfelden-Walldorf on
+  February 21, 2013: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The screen shows the details of ColorChecker
+  Passport: color block arrangement and grayscale transition - let the color card speak before judging color with the naked
+  eye; ColorChecker color card is the physical benchmark for color reproduction: twenty-four standard color blocks cover common
+  skin colors and materials. Take a picture and sample it in the software, and the white balance and color curve will have'
+why_here_zh: 《ColorChecker Passport 细部》（Wolfgang Lonien from Moerfel，2013-02-21 18:54）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: X-Rite ColorChecker Passport (detail).jpg (Wolfgang Lonien from Moerfelden-Wal, 2013-02-21 18:54) adds a 彩色照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ColorChecker Passport 细部，Wolfgang Lonien from Moerfelde
+- 年代/地区：2013-02-21 18:54，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: X-Rite ColorChecker Passport (detail).jpg — Wolfgang Lonien from Moerfelden-Wal'
+- 'Date/region: 2013-02-21 18:54 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:X-Rite_ColorChecker_Passport_(detail).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-02-21 18:54, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -90,6 +114,5 @@ why_here_en: In the transregional contexts sequence, X-Rite ColorChecker Passpor
 
 ## English
 
-Dated around 2013 and attributed to Wolfgang Lonien from Moerfelden-Walldorf, Germany, X-Rite ColorChecker Passport (detail).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, X-Rite ColorChecker Passport (detail).jpg (Wolfgang Lonien from Moerfelden-Walldorf, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A detailed photo of the X-Rite ColorChecker Passport taken by Wolfgang Lonien from Moerfelden-Walldorf on February 21, 2013: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The screen shows the details of ColorChecker Passport: color block arrangement and grayscale transition - let the color card speak before judging color with the naked eye; ColorChecker color card is the physical benchmark for color reproduction: twenty-four standard color blocks cover common skin colors and materials. Take a picture and sample it in the software, and the white balance and color curve will have anchor points. "Accuracy" without a benchmark is just a feeling. With a benchmark, deviations can be quantified and corrected; the Passport version makes the color card a foldable and portable version, plus grayscale and black and white blocks, which can be used both outdoors and in the studio - carry the benchmark with you, and the colors will have an anchor.
+In this color card, first look for the grayscale blocks: the transition from white to black - the reference for white balance and exposure; then look at the arrangement of color blocks - the hue coverage of the twenty-four blocks is the map of color restoration. The portability of color cards (Passport) makes "on-site calibration" possible: taking one more color card when shooting outdoors will save you ten guesses on white balance later. The "standard" of the color card is printed: the Lab value of each color block is factory calibrated. The deviation is the deviation, and the quantification starts here.

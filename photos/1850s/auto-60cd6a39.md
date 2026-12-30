@@ -85,14 +85,42 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1850 by Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back
-  view belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (Rijksmuseum,
-  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An albumen print from about 1850–1900, with the Dutch title "Gezicht op de achterzijde van de Taj Mahal in
+  Agra" - view from the rear of the Taj Mahal. Unknown author, Collection of the Rijksmuseum (No. RP-F-F02434), available
+  via Wikimedia Commons, CC0. The source website description indicates that the carrier is albumin print (albuminedruk), and
+  it is mounted on paper and cardboard.
+
+  In the mid-to-late 19th century, the Taj Mahal was a must-see destination for European tourists and photographers in India:
+  from the peak of the Mughal dynasty to its decline, this white mausoleum carried the ima'
+why_here_zh: 《Gezicht op de achterzijde van de Taj Mahal in Agra》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back (Rijksmuseum, 1850) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gezicht op de achterzijde van de Taj Mah，Rijksmuseum
+- 年代/地区：1850，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gezicht op de achterzijde van de Taj Mahal in Agra — Rijksmuseum'
+- 'Date/region: 1850 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_achterzijde_van_de_Taj_Mahal_in_Agra_Agra-Taj-Mahal_back_view_(titel_op_object),_RP-F-F02434.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gezicht op de achterzijde van de Taj M](https://photo19c.chenhua.net/photos/1850s/auto-60cd6a39-b3636f3c.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the South Asia sequence, Gezicht op de achterzijde van de Taj Ma
 
 ## English
 
-Created around 1850 by Rijksmuseum, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Gezicht op de achterzijde van de Taj Mahal in Agra Agra-Taj-Mahal back view (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from about 1850–1900, with the Dutch title "Gezicht op de achterzijde van de Taj Mahal in Agra" - view from the rear of the Taj Mahal. Unknown author, Collection of the Rijksmuseum (No. RP-F-F02434), available via Wikimedia Commons, CC0. The source website description indicates that the carrier is albumin print (albuminedruk), and it is mounted on paper and cardboard.
+In the mid-to-late 19th century, the Taj Mahal was a must-see destination for European tourists and photographers in India: from the peak of the Mughal dynasty to its decline, this white mausoleum carried the imagination of the "East", and photos became the main form of travel commemoration. The Rijksmuseum of the Netherlands has a large collection of 19th-century South Asian image archives, and these photos are one of them. Most of them were taken during the British Raj, and the authors are anonymous. They are both photos and part of "seeing India" in the colonial era.
+When looking at this photo, first look for the difference between the back and front perspectives of the mausoleum: the symmetrical facade, the angles of the dome and the minaret - the Taj Mahal has been photographed for hundreds of years, and each photo is a repositioning; photos of the back are rare, precisely because tourists mostly take pictures from the front and the reflection in the water.

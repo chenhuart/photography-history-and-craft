@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0cb1e384f8da4983c2511073b55acebe72688f8f162e9519bdddc417e287a84c
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《布里斯托大教堂西立面 shift》，作者或署名为NotFromUtrecht，年代著录为2011-04-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2011 and attributed to NotFromUtrecht, West front of Bristol Cathedral tilted up view.jpg uses
-  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2011-04-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A British architectural photo taken on April 26, 2011: the west facade of Bristol Cathedral, shot with upward
+  shift - photo by NotFromUtrecht, licensed under CC BY-SA 3.0; the title of the source site is "Bristol Cathedral west facade,
+  upward perspective".
+
+  The reading of the original note is "When shooting a vertical facade, the vertical lines do not converge": The west facade
+  of the cathedral is a towering vertical facade, and a normal camera position from above will inevitably cause the vertical
+  lines to converge; when shooting with an upward shift, the camera remains horizontal and the lens'
+why_here_zh: 《布里斯托大教堂西立面 shift》（NotFromUtrecht，2011-04-26）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011-04-26) adds a 彩色照片 sample to the 欧洲
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：布里斯托大教堂西立面 shift，NotFromUtrecht
+- 年代/地区：2011-04-26，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: West front of Bristol Cathedral tilted up view.jpg — NotFromUtrecht'
+- 'Date/region: 2011-04-26 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:West_front_of_Bristol_Cathedral_tilted_up_view.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2011-04-26, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +121,7 @@ why_here_en: In the Europe sequence, West front of Bristol Cathedral tilted up v
 
 ## English
 
-Dated around 2011 and attributed to NotFromUtrecht, West front of Bristol Cathedral tilted up view.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, West front of Bristol Cathedral tilted up view.jpg (NotFromUtrecht, 2011) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A British architectural photo taken on April 26, 2011: the west facade of Bristol Cathedral, shot with upward shift - photo by NotFromUtrecht, licensed under CC BY-SA 3.0; the title of the source site is "Bristol Cathedral west facade, upward perspective".
+The reading of the original note is "When shooting a vertical facade, the vertical lines do not converge": The west facade of the cathedral is a towering vertical facade, and a normal camera position from above will inevitably cause the vertical lines to converge; when shooting with an upward shift, the camera remains horizontal and the lens moves upward, so the vertical lines remain parallel in the picture. This is exactly the standard use of a tilt-shift lens in architectural photography: shift controls perspective, and tilt controls focal plane—for architectural photography, upward shift is used to straighten the vertical line, and for macro, tilt is used to achieve Sham's Law depth of field.
+When looking at this facade, first check the vertical lines: Are the vertical lines of the Gothic facade parallel to each other? Parallel means that shift is working; convergence means that it is inevitable for ordinary lenses.
+The vertical lines of the Gothic facade run parallel to each other in the frame - the results of the upward shift's work are directly documented and a physical sample becomes available for standard use in architectural photography.

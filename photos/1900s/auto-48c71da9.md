@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b7320》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b732018616f777e (File URL IIIF
-  manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual
-  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
-  materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b7320
-  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A circa 1900 black-and-white documentary photo of students from the Ballard School District in Seattle, Washington,
+  available in the public domain through the Digital Public Library (DPLA). There is only one transcribed sentence in the
+  source website record - the inscription on the photo: "School class picture. Ballard."
+
+  Class photos were a standard image format in American schools at the turn of the century: teachers and students sat in rows,
+  sitting in the front row and standing in the back row, and many had their names written by hand on the photos. Ballard is
+  a community that developed alo'
+why_here_zh: 《Group portrait of Ballard schoolchildren, ca. 1900》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0a (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Group portrait of Ballard schoolchildren，File URL IIIF manifest Catalog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Group portrait of Ballard schoolchildren, ca. 1900 — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Group_portrait_of_Ballard_schoolchildren,_ca._1900_-_DPLA_-_2f9d027c0ac3e61b732018616f777e3a.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Group portrait of Ballard schoolchildr](https://photo20c.chenhua.net/photos/1900s/auto-48c71da9-7994dfe1.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Group portrait of Ballard s
 
 ## English
 
-Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b732018616f777e (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Group portrait of Ballard schoolchildren, ca. 1900 - DPLA - 2f9d027c0ac3e61b7320 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1900 black-and-white documentary photo of students from the Ballard School District in Seattle, Washington, available in the public domain through the Digital Public Library (DPLA). There is only one transcribed sentence in the source website record - the inscription on the photo: "School class picture. Ballard."
+Class photos were a standard image format in American schools at the turn of the century: teachers and students sat in rows, sitting in the front row and standing in the back row, and many had their names written by hand on the photos. Ballard is a community that developed along the Scripple River in the north of Seattle. From the 1880s to the 1900s, the rise of sawmills and later industry attracted a large number of Nordic immigrants to settle. The school became an institution for the education and language integration of children from community families; this class photo is a physical record of the intersection of immigration history and education history. Photo by DPLA Digital Public Library, author unknown, public domain.
+When looking at this photo, first read the inscription and seating arrangement: In the class photo at the turn of the century, everyone’s position was arranged—that order itself is a kind of historical material.

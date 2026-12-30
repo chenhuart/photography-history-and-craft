@@ -70,13 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 53bb99e451e25396e102d78f14fc1866641f740830ed09eafc1ea09fee5a2994
 description_zh: 本页是一件收录于北美图像序列的摄影文献《尼亚加拉瀑布立体照片》，作者或署名为Underwood & Underwood，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Niagara Falls by Underwood and Underwood.jpg by Underwood & Underwood (c. 1903) is a photography work in
-  the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Niagara Falls by Underwood and Underwood.jpg (Underwood & Underwood, 1903) serves
-  as a photography example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A 1903 stereogram of Niagara Falls published by Underwood & Underwood: Record Source Wikimedia Commons, Public
+  Domain. The picture presents a three-dimensional view of the waterfall and canyon - Niagara was the most famous scenic spot
+  in the United States in the 19th century. The three-dimensional photo allows viewers who cannot visit in person to "see"
+  the depth of the waterfall in their own living rooms; the depth of the water mist and the layers of the cliff gain an unprecedented
+  sense of presence in the stereoscope. "Wandering" was a literal meaning in 1903. Underwood & Underwood was the l'
+why_here_zh: 《尼亚加拉瀑布立体照片》（Underwood & Underwood，1903）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Niagara Falls by Underwood and Underwood.jpg (Underwood & Underwood, 1903) adds a 摄影 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：尼亚加拉瀑布立体照片，Underwood & Underwood
+- 年代/地区：1903，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Niagara Falls by Underwood and Underwood.jpg — Underwood & Underwood'
+- 'Date/region: 1903 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Niagara_Falls_by_Underwood_and_Underwood.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1903, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +113,5 @@ why_here_en: In the North America sequence, Niagara Falls by Underwood and Under
 
 ## English
 
-Niagara Falls by Underwood and Underwood.jpg by Underwood & Underwood (c. 1903) is a photography work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Niagara Falls by Underwood and Underwood.jpg (Underwood & Underwood, 1903) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A 1903 stereogram of Niagara Falls published by Underwood & Underwood: Record Source Wikimedia Commons, Public Domain. The picture presents a three-dimensional view of the waterfall and canyon - Niagara was the most famous scenic spot in the United States in the 19th century. The three-dimensional photo allows viewers who cannot visit in person to "see" the depth of the waterfall in their own living rooms; the depth of the water mist and the layers of the cliff gain an unprecedented sense of presence in the stereoscope. "Wandering" was a literal meaning in 1903. Underwood & Underwood was the largest stereophotography company at the time, publishing tens of thousands of stereoscopic views of landscapes, events, and places of interest, selling American landscapes into living rooms around the world; stereophotography was its core product, and the company itself was an "image distribution network."
+Stereoscopic photos are taken from slightly different angles and combined into a deep image when viewed through a stereoscope. It was the most popular home viewing device from 1850 to 1900. When looking at a stereoscopic photo, think about a stereoscope first: two slightly different photos are fused into a deep image through double mirrors. 3D in the 19th century did not rely on glasses, but on the brain.

@@ -152,6 +152,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: 1939-04
+  source_year: 1939
+  license: Public domain
+  object_name: April. The city of San Francisco, California. Seen from the first street ramp of the San Francisco Oakland
+    Bay Bridge
+  description: 'San Francisco in 1939. Photograph by Dorothea Lange. TMS ID: 24468 TMS Object Number: 019267-E Universal Unique
+    Identifier (UUID): 4d098b70-9413-0136-5e12-1f9e1d918319'
 ---
 
 ## 中文

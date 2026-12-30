@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Samuel Bourne
+  date_original: '1864'
+  source_year: 1864
+  license: Public domain
+  object_name: Kashmir, River Jelum by Samuel Bourne (1864)
+  description: An image of a bamboo bridge over Jhelum which has five supporting columns that rise from the water. Two boats
+    tied to the riverbank and several individuals wearing traditional attire, facing away from the camera, can be seen in
+    the foregrou
 ---
 
 ## 中文

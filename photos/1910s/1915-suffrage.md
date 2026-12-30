@@ -73,12 +73,40 @@ note: 一张 1915 年的明信片：妇女选举权运动的宣传图像，作�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的明信片文献《一张妇女选举权明信片》，作者或署名为作者不详（源站未著录），年代著录为1915。它来自史密森尼 美国国家历史博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '一张妇女选举权明信片 by the attributed maker (c. 1915) is a photographic print work in the regional visual tradition
-  tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space
-  and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件明信片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 一张妇女选举权明信片 (the attributed maker, 1915) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1915 Postcard: Propaganda Image of the Women’s Suffrage Movement, author unknown, from the Smithsonian
+  National Museum of American History, open under CC0. 1915 was one of the key years for the American women''s suffrage movement:
+  states such as Wyoming and Utah had granted women the right to vote, and the National Woman''s Party and others began more
+  public street propaganda and petitions in the mid-1910s. This postcard was the physical object of the movement''s dissemination
+  of images. Postcards were the "instant communication" of that era: printed images and a few lines of handwritten words'
+why_here_zh: 《一张妇女选举权明信片》（作者不详（源站未著录），1915）为北美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 一张妇女选举权明信片 (作者不详（源站未著录）, 1915) adds a 明信片 sample to the 北美 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：一张妇女选举权明信片，作者不详（源站未著录）
+- 年代/地区：1915，北美
+- 媒介/来源：明信片，National Museum of Americ
+key_facts_en:
+- 'Title/creator: 一张妇女选举权明信片 — 作者不详（源站未著录）'
+- 'Date/region: 1915 — 北美'
+- 'Medium/source: 明信片 — National Museum of Americ'
+sources_extra:
+- title: National Museum of American History source page
+  url: https://www.si.edu/openaccess
+- title: License / rights reference
+  url: https://n2t.net/ark:/65665/ng49ca746a3-1dca-704b-e053-15f76fa0b4fa
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 北美 sequence, dated 1915, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件明信片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一张妇女选举权明信片](https://photo20c.chenhua.net/photos/1910s/1915-suffrage-a1c43070.jpg)
@@ -87,6 +115,4 @@ why_here_en: In the North America sequence, 一张妇女选举权明信片 (the 
 
 ## English
 
-一张妇女选举权明信片 by the attributed maker (c. 1915) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, 一张妇女选举权明信片 (the attributed maker, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1915 Postcard: Propaganda Image of the Women’s Suffrage Movement, author unknown, from the Smithsonian National Museum of American History, open under CC0. 1915 was one of the key years for the American women's suffrage movement: states such as Wyoming and Utah had granted women the right to vote, and the National Woman's Party and others began more public street propaganda and petitions in the mid-1910s. This postcard was the physical object of the movement's dissemination of images. Postcards were the "instant communication" of that era: printed images and a few lines of handwritten words were sent from small towns to big cities. The ideas of the movement also penetrated into daily life through this cheap paper product - it would be sent out, stuck on the corner of the table, stuffed into drawers, and arrived in ordinary households earlier than the parliamentary debate. Most of these postcards were printed using photolithography or photocopying processes. The printing accuracy was not as good as today's photos, but they were widely distributed and widely distributed because of their low price. The Smithsonian National Museum of American History has released this postcard under CC0, which means it can be copied, modified, and used commercially. When looking at this postcard, first look at the image content on the front, and then look at the printed information on the back - the publisher, series name and printing place can often trace its origin.

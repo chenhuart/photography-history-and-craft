@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的航天影像文献《Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517》，作者或署名为U.S.
   Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d (U.S. Department of State,
-  c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517 (U.S.
-  Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo from 1948: the daily life of a Marshall Plan secretary in Paris. Record attributed to
+  the U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library
+  DPLA Collaboration), public domain via Wikimedia Commons.
+
+  Paris in 1948 was one of the operational centers of the Marshall Plan in Western Europe: the U.S. State Department and related
+  agencies set up offices in Paris to coordinate the distribution of aid to France. The "secretary" was a civilian employee
+  in this aid machine. This batch of photos belongs to the publ'
+why_here_zh: 《Life of a Marshall plan Secretary in Paris - DPLA 》（U.S. Department of State，1948）为欧洲序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603de (U.S. Department of State, 1948) adds
+  a 航天影像 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Life of a Marshall plan Secretary in Par，U.S. Department of State
+- 年代/地区：1948，欧洲
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Life of a Marshall plan Secretary in Paris - DPLA  — U.S. Department of State'
+- 'Date/region: 1948 — 欧洲'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Life_of_a_Marshall_plan_Secretary_in_Paris_-_DPLA_-_0de4f3a0dd93d603dec0af9a45176a5d.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 航天影像 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Life of a Marshall plan Secretary in P](https://photo20c.chenhua.net/photos/1940s/auto-87aad6ae-d0748000.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the Europe sequence, Life of a Marshall plan Secretary in Paris 
 
 ## English
 
-Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a45176a5d (U.S. Department of State, c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Life of a Marshall plan Secretary in Paris - DPLA - 0de4f3a0dd93d603dec0af9a4517 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1948: the daily life of a Marshall Plan secretary in Paris. Record attributed to the U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration), public domain via Wikimedia Commons.
+Paris in 1948 was one of the operational centers of the Marshall Plan in Western Europe: the U.S. State Department and related agencies set up offices in Paris to coordinate the distribution of aid to France. The "secretary" was a civilian employee in this aid machine. This batch of photos belongs to the public image archives of the State Council. The subjects are ordinary people in the aid system - offices, commuting, and life in Paris. They bring the grand economic plan back to the concrete daily life - offices, street corners and desks are the most daily cross-sections of the aid plan. Paperwork is also a battle line - every page of the Paris office distributes aid.
+When looking at this photo, first look for the details of office and life: desktop, documents, Paris outside the window - an economic plan finally landed on the secretary's desk.

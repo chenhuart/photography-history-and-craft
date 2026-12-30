@@ -88,13 +88,42 @@ note: '一张约 1880 至 1920 年间的 carte-de-visite 肖像照片：一位�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portret van een jongeman in uniform, R》，作者或署名为Rijksmuseum，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Portret van een jongeman in uniform, R (Rijksmuseum, c. 1880) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portret van een jongeman in uniform, R (Rijksmuseum, 1880) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A carte-de-visite portrait of a young man in uniform, circa 1880-1920, from the Dutch National Archives (Rijksmuseum,
+  no. RP-F-F00724-13-3), negative attributed to photographer Dirk Pander; source Wikimedia Commons, CC0 open.
+
+  Description from the source site: This photo is a component page of an album (album), and the carrier is a cardboard card
+  base (foto carte-de-visite albumblad) - carte-de-visite means "business card photo", a small-size portrait format popular
+  from 1860 to 1900, often collected in albums and affixed to the album page. The uniform indicates that the person in the
+  painting'
+why_here_zh: 《Portret van een jongeman in uniform, R》（Rijksmuseum，1880）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portret van een jongeman in uniform, R (Rijksmuseum, 1880) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portret van een jongeman in uniform, R，Rijksmuseum
+- 年代/地区：1880，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portret van een jongeman in uniform, R — Rijksmuseum'
+- 'Date/region: 1880 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portret_van_een_jongeman_in_uniform,_RP-F-F00724-13-3.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1880, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portret van een jongeman in uniform, R](https://photo19c.chenhua.net/photos/1880s/auto-3a9da375-e32430e8.jpg)
@@ -109,6 +138,7 @@ why_here_en: In the transregional contexts sequence, Portret van een jongeman in
 
 ## English
 
-Portret van een jongeman in uniform, R (Rijksmuseum, c. 1880) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Portret van een jongeman in uniform, R (Rijksmuseum, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A carte-de-visite portrait of a young man in uniform, circa 1880-1920, from the Dutch National Archives (Rijksmuseum, no. RP-F-F00724-13-3), negative attributed to photographer Dirk Pander; source Wikimedia Commons, CC0 open.
+Description from the source site: This photo is a component page of an album (album), and the carrier is a cardboard card base (foto carte-de-visite albumblad) - carte-de-visite means "business card photo", a small-size portrait format popular from 1860 to 1900, often collected in albums and affixed to the album page. The uniform indicates that the person in the painting is a soldier, student or member of a vocational corps, but the specific identity is not recorded.
+Album portraits at the end of the 19th century were mostly produced by commercial photo studios, and collectors pasted photos of relatives, friends, and celebrities into the album pages to form family and social image archives.
+When looking at this photo, first look at the style of the uniform, epaulettes and collar details - the smaller the format, the denser the information on the clothing; then think about the context of the album's collection: this photo was once a page in the album of someone's relatives and friends. The collection context of the album page makes a small business card photo a carrier of family memory. The details of the uniform, epaulettes and collar are all clues to identity.

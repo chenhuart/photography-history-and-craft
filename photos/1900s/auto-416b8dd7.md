@@ -81,13 +81,42 @@ note: '一张 1908 年 7 月 24 日拍摄的纪实照片：1908 年伦敦奥运�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1908 Marathon Windsor castle》，作者或署名为Photographer of IOC，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1908 and attributed to Photographer of IOC, 1908 Marathon Windsor castle uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 1908 Marathon Windsor castle (Photographer of IOC, 1908) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo taken on July 24, 1908: Windsor Castle, the starting point of the 1908 London Olympic
+  Marathon. The record was taken by an International Olympic Committee (IOC) photographer. The image was later included in
+  the "100 anni di sport in fotografia" special issue of the Italian newspaper Sport on April 11, 1987. It is open to the
+  public domain through Wikimedia Commons.
+
+  The source record explains the rules of the event: The 1908 Olympic marathon started from Windsor Castle - because the starting
+  point had to face the royal palace, so that the runners could greet the Queen when t'
+why_here_zh: 《1908 Marathon Windsor castle》（Photographer of IOC，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1908 Marathon Windsor castle (Photographer of IOC, 1908) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1908 Marathon Windsor castle，Photographer of IOC
+- 年代/地区：1908，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1908 Marathon Windsor castle — Photographer of IOC'
+- 'Date/region: 1908 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1908_Marathon_Windsor_castle.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1908 Marathon Windsor castle](https://photo20c.chenhua.net/photos/1900s/auto-416b8dd7-efe9e2e2.png)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, 1908 Marathon Windsor castl
 
 ## English
 
-Dated around 1908 and attributed to Photographer of IOC, 1908 Marathon Windsor castle uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, 1908 Marathon Windsor castle (Photographer of IOC, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on July 24, 1908: Windsor Castle, the starting point of the 1908 London Olympic Marathon. The record was taken by an International Olympic Committee (IOC) photographer. The image was later included in the "100 anni di sport in fotografia" special issue of the Italian newspaper Sport on April 11, 1987. It is open to the public domain through Wikimedia Commons.
+The source record explains the rules of the event: The 1908 Olympic marathon started from Windsor Castle - because the starting point had to face the royal palace, so that the runners could greet the Queen when they started; the end point was the stadium. This detail makes the marathon the only race in Olympic history that starts from the palace. The photo records the starting moment: the castle, the starting line and the waiting runners. Systematic recording by IOC photographers begins in 1908, making this image among the earliest layers of the Olympics image archive.
+Looking at this photo, first look for the relationship between Windsor Castle and the starting line: where the track starts and where the royal window is; then think about the innovations of this Olympic Games: the marathon distance depends on the venue, and the standardization of 42.195 kilometers will have to wait for more than ten years.

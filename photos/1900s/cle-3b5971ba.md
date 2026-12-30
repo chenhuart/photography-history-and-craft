@@ -78,12 +78,42 @@ note: '一张约 1907 至 1920 年的照片：雅典卫城的帕特农神庙（T
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Parthenon》，作者或署名为Frédéric Boissonnas，年代著录为c. 1907–20。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1907 and attributed to Frédéric Boissonnas, The Parthenon uses photographic print to address
-  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1907–20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Parthenon (Frédéric Boissonnas, 1907) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of The Parthenon on the Acropolis in Athens, circa 1907-1920. Recorded as Frédéric Boissonnas (Swiss,
+  1858–1944), sourced from the Cleveland Museum of Art, open to CC0 1.0, collection number 2021.56; no description of the
+  image is included in the source catalog.
+
+  Frédéric Boissonnas was one of the most famous photographic travelers at the turn of the century: he traveled around the
+  world with a large camera on his back and published albums with detailed photos of landscapes and monuments. He was a representative
+  figure in the imaging business in the era of the "Grand Travel". The Parthe'
+why_here_zh: 《The Parthenon》（Frédéric Boissonnas，c. 1907–20）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Parthenon (Frédéric Boissonnas, c. 1907–20) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Parthenon，Frédéric Boissonnas
+- 年代/地区：c. 1907–20，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Parthenon — Frédéric Boissonnas'
+- 'Date/region: c. 1907–20 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.56
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1907–20, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1907–20，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Parthenon](https://photo20c.chenhua.net/photos/1900s/cle-3b5971ba-383a1400.jpg)
@@ -98,6 +128,7 @@ Frédéric Boissonnas 是世纪之交最负盛名的摄影旅行家之一：他�
 
 ## English
 
-Dated around 1907 and attributed to Frédéric Boissonnas, The Parthenon uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, The Parthenon (Frédéric Boissonnas, 1907) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of The Parthenon on the Acropolis in Athens, circa 1907-1920. Recorded as Frédéric Boissonnas (Swiss, 1858–1944), sourced from the Cleveland Museum of Art, open to CC0 1.0, collection number 2021.56; no description of the image is included in the source catalog.
+Frédéric Boissonnas was one of the most famous photographic travelers at the turn of the century: he traveled around the world with a large camera on his back and published albums with detailed photos of landscapes and monuments. He was a representative figure in the imaging business in the era of the "Grand Travel". The Parthenon is the core building of the Acropolis of Athens: Doric columns, pediment carvings and Erechtheion-style colonnades constitute a model of classical architecture; the temple at the beginning of the 20th century has experienced centuries of damage and restoration, and the incomplete columns themselves are records of history. When looking at this photo, first look for the integrity of the columns: which columns are still standing and which ones are broken; then look at the damage to the pediments and eaves.
+1907-1920, around the time of the Acropolis Restoration Project (an early phase of a major pre-1975 restoration project); Boissonnas's photographs are freely available through the Cleveland Museum of Art under CC0.
+Looking at this photo, first count the columns: the spacing and damage of the Doric columns of the Parthenon; then look at the traces of pediment carvings - details of classical architecture can still be discerned in photos from the 1900s.

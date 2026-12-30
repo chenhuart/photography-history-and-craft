@@ -75,14 +75,42 @@ note: '一张 1850 年的照片：题名「阿布辛贝哈索尔岩凿神庙南�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel》，作者或署名为Maxime Du Camp，年代著录为1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1850 and attributed to Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu
-  Simbel uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel (Maxime
-  Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photo from 1850: titled "Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel" (Southern Portion
+  of the Rock-cut Temple of Hathor, Abu Simbel), the main subject of the picture is a part of the carved facade of the Temple
+  of Abu Simbel in Egypt. Recorded as Maxime Du Camp (1822–1894), French writer. Cleveland Museum of Art, no. 1989.53, open
+  to CC0.
+
+  Deacon is an unavoidable name in the history of photography: in 1850, he traveled to Egypt and Nubia with the painter Flamanni,
+  and shot hundreds of frames using collodion wet plates to compile "Egypt, Nubia and Palestine" - recognized as'
+why_here_zh: 《Southern Portion of the Rock-cut Temple of Hathor,》（Maxime Du Camp，1850）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel (Maxime Du Camp, 1850) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Southern Portion of the Rock-cut Temple ，Maxime Du Camp
+- 年代/地区：1850，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Southern Portion of the Rock-cut Temple of Hathor, — Maxime Du Camp'
+- 'Date/region: 1850 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1989.53
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel](https://photo19c.chenhua.net/photos/1850s/cle-7cde50d0-9c20214c.jpg)
@@ -95,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Southern Portion of the Roc
 
 ## English
 
-Dated around 1850 and attributed to Maxime Du Camp, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel (Maxime Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1850: titled "Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel" (Southern Portion of the Rock-cut Temple of Hathor, Abu Simbel), the main subject of the picture is a part of the carved facade of the Temple of Abu Simbel in Egypt. Recorded as Maxime Du Camp (1822–1894), French writer. Cleveland Museum of Art, no. 1989.53, open to CC0.
+Deacon is an unavoidable name in the history of photography: in 1850, he traveled to Egypt and Nubia with the painter Flamanni, and shot hundreds of frames using collodion wet plates to compile "Egypt, Nubia and Palestine" - recognized as one of the earliest photographic atlases, older than most of the collections in this batch. The Temple of Hathor in Abu Simbel was still half-buried in the sand in the mid-19th century, with the colors of its rock-hewn facade faintly discernible; the literary lens is romantic, but the film’s honesty outweighs its rhetoric. These images also serve as an early baseline for studying the temple's state of preservation.
+Looking at this photo, first look for the weathered surface of the sandstone: the carvings of the rock-hewn temples are the art of "subtraction", subtracted for thousands of years - you can read the subtraction marks and understand the time.

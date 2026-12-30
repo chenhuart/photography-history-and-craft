@@ -84,14 +84,42 @@ note: '一张约 1933–1937 年的中国台湾纪实照片：日治时期南澳
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国台湾图像序列的纪实照片文献《School for Aboriginal Children in Nanō, Taiwan, China》，作者或署名为作者不详（源站未著录），年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1933 by the attributed maker, School for Aboriginal Children in Nanō, Taiwan, China belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为中国台湾序列补充一件纪实照片样本，年代著录为1933，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, School for Aboriginal Children in Nanō, Taiwan, China (the attributed
-  maker, 1933) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo of Taiwan, China, circa 1933-1937: the "Bantong Educational Center" in Nanō during the
+  Japanese colonial period. The image is from "China Taiwan Photo Grand View". Source station records: "Bandō Kyōikusho" (Bandō
+  Kyōikusho) was located in Nan''ao, Su''ao County, Taipei Prefecture. It was established for the children of the local Atayal
+  ethnic group and later became the predecessor of Nan''ao Elementary School in Nan''ao Township, Yilan County. Unattributed
+  record, released via Wikimedia Commons, public domain.
+
+  The main subject of the picture is a school scene: school children,'
+why_here_zh: 《School for Aboriginal Children in Nanō, Taiwan, Ch》（作者不详（源站未著录），1933）为中国台湾序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: School for Aboriginal Children in Nanō, Taiwan, China (作者不详（源站未著录）, 1933) adds a 纪实照片 sample to the 中国台湾 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：School for Aboriginal Children in Nanō, ，作者不详（源站未著录）
+- 年代/地区：1933，中国台湾
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: School for Aboriginal Children in Nanō, Taiwan, Ch — 作者不详（源站未著录）'
+- 'Date/region: 1933 — 中国台湾'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:School_for_Aboriginal_Children_in_Nan%C5%8D,_Formosa_under_Japanese_rule.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中国台湾 sequence, dated 1933, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国台湾图像序列补充一件纪实照片样本，年代著录为1933，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, School for Aboriginal Child
 
 ## English
 
-Created around 1933 by the attributed maker, School for Aboriginal Children in Nanō, Taiwan, China belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, School for Aboriginal Children in Nanō, Taiwan, China (the attributed maker, 1933) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Taiwan, China, circa 1933-1937: the "Bantong Educational Center" in Nanō during the Japanese colonial period. The image is from "China Taiwan Photo Grand View". Source station records: "Bandō Kyōikusho" (Bandō Kyōikusho) was located in Nan'ao, Su'ao County, Taipei Prefecture. It was established for the children of the local Atayal ethnic group and later became the predecessor of Nan'ao Elementary School in Nan'ao Township, Yilan County. Unattributed record, released via Wikimedia Commons, public domain.
+The main subject of the picture is a school scene: school children, classrooms or the school building environment constitute the scene; the colonial education context of the photo is clearly stated in the description - "Bantong Education Center" was the name given to the assimilation education institution for aboriginal children during the Japanese colonial period. Viewers today need to be aware of its historical context.
+In the 1930s, the Japanese government implemented aboriginal education policies in Taiwan, and the "Fantong Educational Institute" in South Australia was an example. These photos were published in a photo album and are archives of the history of colonial education. Today, the Nan'ao Elementary School continues the school's site, so the photos are also a record of the changes in the education system.
+When looking at this photo, first look at the schoolchildren and school buildings - the scene of colonial educational institutions; the school in a photo is a passage in history that needs to be faced honestly: education is both enlightenment and a tool of governance, and the viewer must see both sides at the same time.

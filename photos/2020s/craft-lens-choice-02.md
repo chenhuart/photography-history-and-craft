@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 28caab44a1e0123b03af255a7da86149911b76d28dcbbd879cb7fd277d7cd6da
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《华沙公园的长焦拍鸮者》，作者或署名为Siarhei V，年代著录为2026-05-19 19:34:36。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg by Siarhei V (c.
-  2026) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2026-05-19 19:34:36，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May  (Siarhei
-  V, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo taken on the evening of May 19, 2026: a photographer photographing an owl in the Royal Baths Park
+  in Warsaw with a 200-400 telephoto, taken by Siarhei V, licensed under CC BY-SA 4.0; the title of the source site fully
+  describes the equipment (Nikon D850 and Nikkor 200-400) and location.
+
+  The original note reads "Focal Length Anxiety in Ecological Photography": the farther the distance, the longer the focal
+  length - the 200-400 super telephoto zoom is designed for distances that "cannot be photographed". Each lens is a way to
+  see the world: telephoto compresses space, wide-angle exaggera'
+why_here_zh: 《华沙公园的长焦拍鸮者》（Siarhei V，2026-05-19 19:34:36）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie W (Siarhei V, 2026-05-19 19:34:36) adds
+  a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：华沙公园的长焦拍鸮者，Siarhei V
+- 年代/地区：2026-05-19 19:34:36，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Owl Photographer Volha Nikon D850 Nikkor 200-400 Ł — Siarhei V'
+- 'Date/region: 2026-05-19 19:34:36 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2026-05-19 19:34:36, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the Europe sequence, Owl Photographer Volha Nikon D850 Nikkor 20
 
 ## English
 
-Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May 2026.jpg by Siarhei V (c. 2026) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Owl Photographer Volha Nikon D850 Nikkor 200-400 Łazienki Królewskie Warsaw May  (Siarhei V, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the evening of May 19, 2026: a photographer photographing an owl in the Royal Baths Park in Warsaw with a 200-400 telephoto, taken by Siarhei V, licensed under CC BY-SA 4.0; the title of the source site fully describes the equipment (Nikon D850 and Nikkor 200-400) and location.
+The original note reads "Focal Length Anxiety in Ecological Photography": the farther the distance, the longer the focal length - the 200-400 super telephoto zoom is designed for distances that "cannot be photographed". Each lens is a way to see the world: telephoto compresses space, wide-angle exaggerates perspective, and standard lenses are close to the naked eye. When choosing a lens, you should first think about the sense of space you want, and then talk about focal length and aperture.
+When looking at this photo, first look for the existence of a telephoto: 200-400 lens length and distance perception - the focal length anxiety of ecological photography is the cycle of "the farther the distance, the longer the focal length"; owl photographers guard the owls in the park, the distance cannot be shortened, the focal length can only be lengthened - the choice of equipment for ecological photography is almost entirely determined by this cycle.
+In the picture, the photographer is leaning on a thick telephoto lens, and the length of the lens is almost as tall as a human being - the presence of the 200-400 is directly captured in the frame, and the weight of the equipment and the distance of the shot are both visible at the same time.

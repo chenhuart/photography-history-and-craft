@@ -68,13 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 823769628bea8f79ecf2b6b3662a7a63e937ec88f9c3d27166b5560963437df9
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康 D700 电池手柄》，作者或署名为CHIN.DENG，年代著录为2010-09-19 11:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg by CHIN.DENG (c. 2010) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2010-09-19 11:21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg
-  (CHIN.DENG, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photo of the Nikon D700 battery grip taken by CHIN.DENG on September 19, 2010: Record source Wikimedia
+  Commons, licensed under CC BY 2.0. The picture shows the Nikon D700 equipped with a battery handle: the vertical shutter
+  speed and double the power. The handle is the battery life solution for long exposures and vertical portrait compositions;
+  the D700 is a full-frame classic body. After the MB-D80 handle is installed, the vertical shooting holding and power are
+  doubled, and the vertical composition is no longer "just look at it horizontally". The battery is a consumable part of the
+  photogr'
+why_here_zh: 《尼康 D700 电池手柄》（CHIN.DENG，2010-09-19 11:21）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery gri (CHIN.DENG, 2010-09-19 11:21) adds a 彩色照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：尼康 D700 电池手柄，CHIN.DENG
+- 年代/地区：2010-09-19 11:21，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens  — CHIN.DENG'
+- 'Date/region: 2010-09-19 11:21 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nikon_D700_with_AF-S_Nikkor_85mm_F1.4G_lens,_Lens_hood_and_Battery_grip.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-09-19 11:21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Nikon D700 with AF-S Nikkor
 
 ## English
 
-Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg by CHIN.DENG (c. 2010) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Nikon D700 with AF-S Nikkor 85mm F1.4G lens, Lens hood and Battery grip.jpg (CHIN.DENG, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Nikon D700 battery grip taken by CHIN.DENG on September 19, 2010: Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows the Nikon D700 equipped with a battery handle: the vertical shutter speed and double the power. The handle is the battery life solution for long exposures and vertical portrait compositions; the D700 is a full-frame classic body. After the MB-D80 handle is installed, the vertical shooting holding and power are doubled, and the vertical composition is no longer "just look at it horizontally". The battery is a consumable part of the photography system: it loses power quickly at low temperatures, and long-term full or empty power will damage the lifespan; the meaning of the handle is not only to install an extra battery - the vertical shutter, focus dial and counterweight are all designed according to professional habits; before going out, it is the cheapest maintenance to fully charge the backup and clean the contacts - the existence of the handle is to prevent "professional habits" from being compromised when shooting vertically.
+This set of equipment first considers the vertical shooting scene: the vertical shutter of the handle makes the vertical composition feel the same as that of horizontal shooting; then look at the counterweight - the counterweight of the handle improves the balance of long lenses. The total weight of the D700 plus the handle is close to two kilograms. The increase in counterweight makes the pressure on the wrist more even when shooting vertically - the weight distribution is also ergonomic.

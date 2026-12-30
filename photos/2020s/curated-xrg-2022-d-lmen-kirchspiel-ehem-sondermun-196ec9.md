@@ -148,6 +148,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 24 September 2022, 14:21
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Dülmen, Kirchspiel, ehem. Sondermunitionslager Visbeck, Beobachtungsturm der US Army -- 2022 -- 4452 (bw)
+  description: Bullet traces (vandalism; view from inside) in the watchtower in the former arsenal in the Dernekamp hamlet,
+    Kirchspiel, Dülmen , North Rhine-Westphalia , Germany The Bundeswehr Ammunition Depot , located approximately 4.5 km south
+    of Dülme
 ---
 
 ## 中文

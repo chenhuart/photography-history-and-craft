@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《View of interior of grocery store, from outside, Guayaquil, Ecuador》，作者或署名为Underwood
   & Underwood，年代著录为1907。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1907 by Underwood & Underwood, View of interior of grocery store, from outside, Guayaquil,
-  Ecuador belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1907，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, View of interior of grocery store, from outside, Guayaquil, Ecuador (Underwood
-  & Underwood, 1907) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1907 stereograph of the interior of a grocery store in Guayaquil, Ecuador, looking from outside into the
+  store. Records from Underwood & Underwood, Library of Congress, LCCN92515804, unmounted, open via Wikimedia Commons, public
+  domain.
+
+  Underwood & Underwood was one of the largest publishers of stereograms and news photos in the United States at the turn
+  of the century, and its global collection of images supported the American "world knowledge" market. Stereoscopic photographs
+  were taken in twin frames slightly offset to the left and right, and were viewed through a stereoscope to show dept'
+why_here_zh: 《View of interior of grocery store, from outside, G》（Underwood & Underwood，1907）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of interior of grocery store, from outside, Guayaquil, Ecuador (Underwood & Underwood, 1907) adds a 纪实照片
+  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of interior of grocery store, from ，Underwood & Underwood
+- 年代/地区：1907，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: View of interior of grocery store, from outside, G — Underwood & Underwood'
+- 'Date/region: 1907 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:View_of_interior_of_grocery_store,_from_outside,_Guayaquil,_Ecuador_LCCN92515804.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1907, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1907，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of interior of grocery store, fro](https://photo20c.chenhua.net/photos/1900s/auto-34c11ee6-54583a0c.jpg)
@@ -105,6 +133,6 @@ Underwood & Underwood 是世纪之交美国最大的立体图与新闻图片出�
 
 ## English
 
-Created around 1907 by Underwood & Underwood, View of interior of grocery store, from outside, Guayaquil, Ecuador belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, View of interior of grocery store, from outside, Guayaquil, Ecuador (Underwood & Underwood, 1907) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1907 stereograph of the interior of a grocery store in Guayaquil, Ecuador, looking from outside into the store. Records from Underwood & Underwood, Library of Congress, LCCN92515804, unmounted, open via Wikimedia Commons, public domain.
+Underwood & Underwood was one of the largest publishers of stereograms and news photos in the United States at the turn of the century, and its global collection of images supported the American "world knowledge" market. Stereoscopic photographs were taken in twin frames slightly offset to the left and right, and were viewed through a stereoscope to show depth - this was the mainstream medium for families to "travel around the world" at the time. The perspective of this photo is very special: looking from the outside of the store to the inside, the shelves, counters and entry channels of the grocery store are included in a frame, as if the interior of the store is used as a window display.
+When looking at this photo, first look for the edge of the double frame and the difference in viewing angle - the secret of the three-dimensional image lies here; then read the product display in the store: what is on the shelves, how deep the counter is, and how a grocery store in a tropical port city organizes space.

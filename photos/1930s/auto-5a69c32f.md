@@ -88,13 +88,42 @@ note: '一张 1936 年的纪实照片：得克萨斯狭地的尘暴中，一辆 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Dust bowl, Texas Panhandle, TX fsa.8b27276 edit》，作者或署名为Arthur Rothstein，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1936 by Arthur Rothstein, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit belongs to the visual
-  tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1936 documentary photo of an unidentified car driving on a road in the Texas Panhandle Dust Bowl as the
+  sky fills with thick dust clouds - a typical phenomenon of the Dust Bowl. Photograph by Arthur Rothstein, Farm Security
+  Administration (FSA), image number fsa.8b27276, Library of Congress. Open domain via Wikimedia Commons.
+
+  The main body of the picture is cars and dust clouds: the road, the lone car, and the overwhelming dust storm constitute
+  the scene; the scale contrast of the car in the dust storm is the core of the composition of this photo - the insignificance
+  of man-made objects in f'
+why_here_zh: 《Dust bowl, Texas Panhandle, TX fsa.8b27276 edit》（Arthur Rothstein，1936）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Dust bowl, Texas Panhandle, TX fsa.8b272，Arthur Rothstein
+- 年代/地区：1936，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Dust bowl, Texas Panhandle, TX fsa.8b27276 edit — Arthur Rothstein'
+- 'Date/region: 1936 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Dust_bowl,_Texas_Panhandle,_TX_fsa.8b27276_edit.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Dust bowl, Texas Panhandle, TX fsa.8b2](https://photo20c.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg)
@@ -109,6 +138,7 @@ why_here_en: In the North America sequence, Dust bowl, Texas Panhandle, TX fsa.8
 
 ## English
 
-Created around 1936 by Arthur Rothstein, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Dust bowl, Texas Panhandle, TX fsa.8b27276 edit (Arthur Rothstein, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1936 documentary photo of an unidentified car driving on a road in the Texas Panhandle Dust Bowl as the sky fills with thick dust clouds - a typical phenomenon of the Dust Bowl. Photograph by Arthur Rothstein, Farm Security Administration (FSA), image number fsa.8b27276, Library of Congress. Open domain via Wikimedia Commons.
+The main body of the picture is cars and dust clouds: the road, the lone car, and the overwhelming dust storm constitute the scene; the scale contrast of the car in the dust storm is the core of the composition of this photo - the insignificance of man-made objects in front of the force of nature is a common narrative in FSA dust storm photos.
+In 1936, the Texas Panhandle was the core area of ​​the Great Dust Bowl; the Farm Security Administration systematically photographed the disaster. Rothstein's photo, with its juxtaposition of "cars and dust," became one of the representative visual archives of the Great Depression - the Dust Bowl was not just weather, but a disaster caused by farming methods and climate.
+When looking at this photo, first look for the ratio of the car to the dust cloud—the scale of a solitary car in a dust storm; the car in a photo is the history of ordinary people’s movement during an ecological disaster.

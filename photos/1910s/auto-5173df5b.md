@@ -83,14 +83,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940》，作者或署名为Nowell
   & Rognon，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1915 and attributed to Nowell & Rognon, Children's playground and wading pool in Volunteer Park,
-  ca. 1915 - DPLA - 43940abe3b7fbb5 uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA
-  - 43940 (Nowell & Rognon, 1915) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photograph of a children''s playground and paddling pool in a park, circa 1915, by Nowell and Ronnion,
+  from the Digital Public Library Consortium, public domain via Wikimedia Commons. The source station records record the history
+  of the park: the city purchased the land in 1876, construction of the park began in the 1890s, a cistern was built in 1901,
+  and a water tower was built in 1906. The park was originally named City Park and then renamed. Children''s playgrounds and
+  paddling pools are the product of urban public facilities in the early 20th century: as public health and urban reform move'
+why_here_zh: 《Children's playground and wading pool in Volunteer》（Nowell & Rognon，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Children's playground and wading pool in Volunteer Park, ca. 1915 - DP (Nowell & Rognon, 1915) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Children's playground and wading pool in，Nowell & Rognon
+- 年代/地区：1915，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Children''s playground and wading pool in Volunteer — Nowell & Rognon'
+- 'Date/region: 1915 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Children%27s_playground_and_wading_pool_in_Volunteer_Park,_ca._1915_-_DPLA_-_43940abe3b7fbb5fd779118b01024e44_(page_1).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page 1)](https://photo20c.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg)
@@ -99,6 +125,4 @@ why_here_en: In the transregional contexts sequence, Children's playground and w
 
 ## English
 
-Dated around 1915 and attributed to Nowell & Rognon, Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940 (Nowell & Rognon, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a children's playground and paddling pool in a park, circa 1915, by Nowell and Ronnion, from the Digital Public Library Consortium, public domain via Wikimedia Commons. The source station records record the history of the park: the city purchased the land in 1876, construction of the park began in the 1890s, a cistern was built in 1901, and a water tower was built in 1906. The park was originally named City Park and then renamed. Children's playgrounds and paddling pools are the product of urban public facilities in the early 20th century: as public health and urban reform movements advanced, parks began to be equipped with special facilities for children. Paddling pools in particular reflected the hygienic concept of the time - allowing children to cool off in controlled waters. Most of these photos are silver salt prints or postcard images, and the images are highly documentary. Looking at this photo, first look for the layout of the paddling pool and recreational facilities, and then look at the relationship between the children and the park landscape in the background - that is a new configuration of urban parks at the beginning of the century, and it is also a record of public life making space for children.

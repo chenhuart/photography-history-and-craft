@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 2 March 2024, 10:09
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Cape Town (ZA), Wale Street -- 2024 -- 3536
+  description: Colorful houses in Wale Street , Cape Town , Western Cape , South Africa Bo-Kaap is a historic neighborhood
+    above the center of Cape Town. It was established in the 18th century when the Dutch colonial administration built houses
+    for enslav
 ---
 
 ## 中文

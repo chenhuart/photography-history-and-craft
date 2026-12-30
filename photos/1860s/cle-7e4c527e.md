@@ -77,12 +77,42 @@ note: '一帧约 1860 年的欧洲风景照片：罗马远景（View of Rome）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《View of Rome》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by the attributed maker, View of Rome belongs to the visual tradition of Europe and is
-  rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, View of Rome (the attributed maker, 1860) serves as a photographic print example of landscape
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of a European landscape circa 1860: View of Rome. The author is unknown, and the source site
+  does not record the photographer. Currently in the collection of the Cleveland Museum of Art, accession number 2012.443,
+  available under CC0.
+
+  The source site does not include a description of the scene; from the title, it is inferred that the scene is a cityscape
+  of Rome - long-distance photos of Rome in the 1860s were mostly taken from a highland perspective: the outline of the ancient
+  city, the dome and the skyline of the square are a standard combination, and the photos often use distan'
+why_here_zh: 《View of Rome》（作者不详（源站未著录），c. 1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of Rome (作者不详（源站未著录）, c. 1860) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of Rome，作者不详（源站未著录）
+- 年代/地区：c. 1860，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: View of Rome — 作者不详（源站未著录）'
+- 'Date/region: c. 1860 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2012.443
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of Rome](https://photo19c.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg)
@@ -97,6 +127,7 @@ why_here_en: In the Europe sequence, View of Rome (the attributed maker, 1860) s
 
 ## English
 
-Created around 1860 by the attributed maker, View of Rome belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, View of Rome (the attributed maker, 1860) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a European landscape circa 1860: View of Rome. The author is unknown, and the source site does not record the photographer. Currently in the collection of the Cleveland Museum of Art, accession number 2012.443, available under CC0.
+The source site does not include a description of the scene; from the title, it is inferred that the scene is a cityscape of Rome - long-distance photos of Rome in the 1860s were mostly taken from a highland perspective: the outline of the ancient city, the dome and the skyline of the square are a standard combination, and the photos often use distant views to complete the panorama. Judging from the age, this image is mostly an albumen print: the tones are warm and moist, and the airy feel of the distant view is rich in grayscale.
+In the 1860s, Rome was about to become the capital of Italy (in 1870). In the previous ten years, it had been a city of pilgrims and great travelers; the photos are a commemoration of the "Grand Tour" and an archive of the city's changes. The anonymous author's photographs remind us that a large number of images of Rome were produced by anonymous studios and travelers. This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the domes and towers in the skyline: the city outline of Rome has been marked by domes since the Renaissance; then look at the levels of the foreground and distant views - the power of long-range photos lies entirely in the processing of aerial perspective.

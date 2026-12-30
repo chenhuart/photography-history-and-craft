@@ -77,13 +77,40 @@ note: 一张 1917 年 5 月 28 日拍摄的照片：玻璃干版底片，尺寸 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《058 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1917 and attributed to Sven Gustaf Hellström, 058 glass plate photograph by Sven Gustaf Hellström
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
-  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph taken on May 28, 1917: glass dry plate, 9 × 12 cm, by the Swedish photographer Sven Gustav Hellström.
+  The scene records Ellie Lohmann in the summer garden of the Paterson family in the "Viking Villa" at 141 Linnaeus Street
+  in the Neuberlevi district of Malmö, Sweden; the identity of the character in the scene comes from a letter from Martha
+  Belivar on August 1, 1917. Ellie was born in 1898 and died in 1965. Most of these family photos are taken from glass dry
+  plates and are small in size. They are mostly informal images of family records. Unlike commercial photography, they record'
+why_here_zh: 《058 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：058 glass plate photograph by Sven Gusta，Sven Gustaf Hellström
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 058 glass plate photograph by Sven Gustaf Hellströ — Sven Gustaf Hellström'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:058_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![058 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-2edf6c70-ba0c9908.jpg)
@@ -92,6 +119,4 @@ why_here_en: In the transregional contexts sequence, 058 glass plate photograph 
 
 ## English
 
-Dated around 1917 and attributed to Sven Gustaf Hellström, 058 glass plate photograph by Sven Gustaf Hellström uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, 058 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph taken on May 28, 1917: glass dry plate, 9 × 12 cm, by the Swedish photographer Sven Gustav Hellström. The scene records Ellie Lohmann in the summer garden of the Paterson family in the "Viking Villa" at 141 Linnaeus Street in the Neuberlevi district of Malmö, Sweden; the identity of the character in the scene comes from a letter from Martha Belivar on August 1, 1917. Ellie was born in 1898 and died in 1965. Most of these family photos are taken from glass dry plates and are small in size. They are mostly informal images of family records. Unlike commercial photography, they record the daily life of family and friends in the garden, and the background is often the plants and furniture of their own homes. The person in this photo was identified through a letter, which is a common way for family images to be corroborated through letters and objects. When looking at this photo, first look for the plants in the garden and the outline of the house in the background, and then pay attention to the poses and spacing of the characters - that is the natural state of a family photo, and it is also a record of the leisure life of middle-class families in Northern Europe in the early 20th century.

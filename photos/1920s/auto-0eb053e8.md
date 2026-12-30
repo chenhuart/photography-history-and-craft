@@ -84,13 +84,42 @@ note: '一张约 1920 至 30 年代的照片：阿姆利则金庙的 Lachhibar�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Photograph of the Lachiber Tree Golden》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photograph of the Lachiber Tree Golden (the attributed maker, c. 1920) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photograph of the Lachiber Tree Golden (the attributed maker, 1920) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo circa 1920s-30s: Lachhibar (Lachhi Ber) tree at the Golden Temple in Amritsar. The record has no
+  author. According to the source, the record is taken by a British traveler. It is open to the public domain through Wikimedia
+  Commons. The scene shows Sikh believers walking around a parikarma and bungas next to it. One of the Sikhs is tying his
+  turban without the help of a mirror.
+
+  The Golden Temple (Harmandir Sahib) is the holiest site in Sikhism, located in Amritsar, India; walk around the temple (parikarma)
+  by devotees is a daily religious practice, and a bunga is a Sikh school or commun'
+why_here_zh: 《Photograph of the Lachiber Tree Golden》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of the Lachiber Tree Golden (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of the Lachiber Tree Golden，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of the Lachiber Tree Golden — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_the_Lachiber_Tree_Golden_Temple,_circa_1920-30%27s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of the Lachiber Tree Golden](https://photo20c.chenhua.net/photos/1920s/auto-0eb053e8-2caf7e51.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Photograph of the Lachiber 
 
 ## English
 
-Photograph of the Lachiber Tree Golden (the attributed maker, c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Photograph of the Lachiber Tree Golden (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1920s-30s: Lachhibar (Lachhi Ber) tree at the Golden Temple in Amritsar. The record has no author. According to the source, the record is taken by a British traveler. It is open to the public domain through Wikimedia Commons. The scene shows Sikh believers walking around a parikarma and bungas next to it. One of the Sikhs is tying his turban without the help of a mirror.
+The Golden Temple (Harmandir Sahib) is the holiest site in Sikhism, located in Amritsar, India; walk around the temple (parikarma) by devotees is a daily religious practice, and a bunga is a Sikh school or community building. This photo records scenes of religious life around the Golden Temple in the early 20th century, preserved through the perspective of a foreign traveler—the traveler’s lens records both belief and viewing.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the juxtaposition of the people walking around and the trees: religious practice takes place in everyday spaces. The photo does not isolate the Golden Temple as a "spot", but captures its continuous relationship with community life - this is what distinguishes it from promotional photos; pay attention to the gesture of wearing a headscarf, which is a detail of daily religious life.

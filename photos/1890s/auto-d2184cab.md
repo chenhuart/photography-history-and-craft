@@ -81,14 +81,42 @@ note: '一张 1895 年 6 月 19 日的工程纪实照片：图上题注为「Loc
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352 by the attributed
-  maker (c. 1895) is a photographic print work in the regional visual tradition tradition of China. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA -  (the
-  attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo of the project on June 19, 1895: The caption on the picture is "Lock 5, Forming of N.
+  Wall" - the No. 5 ship lock and the north wall are being constructed. Record from the National Archives and Archives of
+  the United States (NARA), accession number 282352, unknown author, open via Wikimedia Commons, public domain.
+
+  The end of the 19th century was an era of intensive canal and waterway projects: the ship lock was a water level ladder
+  on the waterway. The ship''s side was filled with water and released water to rise and fall step by step. The walls of the
+  lock chamber had to wi'
+why_here_zh: 《Photograph with caption "Lock 5, Forming of N. Wal》（作者不详（源站未著录），1895）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." (作者不详（源站未著录）, 1895) adds a 纪实照片 sample
+  to the 中国 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph with caption "Lock 5, Forming，作者不详（源站未著录）
+- 年代/地区：1895，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph with caption "Lock 5, Forming of N. Wal — 作者不详（源站未著录）'
+- 'Date/region: 1895 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_5,_Forming_of_N._Wall,_June_19,_(18)95.%22_-_NARA_-_282352.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph with caption "Lock 5, Formi](https://photo19c.chenhua.net/photos/1890s/auto-d2184cab-e1f0575f.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the China sequence, Photograph with caption "Lock 5, Forming of 
 
 ## English
 
-Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA - 282352 by the attributed maker (c. 1895) is a photographic print work in the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the China sequence, Photograph with caption "Lock 5, Forming of N. Wall, June 19, (18)95." - NARA -  (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the project on June 19, 1895: The caption on the picture is "Lock 5, Forming of N. Wall" - the No. 5 ship lock and the north wall are being constructed. Record from the National Archives and Archives of the United States (NARA), accession number 282352, unknown author, open via Wikimedia Commons, public domain.
+The end of the 19th century was an era of intensive canal and waterway projects: the ship lock was a water level ladder on the waterway. The ship's side was filled with water and released water to rise and fall step by step. The walls of the lock chamber had to withstand the pressure of water and soil on both sides. The quality of the masonry was the lifespan of the waterway. This type of photos belongs to engineering archival photography - taken in groups according to the construction site, location and date, to provide evidence for acceptance and auditing; the photos do not pursue beauty, but rather verifiability. Need to explain: The geographical field of the record is marked as "China", which is inconsistent with the title information. The text is processed according to the title and collection description; the specific location of the project shall be based on the original records of the archives.
+When looking at this photo, first look for the wall foundation of the lock chamber and the wall being built, and then look at the tools and materials pile on the construction site - the infrastructure photos of the 19th century show this step-by-step order.

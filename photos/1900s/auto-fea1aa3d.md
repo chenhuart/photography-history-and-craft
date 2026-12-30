@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d5186》，作者或署名为Boyer,
   Dwight，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6 by Boyer, Dwight
-  (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d5186
-  (Boyer, Dwight, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo from around 1900 of a man standing on the stern of a canal boat being towed under a railroad
+  bridge on the Miami and Erie Canal in Ohio. Record signed Dwight Boyer, source Wikimedia Commons, public domain, hosted
+  by the Digital Public Library Alliance (DPLA); source site description indicates subject headings: canal boat, railroad
+  bridge, Miami-Erie Canal (Ohio).
+
+  The Miami-Erie Canal was an important transportation artery in Ohio in the 19th century: it connected Toledo and Cincinnati,
+  transporting coal, lumber, and agricultural products; canal boats were pulled by mules an'
+why_here_zh: 《Miami and Erie Canal boat, Ohio (approximately 190》（Boyer, Dwight，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b (Boyer, Dwight, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Miami and Erie Canal boat, Ohio (approxi，Boyer, Dwight
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Miami and Erie Canal boat, Ohio (approximately 190 — Boyer, Dwight'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Miami_and_Erie_Canal_boat,_Ohio_(approximately_1900)_-_DPLA_-_f952cf2b98d21d51862c62a921c6024b.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6024b](https://photo20c.chenhua.net/photos/1900s/auto-fea1aa3d-2b42532c.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the North America sequence, Miami and Erie Canal boat, Ohio (app
 
 ## English
 
-Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d51862c62a921c6 by Boyer, Dwight (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Miami and Erie Canal boat, Ohio (approximately 1900) - DPLA - f952cf2b98d21d5186 (Boyer, Dwight, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from around 1900 of a man standing on the stern of a canal boat being towed under a railroad bridge on the Miami and Erie Canal in Ohio. Record signed Dwight Boyer, source Wikimedia Commons, public domain, hosted by the Digital Public Library Alliance (DPLA); source site description indicates subject headings: canal boat, railroad bridge, Miami-Erie Canal (Ohio).
+The Miami-Erie Canal was an important transportation artery in Ohio in the 19th century: it connected Toledo and Cincinnati, transporting coal, lumber, and agricultural products; canal boats were pulled by mules and horses along the towpath and passed through the dense bridges along the canal. The intersection of railroad bridges and canals was a reflection of transportation competition at the turn of the century: railroads were replacing canals. Looking at this photo, first look for the relationship between the ship and the bridge: the ship's mast must be low to cross the bridge, and the bridge arch should be compared with the size of the ship; then look at the man at the stern - the position of pulling or steering.
+The Miami-Erie Canal in 1900 was in its final stages of decline: it fell into disuse after 1911; this photograph captures the moment when the canal and railroad eras overlapped. Open to the public domain.
+When looking at this photo, first look for the gap between the bridge arch and the ship: the space for the ship to cross the bridge is the scale of the canal era; then look at the people at the stern - the division of labor between traction and steering.

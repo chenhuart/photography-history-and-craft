@@ -80,12 +80,42 @@ note: '一帧 1986 年 1 月 28 日的航天影像：STS-51-L 乘组的发射前
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L preflight breakfast》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'STS-51-L preflight breakfast by NASA (c. 1986) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-51-L preflight breakfast (NASA, 1986) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A spaceflight image from January 28, 1986: the STS-51-L crew''s traditional pre-launch breakfast. The source
+  log lists those present as: Yayoi Onoda, McAuliffe, Smith, Scobie, Reske, McNair and Jarvis. Attribution of record NASA,
+  source Wikimedia Commons, public domain.
+
+  The pre-launch breakfast is a space tradition: the crew and the ground team have breakfast together in the launch building
+  or camp, and the tension before the mission is diluted by a meal. This ritual has been used since the Mercury era, and it
+  is also the last time the crew eats together as "ordinary people". Hours later, Chall'
+why_here_zh: 《STS-51-L preflight breakfast》（NASA，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-51-L preflight breakfast (NASA, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-51-L preflight breakfast，NASA
+- 年代/地区：1986-01-28，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-51-L preflight breakfast — NASA'
+- 'Date/region: 1986-01-28 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-51-L_preflight_breakfast.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-51-L preflight breakfast](https://photo20c.chenhua.net/photos/1980s/auto-13bdd34b-7db52efa.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the transregional contexts sequence, STS-51-L preflight breakfas
 
 ## English
 
-STS-51-L preflight breakfast by NASA (c. 1986) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, STS-51-L preflight breakfast (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from January 28, 1986: the STS-51-L crew's traditional pre-launch breakfast. The source log lists those present as: Yayoi Onoda, McAuliffe, Smith, Scobie, Reske, McNair and Jarvis. Attribution of record NASA, source Wikimedia Commons, public domain.
+The pre-launch breakfast is a space tradition: the crew and the ground team have breakfast together in the launch building or camp, and the tension before the mission is diluted by a meal. This ritual has been used since the Mercury era, and it is also the last time the crew eats together as "ordinary people". Hours later, Challenger exploded upon liftoff, and the breakfast became one of the last public images of the seven together, and is brought out again every time STS-51-L is reviewed.
+When looking at this image, first look at the food and expressions on the table: the more concrete the daily routine, the heavier the subsequent farewells.
+Supplement: In the picture, there are tableware and food on the table, and the characters are sitting around and talking, with relaxed expressions; the frame is from NASA archives and was taken a few hours before the launch.

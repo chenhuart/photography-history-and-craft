@@ -75,13 +75,42 @@ note: '一张约 1853 至 1857 年的照片：题名「持烟斗的艺术家（�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Artist (or Assistant) with Pipe》，作者或署名为Frank Chauvassaignes，年代著录为1853–1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1853 by Frank Chauvassaignes, Artist (or Assistant) with Pipe belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1853–1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Artist (or Assistant) with Pipe (Frank Chauvassaignes, 1853) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph from about 1853 to 1857: titled "Artist, or Assistant, with Pipe", the subject of the picture
+  is a figure holding a pipe, whose identity is questionable - he may be the artist or the photographer''s assistant. Attributed
+  to Frank Chauvassaignes (French photographer), now in the collection of the Cleveland Museum of Art, no. 1998.174, open
+  to CC0.
+
+  The questionable title "Artist or Assistant" itself reflects the honesty of the photographic archives: in studios in the
+  mid-19th century, assistants were often involved in posing, holding props and even taking the camera, and their identi'
+why_here_zh: 《Artist (or Assistant) with Pipe》（Frank Chauvassaignes，1853–1857）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Artist (or Assistant) with Pipe (Frank Chauvassaignes, 1853–1857) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Artist (or Assistant) with Pipe，Frank Chauvassaignes
+- 年代/地区：1853–1857，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Artist (or Assistant) with Pipe — Frank Chauvassaignes'
+- 'Date/region: 1853–1857 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1998.174
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1853–1857, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1853–1857，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Artist (or Assistant) with Pipe](https://photo19c.chenhua.net/photos/1850s/cle-e6a72d67-4080d8c9.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Artist (or Assistant) with 
 
 ## English
 
-Created around 1853 by Frank Chauvassaignes, Artist (or Assistant) with Pipe belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Artist (or Assistant) with Pipe (Frank Chauvassaignes, 1853) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from about 1853 to 1857: titled "Artist, or Assistant, with Pipe", the subject of the picture is a figure holding a pipe, whose identity is questionable - he may be the artist or the photographer's assistant. Attributed to Frank Chauvassaignes (French photographer), now in the collection of the Cleveland Museum of Art, no. 1998.174, open to CC0.
+The questionable title "Artist or Assistant" itself reflects the honesty of the photographic archives: in studios in the mid-19th century, assistants were often involved in posing, holding props and even taking the camera, and their identity was suspended in the title. The pipe was a common prop in portraits of the era - it suggested contemplation, composure and masculinity, reinforcing the stereotype of the painter. The value of this photo lies precisely in its ambiguity: an image of an unknown person, reminding us that the "extras" in the studio have never been officially recorded.
+When looking at this photo, first look for the coordination between the pipe and the hand: whether the posture of holding the pipe is natural - if it is a studio practice, the flaws are hidden in the muscle memory; if it is a real portrait, the temperament is hidden in the unintentional calmness.

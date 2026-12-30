@@ -83,13 +83,42 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间圣安托万郊�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris, barricade du faubourg Saint-Antoine》，作者或署名为作者不详（源站未著录），年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Commune de Paris, barricade du faubourg Saint-Antoine by the attributed maker (c. 1871) is a photographic
-  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Commune de Paris, barricade du faubourg Saint-Antoine (the attributed maker, 1871) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A European documentary photo from 1871: Barricades on the rue Saint-Antoine, exit rue de Charonne, during
+  the Paris Commune. Author unknown (origin undocumented), public domain via Wikimedia Commons; used in the 2011 "Paris Commune"
+  exhibition at the Hôtel de Ville in Paris.
+
+  The original station record states: The barricade is located on Rue Faubourg Saint-Antoine, entering from the direction
+  of Rue Chalon; the photo is from the Library of History of the City of Paris. The rue Faubourg Saint-Antoine was a working-class
+  neighborhood in eastern Paris and one of the fiercest areas of the conflict'
+why_here_zh: 《Commune de Paris, barricade du faubourg Saint-Anto》（作者不详（源站未著录），1871）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Commune de Paris, barricade du faubourg Saint-Antoine (作者不详（源站未著录）, 1871) adds a 纪实照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Commune de Paris, barricade du faubourg ，作者不详（源站未著录）
+- 年代/地区：1871，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Commune de Paris, barricade du faubourg Saint-Anto — 作者不详（源站未著录）'
+- 'Date/region: 1871 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Commune_de_Paris,_barricade_du_faubourg_Saint-Antoine.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1871, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Commune de Paris, barricade du faubour](https://photo19c.chenhua.net/photos/1870s/auto-ae71f128-db31cd5f.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the Europe sequence, Commune de Paris, barricade du faubourg Sai
 
 ## English
 
-Commune de Paris, barricade du faubourg Saint-Antoine by the attributed maker (c. 1871) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Commune de Paris, barricade du faubourg Saint-Antoine (the attributed maker, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A European documentary photo from 1871: Barricades on the rue Saint-Antoine, exit rue de Charonne, during the Paris Commune. Author unknown (origin undocumented), public domain via Wikimedia Commons; used in the 2011 "Paris Commune" exhibition at the Hôtel de Ville in Paris.
+The original station record states: The barricade is located on Rue Faubourg Saint-Antoine, entering from the direction of Rue Chalon; the photo is from the Library of History of the City of Paris. The rue Faubourg Saint-Antoine was a working-class neighborhood in eastern Paris and one of the fiercest areas of the conflict in 1871 – the barricades here illustrate that the battle lines between the Commune and the government cut through the densest population. The value of such photos lies in their "location": the barricades block the road leading to the city center, and reading the map can explain the problem better than reading the picture: Saint-Antoine Faubourg Street leads directly to the city center, and blocking it means blocking the way out.
+When looking at this photo, first look for the barricade's blocking methods: materials, height and street width; then look at the surrounding buildings - the low-rise facades and workshops of the workers' block, which are evidence of the social foundation of the commune.

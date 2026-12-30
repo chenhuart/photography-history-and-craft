@@ -142,6 +142,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ansel Adams
+  date_original: '1927'
+  source_year: 1927
+  license: Public domain
+  object_name: Ansel-adams-monolith-the-face-of-half-dome - edit1
+  description: 'Monolith, the Face of Half Dome , Yosemite National Park, California, by Ansel Adams, 1927. Gelatin silver
+    print. Collection: Library of Congress'
 ---
 
 ## 中文

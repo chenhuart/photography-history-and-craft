@@ -78,14 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Top of the Wall from Anting Gate, Pekin, taken possession by English and French 》，作者或署名为Felice
   A. Beato，年代著录为1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by Felice A. Beato, Top of the Wall from Anting Gate, Pekin, taken possession by English
-  and French Troops, Oc belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as
-  a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Top of the Wall from Anting Gate, Pekin, taken possession by English and French  (Felice
-  A. Beato, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1860 documentary photo: The top of the Andingmen city wall in Beijing, after the occupation by British
+  and French troops on October 21. Attribution to the Italian-born British photographer Felice A. Beato (1832–1909), now in
+  the collection of the Cleveland Museum of Art (no. 2026.59), open under CC0.
+
+  Beato was the most important battlefield photographer during the Second Opium War: he accompanied the British and French
+  forces to photograph the entire process from Dagu to Beijing, which is one of the earliest extant documentary images of
+  the war. In October 1860, the Allied forces occupied B'
+why_here_zh: 《Top of the Wall from Anting Gate, Pekin, taken pos》（Felice A. Beato，1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Top of the Wall from Anting Gate, Pekin, taken possession by English a (Felice A. Beato, 1860) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Top of the Wall from Anting Gate, Pekin,，Felice A. Beato
+- 年代/地区：1860，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Top of the Wall from Anting Gate, Pekin, taken pos — Felice A. Beato'
+- 'Date/region: 1860 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.59
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Top of the Wall from Anting Gate, Pekin, taken possession by English a](https://photo19c.chenhua.net/photos/1860s/cle-fb1963e9-1447f387.jpg)
@@ -98,6 +126,6 @@ Beato 是第二次鸦片战争期间最重要的战地摄影家：他随英法�
 
 ## English
 
-Created around 1860 by Felice A. Beato, Top of the Wall from Anting Gate, Pekin, taken possession by English and French Troops, Oc belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Top of the Wall from Anting Gate, Pekin, taken possession by English and French  (Felice A. Beato, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1860 documentary photo: The top of the Andingmen city wall in Beijing, after the occupation by British and French troops on October 21. Attribution to the Italian-born British photographer Felice A. Beato (1832–1909), now in the collection of the Cleveland Museum of Art (no. 2026.59), open under CC0.
+Beato was the most important battlefield photographer during the Second Opium War: he accompanied the British and French forces to photograph the entire process from Dagu to Beijing, which is one of the earliest extant documentary images of the war. In October 1860, the Allied forces occupied Beijing. Andingmen was the strategic point in the north of the city. In October 1860, the Allied forces entered Beijing. This photo records the scene of the city wall and the garrison. The date in the title is the date of shooting. The value of this type of photos lies in "witnessing": photography allows the war to be preserved so directly for the first time; the silence in the photos is more concrete than words.
+When looking at this photo, first look for the structure of the city wall: the shape of the masonry, crenellations and doors; then look at the people and flags on the wall - records of occupation are often hidden in these details.

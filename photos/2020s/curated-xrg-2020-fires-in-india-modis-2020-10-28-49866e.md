@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 27 October 2020
+  source_year: 2020
+  license: Public domain
+  object_name: Fires in India (MODIS 2020-10-28)
+  description: On October 27, 2020, the Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s Terra satellite
+    acquired a true-color image of dozens of fires burning in the state of Punjab, India. Punjab, which lies in northwestern
+    India ad
 ---
 
 ## 中文

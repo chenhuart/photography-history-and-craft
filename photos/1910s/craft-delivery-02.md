@@ -68,13 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e264ea791e5184d226bf5b482c8e6aa58872cd89d886be1ca881e262924c5bee
 description_zh: 本页是一件收录于北美图像序列的摄影文献《鸡蛋包装玻璃底片》，作者或署名为Harris & Ewing, photographer，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'EGG PACKAGING LCCN2016865122.jpg by Harris & Ewing, photographer (c. 1915) is a photography work in the regional
-  visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) serves as
-  a photography example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A 1915 photograph of an egg-packaging glass negative: Attribution to the Harris-Ewing Photography Studio,
+  Library of Congress (No. LCCN2016865122), Public Domain. The picture shows the operation scene of egg packaging - packaging
+  and shipping of fragile items is the most worrying thing in the delivery process: egg trays, wooden boxes and buffer layers
+  protect each egg during transportation; the grooves of the egg tray separate each egg independently, and the impact is dispersed
+  throughout the structure - the packaging engineering in 1915 already understood the principle of "structural impact r'
+why_here_zh: 《鸡蛋包装玻璃底片》（Harris & Ewing, photographer，1915）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) adds a 摄影 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：鸡蛋包装玻璃底片，Harris & Ewing, photographer
+- 年代/地区：1915，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: EGG PACKAGING LCCN2016865122.jpg — Harris & Ewing, photographer'
+- 'Date/region: 1915 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:EGG_PACKAGING_LCCN2016865122.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1915, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +111,5 @@ why_here_en: In the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Ha
 
 ## English
 
-EGG PACKAGING LCCN2016865122.jpg by Harris & Ewing, photographer (c. 1915) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, EGG PACKAGING LCCN2016865122.jpg (Harris & Ewing, photographer, 1915) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1915 photograph of an egg-packaging glass negative: Attribution to the Harris-Ewing Photography Studio, Library of Congress (No. LCCN2016865122), Public Domain. The picture shows the operation scene of egg packaging - packaging and shipping of fragile items is the most worrying thing in the delivery process: egg trays, wooden boxes and buffer layers protect each egg during transportation; the grooves of the egg tray separate each egg independently, and the impact is dispersed throughout the structure - the packaging engineering in 1915 already understood the principle of "structural impact resistance". Industrial photography in the era of glass negatives turned this daily process into archives, and it also served as first-hand material for the history of printed advertising and commodities: how to change packaging and how to save transportation can all be seen in the photos. The delivery link is often overlooked: packaging, shipping, and signing, each step determines whether the work will arrive intact - the packaging of fragile items requires buffering and fixation, and glass negatives are even more afraid of shock and moisture; delivery is not a trivial matter after shooting, but a part of the life of the work.
+This photo first looks at the arrangement of eggs: how the egg tray disperses the impact - an intuitive version of packaging engineering; and then looks at the boxing and sealing process - the quality of delivery is hidden in every process.

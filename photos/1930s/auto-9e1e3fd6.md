@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 123767 Cairns Citizens Band in the Cairns and District Street Marc》，作者或署名为State
   Library of Queensland，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1930 and attributed to State Library of Queensland, StateLibQld 2 123767 Cairns Citizens Band
-  in the Cairns and District Street March, 1930 uses photographic print to address selected themes imagery in the visual culture
-  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 2 123767 Cairns Citizens Band in the Cairns and District
-  Street Marc (State Library of Queensland, 1930) serves as a photographic print example of selected themes imagery and a
-  point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of Cairns in 1930: the Cairns Citizens Band marching in the Cairns and District
+  Street March. Image held in the John Oxley Library, State Library of Queensland (No. StateLibQld 2 123767). Unattributed
+  record, released via Wikimedia Commons, public domain.
+
+  The main body of the picture is a citizen band: musicians, musical instruments and parade formations form the scene; together
+  with the railway band photo (auto-1a349be8) in the same series, it belongs to the parade festival record. The citizen band
+  and the railway band are framed together, which is a complete record o'
+why_here_zh: 《StateLibQld 2 123767 Cairns Citizens Band in the C》（State Library of Queensland，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 2 123767 Cairns Citizens Band in the Cairns and District S (State Library of Queensland, 1930) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 2 123767 Cairns Citizens Ban，State Library of Queensland
+- 年代/地区：1930，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 2 123767 Cairns Citizens Band in the C — State Library of Queensland'
+- 'Date/region: 1930 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_2_123767_Cairns_Citizens_Band_in_the_Cairns_and_District_Street_March,_1930.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 2 123767 Cairns Citizens B](https://photo20c.chenhua.net/photos/1930s/auto-9e1e3fd6-16c52a6b.jpg)
@@ -108,6 +136,7 @@ why_here_en: In the transregional contexts sequence, StateLibQld 2 123767 Cairns
 
 ## English
 
-Dated around 1930 and attributed to State Library of Queensland, StateLibQld 2 123767 Cairns Citizens Band in the Cairns and District Street March, 1930 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, StateLibQld 2 123767 Cairns Citizens Band in the Cairns and District Street Marc (State Library of Queensland, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Cairns in 1930: the Cairns Citizens Band marching in the Cairns and District Street March. Image held in the John Oxley Library, State Library of Queensland (No. StateLibQld 2 123767). Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is a citizen band: musicians, musical instruments and parade formations form the scene; together with the railway band photo (auto-1a349be8) in the same series, it belongs to the parade festival record. The citizen band and the railway band are framed together, which is a complete record of community band culture.
+The Parade Festival in Cairns in 1930 was a local annual event, and the band was a central element; the citizen band represented civil organizations, juxtaposed with the institutional band (railway), illustrating the diverse composition of community culture; the collection of the State Library made these photos a regular archive of local social history.
+When looking at this photo, first look for the location of the instruments and the queue - the differences in the composition of the two bands; the parade in one photo is an annual review of the small town's culture.

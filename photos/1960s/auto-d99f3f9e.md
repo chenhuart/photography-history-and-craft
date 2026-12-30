@@ -74,12 +74,42 @@ note: "一张 1965 年 6 月 1 日的航天影像：双子星 4 号乘组肖像�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 crew portrait》，作者或署名为NASA，年代著录为1965-06-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Gemini 4 crew portrait (NASA, c. 1965) is a photographic print work from transregional contexts, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gemini 4 crew portrait (NASA, 1965) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A spaceflight image from June 1, 1965: Portrait of the Gemini 4 crew—Pilot Edward H. White II, left, Commander
+  James A. McDivitt, right. Record attribution NASA, image available via Wikimedia Commons, public domain.
+
+  The official portraits of the Gemini 4 crew are standard for mission files: astronauts dressed, arranged, facing the camera.
+  McDivitt and White were launched two days later, carrying out four days of orbit and the first American spacewalk; this
+  portrait was the starting point of the mission archives, and the subsequent fate of the two men belonged to the history
+  of spaceflight. Thi'
+why_here_zh: 《Gemini 4 crew portrait》（NASA，1965-06-01）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gemini 4 crew portrait (NASA, 1965-06-01) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gemini 4 crew portrait，NASA
+- 年代/地区：1965-06-01，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gemini 4 crew portrait — NASA'
+- 'Date/region: 1965-06-01 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gemini_4_crew_portrait.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-01, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-01，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gemini 4 crew portrait](https://photo20c.chenhua.net/photos/1960s/auto-d99f3f9e-e3161d84.jpg)
@@ -92,6 +122,6 @@ why_here_en: In the transregional contexts sequence, Gemini 4 crew portrait (NAS
 
 ## English
 
-Gemini 4 crew portrait (NASA, c. 1965) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Gemini 4 crew portrait (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from June 1, 1965: Portrait of the Gemini 4 crew—Pilot Edward H. White II, left, Commander James A. McDivitt, right. Record attribution NASA, image available via Wikimedia Commons, public domain.
+The official portraits of the Gemini 4 crew are standard for mission files: astronauts dressed, arranged, facing the camera. McDivitt and White were launched two days later, carrying out four days of orbit and the first American spacewalk; this portrait was the starting point of the mission archives, and the subsequent fate of the two men belonged to the history of spaceflight. This portrait belongs to the pre-mission record and is the "departure face" of the crew.
+When looking at this image, first look at the arrangement of the two people: cabin clothes, names and positions - a standard crew photo is the face of the Gemini mission; it was taken two days before launch and is the official image record of the mission; the Gemini crew photo is in the standard file format.

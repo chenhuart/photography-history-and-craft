@@ -83,12 +83,42 @@ note: '一张 1945 年的纪实照片：魁北克省蒙特利尔的圣凯瑟琳�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《News. V.E. Day BAnQ P48S1P12271》，作者或署名为Conrad Poirier，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1945 by Conrad Poirier, News. V.E. Day BAnQ P48S1P12271 belongs to the visual tradition of
-  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1945: Crowds on St. Catherine Street in Montreal, Quebec, celebrate Victory in Europe
+  Day (V-E Day) - celebrations begin immediately after news of Germany''s surrender arrives, marking the end of the war in
+  Europe. The record is signed by Conrad Poirier. The image belongs to the collection of the National Library and Archives
+  of Canada (BAnQ) and is open to the public domain through Wikimedia Commons.
+
+  When Germany signed the instrument of surrender on May 8, 1945, the Allied forces and the streets of Canadian cities immediately
+  burst into celebration crowds; Montreal''s'
+why_here_zh: 《News. V.E. Day BAnQ P48S1P12271》（Conrad Poirier，1945）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：News. V.E. Day BAnQ P48S1P12271，Conrad Poirier
+- 年代/地区：1945，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: News. V.E. Day BAnQ P48S1P12271 — Conrad Poirier'
+- 'Date/region: 1945 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:News._V.E._Day_BAnQ_P48S1P12271.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![News. V.E. Day BAnQ P48S1P12271](https://photo20c.chenhua.net/photos/1940s/auto-8440bef5-cfde394a.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the transregional contexts sequence, News. V.E. Day BAnQ P48S1P1
 
 ## English
 
-Created around 1945 by Conrad Poirier, News. V.E. Day BAnQ P48S1P12271 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, News. V.E. Day BAnQ P48S1P12271 (Conrad Poirier, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1945: Crowds on St. Catherine Street in Montreal, Quebec, celebrate Victory in Europe Day (V-E Day) - celebrations begin immediately after news of Germany's surrender arrives, marking the end of the war in Europe. The record is signed by Conrad Poirier. The image belongs to the collection of the National Library and Archives of Canada (BAnQ) and is open to the public domain through Wikimedia Commons.
+When Germany signed the instrument of surrender on May 8, 1945, the Allied forces and the streets of Canadian cities immediately burst into celebration crowds; Montreal's Saint-Catherine Street was the city's commercial main axis, and the streets under the wartime blackout were lit up again on the night of Victory Day. Most of these photos were taken by newspaper photographers, recording the social repercussions of Canada's participation in the European battlefield - Victory Day in North American cities was celebrated at the same time as Europe.
+When looking at this photo, first look at the night and lights: how the celebration is arranged on the street, the lighting status of the buildings - a celebration is a live broadcast of the city's emotions - the night after the blackout ends, the lights themselves are part of the celebration.

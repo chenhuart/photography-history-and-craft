@@ -83,13 +83,41 @@ note: '一张约 1912 年的照片：开罗、耶路撒冷与大马士革旅行�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Cairo, Jerusalem, and Damascus- (1912)》，作者或署名为Walter Spencer-Stanhope Tyrwhitt 1859-19，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Cairo, Jerusalem, and Damascus- (1912) by Walter Spencer-Stanhope Tyrwhitt 1859-1932 (c. 1912) is a photographic
-  print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt
-  1859-19, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photograph circa 1912: a frame from a travel guide to Cairo, Jerusalem and Damascus. Attribution of record
+  to W. S. S. Tyrwhitt (illustrator), text by D. S. Margoliouth, 1912 Dodd, Mead, New York, public domain via Wikimedia Commons.
+
+  Like other illustrations under the same title, this frame comes from the image sequence of the book - the author uses textual
+  research to match his travel observations, and the illustrations transform the urban landscape into images that are readable
+  by the public. Each frame in the atlas is not an isolated landscape, but is arranged into a travel narrative of "'
+why_here_zh: 《Cairo, Jerusalem, and Damascus- (1912)》（Walter Spencer-Stanhope Tyrw，1912）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 18, 1912) adds a 纪实照片 sample to the
+  西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cairo, Jerusalem, and Damascus- (1912)，Walter Spencer-Stanhope Tyrwhi
+- 年代/地区：1912，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cairo, Jerusalem, and Damascus- (1912) — Walter Spencer-Stanhope Tyrwhitt 18'
+- 'Date/region: 1912 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cairo,_Jerusalem,_and_Damascus-_(1912)_(14596431419).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cairo, Jerusalem, and Damascus- (1912)](https://photo20c.chenhua.net/photos/1910s/auto-fc8d9c3d-3ab12b1e.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the West Asia and North Africa sequence, Cairo, Jerusalem, and D
 
 ## English
 
-Cairo, Jerusalem, and Damascus- (1912) by Walter Spencer-Stanhope Tyrwhitt 1859-1932 (c. 1912) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, Cairo, Jerusalem, and Damascus- (1912) (Walter Spencer-Stanhope Tyrwhitt 1859-19, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1912: a frame from a travel guide to Cairo, Jerusalem and Damascus. Attribution of record to W. S. S. Tyrwhitt (illustrator), text by D. S. Margoliouth, 1912 Dodd, Mead, New York, public domain via Wikimedia Commons.
+Like other illustrations under the same title, this frame comes from the image sequence of the book - the author uses textual research to match his travel observations, and the illustrations transform the urban landscape into images that are readable by the public. Each frame in the atlas is not an isolated landscape, but is arranged into a travel narrative of "Cairo-Jerusalem-Damascus": the sequence of images is the travel route.
+Source: Internet Archive book scan, public domain. When looking at this photo, first pay attention to the composition and plate making of the illustration: dot gray scale is a characteristic of copperplate printing, and image details are compressed - reminding us that book illustrations are reproduced images, and we must consider the intermediary of the printing process when viewing them; the cutting method of illustrations often hints at the publisher's editorial intentions.

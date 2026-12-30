@@ -69,13 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e039bde18e8ba7335c89304768292cc763bf4ec5f27dc2e421e233d84954f9b7
 description_zh: 本页是一件收录于北美图像序列的摄影文献《乔治·华盛顿·卡普弗（约1910）》，作者或署名为Adam Cuerden，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, c. 1910) is a photography work from North
-  America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) serves as
-  a photography example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: A sepia-toned restoration of the portrait of George Washington Carver, circa 1910, credited to Adam Cuerden
+  (restorer), from Wikimedia Commons, public domain. In the picture, Carver is in formal attire, with a cane and a gentle
+  gaze. He is an African-American professor of agriculture at Alabama Tech. He is famous for his research on peanuts and soybeans.
+  He is one of the most public researchers in the history of American science and civil rights. The restored version presents
+  a two-tone process in which the dark parts are cooler and the bright parts are warmer. This is an intuitive example of
+why_here_zh: 《乔治·华盛顿·卡普弗（约1910）》（Adam Cuerden，circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902)
+  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：乔治·华盛顿·卡普弗（约1910），Adam Cuerden
+- 年代/地区：circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: George Washington Carver c1910 - Restoration.jpg — Adam Cuerden'
+- 'Date/region: circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:George_Washington_Carver_c1910_-_Restoration.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +113,5 @@ why_here_en: In the North America sequence, George Washington Carver c1910 - Res
 
 ## English
 
-George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, c. 1910) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, George Washington Carver c1910 - Restoration.jpg (Adam Cuerden, 1910) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A sepia-toned restoration of the portrait of George Washington Carver, circa 1910, credited to Adam Cuerden (restorer), from Wikimedia Commons, public domain. In the picture, Carver is in formal attire, with a cane and a gentle gaze. He is an African-American professor of agriculture at Alabama Tech. He is famous for his research on peanuts and soybeans. He is one of the most public researchers in the history of American science and civil rights. The restored version presents a two-tone process in which the dark parts are cooler and the bright parts are warmer. This is an intuitive example of split toning in historical images: split toning allows dark parts and bright parts to use different tones - the dark parts are cooler and the bright parts are warmer, or vice versa; brown tones are the classic temperament of silver salt photos. The brown-toned restoration of Carver's portrait and the portrait of Hugo taken by Kalja are both saying the same thing: tone is mood, not decoration - whatever color the restorer adjusts is determining its mood for history.
+This restored version first looks at the cold and warm divisions: the color difference between dark and bright parts - a textbook sample of split color grading; and then looks at the facial details - the trade-off between complementary color and completion in the restored version.

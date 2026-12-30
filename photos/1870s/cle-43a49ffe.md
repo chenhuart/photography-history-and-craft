@@ -76,14 +76,42 @@ note: '一张 1870–80 年代的照片：「不列颠士兵、乘担架轿者�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (British soldiers, man on palequin, and indgenous workers, recto)》，作者或署名为作者不详（源站未著录），年代著录为1870s-1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to the attributed maker, Untitled (British soldiers, man on palequin, and
-  indgenous workers, recto) uses photographic print to address selected themes imagery in the visual culture of Europe. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1870s-1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Untitled (British soldiers, man on palequin, and indgenous workers, recto) (the attributed
-  maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photograph from the 1870s–1880s: "British soldiers, stretcher bearers and native laborers (front)" - untitled
+  group photo. Record author unknown (original site undocumented), sourced from Cleveland Museum of Art, collection number
+  2022.424.a, CC0 1.0 open. The source station is recorded in a simplified form, and the pictures are described in a condensed
+  manner according to the title.
+
+  The title describes the three types of characters in the picture: British soldiers, people sitting in palequins (a kind
+  of covered litter), and local laborers. This combination is often seen in the colonial cont'
+why_here_zh: 《Untitled (British soldiers, man on palequin, and i》（作者不详（源站未著录），1870s-1880s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (British soldiers, man on palequin, and indgenous workers, re (作者不详（源站未著录）, 1870s-1880s) adds a 纪实照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (British soldiers, man on paleq，作者不详（源站未著录）
+- 年代/地区：1870s-1880s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (British soldiers, man on palequin, and i — 作者不详（源站未著录）'
+- 'Date/region: 1870s-1880s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.424.a
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1870s-1880s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1870s-1880s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (British soldiers, man on palequin, and indgenous workers, recto)](https://photo19c.chenhua.net/photos/1870s/cle-43a49ffe-b78c7fe8.jpg)
@@ -96,6 +124,6 @@ why_here_en: In the Europe sequence, Untitled (British soldiers, man on palequin
 
 ## English
 
-Dated around 1870 and attributed to the attributed maker, Untitled (British soldiers, man on palequin, and indgenous workers, recto) uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Untitled (British soldiers, man on palequin, and indgenous workers, recto) (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from the 1870s–1880s: "British soldiers, stretcher bearers and native laborers (front)" - untitled group photo. Record author unknown (original site undocumented), sourced from Cleveland Museum of Art, collection number 2022.424.a, CC0 1.0 open. The source station is recorded in a simplified form, and the pictures are described in a condensed manner according to the title.
+The title describes the three types of characters in the picture: British soldiers, people sitting in palequins (a kind of covered litter), and local laborers. This combination is often seen in the colonial context of South Asia: the etiquette of officers or civil servants when they travel is captured together with the accompanying laborers. The photo simultaneously records military presence, transportation methods, and low-level labor. The author did not specify that this photo may have been taken by a traveler or a non-professional photographer, and was collected without a shooting background. Most of the photos at that time were albumen prints: in silver-brown tones, military uniforms, sedan chairs and workers' clothes were all different in tone.
+Look at the figures in the first row of this photo: the position and line of sight of the soldiers, the people being carried in the sedan, and the laborers - the three types of characters are in the same frame but do not interact. This kind of "juxtaposition without communication" is the typical structure of images of colonial scenes; look at the shape of the sedan, which is the key physical evidence to judge the location and age.

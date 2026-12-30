@@ -76,12 +76,42 @@ note: '一张 1854 年的照片：题名「卢克索景观」（View of Luxor）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《View of Luxor》，作者或署名为John Beasley Greene，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: View of Luxor (John Beasley Greene, c. 1854) is a photographic print work from West Asia and North Africa,
-  placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, View of Luxor (John Beasley Greene, 1854) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from 1854: titled "View of Luxor", the subject of the picture is the landscape of Luxor (ancient
+  Thebes), Egypt. Recorded as John Beasley Greene (1832–1856), American photographer, now in the collection of the Cleveland
+  Museum of Art, No. 1995.34, open under CC0; the source site is not attached.
+
+  Green is a genius who died young in the history of photography: he shot a large number of images of ancient monuments during
+  his expeditions to Egypt and Syria. His works are known for his "archaeological eyes" - not only taking pictures of landscapes,
+  but also architectural details and inscrip'
+why_here_zh: 《View of Luxor》（John Beasley Greene，1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of Luxor (John Beasley Greene, 1854) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of Luxor，John Beasley Greene
+- 年代/地区：1854，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: View of Luxor — John Beasley Greene'
+- 'Date/region: 1854 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1995.34
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1854, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of Luxor](https://photo19c.chenhua.net/photos/1850s/cle-d60188ee-92c18267.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the West Asia and North Africa sequence, View of Luxor (John Bea
 
 ## English
 
-View of Luxor (John Beasley Greene, c. 1854) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, View of Luxor (John Beasley Greene, 1854) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1854: titled "View of Luxor", the subject of the picture is the landscape of Luxor (ancient Thebes), Egypt. Recorded as John Beasley Greene (1832–1856), American photographer, now in the collection of the Cleveland Museum of Art, No. 1995.34, open under CC0; the source site is not attached.
+Green is a genius who died young in the history of photography: he shot a large number of images of ancient monuments during his expeditions to Egypt and Syria. His works are known for his "archaeological eyes" - not only taking pictures of landscapes, but also architectural details and inscriptions, he is closer to academic records than most travel photographers of his generation. The temples and tombs of Luxor were being systematically "read" by European academic circles in the 1850s, and photography was the latest tool for this reading. Greene died in 1856 at the age of twenty-four from an infection contracted while diving in Egypt, making almost every frame of his surviving work worthy of close reading.
+Green is one of the few photographers in this collection who died young, so almost every frame of the surviving images has documentary weight. When looking at this photo, first look for the depth of the temple's colonnades: Green's lens will photograph "space" as "structure" - if you can count the distance between the columns, you will be in touch with his archeology.

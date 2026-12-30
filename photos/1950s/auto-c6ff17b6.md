@@ -80,12 +80,41 @@ note: '一张约 1950 年的哈瓦那明信片：威利俱乐部（Willie’s Cl
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Willie's Club》，作者或署名为作者不详（源站未著录），年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Havana - Willie's Club (the attributed maker, c. 1950) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Havana - Willie's Club (the attributed maker, 1950) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A circa 1950 Havana postcard: Willie’s Club, photographic print, divided back. The source station record
+  states its location: 21 and N Streets, Vedado, Havana, Cuba. The author of the record is unknown (the source site does not
+  record it). The image is a digital scan of a postcard, opened through Wikimedia Commons, and is in the public domain.
+
+  The Vedado district of Havana in 1950 was a center of entertainment and nightlife, and clubs were one of the venues; postcards
+  printed the nightlife scenes as portable souvenirs, and the location at the intersection of 21st Street and N Street illustrate'
+why_here_zh: 《Havana - Willie's Club》（作者不详（源站未著录），1950）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Havana - Willie's Club (作者不详（源站未著录）, 1950) adds a 明信片 sample to the 中南美 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Havana - Willie's Club，作者不详（源站未著录）
+- 年代/地区：1950，中南美
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Havana - Willie''s Club — 作者不详（源站未著录）'
+- 'Date/region: 1950 — 中南美'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Havana_-_Willie%27s_Club.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1950, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Havana - Willie's Club](https://photo20c.chenhua.net/photos/1950s/auto-c6ff17b6-bb1bcc00.jpg)
@@ -98,6 +127,6 @@ why_here_en: In the transregional contexts sequence, Havana - Willie's Club (the
 
 ## English
 
-Havana - Willie's Club (the attributed maker, c. 1950) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Havana - Willie's Club (the attributed maker, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1950 Havana postcard: Willie’s Club, photographic print, divided back. The source station record states its location: 21 and N Streets, Vedado, Havana, Cuba. The author of the record is unknown (the source site does not record it). The image is a digital scan of a postcard, opened through Wikimedia Commons, and is in the public domain.
+The Vedado district of Havana in 1950 was a center of entertainment and nightlife, and clubs were one of the venues; postcards printed the nightlife scenes as portable souvenirs, and the location at the intersection of 21st Street and N Street illustrates its street-facing property. Photographic print is different from dot color printing and is closer to the texture of a photo. It is a more sophisticated postcard process.
+Look at the front view of this postcard first: club facade and signboard, street location - a 1950 Havana Club postcard is a printed testimony of the city's nightlife. The street corner of Vedado is lit behind it, the nightlife of 1950 is printed on the card, and the name of the club is the sign on the street corner.

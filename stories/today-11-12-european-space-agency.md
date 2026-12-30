@@ -38,6 +38,9 @@ chapters:
     caption: 欧洲空间局 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 63
+quality_reviewed: '2026-12-30'
 ---
 
 欧洲空间局（法语：Agence spatiale européenne，缩写：ASE；英语：European Space Agency，缩写：ESA）是由欧洲数国政府组成的国际空间探测和开发组织，总部设在法国首都巴黎。 欧洲空间局的前身，欧洲航天研究组织（European Space Research Organization，ESRO）经过1962年6月14日签署的一项协议，于1964年3月20日建立。如今它仍旧是ESA的一部分，称为欧洲空间研究与技术中心，位于荷兰诺德韦克。

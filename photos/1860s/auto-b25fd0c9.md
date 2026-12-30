@@ -83,12 +83,42 @@ note: '一帧 1866 年 2 月 1 日的漫画影像：《被剥夺选举权！》�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Disfranchised! Melbourne Punch comic 1866》，作者或署名为Melbourne Punch，年代著录为1866。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Disfranchised! Melbourne Punch comic 1866 by Melbourne Punch (c. 1866) is a photographic print work in the
-  regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A cartoon from February 1, 1866: "Disenfranchised!" "(Disfranchised!), from the Melbourne comic magazine
+  "Punch". Record signed Melbourne Punch (Victorian Annual 1855–1900), open via Wikimedia Commons, in the public domain, from
+  the Newspaper Collection of the State Library of Victoria.
+
+  The source website records retain the inscription of the cartoon: "Angry former female voters - what! No right to vote?
+  But admit that thing (referring to the little gentleman in the middle) enjoys this privilege." - This is a graphic testimony
+  of the Australian suffrage debate: in the 1860s, South Australia an'
+why_here_zh: 《Disfranchised! Melbourne Punch comic 1866》（Melbourne Punch，1866）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) adds a 纪实照片 sample to the 大洋洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Disfranchised! Melbourne Punch comic 186，Melbourne Punch
+- 年代/地区：1866，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Disfranchised! Melbourne Punch comic 1866 — Melbourne Punch'
+- 'Date/region: 1866 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Disfranchised!_Melbourne_Punch_comic_1866.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1866, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1866，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Disfranchised! Melbourne Punch comic 1](https://photo19c.chenhua.net/photos/1860s/auto-b25fd0c9-fa8306f4.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the Oceania sequence, Disfranchised! Melbourne Punch comic 1866 
 
 ## English
 
-Disfranchised! Melbourne Punch comic 1866 by Melbourne Punch (c. 1866) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, Disfranchised! Melbourne Punch comic 1866 (Melbourne Punch, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A cartoon from February 1, 1866: "Disenfranchised!" "(Disfranchised!), from the Melbourne comic magazine "Punch". Record signed Melbourne Punch (Victorian Annual 1855–1900), open via Wikimedia Commons, in the public domain, from the Newspaper Collection of the State Library of Victoria.
+The source website records retain the inscription of the cartoon: "Angry former female voters - what! No right to vote? But admit that thing (referring to the little gentleman in the middle) enjoys this privilege." - This is a graphic testimony of the Australian suffrage debate: in the 1860s, South Australia and Victoria successively passed electoral laws to expand white male suffrage, and some women were registered for a time, but were later expelled; the cartoon satirized this reversal with the anger of "ex-female voters".
+When looking at this picture, first read the relationship between the middle character and the inscription: the cartoon compresses the legal issue into a street scene dialogue, and the image and text reinforce each other - when reading 19th century cartoons, the inscription is the legend.
+Supplement: The picture is a comic strip of a disenfranchised person, with characters and text forming the main body; when watching, look for the comic character first, and then read the title text.

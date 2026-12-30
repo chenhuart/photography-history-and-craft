@@ -69,13 +69,40 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 270961d73df918e63415a7dc5e85123506bb30cbbc0ccddb489d2a77629299b2
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《负片与正片对照》，作者或署名为No machine-readable author provided. Loz，年代著录为8 January 2006 (original
   upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2006 and attributed to No machine-readable author provided. Lozère assume, Negative Positive-Picture.jpg
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为8 January 2006 (original upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Negative Positive-Picture.jpg (No machine-readable author provided. Loz,
-  2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A negative versus positive photo taken by Lozère (presumed) on January 8, 2006: record from English Wikipedia,
+  source Wikimedia Commons, public domain. The picture shows a side-by-side comparison of color negatives and positives -
+  the output end of the scan is the right side of the comparison table: the left is the negative image (the color negative
+  wrapped in an orange base), and the right is the positive image after inversion; the black and white field is determined,
+  and the right side is established - the orange in the negative is the color of the base, not the color of the image, and
+  the t'
+why_here_zh: 《负片与正片对照》（No machine-readable author p，8 January 2006 (original upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Negative Positive-Picture.jpg (No machine-readable author provided, 8 January 2006 (original upload date)) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：负片与正片对照，No machine-readable author pro
+- 年代/地区：8 January 2006 (original upload date)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Negative Positive-Picture.jpg — No machine-readable author provided'
+- 'Date/region: 8 January 2006 (original upload date) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Negative_Positive-Picture.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 January 2006 (original upload date), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +114,5 @@ why_here_en: In the transregional contexts sequence, Negative Positive-Picture.j
 
 ## English
 
-Dated around 2006 and attributed to No machine-readable author provided. Lozère assume, Negative Positive-Picture.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Negative Positive-Picture.jpg (No machine-readable author provided. Loz, 2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A negative versus positive photo taken by Lozère (presumed) on January 8, 2006: record from English Wikipedia, source Wikimedia Commons, public domain. The picture shows a side-by-side comparison of color negatives and positives - the output end of the scan is the right side of the comparison table: the left is the negative image (the color negative wrapped in an orange base), and the right is the positive image after inversion; the black and white field is determined, and the right side is established - the orange in the negative is the color of the base, not the color of the image, and the true color will be restored only after scanning and inversion. Negative scanning practice: The orange base of the color negative film wraps the silver shadow. The first lesson of scanning is to read the negative image back to the positive image. Comparing the negative film with the positive film allows you to understand the reversal logic of scanning - the orange base is the ID card of the color negative film.
+First, identify the orange base of a negative film: the orange color of a color negative film is the color of the base, not the color of the image. The true color will be restored only after scanning and inversion - reading the positive image from the negative is the first lesson in scanning; then look at the color restoration of the positive film - whether the color is accurate after inversion.

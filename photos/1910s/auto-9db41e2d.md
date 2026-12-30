@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)》，作者或署名为Bowers,
   H. R. , 1883-1912，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1911 and attributed to Bowers, H. R. , 1883-1912, Captain Robert F. Scott's party "at the south
-  pole", 1911 (exbt-iceberg-46) uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46)
-  (Bowers, H. R. , 1883-1912, 1911) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo circa 1911-1912: Captain Scott''s South Pole team, from left to right, Oates, Bowers, Scott, Dr.
+  Wilson and Evans. Record association Published images of Antarctica by H. R. Bowers (1883–1912) and Herbert Ponting, published
+  in Ponting''s The Great White South, p. 280, in the public domain via Wikimedia Commons.
+
+  The Scott expedition arrived at the South Pole in January 1912 and returned after discovering Amundsen''s flag. All members
+  died when supplies ran out. These images taken by Bowers, Ponting and others were published with the book and became the
+  main visual source for the public to'
+why_here_zh: 《Captain Robert F. Scott's party "at the south pole》（Bowers, H. R. , 1883-1912，1911）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceber (Bowers, H. R. , 1883-1912, 1911) adds
+  a 纪实照片 sample to the 极地 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Captain Robert F. Scott's party "at the ，Bowers, H. R. , 1883-1912
+- 年代/地区：1911，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Captain Robert F. Scott''s party "at the south pole — Bowers, H. R. , 1883-1912'
+- 'Date/region: 1911 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Captain_Robert_F._Scott%27s_party_%22at_the_south_pole%22,_1911_(exbt-iceberg-46).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1911, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Captain Robert F. Scott's party "at th](https://photo20c.chenhua.net/photos/1910s/auto-9db41e2d-a1b55fe2.jpg)
@@ -107,6 +135,6 @@ Scott 探险队 1912 年 1 月抵达南极点，发现阿蒙森旗帜后返程�
 
 ## English
 
-Dated around 1911 and attributed to Bowers, H. R. , 1883-1912, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Captain Robert F. Scott's party "at the south pole", 1911 (exbt-iceberg-46) (Bowers, H. R. , 1883-1912, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1911-1912: Captain Scott's South Pole team, from left to right, Oates, Bowers, Scott, Dr. Wilson and Evans. Record association Published images of Antarctica by H. R. Bowers (1883–1912) and Herbert Ponting, published in Ponting's The Great White South, p. 280, in the public domain via Wikimedia Commons.
+The Scott expedition arrived at the South Pole in January 1912 and returned after discovering Amundsen's flag. All members died when supplies ran out. These images taken by Bowers, Ponting and others were published with the book and became the main visual source for the public to understand the expedition. The image of five people standing side by side is one of the most famous group compositions in adventure imagery: it was published repeatedly and became the official image of the unfinished journey.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the positions of the five people and their clothing in the wind and snow: the way they are wrapped in fur and goggles illustrates the harshness of the polar region, while the absence of flags and slogans makes the picture appear restrained - this is a photo about "people" rather than "landscape"; pay attention to each person's face, after the five faces are five different ways of death.

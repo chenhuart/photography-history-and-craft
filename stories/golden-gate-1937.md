@@ -39,6 +39,9 @@ chapters:
     caption: 1937 年金门大桥通车典礼请柬。
   - id: auto-b060d10c
     caption: 1937 年 5 月，海军 PBY-1 水上飞机飞越金门大桥。
+quality_grade: C
+quality_score: 59
+quality_reviewed: '2026-12-30'
 ---
 
 1937 年 5 月 27 日，金门大桥通车，旧金山与马林县之间第一次有了直接的道路连接。渡轮逐渐退出，桥成为新的城市入口。

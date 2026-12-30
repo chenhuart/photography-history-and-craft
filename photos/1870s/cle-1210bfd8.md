@@ -76,13 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers》，作者或署名为Bourne &
   Shepherd，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers by Bourne & Shepherd (c. 1870) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers (Bourne
-  & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo from the 1870s: "Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers"
+  - Maharaja Ranbir Singh of Jammu and Kashmir with his princes and courtiers. Recorded signed as Bourne & Shepherd (British,
+  active in India, 1868 onwards), from Cleveland Museum of Art, collection no. 2024.80, open CC0 1.0. The source station is
+  recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch
+  of photos.
+
+  Bourne & Shepherd was the most famous photography shop in India in the 19th century: Daniel Bourne and Shepherd w'
+why_here_zh: 《Maharaja Ranbir Singh of Jammu and Kashmir with So》（Bourne & Shepherd，1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers (Bourne & Shepherd, 1870s) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maharaja Ranbir Singh of Jammu and Kashm，Bourne & Shepherd
+- 年代/地区：1870s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Maharaja Ranbir Singh of Jammu and Kashmir with So — Bourne & Shepherd'
+- 'Date/region: 1870s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.80
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers](https://photo19c.chenhua.net/photos/1870s/cle-1210bfd8-e6aee274.jpg)
@@ -95,6 +124,6 @@ Bourne & Shepherd 是十九世纪印度最著名的摄影行：Daniel Bourne 与
 
 ## English
 
-Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers by Bourne & Shepherd (c. 1870) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers (Bourne & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from the 1870s: "Maharaja Ranbir Singh of Jammu and Kashmir with Sons and Courtiers" - Maharaja Ranbir Singh of Jammu and Kashmir with his princes and courtiers. Recorded signed as Bourne & Shepherd (British, active in India, 1868 onwards), from Cleveland Museum of Art, collection no. 2024.80, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Bourne & Shepherd was the most famous photography shop in India in the 19th century: Daniel Bourne and Shepherd were founded separately and later collaborated. The shop has long undertaken palace, landscape and architectural photography, and is an important source for Europeans to understand Indian images. The reign of Rambir Singh (1856–1885) coincided with the expansion of the state of Jammu and Kashmir. The royal group photo juxtaposes the monarch, princes and courtiers in the painting, which is a visual representation of the authority of the palace. Most of the studio photos at that time were albumen prints: egg whites were printed in contact with salt-toned photosensitive paper. The textures of the characters' clothing and jewelry are still discernible in the silver-brown tone.
+Look at this photo and arrange the seats first: where is the monarch, how are the princes and courtiers arranged - in the royal family photo in the 19th century, the position is the power map; then look at the tone of the clothing and accessories, which is the result of the studio lighting and craftsmanship.

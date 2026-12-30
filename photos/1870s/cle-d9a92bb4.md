@@ -80,12 +80,42 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Ameer (Shere Ali
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Ameer (Shere Ali)》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Ameer (Shere Ali) (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Ameer (Shere Ali) (John Burke, 1878) serves as a albumen print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1878-1880 albumen print titled Ameer (Shere Ali), recorded as John Burke; from the Cleveland Museum of
+  Art (Collection 2024.6.a), open to CC0 1.0.
+
+  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
+  background of the photographer: Burke was an Irish photographer based in India, who shot images of the second Anglo-Afghan
+  war with the British army from 1878 to 1880; Sher Ali was the emir of Afghanistan. During his reign in 1879, the British
+  mission entered Kabul and triggered a war. He himself was immediately replaced by a'
+why_here_zh: 《Ameer (Shere Ali)》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ameer (Shere Ali) (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Ameer (Shere Ali)，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Ameer (Shere Ali) — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.a
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ameer (Shere Ali)](https://photo19c.chenhua.net/photos/1870s/cle-d9a92bb4-68cf438d.jpg)
@@ -102,6 +132,8 @@ why_here_en: In the transregional contexts sequence, Ameer (Shere Ali) (John Bur
 
 ## English
 
-Ameer (Shere Ali) (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Ameer (Shere Ali) (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1878-1880 albumen print titled Ameer (Shere Ali), recorded as John Burke; from the Cleveland Museum of Art (Collection 2024.6.a), open to CC0 1.0.
+The source site does not provide a description of the scene, and the confirmable information comes from the title and the background of the photographer: Burke was an Irish photographer based in India, who shot images of the second Anglo-Afghan war with the British army from 1878 to 1880; Sher Ali was the emir of Afghanistan. During his reign in 1879, the British mission entered Kabul and triggered a war. He himself was immediately replaced by a political enemy. This photo records the image of the emir and belongs to the images of Afghan figures accumulated by the British during the war.
+Albumen printing was the mainstream process for military records at the time.
+The names of people and historical events can be matched, which is the archival value of this batch of photos.
+When looking at this photo, first look at the clothes, accessories and posture of the character - the shaping of Emile's image is often hidden in the linen and posture; then think about the power relationship between the photographer and the subject.

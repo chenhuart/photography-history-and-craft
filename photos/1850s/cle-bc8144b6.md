@@ -75,13 +75,42 @@ note: '一张 1858 年的照片：题名「萨卡拉金字塔，自东北方向�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《The Pyramids of Saqqara, from the Northeast》，作者或署名为Francis Frith，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1858 by Francis Frith, The Pyramids of Saqqara, from the Northeast belongs to the visual tradition
-  of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo from 1858: titled "The Pyramids of Saqqara, from the Northeast" (The Pyramids of Saqqara, from the
+  Northeast), the subject of the picture is the pyramid complex in Saqqara, Egypt. Record signed Francis Frith (1822–1898),
+  British photographer, famous for his Nile Photography and later Image Publishing Company, now in the collection of the Cleveland
+  Museum of Art, number 1996.19, open to CC0.
+
+  Saqqara is the site of the Step Pyramid (Pyramid of Djoser), a pyramid cemetery complex from the Old Kingdom, about thirty
+  kilometers north of Cairo. By the 1850s, traveling on the Nile had become a'
+why_here_zh: 《The Pyramids of Saqqara, from the Northeast》（Francis Frith，1858）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858) adds a 纪实照片 sample to the 西亚·北非 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Pyramids of Saqqara, from the Northe，Francis Frith
+- 年代/地区：1858，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Pyramids of Saqqara, from the Northeast — Francis Frith'
+- 'Date/region: 1858 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.19
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1858, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Pyramids of Saqqara, from the Northeast](https://photo19c.chenhua.net/photos/1850s/cle-bc8144b6-3615a5cd.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the West Asia and North Africa sequence, The Pyramids of Saqqara
 
 ## English
 
-Created around 1858 by Francis Frith, The Pyramids of Saqqara, from the Northeast belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, The Pyramids of Saqqara, from the Northeast (Francis Frith, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1858: titled "The Pyramids of Saqqara, from the Northeast" (The Pyramids of Saqqara, from the Northeast), the subject of the picture is the pyramid complex in Saqqara, Egypt. Record signed Francis Frith (1822–1898), British photographer, famous for his Nile Photography and later Image Publishing Company, now in the collection of the Cleveland Museum of Art, number 1996.19, open to CC0.
+Saqqara is the site of the Step Pyramid (Pyramid of Djoser), a pyramid cemetery complex from the Old Kingdom, about thirty kilometers north of Cairo. By the 1850s, traveling on the Nile had become a fixed route upstream in Europe, and Frith competed with his peers such as Born and Beaton for the Egyptian image market: the pyramids were both archaeological sites and the ultimate "attractions." His lens language favors panorama and surveying - the geometry of deserts, pyramids, and palm trees constitute an "eternal" visual rhetoric. Wet plate outdoor exposures were measured in minutes, and the stillness of the pyramid suited the photographer's patience.
+Looking at this photo, first look for the diagonal line between the dunes and the spire: how much "geography" and how much "romantic" are there in the composition - Frith's works have both sides, which is the expression of Victorian Egyptology.

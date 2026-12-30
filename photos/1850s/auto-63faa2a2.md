@@ -85,14 +85,42 @@ note: '一张约 1850 年的银版肖像，源站题名「Silver, Sarah (born Sa
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的银版文献《Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype 》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1850 and attributed to the attributed maker, Silver, Sarah (born Sarah Fairfield), wife of Cleve
-  Short Silver, daguerreotype circa 1850 uses photographic print to address selected themes imagery in the visual culture
-  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype  (the
-  attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A daguerreotype portrait circa 1850, titled "Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver,
+  daguerreotype circa 1850": seated lady Sarah Silver, wearing a printed skirt and white collar, author unknown. The source
+  site records and describes the photo with a handwritten note: "Mrs. C. S. Silver, a Pioneer of 1850." Image is in the public
+  domain via Wikimedia Commons.
+
+  This is a daguerreotype portrait of a family from the American pioneer era in the 1850s: it is housed in a hinged protective
+  box, and the silver surface is protected by glass and shell. It was an alternative to t'
+why_here_zh: 《Silver, Sarah (born Sarah Fairfield), wife of Clev》（作者不详（源站未著录），1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, dagu (作者不详（源站未著录）, 1850) adds a 银版 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- daguerreotype
+key_facts_zh:
+- 题名/署名：Silver, Sarah (born Sarah Fairfield), wi，作者不详（源站未著录）
+- 年代/地区：1850，跨地域
+- 媒介/来源：银版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Silver, Sarah (born Sarah Fairfield), wife of Clev — 作者不详（源站未著录）'
+- 'Date/region: 1850 — 跨地域'
+- 'Medium/source: 银版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Silver,_Sarah_(born_Sarah_Fairfield),_wife_of_Cleve_Short_Silver,_daguerreotype_circa_1850.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850](https://photo19c.chenhua.net/photos/1850s/auto-63faa2a2-63c955e4.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Silver, Sarah (born Sarah F
 
 ## English
 
-Dated around 1850 and attributed to the attributed maker, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype  (the attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A daguerreotype portrait circa 1850, titled "Silver, Sarah (born Sarah Fairfield), wife of Cleve Short Silver, daguerreotype circa 1850": seated lady Sarah Silver, wearing a printed skirt and white collar, author unknown. The source site records and describes the photo with a handwritten note: "Mrs. C. S. Silver, a Pioneer of 1850." Image is in the public domain via Wikimedia Commons.
+This is a daguerreotype portrait of a family from the American pioneer era in the 1850s: it is housed in a hinged protective box, and the silver surface is protected by glass and shell. It was an alternative to the "precious" picture frame at the time. There is no negative in the daguerreotype. Each piece is an isolated image, exposed for tens of seconds, and the subject must remain still as if in the frame. This seated portrait of the "Pioneer Wife" is a typical way for ordinary families to preserve images - there is no title, but a face and a piece of clothing, which is the entire life.
+Look at this photo first to see the handwritten note and the print on the skirt: the note is a trace of identity for posterity, but the clothes of the 1850s already tell a story in themselves - the clothes of women in the pioneer era tell more specifically about where they came from than any words can.

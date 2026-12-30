@@ -87,14 +87,41 @@ note: '一张约 1900 年的纪实照片：一名穿制服的城市邮差，邮�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Uniformed Letter Carrier with Child in Mailbag》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Uniformed Letter Carrier with Child in Mailbag belongs to the
-  visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Uniformed Letter Carrier with Child in Mailbag (the attributed maker,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo circa 1900 of a city postman in uniform with a child in his messenger bag. The author
+  of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description fully records the scene:
+  the city postman posing for a humorous photo, with a little boy in the messenger bag; after the parcel post service was
+  launched in 1913, at least two children were sent with this service (the children were stamped on their clothes and sent
+  to their destinations with the railway mail coach and the city postman), and the postmaster general soon issued regulations
+  pro'
+why_here_zh: 《Uniformed Letter Carrier with Child in Mailbag》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Uniformed Letter Carrier with Child in Mailbag (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Uniformed Letter Carrier with Child in M，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Uniformed Letter Carrier with Child in Mailbag — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Uniformed_Letter_Carrier_with_Child_in_Mailbag.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Uniformed Letter Carrier with Child in Mailbag](https://photo20c.chenhua.net/photos/1900s/auto-fcd6c171-6364149f.jpg)
@@ -109,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Uniformed Letter Carrier wi
 
 ## English
 
-Created around 1900 by the attributed maker, Uniformed Letter Carrier with Child in Mailbag belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Uniformed Letter Carrier with Child in Mailbag (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900 of a city postman in uniform with a child in his messenger bag. The author of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description fully records the scene: the city postman posing for a humorous photo, with a little boy in the messenger bag; after the parcel post service was launched in 1913, at least two children were sent with this service (the children were stamped on their clothes and sent to their destinations with the railway mail coach and the city postman), and the postmaster general soon issued regulations prohibiting it.
+The title of this photo and the picture form a humorous scene: the postman and the child are in the same frame - the joke of "the postman carrying the child in his bag" was part of the postal culture at the turn of the century. The background given by the source station is very specific: after the parcel postal service was launched in 1913, children were actually sent as parcels, and the post office immediately issued regulations prohibiting it - there is only one step between the humor of the photo and reality. When looking at this photo, first look for the postman's uniform and parcel: the uniform's logo is the symbol of the postal system; then look at the child's position and expression - the narrative core of the humorous scene.
+City mail carriers were a familiar face in communities in the United States around 1900; this photo is available in the public domain via Wikimedia Commons.
+When looking at this photo, first look for uniforms and postal parcels: visual symbols of postal identity; then think about the real events in the record: the ban on children’s mailing in the postal era—the institutional boundaries behind the humorous photo.

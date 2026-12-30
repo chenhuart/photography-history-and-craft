@@ -39,6 +39,9 @@ chapters:
     caption: 布宜诺斯艾利斯省 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: C
+quality_score: 62
+quality_reviewed: '2026-12-30'
 ---
 
 布宜诺斯艾利斯省（西班牙语：Buenos Aires）为南美国家阿根廷二十三省之一，是阿根廷二十四个自治省份（estados autogobernados）之一或者一级司法管辖权（jurisdicciones de primer orden）之一和二十五个阿根廷国会选区之一，是阿根廷人口最多的省份。它位于阿根廷东部临海处，首府为拉普拉塔。布宜诺斯艾利斯原本属于该省，但在1880年独立。 省份位于圣菲省和恩特雷里奥斯省南部，东北部与拉普拉塔河和布宜诺斯艾利斯市接壤，东南部面向阿根廷海，西南边与内格罗河省接壤，在西边与拉潘帕省接壤，西北部与科尔多瓦省接壤。

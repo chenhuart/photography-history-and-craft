@@ -70,14 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c2eb69a61e3ae1f8f37e1808847fdfc61c8cbf81cd8a5bdb2f391680528263b2
 description_zh: '本页是一件收录于跨地域图像序列的彩色照片文献《潘通色卡裁切样本》，作者或署名为Unknown Unknown origial uploader: Céréal，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Dated around 2015 and attributed to Unknown Unknown origial uploader: Céréales Killer , Nuancier Pantone
-  2 (Cut out).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the transregional contexts sequence, Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial uploader:
-  Céréal, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.'
+description_en: 'A photo of a cropped sample of Pantone Color Card taken in 2015. The original uploader is unknown (Céréales
+  Killer). The derivative work is processed by MagentaGreen and licensed under CC BY-SA 3.0; the title of the source site
+  is "Pantone Color Card 2 (Crop)".
+
+  The original note reads it as "a physical teaching aid for color gamut comparison": the same color has different coordinates
+  and different destinations in different spaces. The Pantone color card is the physical carrier of the spot color system
+  - sRGB and Adobe RGB are device color spaces, and Pantone is the ink color space. The transla'
+why_here_zh: 《潘通色卡裁切样本》（Unknown Unknown origial uplo，2015）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial uploader: C, 2015) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.'
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：潘通色卡裁切样本，Unknown Unknown origial upload
+- 年代/地区：2015，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nuancier Pantone 2 (Cut out).jpg — Unknown Unknown origial uploader: C'
+- 'Date/region: 2015 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nuancier_Pantone_2_(Cut_out).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +119,7 @@ why_here_en: 'In the transregional contexts sequence, Nuancier Pantone 2 (Cut ou
 
 ## English
 
-Dated around 2015 and attributed to Unknown Unknown origial uploader: Céréales Killer , Nuancier Pantone 2 (Cut out).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Nuancier Pantone 2 (Cut out).jpg (Unknown Unknown origial uploader: Céréal, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a cropped sample of Pantone Color Card taken in 2015. The original uploader is unknown (Céréales Killer). The derivative work is processed by MagentaGreen and licensed under CC BY-SA 3.0; the title of the source site is "Pantone Color Card 2 (Crop)".
+The original note reads it as "a physical teaching aid for color gamut comparison": the same color has different coordinates and different destinations in different spaces. The Pantone color card is the physical carrier of the spot color system - sRGB and Adobe RGB are device color spaces, and Pantone is the ink color space. The translation between the three relies on ICC and manual color correction, and there is no automatic perfect conversion. Cutting samples changes the color chart from "whole book" to "comparable fragments", which is a common form when doing color gamut comparison.
+Looking at this sample, first look for the correspondence between the color blocks and the numbers: the coordinates of the spot color are written on the paper, and the coordinates are changed when switching to the screen space - the difference in color space can be seen from this cutting sample.
+The cut color blocks are juxtaposed with the numbers, and the spot color coordinates are directly recorded - the physical teaching aid form of color gamut comparison is fully presented on this sample.

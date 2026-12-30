@@ -85,12 +85,42 @@ note: '一帧 1986 年 1 月 28 日的航天影像：「挑战者号」航天飞
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Challenger explosion》，作者或署名为Kennedy Space Center，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Challenger explosion (Kennedy Space Center, c. 1986) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Challenger explosion (Kennedy Space Center, 1986) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image on January 28, 1986: The space shuttle Challenger exploded shortly after takeoff.
+  The number is from the Kennedy Space Center archives. The record is signed Kennedy Space Center. Source: Wikimedia Commons,
+  public domain. The source station record states: The O-ring of the right solid rocket booster failed, causing an explosion,
+  killing all seven crew members; the photo was taken a few seconds after the accident, and the tail flames of the main engine
+  and solid booster can be seen in the picture.
+
+  This is the darkest scene in the history of American spaceflight: the se'
+why_here_zh: 《Challenger explosion》（Kennedy Space Center，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Challenger explosion (Kennedy Space Center, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Challenger explosion，Kennedy Space Center
+- 年代/地区：1986-01-28，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Challenger explosion — Kennedy Space Center'
+- 'Date/region: 1986-01-28 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Challenger explosion](https://photo20c.chenhua.net/photos/1980s/auto-097ceddb-ed54a454.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Challenger explosion (Kenne
 
 ## English
 
-Challenger explosion (Kennedy Space Center, c. 1986) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Challenger explosion (Kennedy Space Center, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image on January 28, 1986: The space shuttle Challenger exploded shortly after takeoff. The number is from the Kennedy Space Center archives. The record is signed Kennedy Space Center. Source: Wikimedia Commons, public domain. The source station record states: The O-ring of the right solid rocket booster failed, causing an explosion, killing all seven crew members; the photo was taken a few seconds after the accident, and the tail flames of the main engine and solid booster can be seen in the picture.
+This is the darkest scene in the history of American spaceflight: the seven-person crew included teacher McAuliffe, and the national live broadcast made the disaster a collective memory. The images themselves are archives and evidence—investigations rely on such images to reconstruct the accident sequence second by second.
+Stop watching this image for a few seconds and look for details: the abnormality of the tail flame was seen before the explosion - some truths can only be read by slowing down.
+Supplement: The tail flame in the picture is bright white, and the smoke trails draw long marks in the blue sky; the frame is an archive image of the Kennedy Space Center, and the number can be found in the record field.

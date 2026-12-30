@@ -89,14 +89,42 @@ note: '一张 1975 年 7 月的航天影像档案：阿波罗-联盟测试计划
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apoll》，作者或署名为作者不详（源站未著录），年代著录为1975-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow,  (the attributed
-  maker, c. 1975) is a photographic print work from transregional contexts, placed within regional visual tradition and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project,
-  Soyuz Apoll (the attributed maker, 1975) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'An aerospace image file from July 1975: "Soyuz-Apollo Shadow, Artificial Solar Eclipse" shooting record in
+  the Apollo-Soyuz test program, No. AST-31-2611, from the U.S. National Archives and Records Administration (NARA), public
+  domain, author undocumented. The source station record retains complete technical parameters: Lap 57, 20:12:05 UTC, orbit
+  entry time 88 hours and 15 minutes, the camera is a Nikon 35mm single-lens reflex camera (NASA modified version), and the
+  film is 35mm Ektachrome.
+
+  The "artificial solar eclipse" is a shooting initiative created by the crew: letting the spacecraft bl'
+why_here_zh: 《AST-31-2611 - Apollo Soyuz Test Project - Apollo S》（作者不详（源站未著录），1975-07）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, S (作者不详（源站未著录）, 1975-07) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：AST-31-2611 - Apollo Soyuz Test Project ，作者不详（源站未著录）
+- 年代/地区：1975-07，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: AST-31-2611 - Apollo Soyuz Test Project - Apollo S — 作者不详（源站未著录）'
+- 'Date/region: 1975-07 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:AST-31-2611_-_Apollo_Soyuz_Test_Project_-_Apollo_Soyuz_Test_Project%2C_Soyuz_Apollo_Shadow%2C_Artificial_Solar_Eclipse_%28MA-148%29_-_NARA_-_16634529.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow, Artificial Solar Eclipse (MA-148) - NARA - 16634529](https://photo20c.chenhua.net/photos/1970s/auto-f380bbb6-abac6615.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, AST-31-2611 - Apollo Soyuz 
 
 ## English
 
-AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apollo Shadow,  (the attributed maker, c. 1975) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, AST-31-2611 - Apollo Soyuz Test Project - Apollo Soyuz Test Project, Soyuz Apoll (the attributed maker, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An aerospace image file from July 1975: "Soyuz-Apollo Shadow, Artificial Solar Eclipse" shooting record in the Apollo-Soyuz test program, No. AST-31-2611, from the U.S. National Archives and Records Administration (NARA), public domain, author undocumented. The source station record retains complete technical parameters: Lap 57, 20:12:05 UTC, orbit entry time 88 hours and 15 minutes, the camera is a Nikon 35mm single-lens reflex camera (NASA modified version), and the film is 35mm Ektachrome.
+The "artificial solar eclipse" is a shooting initiative created by the crew: letting the spacecraft block the sun by itself and photographing the silhouette of another spacecraft in the sunlight - in orbit, occlusion can be designed. The value of this frame file lies in the parameters: every exposure is registered, and the accuracy of the file itself is part of the history of the mission.
+To see this frame record, read the parameter list first: The traces of camera modification indicate that NASA specially adjusted the equipment for this joint mission.
+Supplement: The picture is an archive record, the technical parameter list is complete, and traces of camera modification are visible; the frame number AST-31-2611 is from the NARA archives.

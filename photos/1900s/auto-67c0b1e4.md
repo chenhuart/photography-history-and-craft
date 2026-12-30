@@ -83,14 +83,42 @@ note: '一张约 1900 至 1910 年的黑白纪实照片：一个家庭在自家�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 46091 Family portrait, 1900-1910》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, c. 1900) is a photographic print
-  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A black and white documentary photograph of a family posing in front of a backdrop on their porch, circa
+  1900-1910, John Oxley Library, State Library of Queensland, accession number StateLibQld 1 46091, public domain. The source
+  record states: A family poses for a group photo in front of a fabric backdrop on the porch of a residence in the early 20th
+  century.
+
+  Family portraits were the most popular type of photography at the turn of the century: backdrops, porches, and residential
+  steps were the three main backgrounds for family photos. The poses—standing, sitting, and supporting—had a fixed fa'
+why_here_zh: 《StateLibQld 1 46091 Family portrait, 1900-1910》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, 1900) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 46091 Family portrait, 190，State Library of Queensland
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 46091 Family portrait, 1900-1910 — State Library of Queensland'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_46091_Family_portrait,_1900-1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 46091 Family portrait, 1](https://photo20c.chenhua.net/photos/1900s/auto-67c0b1e4-e6a911d1.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 46091 Family 
 
 ## English
 
-StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, StateLibQld 1 46091 Family portrait, 1900-1910 (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph of a family posing in front of a backdrop on their porch, circa 1900-1910, John Oxley Library, State Library of Queensland, accession number StateLibQld 1 46091, public domain. The source record states: A family poses for a group photo in front of a fabric backdrop on the porch of a residence in the early 20th century.
+Family portraits were the most popular type of photography at the turn of the century: backdrops, porches, and residential steps were the three main backgrounds for family photos. The poses—standing, sitting, and supporting—had a fixed family grammar, and the seating of children and the standing of parents were particular. The value of this photo lies in its type: a Queensland family put their dignity and order into this photo; the porch is the transition zone between home and street. Choosing to take photos there is tantamount to announcing to the camera that "this is our home." Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the creases of the backdrop and the wooden pillars of the porch: the background of the family photo is not a decoration, but a spatial statement of the three words "our home".

@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的印刷品文献《Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895》，作者或署名为Not
   credited，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by Not credited, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land,
-  ca. 1895 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件印刷品样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy
-  Land, ca. 1895 (Not credited, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photochrom print circa 1890-1900: Panoramic view of Damascus with the Minaret of the Bride in front. The
+  author of the record is unknown (the source site is not documented). It is open through Wikimedia Commons and is in the
+  public domain. It is stored in the Library of Congress, reproduction number LC-DIG-ppmsca-02668, call number LOT 13424,
+  no. 029. The medium is described as photomechanical print (Photochrom, color), which is a color printing of black and white
+  negative film separation and overprinting.
+
+  The Bride''s Minaret is one of the three minarets of the Umayyad Mosque in Damascus. Th'
+why_here_zh: 《Flickr - …trialsanderrors - Minaret of the Bride, 》（Not credited，1890）为西亚·北非序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, (Not credited, 1890) adds a 印刷品 sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Flickr - …trialsanderrors - Minaret of t，Not credited
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：印刷品，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flickr - …trialsanderrors - Minaret of the Bride,  — Not credited'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 印刷品 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Minaret_of_the_Bride,_Damascus,_Holy_Land,_ca._1895.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 印刷品 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件印刷品样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895](https://photo19c.chenhua.net/photos/1890s/auto-a34c2a54-19dd5664.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the West Asia and North Africa sequence, Flickr - …trialsander
 
 ## English
 
-Created around 1890 by Not credited, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Flickr - …trialsanderrors - Minaret of the Bride, Damascus, Holy Land, ca. 1895 (Not credited, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photochrom print circa 1890-1900: Panoramic view of Damascus with the Minaret of the Bride in front. The author of the record is unknown (the source site is not documented). It is open through Wikimedia Commons and is in the public domain. It is stored in the Library of Congress, reproduction number LC-DIG-ppmsca-02668, call number LOT 13424, no. 029. The medium is described as photomechanical print (Photochrom, color), which is a color printing of black and white negative film separation and overprinting.
+The Bride's Minaret is one of the three minarets of the Umayyad Mosque in Damascus. The original site of the mosque was the Christian Church of St. John and the Roman Temple of Jupiter. It was renamed "The Bride" after the 17th century. The cascading history of Damascus's city is written on this tower. Photochrom marketed famous Near Eastern cities in color prints in the 1890s, and the "Oasis and Minaret" of Damascus was its signature theme; this frame is collected by the Library of Congress, indicating that it came from a published atlas or travel souvenir.
+When looking at this print, first look for the outline of the minaret and mosque: the towers and courtyard of the Umayyad Mosque are the main body of the picture; then look at the spread of the city - the rooftops and palm trees of Damascus form an oasis plain; finally, look at the overprint color: Photochrom's ocher wall and blue sky contrast, which is its signature color and a commercialized style of "oriental landscape".

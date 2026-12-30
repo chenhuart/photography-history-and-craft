@@ -84,13 +84,42 @@ note: '一帧 1990 年的航天影像：哈勃空间望远镜仍被「发现号�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)》，作者或署名为NASA，年代著录为1990。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) by NASA (c. 1990) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)
-  (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A space image from 1990: The Hubble Space Telescope is still held by the "Discovery" robotic arm, with the
+  Earth 332 nautical miles below in the background. The source standing record states that at this time, the telescope has
+  deployed one solar wing and the second has not yet deployed. The image was taken with a 35mm camera through the porthole.
+  The record is signed NASA, public domain.
+
+  The composition of this image is a "triple structure": robotic arm, telescope, and earth. The robotic arm is an extension
+  of human beings, the telescope is a machine, and the Earth is the background and desti'
+why_here_zh: 《Hubble Space Telescope Deployment from Shuttle Dis》（NASA，1990）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) (NASA, 1990) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hubble Space Telescope Deployment from S，NASA
+- 年代/地区：1990，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hubble Space Telescope Deployment from Shuttle Dis — NASA'
+- 'Date/region: 1990 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_Deployment_from_Shuttle_Discovery_(27512135784).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hubble Space Telescope Deployment from Shuttle Discovery (27512135784)](https://photo20c.chenhua.net/photos/1990s/auto-dba461fe-7b5b5302.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Hubble Space Telescope Depl
 
 ## English
 
-Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) by NASA (c. 1990) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Hubble Space Telescope Deployment from Shuttle Discovery (27512135784) (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1990: The Hubble Space Telescope is still held by the "Discovery" robotic arm, with the Earth 332 nautical miles below in the background. The source standing record states that at this time, the telescope has deployed one solar wing and the second has not yet deployed. The image was taken with a 35mm camera through the porthole. The record is signed NASA, public domain.
+The composition of this image is a "triple structure": robotic arm, telescope, and earth. The robotic arm is an extension of human beings, the telescope is a machine, and the Earth is the background and destination—a device created to observe the universe, being held up by another machine above the planet it serves. The distance of 332 nautical miles is compressed into a background in the image. The sense of scale is a specialty of aerospace photography.
+When looking at this image, first look for the unfolded and unexpanded solar wings: between opening and closing, the "life state" of the telescope is clearly captured.
+Supplement: In the picture, a robotic arm grasps the telescope, with the earth below in the background, and a solar wing has been deployed; the frame is from NASA archive images.

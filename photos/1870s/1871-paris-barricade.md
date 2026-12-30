@@ -85,12 +85,42 @@ note: '一张 1871 年的纪实照片：巴黎公社期间的卡斯蒂廖内街�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《卡斯蒂廖内街的街垒》，作者或署名为Braquehais, Auguste Bruno，年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1871 and attributed to Braquehais, Auguste Bruno, 卡斯蒂廖内街的街垒 uses photographic print to address
-  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1871: the barricades of rue de Castiglione, 1st arrondissement during the Paris
+  Commune. The record is signed or attributed to Auguste Bruno Braquehais (Dieppe 1823–La Selle Saint-Cloud 1875) and is now
+  in the Bibliothèque Historique de Paris (No. PH20145), open under CC0.
+
+  The original station record states that in 1871, the barricade was located in Castiglione Street in the 1st District, with
+  two other nicknames - "Commune: Castiglione Street Barricade" and "San Corentin Street Barricade". Barricades are temporary
+  fortifications built with paving stones and furniture.'
+why_here_zh: 《卡斯蒂廖内街的街垒》（Braquehais, Auguste Bruno，1871）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：卡斯蒂廖内街的街垒，Braquehais, Auguste Bruno
+- 年代/地区：1871，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 卡斯蒂廖内街的街垒 — Braquehais, Auguste Bruno'
+- 'Date/region: 1871 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:La_Commune_1871._Barricade_rue_de_Castiglione,_1er_arrondissement,_Paris._PH20145.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1871, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![卡斯蒂廖内街的街垒](https://photo19c.chenhua.net/photos/1870s/1871-paris-barricade-11e748b4.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the Europe sequence, 卡斯蒂廖内街的街垒 (Braquehais, Au
 
 ## English
 
-Dated around 1871 and attributed to Braquehais, Auguste Bruno, 卡斯蒂廖内街的街垒 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, 卡斯蒂廖内街的街垒 (Braquehais, Auguste Bruno, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1871: the barricades of rue de Castiglione, 1st arrondissement during the Paris Commune. The record is signed or attributed to Auguste Bruno Braquehais (Dieppe 1823–La Selle Saint-Cloud 1875) and is now in the Bibliothèque Historique de Paris (No. PH20145), open under CC0.
+The original station record states that in 1871, the barricade was located in Castiglione Street in the 1st District, with two other nicknames - "Commune: Castiglione Street Barricade" and "San Corentin Street Barricade". Barricades are temporary fortifications built with paving stones and furniture. They were the most common traces of events on the streets during the Paris Commune. From March to May 1871, the Paris Commune confronted the government on more than 70 barricades. Braquehais was one of the first photographers to take pictures of the barricades. The photos mostly showed stones, wood and street scenes. There were no charges, only the daily life of building fortifications. The longest period of the uprising was actually waiting.
+When looking at this photo, first look for the materials of the barricade: the mixed stacking of paving stones, door panels, and furniture is the entrance to a city’s defense method; the street names have remained, but the people who built the stones have not.

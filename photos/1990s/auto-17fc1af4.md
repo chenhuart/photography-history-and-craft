@@ -84,12 +84,42 @@ note: '一帧 1997 年的航天影像：火星探路者号着陆后传回的马�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Pathfinder on Mars (apod)》，作者或署名为NASA，年代著录为1997。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1997 by NASA, Pathfinder on Mars (apod) belongs to the visual tradition of transregional contexts
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1997，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Pathfinder on Mars (apod) (NASA, 1997) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1997 spaceflight image: a mosaic of images returned after the Mars Pathfinder landing. The source station
+  record states: On July 4, 1997, the probe relied on parachutes, airbags, and thrust rockets to bounce on the surface of
+  Mars at least 15 times like a "big wave" before stopping (10:07 a.m. PDT); after the airbag landing was completed, the Pathfinder
+  transmitted back this color puzzle. The record is signed JPL/NASA, public domain.
+
+  Airbag landing was a new solution at the time: the surface of Mars was rugged, and the airbag turned a "hard landing" into
+  a "soft bounce", eliminating the need'
+why_here_zh: 《Pathfinder on Mars (apod)》（NASA，1997）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pathfinder on Mars (apod) (NASA, 1997) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pathfinder on Mars (apod)，NASA
+- 年代/地区：1997，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Pathfinder on Mars (apod) — NASA'
+- 'Date/region: 1997 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Pathfinder_on_Mars_(apod).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1997, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1997，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pathfinder on Mars (apod)](https://photo20c.chenhua.net/photos/1990s/auto-17fc1af4-21ce2ee6.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Pathfinder on Mars (apod) (
 
 ## English
 
-Created around 1997 by NASA, Pathfinder on Mars (apod) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Pathfinder on Mars (apod) (NASA, 1997) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1997 spaceflight image: a mosaic of images returned after the Mars Pathfinder landing. The source station record states: On July 4, 1997, the probe relied on parachutes, airbags, and thrust rockets to bounce on the surface of Mars at least 15 times like a "big wave" before stopping (10:07 a.m. PDT); after the airbag landing was completed, the Pathfinder transmitted back this color puzzle. The record is signed JPL/NASA, public domain.
+Airbag landing was a new solution at the time: the surface of Mars was rugged, and the airbag turned a "hard landing" into a "soft bounce", eliminating the need for a complex landing leg structure. Pathfinder thus brought a small robot, Sojourner, mankind's first Mars rover. The shooting location of this frame is on Mars: the camera is on the probe itself, and it is the first panorama taken "standing on another planet".
+When looking at this image, look for the horizon first: the horizon of another planet is rusty red - when the perspective changes, the ground changes.
+Supplement: The picture is a mosaic, the sky at the horizon is light orange, and the ground is scattered with gravel; the frames are from JPL archive images.

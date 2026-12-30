@@ -73,14 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: aec827ae6557e273d7df08f550d141231a18239f6a38e25fc77a65cd99ef2002
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《伦敦婚礼纪实》，作者或署名为Jayrowden，年代著录为2010-03-27 21:38:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, c. 2010) is a photographic print
-  work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2010-03-27 21:38:28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo of a London wedding taken on March 27, 2010: the ceremony scene through the lens of Jay
+  Rowden - record signed by Jayrowden, sourced from Wikimedia Commons, licensed under CC BY-SA 4.0, and is a frame in the
+  author''s "Creative Wedding Documentary" series.
+
+  The key word in the original note is "sequence": the ceremony, the crowd and the details are all in place - a complete narrative
+  of a small event, from entry to farewell. Documentary is not a single photo, but a sequence with origin and rhythm: the
+  characters have their own backgrounds, and the scenes have their origins. A'
+why_here_zh: 《伦敦婚礼纪实》（Jayrowden，2010-03-27 21:38:28）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010-03-27 21:38:28) adds a 彩色照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：伦敦婚礼纪实，Jayrowden
+- 年代/地区：2010-03-27 21:38:28，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jay Rowden creative wedding reportage photography  — Jayrowden'
+- 'Date/region: 2010-03-27 21:38:28 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2010-03-27 21:38:28, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +122,7 @@ why_here_en: In the Europe sequence, Jay Rowden creative wedding reportage photo
 
 ## English
 
-Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, c. 2010) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Jay Rowden creative wedding reportage photography London-2.jpg (Jayrowden, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of a London wedding taken on March 27, 2010: the ceremony scene through the lens of Jay Rowden - record signed by Jayrowden, sourced from Wikimedia Commons, licensed under CC BY-SA 4.0, and is a frame in the author's "Creative Wedding Documentary" series.
+The key word in the original note is "sequence": the ceremony, the crowd and the details are all in place - a complete narrative of a small event, from entry to farewell. Documentary is not a single photo, but a sequence with origin and rhythm: the characters have their own backgrounds, and the scenes have their origins. A single photo is just a dot, and when connected together, it is a thread. The original note also used the analogy of a mule road - behind a documentary portrait is also a complete road.
+Wedding documentary is a category in documentary photography that seems to have the lowest threshold, but actually tests organizational skills the most: it requires the photographer to take into account the big scene, character relationships and detailed close-ups during the ceremony process, so that the entire set of photos can tell the story of the whole day.
+When looking at this photo, first look for the narrative level: where is the ceremony, where are the people standing, and in which corner are the details hidden? Then think about what role this single frame plays in the entire wedding sequence.

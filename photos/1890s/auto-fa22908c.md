@@ -86,14 +86,41 @@ note: '一张 1893 年的纪实照片：「Approach and Portico of the Transport
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Approach and Portico of the Transportation Building - Chicago World's Fair 1893》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1893 by Aussie~mobs, Approach and Portico of the Transportation Building - Chicago World''s
-  Fair 1893 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Approach and Portico of the Transportation Building - Chicago World's Fair 1893
-  (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1893 documentary photo: “Approach and Portico of the Transportation Building – Chicago World’s Fair”—the
+  entrance and portico of the Transportation Building at the Chicago World’s Fair. From the Exhibition Catalog of the World''s
+  Fair by J. W. Buel, published by the Historical Publishing Company, January 1894, in the public domain via Wikimedia Commons.
+
+  The Transportation Pavilion was one of the main venues of the 1893 Columbian Exposition, displaying transportation technologies
+  such as railways, automobiles, and shipping. In an era when railways had just formed a continental network, "trans'
+why_here_zh: 《Approach and Portico of the Transportation Buildin》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Approach and Portico of the Transportation Building - Chicago World's  (Aussie~mobs, 1893) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Approach and Portico of the Transportati，Aussie~mobs
+- 年代/地区：1893，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Approach and Portico of the Transportation Buildin — Aussie~mobs'
+- 'Date/region: 1893 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Approach_and_Portico_of_the_Transportation_Building_-_Chicago_World%27s_Fair_1893.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Approach and Portico of the Transporta](https://photo19c.chenhua.net/photos/1890s/auto-fa22908c-d4c23c4f.jpg)
@@ -106,6 +133,6 @@ why_here_en: In the North America sequence, Approach and Portico of the Transpor
 
 ## English
 
-Created around 1893 by Aussie~mobs, Approach and Portico of the Transportation Building - Chicago World's Fair 1893 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Approach and Portico of the Transportation Building - Chicago World's Fair 1893 (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1893 documentary photo: “Approach and Portico of the Transportation Building – Chicago World’s Fair”—the entrance and portico of the Transportation Building at the Chicago World’s Fair. From the Exhibition Catalog of the World's Fair by J. W. Buel, published by the Historical Publishing Company, January 1894, in the public domain via Wikimedia Commons.
+The Transportation Pavilion was one of the main venues of the 1893 Columbian Exposition, displaying transportation technologies such as railways, automobiles, and shipping. In an era when railways had just formed a continental network, "transportation" itself was the face of national strength. The main entrance and porch were the first impression of the World Expo, so the building was photographed with special solemnity. This expo is famous for its "White City" plan. The unified classical facade gives every architectural photo a sense of order.
+When looking at this photo, first look for the columns and arches of the porch, and then look at the crowds gathering and dispersing at the entrance. The highlight of the venue photos is how the building guides the flow of people, and how the flow of people confirms the scale of the building. ——The distribution space in front of the Transportation Pavilion is the artery of the World Expo. This photo records the entrance to the artery: the porch, steps and flow of people constitute the facade economics of an exhibition hall.

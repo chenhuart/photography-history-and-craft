@@ -84,14 +84,42 @@ note: '一张约 1912 年的照片：飞行员 Howard Gill 驾驶莱特双翼机
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 by the attributed maker (c.
-  1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912
-  CHS-11713 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A circa 1912 photo of pilot Howard Gill flying a Wright biplane during the Dominguez Hills Flying Rally.
+  Record without author, open through Wikimedia Commons, public domain; source website description: A large biplane is flying
+  forward in the center, with double wide wings and counter-rotating propellers. Gill is sitting in the center right position
+  of the fuselage. A large number of spectators and early vehicles are gathered on the ground.
+
+  Howard Gill was synonymous with Farnum Fish as a frequent flyer at California flying rallies in the 1910s; the Wright biplane''s
+  contrarotating propulsion'
+why_here_zh: 《Howard Gill in a Wright biplane at the Dominguez H》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 C (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Howard Gill in a Wright biplane at the D，作者不详（源站未著录）
+- 年代/地区：1912，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Howard Gill in a Wright biplane at the Dominguez H — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Howard_Gill_in_a_Wright_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11713.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713](https://photo20c.chenhua.net/photos/1910s/auto-acc01546-13863121.jpg)
@@ -104,6 +132,6 @@ Howard Gill 与 Farnum Fish 等同为 1910 年代加州飞行集会的常客飞�
 
 ## English
 
-Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Howard Gill in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11713 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1912 photo of pilot Howard Gill flying a Wright biplane during the Dominguez Hills Flying Rally. Record without author, open through Wikimedia Commons, public domain; source website description: A large biplane is flying forward in the center, with double wide wings and counter-rotating propellers. Gill is sitting in the center right position of the fuselage. A large number of spectators and early vehicles are gathered on the ground.
+Howard Gill was synonymous with Farnum Fish as a frequent flyer at California flying rallies in the 1910s; the Wright biplane's contrarotating propulsion layout (the propellers rotate in opposite directions to counteract torque) was typical of early aeronautical engineering. This photo records the moment in flight, and the audience and vehicles on the ground provide the coordinates of the times - people in the air and people on the ground together form a complete picture of an aviation show.
+Source is Wikimedia Commons, public domain. When looking at this photo, first look for the relationship between the propellers and the wings: the pusher twin propellers are behind the fuselage, as opposed to the pull-in layout of later generations. This difference in layout is an intuitive clue to judge the age of early aircraft photos; then look at the orientation of the people on the ground, everyone's heads are tilted in the same direction.

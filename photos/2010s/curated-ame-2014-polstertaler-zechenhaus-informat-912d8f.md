@@ -143,6 +143,17 @@ audit:
   reason: CC BY 3.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Johamar
+  date_original: '2014-06-18'
+  source_year: 2014
+  license: CC BY 3.0
+  object_name: Polstertaler Zechenhaus - Informationstafel Erzabfuhrwege 2014-06
+  description: 'Informationstafel zu den Erzabfuhrwegen. Standort der Tafel: An der Wegekreuzung etwa 40 m nordwestlich vom
+    Zechenhaus. Der Text lautet: „Das in den Gruben gewonnene erzhaltige Gestein mußte vor dem Ausschmelzen des Metalles vom
+    tauben, d. '
 ---
 
 ## 中文

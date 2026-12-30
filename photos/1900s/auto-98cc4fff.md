@@ -88,14 +88,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or b》，作者或署名为State
   Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by State Library of Queensland, StateLibQld 2 197243 Young boy posing for a photograph
-  with his baby sister or brother, 19 belongs to the visual tradition of transregional contexts and is rendered in photographic
-  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 2 197243 Young boy posing for a photograph with his baby
-  sister or b (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a
-  point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from the 1900s to 1910s of a young boy posing with his infant brother or sister, the boy wearing
+  a sailor suit and sitting on a chair, the baby nestled in a pillow in the chair, from the collection of the John Oxley Library,
+  State Library of Queensland, Australia, accession number StateLibQld 2 197243, in the public domain via Wikimedia Commons.
+  The source website description only gives the relationship between the characters and clothing characteristics, and the
+  shooting location and author are unknown.
+
+  Sailor uniform is a classic style of children''s clothing at the turn of the c'
+why_here_zh: 《StateLibQld 2 197243 Young boy posing for a photog》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 2 197243 Young boy posing for a photograph with his baby s (State Library of Queensland, 1900) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 2 197243 Young boy posing fo，State Library of Queensland
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 2 197243 Young boy posing for a photog — State Library of Queensland'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_2_197243_Young_boy_posing_for_a_photograph_with_his_baby_sister_or_brother,_1900-1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 1900-1910](https://photo20c.chenhua.net/photos/1900s/auto-98cc4fff-2e4b255b.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, StateLibQld 2 197243 Young 
 
 ## English
 
-Created around 1900 by State Library of Queensland, StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or brother, 19 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, StateLibQld 2 197243 Young boy posing for a photograph with his baby sister or b (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from the 1900s to 1910s of a young boy posing with his infant brother or sister, the boy wearing a sailor suit and sitting on a chair, the baby nestled in a pillow in the chair, from the collection of the John Oxley Library, State Library of Queensland, Australia, accession number StateLibQld 2 197243, in the public domain via Wikimedia Commons. The source website description only gives the relationship between the characters and clothing characteristics, and the shooting location and author are unknown.
+Sailor uniform is a classic style of children's clothing at the turn of the century. Influenced by navy clothing, it is widely popular among boys from middle-class families in Europe, America and Australia. The composition of this photo is simple and specific: the brother is sitting on a chair, the baby is on the pillow, and the two are in the same frame - the source recording is not even sure of the gender of the baby (sister or brother). This uncertainty is the norm in family image archives: information is lost over time, but the picture remains. The State Library of Queensland's collection forms part of Australia's history of domestic images.
+Public domain means free to copy. Most of these photos come from donations from family albums, recording the daily warmth of ordinary families.
+When looking at this photo, first look for the positional relationship between the boy and the baby, and then think about the sailor suit - in childhood in the early 20th century, even the clothes had uniform styles across countries.

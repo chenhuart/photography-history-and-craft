@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1a487a84bcdbd62aeb7a47522133055a1113ee66d3e2438cf604d1ae66d4774b
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《湖上的银河倒影》，作者或署名为Giles Laurent，年代著录为Taken on 1 August 2022, 02:18:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2022 by Giles Laurent, 036 Milky Way during Perseids seen from Oeschinensee with water reflections
-  Photo by Giles belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 1 August 2022, 02:18:47，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Phot (Giles
-  Laurent, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photo taken at 2:18 a.m. on August 1, 2022: the Perseid Meteor Shower Milky Way over Lake Oeschinen, photographed
+  by Giles Laurent, licensed under CC BY-SA 4.0; the title of the source site fully describes the time, place, and theme.
+
+  The original note reads "A perfect answer to a long exposure night scene": a long exposure captures both the starlight and
+  the reflection on the lake surface. High sensitivity, wide aperture and starry sky tracking are the three-piece package
+  for Milky Way photography; the Milky Way reflection on the lake has an additional layer of water reflection, and the expo'
+why_here_zh: 《湖上的银河倒影》（Giles Laurent，Taken on 1 August 2022, 02:18:47）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 036 Milky Way during Perseids seen from Oeschinensee with water reflec (Giles Laurent, Taken on 1 August 2022,
+  02:18:47) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：湖上的银河倒影，Giles Laurent
+- 年代/地区：Taken on 1 August 2022, 02:18:47，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 036 Milky Way during Perseids seen from Oeschinens — Giles Laurent'
+- 'Date/region: Taken on 1 August 2022, 02:18:47 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 1 August 2022, 02:18:47, for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +121,7 @@ why_here_en: In the Europe sequence, 036 Milky Way during Perseids seen from Oes
 
 ## English
 
-Created around 2022 by Giles Laurent, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 036 Milky Way during Perseids seen from Oeschinensee with water reflections Phot (Giles Laurent, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken at 2:18 a.m. on August 1, 2022: the Perseid Meteor Shower Milky Way over Lake Oeschinen, photographed by Giles Laurent, licensed under CC BY-SA 4.0; the title of the source site fully describes the time, place, and theme.
+The original note reads "A perfect answer to a long exposure night scene": a long exposure captures both the starlight and the reflection on the lake surface. High sensitivity, wide aperture and starry sky tracking are the three-piece package for Milky Way photography; the Milky Way reflection on the lake has an additional layer of water reflection, and the exposure must take into account both the star points and the reflection - the star points must be bright enough and the reflection must be clear enough. The two requirements for exposure often conflict, which is the difficulty of long exposure composition. Light painting is the active use of light in slow shutter, and it belongs to the same training spectrum of night scene long exposure as starry sky long exposure.
+The reflection of the Milky Way on the lake has an additional layer of water reflection. The exposure must take into account both the star points and the reflection - the star points must be bright enough and the reflection must be clear enough. The two exposure requirements often conflict, which is the difficulty of long exposure composition.
+When looking at this photo, first look for the reflection: is the mirror image of the Milky Way in the water complete? Reflection is the second layer of exposure, and taking a good shot of it is twice as difficult as shooting the starry sky alone.

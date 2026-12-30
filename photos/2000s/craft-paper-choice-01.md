@@ -70,12 +70,40 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 488fd8f12e34f07096e569790d6f9af5d0b2393fbdf8b31ff0bc2411597c2a6b
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ORWO 相纸包装》，作者或署名为No machine-readable author provided. Mar，年代著录为23 March 2006 (original
   upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2006 by No machine-readable author provided. Marcela assum, Fotopapier-orwo.jpg belongs to
-  the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为23 March 2006 (original upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Fotopapier-orwo.jpg (No machine-readable author provided. Mar, 2006) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of ORWO photo paper packaging taken by Marcela (presumed) on March 23, 2006: Record from English
+  Wikipedia, source Wikimedia Commons, licensed CC BY-SA 3.0. The picture shows the packaging of ORWO photo paper - the photo
+  paper product line of the old East German factory: ORWO is the official film and photo paper brand of the German Democratic
+  Republic (East Germany). Photos and film films were part of East Germany''s export industry during the Cold War. The brand,
+  name and weight on the packaging are first-hand information for "paper selection" in the darkroom. The identity of paper
+  beg'
+why_here_zh: 《ORWO 相纸包装》（No machine-readable author p，23 March 2006 (original upload date)）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fotopapier-orwo.jpg (No machine-readable author provided, 23 March 2006 (original upload date)) adds a 彩色照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ORWO 相纸包装，No machine-readable author pro
+- 年代/地区：23 March 2006 (original upload date)，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fotopapier-orwo.jpg — No machine-readable author provided'
+- 'Date/region: 23 March 2006 (original upload date) — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fotopapier-orwo.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 23 March 2006 (original upload date), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +115,5 @@ why_here_en: In the Europe sequence, Fotopapier-orwo.jpg (No machine-readable au
 
 ## English
 
-Created around 2006 by No machine-readable author provided. Marcela assum, Fotopapier-orwo.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Fotopapier-orwo.jpg (No machine-readable author provided. Mar, 2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of ORWO photo paper packaging taken by Marcela (presumed) on March 23, 2006: Record from English Wikipedia, source Wikimedia Commons, licensed CC BY-SA 3.0. The picture shows the packaging of ORWO photo paper - the photo paper product line of the old East German factory: ORWO is the official film and photo paper brand of the German Democratic Republic (East Germany). Photos and film films were part of East Germany's export industry during the Cold War. The brand, name and weight on the packaging are first-hand information for "paper selection" in the darkroom. The identity of paper begins with the packaging. The choice of photo paper starts with the brand, name and weight on the packaging. Photo paper is the final step in the output: glossy, matte, suede, fiber-based, each with different contrasts and textures; the sample albums of ORWO and Ilford are the basis for selection in the darkroom - for the same image, changing the paper means changing the temperament; choosing paper means choosing "how you want this photo to be seen."
+For this photo, first read the information on the packaging: brand, name and weight - first-hand information for paper selection; then think about the history of ORWO - the sense of age of East German industrial products is itself a reason for choice.

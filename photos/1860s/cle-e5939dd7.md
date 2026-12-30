@@ -75,12 +75,42 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. Sir Hugh Rose's Bungalow at Mahasso》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. Sir Hugh Rose's Bungalow at Mahasso uses photographic
-  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: Sir Hugh Rose''s villa at Mahasso, Shimla.
+  Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No.
+  2024.5.8), open under CC0.
+
+  Bourne’s images of Shimla are dominated by photographs of residences: summer villas were the stage of colonial society,
+  and photographing residences is equivalent to recording the living style of a class. Mahaso is the name of a place near
+  Shimla, and Hugh Ross is a British official. The photo is of his villa, which is also a sample of the l'
+why_here_zh: 《Shimla. Sir Hugh Rose's Bungalow at Mahasso》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Shimla. Sir Hugh Rose's Bungalow at Maha，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Shimla. Sir Hugh Rose''s Bungalow at Mahasso — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.8
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Shimla. Sir Hugh Rose's Bungalow at Mahasso](https://photo19c.chenhua.net/photos/1860s/cle-e5939dd7-e541e681.jpg)
@@ -93,6 +123,6 @@ Bourne 的西姆拉影像里，住宅照片占很大比重：避暑地的别墅�
 
 ## English
 
-Dated around 1863 and attributed to Samuel Bourne, Shimla. Sir Hugh Rose's Bungalow at Mahasso uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Shimla. Sir Hugh Rose's Bungalow at Mahasso (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of South Asia taken between 1863 and 1870: Sir Hugh Rose's villa at Mahasso, Shimla. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.8), open under CC0.
+Bourne’s images of Shimla are dominated by photographs of residences: summer villas were the stage of colonial society, and photographing residences is equivalent to recording the living style of a class. Mahaso is the name of a place near Shimla, and Hugh Ross is a British official. The photo is of his villa, which is also a sample of the life of British hill society: houses, gardens, and mountains outside the window. The source website records do not provide details, but the value of this type of photos lies in their "daily nature": what they record is not big events, but how daily life is put into the mountains and confirmed by the camera.
+When looking at this photo, first look at the relationship between the building and the mountain: how the villa takes advantage of the slope, and which directions the doors and windows face; then look at the gardens and roads - the environment in the house photos often tells more about the era than the house itself.

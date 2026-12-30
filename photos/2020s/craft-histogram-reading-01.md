@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1262f9cbe133735ebc4799a106fbecb07e7d7ca520a754bf0184f87c67edc5c4
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 A7R IV 背面视图》，作者或署名为Franz van Duns，年代著录为2021-02-19 15:23:40。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2021 by Franz van Duns, Sony Alpha 7R IV rear view from elevated position, display extended.jpg
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-02-19 15:23:40，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sony Alpha 7R IV rear view from elevated position, display extended.jpg
-  (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo taken on the afternoon of February 19, 2021: Back view of Sony A7R IV, flip screen unfolded - photo
+  by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site is "Back view of A7R IV raised and overlooked,
+  screen unfolded".
+
+  The original note reads "the standard posture for reading histograms in the digital age": call up the histogram to check
+  exposure during playback. The histogram is an objective reading of exposure: the left end is the shadow, the right end is
+  the highlight, and the peak to the right indicates adequate exposure (under the premise of not overexposing'
+why_here_zh: 《索尼 A7R IV 背面视图》（Franz van Duns，2021-02-19 15:23:40）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sony Alpha 7R IV rear view from elevated position, display extended.jp (Franz van Duns, 2021-02-19 15:23:40)
+  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：索尼 A7R IV 背面视图，Franz van Duns
+- 年代/地区：2021-02-19 15:23:40，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sony Alpha 7R IV rear view from elevated position, — Franz van Duns'
+- 'Date/region: 2021-02-19 15:23:40 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_rear_view_from_elevated_position,_display_extended.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-02-19 15:23:40, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Sony Alpha 7R IV rear view 
 
 ## English
 
-Created around 2021 by Franz van Duns, Sony Alpha 7R IV rear view from elevated position, display extended.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Sony Alpha 7R IV rear view from elevated position, display extended.jpg (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of February 19, 2021: Back view of Sony A7R IV, flip screen unfolded - photo by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site is "Back view of A7R IV raised and overlooked, screen unfolded".
+The original note reads "the standard posture for reading histograms in the digital age": call up the histogram to check exposure during playback. The histogram is an objective reading of exposure: the left end is the shadow, the right end is the highlight, and the peak to the right indicates adequate exposure (under the premise of not overexposing); the histogram on the body screen is more reliable than the playback image - the screen brightness can be deceiving, but the histogram cannot.
+To look at this backside photo, first look for the histogram on the screen: Is the mountain to the right or to the left? The screen brightness will deceive, but the histogram will not. This is the objective basis for exposure judgment. The unfolded form of the flip screen is the standard posture for playback verification when the camera position is higher than the line of sight. The screen can be rotated, but the readings will not deceive.
+The photo itself records the action scene of "checking exposure": the back of the fuselage, the opened screen and the hand holding it are all in the shot at the same time - in the equipment record, this self-referential composition just illustrates the position of histogram playback in daily shooting.

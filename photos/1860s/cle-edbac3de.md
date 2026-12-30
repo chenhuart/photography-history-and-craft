@@ -77,14 +77,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Mausoleum of the Emperor Hoomayoon, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
   published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print
-  work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at
-  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph taken between 1865 and 1868 and published between 1869 and 1870: the tomb of Emperor Hoomayoon,
+  Delhi. Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection of the Cleveland
+  Museum of Art (No. 2022.58.15), open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. Humayun was the
+  second emperor of the Mughal Empire. His mausoleum is located in Delhi. It is a key stop in the transition from domed tombs
+  to the Taj Mahal in the history of Indian mausoleum architecture. The red'
+why_here_zh: 《Mausoleum of the Emperor Hoomayoon, Delhi》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds
+  a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mausoleum of the Emperor Hoomayoon, Delh，Louis-Théophile Marie Roussele
+- 年代/地区：1865–68, published 1869–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Mausoleum of the Emperor Hoomayoon, Delhi — Louis-Théophile Marie Rousselet'
+- 'Date/region: 1865–68, published 1869–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.58.15
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
+  periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mausoleum of the Emperor Hoomayoon, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-edbac3de-30f68db6.jpg)
@@ -97,6 +126,6 @@ why_here_en: In the South Asia sequence, Mausoleum of the Emperor Hoomayoon, Del
 
 ## English
 
-Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Mausoleum of the Emperor Hoomayoon, Delhi (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph taken between 1865 and 1868 and published between 1869 and 1870: the tomb of Emperor Hoomayoon, Delhi. Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection of the Cleveland Museum of Art (No. 2022.58.15), open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. Humayun was the second emperor of the Mughal Empire. His mausoleum is located in Delhi. It is a key stop in the transition from domed tombs to the Taj Mahal in the history of Indian mausoleum architecture. The red sandstone and marble, domes and courtyards constitute an early model of Mughal memorial architecture. In the 1860s, Rousselet took batches of Delhi's monuments into atlases. Such images were not only architectural records, but also materials to commemorate the rise and fall of the empire. Humayun's tomb in Delhi was one of the last monumental relics before the Mughals' rise to decline.
+Looking at this photo, first look for the relationship between the mausoleum and the courtyard: the depth of the porch and the height of the dome are the basic entrances to the Mughal mausoleum; then look at the inscriptions and geometric patterns - the decoration of Islamic mausoleums is mainly calligraphy and geometry, which is its identity.

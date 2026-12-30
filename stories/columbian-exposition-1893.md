@@ -46,6 +46,9 @@ chapters:
     caption: 世博会上的“牛仔”表演者。
   - id: auto-56cfd95b
     caption: 海地馆。
+quality_grade: C
+quality_score: 65
+quality_reviewed: '2026-12-30'
 ---
 
 1893 年 5 月 1 日，世界哥伦布纪念博览会在芝加哥开幕。它用“白城”展示工业、建筑和电力，也用“中途岛”展示来自世界各地的人和村落。博览会结束后，大多数白色建筑被拆除，部分在 1894 年的火灾中烧毁。

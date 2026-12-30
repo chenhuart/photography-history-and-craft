@@ -42,6 +42,9 @@ chapters:
     caption: 圣法兰西斯水坝 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 80
+quality_reviewed: '2026-12-30'
 ---
 
 圣弗朗西斯水坝（英语：St. Francis Dam），又称圣弗朗西斯基托坝（英语：San Francisquito Dam），是一座位于美国加利福尼亚州洛杉矶县北部圣弗朗西斯基托峡谷的重力拱坝，建造期间为1924年至1926年。 1928年，该坝发生溃坝事故，洪水造成至少431人死亡， 被认为是20世纪美国最严重的土木工程灾难之一，也是加利福尼亚州历史上造成第三大生命损失的事件。

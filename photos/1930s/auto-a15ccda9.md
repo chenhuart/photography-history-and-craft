@@ -82,12 +82,42 @@ note: '一张 1937 年 5 月 7 日的新闻照片：兴登堡号残骸的航拍�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg wreckage 1937》，作者或署名为Wide World Photos，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1937 and attributed to Wide World Photos, Hindenburg wreckage 1937 uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hindenburg wreckage 1937 (Wide World Photos, 1937) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A press photo from May 7, 1937: Aerial view of the wreckage of the Hindenburg. Photography from Wide World
+  Photos; source site description: This is an aerial photo of the wreckage of the Hindenburg taken the morning after the crash.
+  Image is in the public domain via Wikimedia Commons.
+
+  The main part of the picture is an aerial view of the wreckage: ground debris, possible rescue facilities and the site constitute
+  the scene; the aerial view makes the distribution of the wreckage clear at a glance - the next day''s aerial photography
+  is a continuation of the disaster investigation and reporting, a'
+why_here_zh: 《Hindenburg wreckage 1937》（Wide World Photos，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hindenburg wreckage 1937 (Wide World Photos, 1937) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hindenburg wreckage 1937，Wide World Photos
+- 年代/地区：1937，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hindenburg wreckage 1937 — Wide World Photos'
+- 'Date/region: 1937 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hindenburg_wreckage_1937.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-a15ccda9-e45b05fa.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the transregional contexts sequence, Hindenburg wreckage 1937 (W
 
 ## English
 
-Dated around 1937 and attributed to Wide World Photos, Hindenburg wreckage 1937 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Hindenburg wreckage 1937 (Wide World Photos, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from May 7, 1937: Aerial view of the wreckage of the Hindenburg. Photography from Wide World Photos; source site description: This is an aerial photo of the wreckage of the Hindenburg taken the morning after the crash. Image is in the public domain via Wikimedia Commons.
+The main part of the picture is an aerial view of the wreckage: ground debris, possible rescue facilities and the site constitute the scene; the aerial view makes the distribution of the wreckage clear at a glance - the next day's aerial photography is a continuation of the disaster investigation and reporting, and the aerial view provides global information that is not available in ground photos.
+After the Hindenburg burned on May 6, 1937, documentation of the wreckage continued into the next day; Wide World Photos' system of photo agencies brought aerial photography into newspapers around the world; this photo is the final chapter in a sequence of images of the disaster - from the burning to the wreckage, from the scene to the investigation.
+After the fire on May 6, 1937, the record of the wreckage continued until the next day; aerial photography provided global information that was not available on the ground, and the photo agency system of Wide World Photos made this photo enter the global press, which was the final chapter in the sequence of disaster images. When looking at this photo, first look for the distribution of the wreckage—the entire disaster scene from an aerial perspective; the wreckage in one photo is the terminal station of the airship era.

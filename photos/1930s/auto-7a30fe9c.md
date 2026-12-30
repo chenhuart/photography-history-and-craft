@@ -86,14 +86,42 @@ note: '一张 1930 年代的施工纪实照片：双层巴士，用于把 Six Co
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Double-decked coach used in transporting Six Companies, Inc., workmen from Bould》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1930 and attributed to the attributed maker, Double-decked coach used in transporting Six Companies,
-  Inc., workmen from Boulder City to uses photographic print to address selected themes imagery in the visual culture of North
-  America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1930s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Double-decked coach used in transporting Six Companies, Inc., workmen from Bould
-  (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary construction photo from the 1930s: a double-decker bus used to transport Six Companies, Inc.
+  workers from Boulder City to the dam site, capacity 150 people. Image from the U.S. National Archives (NARA 293924), part
+  of the series documenting dam construction. Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main body of the picture is a double-decker bus: the vehicle, possible workers, and the road at the construction site
+  constitute the scene; the logistics nature of the project in the photo is clear - it is a construction record, recording
+  the "blood vesse'
+why_here_zh: 《Double-decked coach used in transporting Six Compa》（作者不详（源站未著录），1930s）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Double-decked coach used in transporting Six Companies, Inc., workmen  (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Double-decked coach used in transporting，作者不详（源站未著录）
+- 年代/地区：1930s，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Double-decked coach used in transporting Six Compa — 作者不详（源站未著录）'
+- 'Date/region: 1930s — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Double-decked_coach_used_in_transporting_Six_Companies%2C_Inc.%2C_workmen_from_Boulder_City_to_dam%2C_Capacity_150_men_-_NARA_-_293924.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1930s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to dam, Capacity 150 men - NARA - 293924](https://photo20c.chenhua.net/photos/1930s/auto-7a30fe9c-65026804.jpg)
@@ -108,6 +136,7 @@ why_here_en: In the North America sequence, Double-decked coach used in transpor
 
 ## English
 
-Dated around 1930 and attributed to the attributed maker, Double-decked coach used in transporting Six Companies, Inc., workmen from Boulder City to uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Double-decked coach used in transporting Six Companies, Inc., workmen from Bould (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary construction photo from the 1930s: a double-decker bus used to transport Six Companies, Inc. workers from Boulder City to the dam site, capacity 150 people. Image from the U.S. National Archives (NARA 293924), part of the series documenting dam construction. Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is a double-decker bus: the vehicle, possible workers, and the road at the construction site constitute the scene; the logistics nature of the project in the photo is clear - it is a construction record, recording the "blood vessels" of the large project: how to transport more than 10,000 workers to the construction site every day.
+At the peak of construction of the Hoover Dam in the 1930s, more than 10,000 workers were employed, and Six Companies (a consortium of six companies) was the contractor; Boulder City was a town built specifically for the project; this bus photo is therefore an archive of the social history of engineering—the daily life of big projects, hidden in the commute.
+When looking at this photo, first look for the capacity sign and route of the bus. The shuttle bus in this photo is the logistical history of a project involving tens of thousands of people. The operation of the largest project during the Great Depression relied on such inconspicuous records.

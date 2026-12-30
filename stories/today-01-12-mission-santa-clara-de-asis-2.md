@@ -46,6 +46,9 @@ chapters:
     caption: 圣克拉拉传教所 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 75
+quality_reviewed: '2026-12-30'
 ---
 
 圣克拉拉传教所，或称嘉勒传教所，（Mission Santa Clara de Asís），是方济各会修建的21所加州西班牙传教所之一，坐落在现在的美国加州圣克拉拉市的圣克拉拉大学之中。 圣克拉拉传教所建于1777年1月12日，是方济各会在加州修建的第八所传教所。传教所以贫穷修女会的创立者亚西西的加辣（西班牙语：Santa Clara de Asís）命名，同时传教所所在的市圣克拉拉市、所在的郡圣克拉拉县、所在的大学圣克拉拉大学也都以此命名。

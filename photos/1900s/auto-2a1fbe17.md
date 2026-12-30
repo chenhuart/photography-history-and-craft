@@ -85,14 +85,40 @@ note: '一张 1900 年 5 月拍摄的纪实照片：在加拿大努纳武特地�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Vardebygging på nordspissen av Axel Heiberg Land, 1900》，作者或署名为National Library of Norway，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to National Library of Norway, Vardebygging på nordspissen av Axel Heiberg
-  Land, 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Vardebygging på nordspissen av Axel Heiberg Land, 1900 (National Library
-  of Norway, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo taken in May 1900 of vardebygging (an Arctic navigational cairn) on the northern tip
+  of Axel Heiberg Island in the Sverdrup Islands, Nunavut, Canada. Records from the National Library of Norway, part of the
+  collection of images from the Second Fram Expedition - a survey of northwest Greenland and the Canadian Arctic Archipelago
+  between 1898 and 1902. Open via Wikimedia Commons with no known copyright restrictions.
+
+  This photo belongs to the scientific images brought home from the polar regions: the goal of the Fram expedition was to
+  map unknown coasts, claim sovereignty and'
+why_here_zh: 《Vardebygging på nordspissen av Axel Heiberg Land, 》（National Library of Norway，1900）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vardebygging på nordspissen av Axel Heiberg Land, 1900 (National Library of Norway, 1900) adds a 纪实照片 sample
+  to the 极地 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Vardebygging på nordspissen av Axel Heib，National Library of Norway
+- 年代/地区：1900，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vardebygging på nordspissen av Axel Heiberg Land,  — National Library of Norway'
+- 'Date/region: 1900 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vardebygging_p%C3%A5_nordspissen_av_Axel_Heiberg_Land,_1900_(15616355253).jpg
+- title: License / rights reference
+  url: https://www.flickr.com/commons/usage/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1900, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Vardebygging på nordspissen av Axel He](https://photo20c.chenhua.net/photos/1900s/auto-2a1fbe17-2704ef42.jpg)
@@ -105,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Vardebygging på nordspisse
 
 ## English
 
-Dated around 1900 and attributed to National Library of Norway, Vardebygging på nordspissen av Axel Heiberg Land, 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Vardebygging på nordspissen av Axel Heiberg Land, 1900 (National Library of Norway, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken in May 1900 of vardebygging (an Arctic navigational cairn) on the northern tip of Axel Heiberg Island in the Sverdrup Islands, Nunavut, Canada. Records from the National Library of Norway, part of the collection of images from the Second Fram Expedition - a survey of northwest Greenland and the Canadian Arctic Archipelago between 1898 and 1902. Open via Wikimedia Commons with no known copyright restrictions.
+This photo belongs to the scientific images brought home from the polar regions: the goal of the Fram expedition was to map unknown coasts, claim sovereignty and record geography. Cairns (cairns) are readable road signs left by the expedition on uninhabited coasts - later navigators and expedition teams relied on them to confirm their location. The photographer is unknown, but the value of the image lies in its "anonymity": it records not the scenery, but the daily work of Arctic exploration - piling stones on the ice edge and rocky beaches, setting up signs, and waiting for the next departure.
+Looking at this photo, first look for the shape of the cairn and the surrounding rocky landforms - in the Arctic wilderness without vegetation, stones are the only building materials; then think about the function of the cairn: it is a coordinate and a statement that "we have been here."

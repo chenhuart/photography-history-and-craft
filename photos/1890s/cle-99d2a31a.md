@@ -74,12 +74,42 @@ note: '一张约 1897 年的照片：「Julia Hall McCune」——朱莉娅·霍
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Julia Hall McCune》，作者或署名为Clarence H. White，年代著录为c. 1897。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Julia Hall McCune by Clarence H. White (c. 1897) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Julia Hall McCune (Clarence H. White, 1897) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1897: "Julia Hall McCune". Attributed to Clarence H. White, Cleveland Museum of Art, no. 1980.135,
+  open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
+  title and the conventions of this batch of images.
+
+  White is a representative figure in American pictorial photography. His portraits mostly feature indoor soft lighting and
+  restrained postures. Photos of people often include the names of the subjects in their titles. These "name portraits" belong
+  to his studio tradition. The Julia Hall McCune in the title should b'
+why_here_zh: 《Julia Hall McCune》（Clarence H. White，c. 1897）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Julia Hall McCune (Clarence H. White, c. 1897) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Julia Hall McCune，Clarence H. White
+- 年代/地区：c. 1897，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Julia Hall McCune — Clarence H. White'
+- 'Date/region: c. 1897 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1980.135
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1897, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1897，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Julia Hall McCune](https://photo19c.chenhua.net/photos/1890s/cle-99d2a31a-a8b9c494.jpg)
@@ -92,6 +122,6 @@ why_here_en: In the transregional contexts sequence, Julia Hall McCune (Clarence
 
 ## English
 
-Julia Hall McCune by Clarence H. White (c. 1897) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Julia Hall McCune (Clarence H. White, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1897: "Julia Hall McCune". Attributed to Clarence H. White, Cleveland Museum of Art, no. 1980.135, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+White is a representative figure in American pictorial photography. His portraits mostly feature indoor soft lighting and restrained postures. Photos of people often include the names of the subjects in their titles. These "name portraits" belong to his studio tradition. The Julia Hall McCune in the title should be the name of the subject; White's portraits are often seen in the circle of relatives, friends and patrons. The photos are not only portraits, but also a node in the social network of the middle and upper classes at the end of the century - portraits were the currency of society at the time.
+When looking at this photo, first pay attention to the posture of the characters and the treatment of the background: White's portrait is a formula of "indoor light + simple background". The characters are erected by the light rather than the setting. The highlight of this photo is how the light puts an ordinary lady at the center of the picture.

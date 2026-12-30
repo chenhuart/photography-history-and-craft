@@ -79,12 +79,41 @@ note: '一张 1960 年 1 月的纪实照片：赫尔辛基 Aikatalo 建筑的早
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aikatalo-1960》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1960 and attributed to the attributed maker, Aikatalo-1960 uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Aikatalo-1960 (the attributed maker, 1960) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from January 1960: early construction stages of the Aikatalo building in Helsinki - the
+  photo documents the state of the construction in progress. The author of the record is unknown (the source site does not
+  record it). The image is from the Helsinki City Archives (HS 11), open through Wikimedia Commons, and is in the public domain.
+
+  In 1960, Helsinki was in a period of post-war reconstruction and urban expansion, and new buildings were mainly in the modernist
+  style. Aikatalo''s construction photos belong to the architectural archives - records of scaffolding, structures and'
+why_here_zh: 《Aikatalo-1960》（作者不详（源站未著录），1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Aikatalo-1960 (作者不详（源站未著录）, 1960) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Aikatalo-1960，作者不详（源站未著录）
+- 年代/地区：1960，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Aikatalo-1960 — 作者不详（源站未著录）'
+- 'Date/region: 1960 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Aikatalo-1960.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Aikatalo-1960](https://photo20c.chenhua.net/photos/1960s/auto-4d48c2d0-6ff80fc4.jpg)
@@ -97,6 +126,6 @@ why_here_en: In the transregional contexts sequence, Aikatalo-1960 (the attribut
 
 ## English
 
-Dated around 1960 and attributed to the attributed maker, Aikatalo-1960 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Aikatalo-1960 (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from January 1960: early construction stages of the Aikatalo building in Helsinki - the photo documents the state of the construction in progress. The author of the record is unknown (the source site does not record it). The image is from the Helsinki City Archives (HS 11), open through Wikimedia Commons, and is in the public domain.
+In 1960, Helsinki was in a period of post-war reconstruction and urban expansion, and new buildings were mainly in the modernist style. Aikatalo's construction photos belong to the architectural archives - records of scaffolding, structures and surrounding environment. They are first-hand materials for studying the architectural history of Helsinki. The photos are stored in the city archives. Such photos are kept in municipal archives and record the growth of the city.
+When looking at this photo, first look at the construction status: the number of scaffolding layers and the progress of the structure - a building under construction in 1960 is a slice of the city's growth history; only by looking at the construction photos and the completion photos side by side can we read the construction period; the photos are stored in the Helsinki City Archives, numbered HS 11. The city archives save the various stages of the construction, and the photos can be compared with the as-built drawings, and the construction period and craftsmanship are included.

@@ -85,14 +85,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Ruins of the Reichstag in Berlin, 3 June 1945. BU8573》，作者或署名为No 5 Army Film & Photographic
   Unit, Hewi，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1945 and attributed to No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in
-  Berlin, 3 June 1945. BU8573 uses photographic print to address selected themes imagery in the visual culture of Europe.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573 (No 5 Army Film & Photographic
-  Unit, Hewi, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo of Berlin on June 3, 1945: the ruins of the Reichstag after Allied bombing, with broken
+  walls and blackened beams occupying the frame. Record signed by Corporal Hewitt, 5th Army Film and Photography Unit, British
+  Army. Image is from the collection of the Imperial War Museum (No. BU 8573) and is in the public domain via Wikimedia Commons.
+
+  Berlin was subjected to repeated air raids in the last year of the war, and ground battles reduced the capital to ruins.
+  The Reichstag was a symbolic building of the Nazi regime, and its ruins had a special weight in the Allied images. In t'
+why_here_zh: 《Ruins of the Reichstag in Berlin, 3 June 1945. BU8》（No 5 Army Film & Photographi，1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ruins of the Reichstag in Berlin, 3 June 1945. BU8573 (No 5 Army Film & Photographic Unit,, 1945) adds a 纪实照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Ruins of the Reichstag in Berlin, 3 June，No 5 Army Film & Photographic '
+- 年代/地区：1945，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ruins of the Reichstag in Berlin, 3 June 1945. BU8 — No 5 Army Film & Photographic Unit,'
+- 'Date/region: 1945 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ruins_of_the_Reichstag_in_Berlin,_3_June_1945._BU8573.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ruins of the Reichstag in Berlin, 3 Ju](https://photo20c.chenhua.net/photos/1940s/auto-1dc35f40-dc038f52.jpg)
@@ -105,6 +132,6 @@ why_here_en: In the Europe sequence, Ruins of the Reichstag in Berlin, 3 June 19
 
 ## English
 
-Dated around 1945 and attributed to No 5 Army Film & Photographic Unit, Hewitt, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Ruins of the Reichstag in Berlin, 3 June 1945. BU8573 (No 5 Army Film & Photographic Unit, Hewi, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Berlin on June 3, 1945: the ruins of the Reichstag after Allied bombing, with broken walls and blackened beams occupying the frame. Record signed by Corporal Hewitt, 5th Army Film and Photography Unit, British Army. Image is from the collection of the Imperial War Museum (No. BU 8573) and is in the public domain via Wikimedia Commons.
+Berlin was subjected to repeated air raids in the last year of the war, and ground battles reduced the capital to ruins. The Reichstag was a symbolic building of the Nazi regime, and its ruins had a special weight in the Allied images. In the spring of 1945, the Soviet troops had reached the outskirts of Berlin, and British troops subsequently entered the city. The accompanying army photography team left behind a record of these ruins. The subsequent fate of the Reichstag (rebuilt as the seat of the Federal Parliament) made this photo even more precious: the ending of a regime was first photographed in the state of masonry.
+Looking at this photo, first look for the dome and broken walls: which structures are still there, where are the burn marks - the death scene of a symbolic building that explains how the war ended earlier than the declaration.

@@ -73,13 +73,40 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ad56cafd79bb75048321faaa277f1f38ad45c03c26754043ae978f85ca89d18a
 description_zh: 本页是一件收录于北美图像序列的摄影文献《圣卡洛斯 Apache 女性柔边肖像》，作者或署名为Randall, A. Frank. (but see [1] )，年代著录为between 1883 and 1888
   date QS:P,+1883-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'San Carlos Apache woman (F24259 DPLW).jpg by Randall, A. Frank. (but see [1] ) (c. 1883) is a photography
-  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为between 1883 and 1888 date QS:P,+1883-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ),
-  1883) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'Studio portrait of a San Carlos Apache woman, circa 1883-1888: Attribution to A. Frank Randall, Wikimedia
+  Commons, Public Domain, original caption clearly labeled vignette portrait. The woman in the picture is wearing a mixture
+  of traditional and colonial clothing, facing the camera - this type of studio portrait is a "record" of the indigenous people
+  in the American West at the end of the 19th century, with both ethnographic intent and portrait business; the subject is
+  sitting in a makeshift studio, and the photo is both an archive and a commodity. Vignetting is the natural darkening of
+  the e'
+why_here_zh: 《圣卡洛斯 Apache 女性柔边肖像》（Randall, A. Frank. (but see ，between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ), between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131)
+  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：圣卡洛斯 Apache 女性柔边肖像，Randall, A. Frank. (but see [1
+- 年代/地区：between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: San Carlos Apache woman (F24259 DPLW).jpg — Randall, A. Frank. (but see [1] )'
+- 'Date/region: between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:San_Carlos_Apache_woman_(F24259_DPLW).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +118,5 @@ why_here_en: In the North America sequence, San Carlos Apache woman (F24259 DPLW
 
 ## English
 
-San Carlos Apache woman (F24259 DPLW).jpg by Randall, A. Frank. (but see [1] ) (c. 1883) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, San Carlos Apache woman (F24259 DPLW).jpg (Randall, A. Frank. (but see [1] ), 1883) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Studio portrait of a San Carlos Apache woman, circa 1883-1888: Attribution to A. Frank Randall, Wikimedia Commons, Public Domain, original caption clearly labeled vignette portrait. The woman in the picture is wearing a mixture of traditional and colonial clothing, facing the camera - this type of studio portrait is a "record" of the indigenous people in the American West at the end of the 19th century, with both ethnographic intent and portrait business; the subject is sitting in a makeshift studio, and the photo is both an archive and a commodity. Vignetting is the natural darkening of the edges of the picture: the soft-edged vignetting of 19th-century portraits was both a characteristic of the lens and craftsmanship of the time, and an aesthetic choice—it directed the line of sight to the center, and the soft edges made the face the only clear presence; the CDV portraits of San Carlos Apache women and Lincoln were both affected by this trend, and the soft-edged vignetting of the edges allowed people of all classes to share the same "portrait dignity."
+In this photo, first look at the edges: how the soft fade from the face to the edges makes the background give way to the subject; then look at the eyes - the most rare thing in a studio portrait is the gaze between the subject and the camera.

@@ -84,13 +84,42 @@ note: '一张 1909 年的纪实照片：柏林兽医学校（Tierarzneischule）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Berlin, Tierarzneischule, Anatomisches》，作者或署名为Königlich Preußische Meßbildanstalt，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1909 and attributed to Königlich Preußische Meßbildanstalt, Berlin, Tierarzneischule, Anatomisches
-  uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1909: Interior of the Anatomysches Theater of the Veterinary School (Tierarzneischule)
+  in Berlin, from the Royal Prussian Surveying and Photography Institute (Königlich Preußische Meßbildanstalt), public domain
+  via Wikimedia Commons. Description from the source website: This building was built in the early classical style from 1789
+  to 1790, and the architect was Carl Gotthard Langhans; the photo is included in the catalog "circa Berlin um 1900" (Berlin
+  um 1900).
+
+  The anatomical theater was a typical space for medical education at the end of the eighteenth century: a mul'
+why_here_zh: 《Berlin, Tierarzneischule, Anatomisches》（Königlich Preußische Meßbild，1909）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) adds a 纪实照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Berlin, Tierarzneischule, Anatomisches，Königlich Preußische Meßbildan
+- 年代/地区：1909，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Berlin, Tierarzneischule, Anatomisches — Königlich Preußische Meßbildanstalt'
+- 'Date/region: 1909 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Berlin,_Tierarzneischule,_Anatomisches_Theater,_Innenraum,_1909.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1909, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Berlin, Tierarzneischule, Anatomisches](https://photo20c.chenhua.net/photos/1900s/auto-7a6c81fa-aa0a1f46.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the Europe sequence, Berlin, Tierarzneischule, Anatomisches (Kö
 
 ## English
 
-Dated around 1909 and attributed to Königlich Preußische Meßbildanstalt, Berlin, Tierarzneischule, Anatomisches uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Berlin, Tierarzneischule, Anatomisches (Königlich Preußische Meßbildanstalt, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1909: Interior of the Anatomysches Theater of the Veterinary School (Tierarzneischule) in Berlin, from the Royal Prussian Surveying and Photography Institute (Königlich Preußische Meßbildanstalt), public domain via Wikimedia Commons. Description from the source website: This building was built in the early classical style from 1789 to 1790, and the architect was Carl Gotthard Langhans; the photo is included in the catalog "circa Berlin um 1900" (Berlin um 1900).
+The anatomical theater was a typical space for medical education at the end of the eighteenth century: a multi-tiered ring surrounded a central dissecting table, with students overlooking demonstrations from above. The theater at the Berlin Veterinary School is one of the early anatomy theaters preserved in the German-speaking area, and the 1909 photograph documents its final period as a teaching venue - as medical education at the turn of the century was moving into new laboratory spaces.
+The photos taken by the Institute of Surveying and Surveying are of an archival surveying and mapping nature, with rigorous composition and clear details, making them reliable images for studying architecture and teaching spaces. Public domain means free to quote.
+Looking at this photo, first look for the number of levels of the ring and the location of the central anatomical area, and then think about how an eighteenth-century building supported veterinary education at the end of the nineteenth century.

@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 88100cd561ea82f1fa23c308b8c989bc5cb9616f37306a8a13e509794a2c27dc
 description_zh: 本页是一件收录于北美图像序列的摄影文献《Burnside 将军湿版肖像》，作者或署名为Mathew Benjamin Brady，年代著录为between 1860 and 1865 date QS:P,+1860-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ambrose Burnside.jpg by Mathew Benjamin Brady (c. 1860) is a photography work in the regional visual tradition
-  tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space
-  and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为between 1860 and 1865 date QS:P,+1860-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) serves as a photography example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A wetplate collodion portrait of Union Army General Ambrose Burnside, taken between 1860 and 1865: Attribution
+  to Matthew Brady (Brady Studio Director), Source Wikimedia Commons, Public Domain. In the picture, Burnside is captured
+  with his iconic broad sideburns and military uniform - his hairstyle later even got a name named after him; Brady Studio
+  was the largest photography agency in the United States during the Civil War, leaving standard portraits for a large number
+  of generals. Wet plate collodion was the mainstream process from the 1850s to the 1900s: from pouring collodion and silver
+  s'
+why_here_zh: 《Burnside 将军湿版肖像》（Mathew Benjamin Brady，between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ambrose Burnside.jpg (Mathew Benjamin Brady, between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131) adds
+  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Burnside 将军湿版肖像，Mathew Benjamin Brady
+- 年代/地区：between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ambrose Burnside.jpg — Mathew Benjamin Brady'
+- 'Date/region: between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ambrose_Burnside.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +115,5 @@ why_here_en: In the North America sequence, Ambrose Burnside.jpg (Mathew Benjami
 
 ## English
 
-Ambrose Burnside.jpg by Mathew Benjamin Brady (c. 1860) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Ambrose Burnside.jpg (Mathew Benjamin Brady, 1860) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A wetplate collodion portrait of Union Army General Ambrose Burnside, taken between 1860 and 1865: Attribution to Matthew Brady (Brady Studio Director), Source Wikimedia Commons, Public Domain. In the picture, Burnside is captured with his iconic broad sideburns and military uniform - his hairstyle later even got a name named after him; Brady Studio was the largest photography agency in the United States during the Civil War, leaving standard portraits for a large number of generals. Wet plate collodion was the mainstream process from the 1850s to the 1900s: from pouring collodion and silver salt on the glass plate, to sensitizing it in a silver tank, to exposure and development, the entire process must be completed before the plate dries up (about ten minutes), so it is called "wet plate"; war photographers even set up darkroom tents on the front lines. The glass dry plate is an improved version of the wet plate and can be prepared and stored in advance. However, the early dry plate still uses the tone and surface characteristics of the wet plate era.
+In this portrait, we first look at the lighting: the single-sided main light creates a three-dimensional feel on the face - the standard portrait grammar of Brady Studio; then look at the tonal levels - the grayscale of the wet plate negative is thick and warm, which is the texture signature of that era.

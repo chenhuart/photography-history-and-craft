@@ -81,12 +81,42 @@ note: '一张约 1950 年代的纪实照片：以色列赫尔兹利亚（Herzliy
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rambam school class Neve Amal Herzliya》，作者或署名为לא ידוע，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Rambam school class Neve Amal Herzliya by לא ידוע (c. 1950) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rambam school class Neve Amal Herzliya (לא ידוע, 1950) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1950s, of a class at the Rambam school - run by the Agudat Yisrael movement -
+  in the Neve Amal neighborhood of Herzliya, Israel. The author of the record is unknown (the source site is undocumented).
+  The image is from the Beit HaRishonim Archives in Herzliya (no. 35106). It is open to the public domain through Wikimedia
+  Commons.
+
+  Israel in the 1950s was in the early days of the state, and new immigrant communities were rapidly expanding, and a network
+  of schools run by the religious Zionist movement (Agudat Yisrael) was part of the community''s education. Class group p'
+why_here_zh: 《Rambam school class Neve Amal Herzliya》（לא ידוע，1950）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rambam school class Neve Amal Herzliya (לא ידוע, 1950) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rambam school class Neve Amal Herzliya，לא ידוע
+- 年代/地区：1950，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Rambam school class Neve Amal Herzliya — לא ידוע'
+- 'Date/region: 1950 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Rambam_school_class_Neve_Amal_Herzliya_1950s_Beit_HaRishonim_35106.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1950, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rambam school class Neve Amal Herzliya](https://photo20c.chenhua.net/photos/1950s/auto-6aa7dac3-ce89a203.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Rambam school class Neve Am
 
 ## English
 
-Rambam school class Neve Amal Herzliya by לא ידוע (c. 1950) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Rambam school class Neve Amal Herzliya (לא ידוע, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1950s, of a class at the Rambam school - run by the Agudat Yisrael movement - in the Neve Amal neighborhood of Herzliya, Israel. The author of the record is unknown (the source site is undocumented). The image is from the Beit HaRishonim Archives in Herzliya (no. 35106). It is open to the public domain through Wikimedia Commons.
+Israel in the 1950s was in the early days of the state, and new immigrant communities were rapidly expanding, and a network of schools run by the religious Zionist movement (Agudat Yisrael) was part of the community's education. Class group photos are a standard form of school archives: the arrangement of students and teachers, and classroom backgrounds record the daily educational life in emerging countries—a group photo in a classroom is a human investment in a community.
+When looking at this photo, first look at the class layout: the order of seats for teachers and students, and the furnishings of the classroom - a classroom in the 1950s is the future of a new country. Where the children sit, the future will be arranged there. A group photo is a community directory, and a classroom in the 1950s is an archive.

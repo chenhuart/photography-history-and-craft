@@ -75,12 +75,42 @@ note: '一张 1878–80 年间的蛋白印相照片：「未题名：一组男�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Untitled (Group of Men)》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1878 by John Burke, Untitled (Group of Men) belongs to the visual tradition of transregional
-  contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (Group of Men) (John Burke, 1878) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: "Untitled: Group of Men." Recorded signed as John Burke (Irish, 1845–1915),
+  Source Cleveland Museum of Art, Accession No. 2024.6.ddd, Open CC0 1.0. The source station is recorded in a simplified form,
+  and the pictures are described in accordance with the title and the conventions of this batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880.
+  There is no more detailed description of this frame of "a group of men": inferred from the series, the picture may be a
+  group portrait of sol'
+why_here_zh: 《Untitled (Group of Men)》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Group of Men) (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Untitled (Group of Men)，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Group of Men) — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.ddd
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Group of Men)](https://photo19c.chenhua.net/photos/1870s/cle-a425b61a-bad345c2.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Untitled (Group of Men) (Jo
 
 ## English
 
-Created around 1878 by John Burke, Untitled (Group of Men) belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Untitled (Group of Men) (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: "Untitled: Group of Men." Recorded signed as John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Accession No. 2024.6.ddd, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880. There is no more detailed description of this frame of "a group of men": inferred from the series, the picture may be a group portrait of soldiers, laborers or locals on the way with the army - the character frames and the terrain frames in the marching images coexist: the terrain records the space, and the characters record the presence. The untitled frames remind us that not every photo has a story written down, sometimes only a "juxtaposition of a group of men" is left in the collection. Albumen printing was the mainstream process for photo reproduction at that time, and the picture has a warm silver-brown tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first read the position and posture: is the arrangement of the characters a deliberate queue or an accidental gathering? The point of the untitled group portrait is precisely the "no title": the position, clothing and line of sight are the only clues left; don't make up their identities for them, let the picture speak for itself.

@@ -80,12 +80,42 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《Dakka Fort and L
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Dakka Fort and Lalpura》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dakka Fort and Lalpura by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Dakka Fort and Lalpura (John Burke, 1878) serves as a albumen print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1878-1880 albumen print titled Dakka Fort and Lalpura, recorded as John Burke, now in the collection of
+  the Cleveland Museum of Art (Acquisition No. 2024.6.z), available under CC0 1.0.
+
+  There is no picture description on the source site. The confirmable information comes from the title and the background
+  of the photographer: Burke is an Irish photographer based in India. He took pictures with the British army during the Second
+  Anglo-Afghan War (1878–1880). These photos record the fortresses, mountain passes and city walls along the way. "Dakka Fort"
+  is the fortress of Dhaka, and "Lalpura" is'
+why_here_zh: 《Dakka Fort and Lalpura》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dakka Fort and Lalpura (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Dakka Fort and Lalpura，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Dakka Fort and Lalpura — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.z
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Dakka Fort and Lalpura](https://photo19c.chenhua.net/photos/1870s/cle-b4531eee-d4af47f4.jpg)
@@ -102,6 +132,8 @@ why_here_en: In the transregional contexts sequence, Dakka Fort and Lalpura (Joh
 
 ## English
 
-Dakka Fort and Lalpura by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Dakka Fort and Lalpura (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1878-1880 albumen print titled Dakka Fort and Lalpura, recorded as John Burke, now in the collection of the Cleveland Museum of Art (Acquisition No. 2024.6.z), available under CC0 1.0.
+There is no picture description on the source site. The confirmable information comes from the title and the background of the photographer: Burke is an Irish photographer based in India. He took pictures with the British army during the Second Anglo-Afghan War (1878–1880). These photos record the fortresses, mountain passes and city walls along the way. "Dakka Fort" is the fortress of Dhaka, and "Lalpura" is the name of the area - the title itself suggests that this is a landscape record with fortifications as the main body.
+Albumen prints were the mainstream process for military records and commercial photos at that time: they had fine tones, were easy to collect in albums, and were a visual archive of the fringes of the empire.
+The value of such images lies in converting military itineraries into accessible image archives.
+When looking at this photo, first look for the outline of the fortress walls and the surrounding terrain, and then look at the edges of the picture to see if there are any traces of entourage or camps - the records of military photographers often leave a corner of the march incidentally.

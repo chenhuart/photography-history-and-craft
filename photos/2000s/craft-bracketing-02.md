@@ -70,13 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 68806218c6ae4fe3f89a4b8fe48da35b143555aef3dc2018d0c10adf5b4f8015
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《红外 HDR 原片示例》，作者或署名为David from Colorado Springs, United Stat，年代著录为2008-11-23 03:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Infrared High Dynamic Range (IR HDR) (3052003172).jpg by David from Colorado Springs, United States (c. 2008)
-  is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2008-11-23 03:21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs,
-  United Stat, 2008) serves as a photographic print example of landscape imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'An example of an infrared HDR composite taken on November 23, 2008 by David from Colorado Springs: Recorded
+  via Wikimedia Commons, licensed under CC BY 2.0. The picture shows how the dark and bright information in the bracketed
+  exposure sequence except the middle exposure frame is retained in the final film - the same scene is continuously shot under-exposed,
+  normal, and over-exposed for several frames, and later synthesized into a "full motion" image; the infrared band enhances
+  the reflection of vegetation and darkens the sky, and HDR brings back the visible details at both ends, squeezing ou'
+why_here_zh: 《红外 HDR 原片示例》（David from Colorado Springs,，2008-11-23 03:21）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs, United, 2008-11-23 03:21)
+  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：红外 HDR 原片示例，David from Colorado Springs, U
+- 年代/地区：2008-11-23 03:21，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Infrared High Dynamic Range (IR HDR) (3052003172). — David from Colorado Springs, United'
+- 'Date/region: 2008-11-23 03:21 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Infrared_High_Dynamic_Range_(IR_HDR)_(3052003172).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-11-23 03:21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +113,5 @@ why_here_en: In the North America sequence, Infrared High Dynamic Range (IR HDR)
 
 ## English
 
-Infrared High Dynamic Range (IR HDR) (3052003172).jpg by David from Colorado Springs, United States (c. 2008) is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Infrared High Dynamic Range (IR HDR) (3052003172).jpg (David from Colorado Springs, United Stat, 2008) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An example of an infrared HDR composite taken on November 23, 2008 by David from Colorado Springs: Recorded via Wikimedia Commons, licensed under CC BY 2.0. The picture shows how the dark and bright information in the bracketed exposure sequence except the middle exposure frame is retained in the final film - the same scene is continuously shot under-exposed, normal, and over-exposed for several frames, and later synthesized into a "full motion" image; the infrared band enhances the reflection of vegetation and darkens the sky, and HDR brings back the visible details at both ends, squeezing out the contribution of each original frame. Exposure bracketing: Taking several shots of the same scene with different exposures, and synthesizing a high dynamic range in the post process; infrared photography records bands other than visible light, and the sky and vegetation appear completely different from the naked eye - dark sky with bright vegetation is the signature tone of infrared HDR; the combination of infrared and HDR is the ultimate in "unnatural colors": the world that the eyes have never seen is completely recorded.
+This photo first compares a single frame with a composite: the detail difference between dark and bright parts in the same scene - the meaning of HDR is clear at a glance; then look at the whiteness of the vegetation and the darkness of the sky - the traces of the infrared filter.

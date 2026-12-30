@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Arizona. Grand Canyon, photographer suspended on climber's rope》，作者或署名为Kolb Bros., copyright
   claimant，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, c. 1908)
-  is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright
-  claimant, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1908 gelatin silver photograph of the photographer hanging from a climbing rope in the Grand Canyon, Arizona.
+  Record from Kolb Bros. copyright notice archive, Library of Congress, LCCN2012648368, photo 19 × 11 cm, public domain via
+  Wikimedia Commons.
+
+  This is an image that uses the body as evidence: the photographer hung the camera and his life outside the canyon cliff,
+  and fixed himself with ropes to complete the framing. The American Southwest at the turn of the century was the pioneering
+  period of adventure photography - the legacy of the Powell Expedition and the beginning of canyon touri'
+why_here_zh: 《Arizona. Grand Canyon, photographer suspended on c》（Kolb Bros., copyright claima，1908）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, 1908) adds a
+  纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Arizona. Grand Canyon, photographer susp，Kolb Bros., copyright claimant
+- 年代/地区：1908，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Arizona. Grand Canyon, photographer suspended on c — Kolb Bros., copyright claimant'
+- 'Date/region: 1908 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Arizona._Grand_Canyon,_photographer_suspended_on_climber%27s_rope_LCCN2012648368.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Arizona. Grand Canyon, photographer su](https://photo20c.chenhua.net/photos/1900s/auto-3a4d3b45-e846901f.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the North America sequence, Arizona. Grand Canyon, photographer 
 
 ## English
 
-Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, c. 1908) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Arizona. Grand Canyon, photographer suspended on climber's rope (Kolb Bros., copyright claimant, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1908 gelatin silver photograph of the photographer hanging from a climbing rope in the Grand Canyon, Arizona. Record from Kolb Bros. copyright notice archive, Library of Congress, LCCN2012648368, photo 19 × 11 cm, public domain via Wikimedia Commons.
+This is an image that uses the body as evidence: the photographer hung the camera and his life outside the canyon cliff, and fixed himself with ropes to complete the framing. The American Southwest at the turn of the century was the pioneering period of adventure photography - the legacy of the Powell Expedition and the beginning of canyon tourism made "photographing the Grand Canyon" itself a part of the adventure. The perspective of the photo is therefore rare: not looking down from the edge of the cliff, but looking out from the middle of the cliff. The depth of the canyon and the layers of the rock formations come at the cost of danger.
+When looking at this photo, first look for the position of the rope and the body - the height of the suspension and the direction of the camera; then think about the professional ethics behind this face: the adventure photography of 1908 used the body to protect the scenery.

@@ -73,12 +73,42 @@ note: '一张 1887 年的肖像照片「Miss Lyall, Shimla」：在西姆拉（S
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Miss Lyall, Shimla》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Miss Lyall, Shimla by Raja Deen Dayal (c. 1887) is a photographic print work in the regional visual tradition
-  tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Miss Lyall, Shimla (Raja Deen Dayal, 1887) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1887 portrait "Miss Lyall, Shimla": Portrait of Miss Lyall taken in Shimla. Recorded as Raja Deen Dayal
+  (1844–1905), now in the collection of the Cleveland Museum of Art (no. 2016.266.5), open to CC0.
+
+  1887 was the social season in Simla when Lord Dufferin was the Lieutenant Governor. Deen Dayal took portraits of a large
+  number of officials and expatriates that year. In the same year, there was also a photo of Mrs. Lyall and Miss Lyall - a
+  double-frame record of mother and daughter or relatives, indicating that customers were photographed in groups of families.
+  Shimla''s cool climate allows e'
+why_here_zh: 《Miss Lyall, Shimla》（Raja Deen Dayal，1887）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Miss Lyall, Shimla (Raja Deen Dayal, 1887) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Miss Lyall, Shimla，Raja Deen Dayal
+- 年代/地区：1887，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Miss Lyall, Shimla — Raja Deen Dayal'
+- 'Date/region: 1887 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2016.266.5
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1887, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Miss Lyall, Shimla](https://photo19c.chenhua.net/photos/1880s/cle-4a89ed43-13c4a8b3.jpg)
@@ -89,6 +119,5 @@ why_here_en: In the South Asia sequence, Miss Lyall, Shimla (Raja Deen Dayal, 18
 
 ## English
 
-Miss Lyall, Shimla by Raja Deen Dayal (c. 1887) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Miss Lyall, Shimla (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1887 portrait "Miss Lyall, Shimla": Portrait of Miss Lyall taken in Shimla. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (no. 2016.266.5), open to CC0.
+1887 was the social season in Simla when Lord Dufferin was the Lieutenant Governor. Deen Dayal took portraits of a large number of officials and expatriates that year. In the same year, there was also a photo of Mrs. Lyall and Miss Lyall - a double-frame record of mother and daughter or relatives, indicating that customers were photographed in groups of families. Shimla's cool climate allows expats to stay here for long periods of time, and the studios are open seasonally. When looking at this photo, first look at the lighting and posture: Portraits of women in the 1880s were mostly done in side-sitting or half-length compositions, and the details of the headdress and collar were often seen clearly before the face—a double footnote of identity and season. The details of the headdress and collar are seen clearly before the face - they are a double footnote of identity and season. That is a double footnote of identity and season, and it is also the normal state of resident images.

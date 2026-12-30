@@ -79,13 +79,42 @@ note: '一张 1918 年 3 月 14 日的新闻照片：护士伊迪丝·卡维尔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《PStatue of Nurse Edith Cavell, 1918》，作者或署名为Auckland Weekly News，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, c. 1918) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A press photo from March 14, 1918: Memorial statue of nurse Edith Cavell. Record from Auckland''s Weekly
+  News, held in the Auckland Library Digital Collection (No. 234083), open to the public domain via Wikimedia Commons.
+
+  Cavell was a Belgian nurse who was executed by the Germans (October 1915) for assisting Allied soldiers to escape during
+  World War I. Her murder became an important event in the Allied propaganda; commemorative statues were erected in many places
+  around 1918. This photo from New Zealand records the scene of the statue - a nurse''s name was cast in bronze, becoming
+  a public symb'
+why_here_zh: 《PStatue of Nurse Edith Cavell, 1918》（Auckland Weekly News，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：PStatue of Nurse Edith Cavell, 1918，Auckland Weekly News
+- 年代/地区：1918，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: PStatue of Nurse Edith Cavell, 1918 — Auckland Weekly News'
+- 'Date/region: 1918 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:PStatue_of_Nurse_Edith_Cavell,_1918.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![PStatue of Nurse Edith Cavell, 1918](https://photo20c.chenhua.net/photos/1910s/auto-cb2c852c-1784589e.jpg)
@@ -98,6 +127,6 @@ why_here_en: In the transregional contexts sequence, PStatue of Nurse Edith Cave
 
 ## English
 
-PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, c. 1918) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, PStatue of Nurse Edith Cavell, 1918 (Auckland Weekly News, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from March 14, 1918: Memorial statue of nurse Edith Cavell. Record from Auckland's Weekly News, held in the Auckland Library Digital Collection (No. 234083), open to the public domain via Wikimedia Commons.
+Cavell was a Belgian nurse who was executed by the Germans (October 1915) for assisting Allied soldiers to escape during World War I. Her murder became an important event in the Allied propaganda; commemorative statues were erected in many places around 1918. This photo from New Zealand records the scene of the statue - a nurse's name was cast in bronze, becoming a public symbol of the war's moral narrative and part of the Allied propaganda machine.
+Source Auckland Library Digital Collection, public domain. When looking at this photo, first pay attention to the inscription on the base of the statue and the standing posture of the figure: the grammar of monumental sculpture is clear here - the height of the base, the folds of the figure's clothes and the direction of the gaze all say "this is a person worth remembering"; as a news image, the photo records the occasion when the statue was completed or paid homage.

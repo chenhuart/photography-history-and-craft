@@ -85,14 +85,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Great Exhibition, Agricutlural Implements, HF Talbot, 1851》，作者或署名为William Henry Fox
   Talbot，年代著录为1851。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1851 by William Henry Fox Talbot, Great Exhibition, Agricutlural Implements, HF Talbot, 1851
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1851，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Great Exhibition, Agricutlural Implements, HF Talbot, 1851 (William Henry
-  Fox Talbot, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1851 photo of Calotype (mounted calotype), titled "Great Exhibition, Agricutlural Implements, HF Talbot,
+  1851" on the source site: the picture records the agricultural implements exhibition area at the 1851 World Industrial Exhibition
+  in London. The record is signed by William Henry Fox Talbot, and the source notes that the photo is from Talbot''s report,
+  bound by Spicer Brothers and printed by W. Clowes & Sons, 1852; image is in the public domain via Wikimedia Commons.
+
+  The 1851 Crystal Palace Exhibition displayed agricultural machinery side by side with industrial machinery – the mechanizat'
+why_here_zh: 《Great Exhibition, Agricutlural Implements, HF Talb》（William Henry Fox Talbot，1851）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Great Exhibition, Agricutlural Implements, HF Talbot, 1851 (William Henry Fox Talbot, 1851) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Great Exhibition, Agricutlural Implement，William Henry Fox Talbot
+- 年代/地区：1851，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Great Exhibition, Agricutlural Implements, HF Talb — William Henry Fox Talbot'
+- 'Date/region: 1851 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Great_Exhibition,_Agricutlural_Implements,_HF_Talbot,_1851.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1851, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1851，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Great Exhibition, Agricutlural Impleme](https://photo19c.chenhua.net/photos/1850s/auto-6b6f71a7-17806c32.jpg)
@@ -105,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Great Exhibition, Agricutlu
 
 ## English
 
-Created around 1851 by William Henry Fox Talbot, Great Exhibition, Agricutlural Implements, HF Talbot, 1851 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Great Exhibition, Agricutlural Implements, HF Talbot, 1851 (William Henry Fox Talbot, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1851 photo of Calotype (mounted calotype), titled "Great Exhibition, Agricutlural Implements, HF Talbot, 1851" on the source site: the picture records the agricultural implements exhibition area at the 1851 World Industrial Exhibition in London. The record is signed by William Henry Fox Talbot, and the source notes that the photo is from Talbot's report, bound by Spicer Brothers and printed by W. Clowes & Sons, 1852; image is in the public domain via Wikimedia Commons.
+The 1851 Crystal Palace Exhibition displayed agricultural machinery side by side with industrial machinery – the mechanization of farm implements was a key narrative of that exhibition. Talbot used a camera to document the exhibits: Carofa's paper negatives could be reproduced and printed, and for the first time photography became a reliable means of "portrait of machines"; these photos were later published with reports and became part of the exposition's documentation. The same set of Talbot photos also includes industrial exhibits such as vacuum sugar making equipment.
+When looking at this photo, first look for the arrangement of farm tools and the position of the instruction boards: the machines are displayed as "exhibits", which in itself is a statement of the times - agriculture has changed from manual work to an object that can be photographed, which is worth recording in 1851.

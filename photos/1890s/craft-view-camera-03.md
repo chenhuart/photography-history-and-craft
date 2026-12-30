@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e5c9e2221023b4d9fb93b2a0d9eca42f4fb0567cf7c6aa0c395c6bee9d808105
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Luigi Nono 农女工作室肖像》，作者或署名为Luigi Nono，年代著录为between 1895 and 1897 date QS:P571,+1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, c. 1895) is a photography
-  work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为between 1895 and 1897 date QS:P571,+1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono,
-  1895) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'A studio study portrait of the Italian photographer Luigi Nono, taken between 1895 and 1897: Document entitled
+  "Young Peasant Girl (Study for the Infant Funeral Mural)", from Wikimedia Commons, public domain. The picture shows a young
+  peasant girl sitting upright in the mirror - this photo is not a finished portrait, but a study for the mural "Baby Funeral":
+  the painter first asked the model to pose, light and expression in the studio, and then completed the painting accordingly;
+  studying portraits was part of the tradition of the 19th century academy, and photography began to participate in t'
+why_here_zh: 《Luigi Nono 农女工作室肖像》（Luigi Nono，between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Luigi nono, contadinella (studio per il funerale di un bambino), 1895- (Luigi Nono, between 1895 and 1897 date
+  QS:P571,+1895-00-00T00:00:00Z/8,P) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Luigi Nono 农女工作室肖像，Luigi Nono
+- 年代/地区：between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Luigi nono, contadinella (studio per il funerale d — Luigi Nono'
+- 'Date/region: between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Luigi_nono,_contadinella_(studio_per_il_funerale_di_un_bambino),_1895-97.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +114,5 @@ why_here_en: In the Europe sequence, Luigi nono, contadinella (studio per il fun
 
 ## English
 
-Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, c. 1895) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Luigi nono, contadinella (studio per il funerale di un bambino), 1895-97.jpg (Luigi Nono, 1895) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A studio study portrait of the Italian photographer Luigi Nono, taken between 1895 and 1897: Document entitled "Young Peasant Girl (Study for the Infant Funeral Mural)", from Wikimedia Commons, public domain. The picture shows a young peasant girl sitting upright in the mirror - this photo is not a finished portrait, but a study for the mural "Baby Funeral": the painter first asked the model to pose, light and expression in the studio, and then completed the painting accordingly; studying portraits was part of the tradition of the 19th century academy, and photography began to participate in the preparation of the painting at the end of the century - the photos became the painter's "material library". Landline cameras, studio lighting and large-format glass dry plates were the configurations studied by the studio at that time: each frame was an experiment of "shooting for images", and the model's hand position and head angle were all adjustable parameters.
+In this photo, we first look at the posture and the position of the hands: the practice focuses on the composition unit rather than the personality; then look at the distance from the finished product - how photography has changed from a recording tool to a part of the creative process.

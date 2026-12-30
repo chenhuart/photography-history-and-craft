@@ -147,6 +147,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Basile Morin
+  date_original: '2021-11-22 06:35:32'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Close-up photograph of the head of a water buffalo bathing with open mouth at golden hour in Laos
+  description: Close-up photograph of the head of a water buffalo ( Bubalus bubalis ) bathing with open mouth at golden hour
+    in a pond of Don Det , Si Phan Don , Laos . These buffaloes are often cooling themselves in the water (or in the mud),
+    when the we
 ---
 
 ## 中文

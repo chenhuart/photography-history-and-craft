@@ -71,14 +71,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 03de961dbf437c845a00800cc7e203186fbb22b6c6d6118e2707a2d84b2d9e51
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《赠阅组合里的设计稿》，作者或署名为Frederick Wilson / Tiffany Studios / Lou，年代著录为circa 1905 date QS:P571,+1905-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1905 by Frederick Wilson / Tiffany Studios / Louis Comfort, Design for beatitude window in
-  presentation portfolio for Arlington Street Church, Boston, belongs to the visual tradition of North America and is rendered
-  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为circa 1905 date QS:P571,+1905-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Design for beatitude window in presentation portfolio for Arlington Street Churc
-  (Frederick Wilson / Tiffany Studios / Lou, 1905) serves as a photographic print example of selected themes imagery and a
-  point of comparison with related works from the same region and across regions.
+description_en: 'A circa 1905 photograph of a gift portfolio design for the Beatitude Window for Arlington Street Church in
+  Boston, included in the portfolio album, Louis Comfort Tiffany/Frederick Wilson, Metropolitan Museum of Art (No. 17l), CC0.
+  The picture shows the design pattern of stained windows - Tiffany Studio designed a large number of stained windows for
+  churches at the end of the century. "Complimentary booklets" are the studio''s practice of compiling works into books and
+  sending them to clients and colleagues: the ancestor of the portfolio, today''s design proposal book is its descendant;
+  with a bo'
+why_here_zh: 《赠阅组合里的设计稿》（Frederick Wilson / Tiffany S，circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Design for beatitude window in presentation portfolio for Arlington St (Frederick Wilson / Tiffany Studios ,
+  circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279) adds a 彩色照片 sample to the 北美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：赠阅组合里的设计稿，Frederick Wilson / Tiffany Stu
+- 年代/地区：circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Design for beatitude window in presentation portfo — Frederick Wilson / Tiffany Studios '
+- 'Date/region: circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church,_Boston,_Massachusetts_MET_17l.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279, for
+  comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![赠阅组合里的设计稿](https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -89,6 +116,5 @@ why_here_en: In the North America sequence, Design for beatitude window in prese
 
 ## English
 
-Created around 1905 by Frederick Wilson / Tiffany Studios / Louis Comfort, Design for beatitude window in presentation portfolio for Arlington Street Church, Boston, belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Design for beatitude window in presentation portfolio for Arlington Street Churc (Frederick Wilson / Tiffany Studios / Lou, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1905 photograph of a gift portfolio design for the Beatitude Window for Arlington Street Church in Boston, included in the portfolio album, Louis Comfort Tiffany/Frederick Wilson, Metropolitan Museum of Art (No. 17l), CC0. The picture shows the design pattern of stained windows - Tiffany Studio designed a large number of stained windows for churches at the end of the century. "Complimentary booklets" are the studio's practice of compiling works into books and sending them to clients and colleagues: the ancestor of the portfolio, today's design proposal book is its descendant; with a book in hand, the style and production capacity of the studio can be seen at a glance. Compiling the works into a booklet to give away is both publicity and archiving: each frame of drawing is the final blueprint of the church window, from the arrangement of the paper glass to the actual installation, there are countless modifications in between.
+This design draft first looks at the arrangement of the color blocks: how the artwork uses colored paper to spell out the composition of the final colored window; then looks at the signatures and notes - every line on the design draft is a production instruction. Recipients of the complimentary portfolio will receive a copy of the complete set of artwork, and the studio's name and style will be spread throughout the circle of peers and clients along with the album.

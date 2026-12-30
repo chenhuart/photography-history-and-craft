@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127)》，作者或署名为John
   E. Thwaites，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by John E. Thwaites, Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES
-  127) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as
-  a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES
-  127) (John E. Thwaites, 1910) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1910 documentary photo of crew unloading supplies from the Alaskan steamship Farallon after it crashed
+  in Iliamna Bay. Record signed John E. Thwaites, collected by the University of Washington Library (PH Coll 247.52), open
+  to the public domain via Wikimedia Commons; the source site records: Thwaites himself was one of the passengers who died.
+
+  The Farallon, a coastal steamer of the Alaska Steamship Company serving Southeast Alaska, was wrecked in Iliamna Bay on
+  January 5, 1910; Thwaites was a passenger in the shipwreck and took these photos—his triple identity as victim, recorder,
+  and archiv'
+why_here_zh: 《Wreck of Farallon, Iliamna Bay- unloading from the》（John E. Thwaites，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAIT (John E. Thwaites, 1910) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wreck of Farallon, Iliamna Bay- unloadin，John E. Thwaites
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wreck of Farallon, Iliamna Bay- unloading from the — John E. Thwaites'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wreck_of_Farallon,_Iliamna_Bay-_unloading_from_the_wreck,_1910_(THWAITES_127).jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wreck of Farallon, Iliamna Bay- unload](https://photo20c.chenhua.net/photos/1910s/auto-e590fdf7-b20922a1.jpg)
@@ -106,6 +134,6 @@ Farallon 号是阿拉斯加蒸汽船公司服务东南阿拉斯加的沿海蒸�
 
 ## English
 
-Created around 1910 by John E. Thwaites, Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Wreck of Farallon, Iliamna Bay- unloading from the wreck, 1910 (THWAITES 127) (John E. Thwaites, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1910 documentary photo of crew unloading supplies from the Alaskan steamship Farallon after it crashed in Iliamna Bay. Record signed John E. Thwaites, collected by the University of Washington Library (PH Coll 247.52), open to the public domain via Wikimedia Commons; the source site records: Thwaites himself was one of the passengers who died.
+The Farallon, a coastal steamer of the Alaska Steamship Company serving Southeast Alaska, was wrecked in Iliamna Bay on January 5, 1910; Thwaites was a passenger in the shipwreck and took these photos—his triple identity as victim, recorder, and archival contributor gave the photos the special weight of an image of a person: a witness to the disaster who personally preserved the evidence.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the environment of the unloading site: the winter bay, shipwrecks, and manpower handling are all in the same frame. These photos do not have the composition of professional photography, but it is the haste and coldness that make it the most credible record of the shipwreck scene. Pay attention to the characters' clothing and tools, which are all they need to survive.

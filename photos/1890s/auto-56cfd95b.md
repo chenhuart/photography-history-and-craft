@@ -85,12 +85,42 @@ note: '一张 1893 年的照片：芝加哥世博会的海地馆（The Haytian B
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《The Haytian Building - Chicago World's》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Haytian Building - Chicago World''s by Aussie~mobs (c. 1893) is a photographic print work in the regional
-  visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, The Haytian Building - Chicago World's (Aussie~mobs, 1893) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1893 photo of The Haytian Building at the Chicago World''s Fair. The author of the record is unknown (the
+  source site is not recorded), it is open to the public domain through Wikimedia Commons; it is from a book published by
+  the Historical Publishing Company in January 1894 and written by J. W. Buel - a book containing 300 photos of the World''s
+  Fair; this picture was borrowed by a friend and then uploaded and shared on Flickr, now signed Aussie~mobs.
+
+  At the 1893 Columbian Exposition, the Haiti Pavilion was one of the national display buildings next to the "Midway Plaisance"
+  - Haiti, as the'
+why_here_zh: 《The Haytian Building - Chicago World's》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Haytian Building - Chicago World's (Aussie~mobs, 1893) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Haytian Building - Chicago World's，Aussie~mobs
+- 年代/地区：1893，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Haytian Building - Chicago World''s — Aussie~mobs'
+- 'Date/region: 1893 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Haytian_Building_-_Chicago_World%27s_Fair_1893.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Haytian Building - Chicago World's](https://photo19c.chenhua.net/photos/1890s/auto-56cfd95b-d6e8acd0.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the North America sequence, The Haytian Building - Chicago World
 
 ## English
 
-The Haytian Building - Chicago World's by Aussie~mobs (c. 1893) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, The Haytian Building - Chicago World's (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1893 photo of The Haytian Building at the Chicago World's Fair. The author of the record is unknown (the source site is not recorded), it is open to the public domain through Wikimedia Commons; it is from a book published by the Historical Publishing Company in January 1894 and written by J. W. Buel - a book containing 300 photos of the World's Fair; this picture was borrowed by a friend and then uploaded and shared on Flickr, now signed Aussie~mobs.
+At the 1893 Columbian Exposition, the Haiti Pavilion was one of the national display buildings next to the "Midway Plaisance" - Haiti, as the earliest black republic in the Western Hemisphere, was placed in a marginal booth in the white-dominated narrative of the Expo, offering "exoticism" for visitors to consume. Photographs of such venues are both architectural records and images of the colonial-era international order: who was at the center and who was at the periphery, where position itself was a voice. Buel's book covers the entire Expo with 300 photos, and the Haiti pavilion is one of them.
+When looking at this photo, first look for the shape and location of the building: how far it is from the main axis of the White City is how far it is from the "civilized narrative"; then look at the visitors in front of the door - their curiosity and distance are part of the viewing politics of the World Expo; and finally, look for the signboard and flag, which are signs of the pavilion's identity.

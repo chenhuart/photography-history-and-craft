@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 26907d2f775943d4a6e98cdb67139ef58ad2880fd06a3ba5e217ee7fe7cbfca1
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《天线上空拱极星轨》，作者或署名为W.carter，年代著录为2024-09-06 22:26:44。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, c. 2024) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2024-09-06 22:26:44，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo taken on the night of September 6, 2024: the arctic star track over the Tuntorp antenna in Sweden,
+  photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "The arcpolar star track over the
+  Tuntorp antenna in Sweden".
+
+  The original note reads "The Earth''s rotation is visible to the naked eye": the arc of stars rotating around the North
+  Pole, and the long-term series record makes the Earth''s rotation visible to the naked eye. Time-lapse photography compresses
+  long periods of time into short videos. Starstax is its extreme form—multiple night sky images are s'
+why_here_zh: 《天线上空拱极星轨》（W.carter，2024-09-06 22:26:44）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024-09-06 22:26:44) adds a
+  彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：天线上空拱极星轨，W.carter
+- 年代/地区：2024-09-06 22:26:44，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Circumpolar stars in star trails over antennas in  — W.carter'
+- 'Date/region: 2024-09-06 22:26:44 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp,_Brastad.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-09-06 22:26:44, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +121,7 @@ why_here_en: In the Europe sequence, Circumpolar stars in star trails over anten
 
 ## English
 
-Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, c. 2024) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Circumpolar stars in star trails over antennas in Tuntorp, Brastad.jpg (W.carter, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the night of September 6, 2024: the arctic star track over the Tuntorp antenna in Sweden, photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "The arcpolar star track over the Tuntorp antenna in Sweden".
+The original note reads "The Earth's rotation is visible to the naked eye": the arc of stars rotating around the North Pole, and the long-term series record makes the Earth's rotation visible to the naked eye. Time-lapse photography compresses long periods of time into short videos. Starstax is its extreme form—multiple night sky images are superimposed into star trails, and time itself becomes the shutter; the core of time-lapse is consistent intervals and complete sequences. A broken frame is a flash.
+When looking at this star track, first find the center of the circle: all arcs revolve around the celestial pole, and the arching stars are never far from the horizon. The antenna serves as the foreground reference, and the Earth's rotation signature is written in the center of the arc. Tuntorp's antenna serves as the foreground, nailing the "ground" and "celestial spiral" in the same frame. The integrity of the time-lapse sequence determines whether the arc is continuous.
+The arc rotates around the celestial pole, and the circumpolar stars are never far from the horizon - the antenna is used as a foreground reference, the ground and the celestial spiral are nailed into the same frame, and the signature of the earth's rotation is written in the center of the circle.

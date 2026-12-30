@@ -145,6 +145,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Diego Delso
+  date_original: '2020-07-27 15:15:25'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14
+  description: Blue shark ( Prionace glauca ), Faial-Pico Channel, Azores Islands, Portugal. The blue shark is a species of
+    requiem shark , in the family Carcharhinidae, that inhabits deep waters (images taken though between 5 and 10 meter below
+    water) av
 ---
 
 ## 中文

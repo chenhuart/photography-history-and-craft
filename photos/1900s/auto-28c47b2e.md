@@ -83,13 +83,42 @@ note: '一张 1908 年 11 月 10 日拍摄的纪实照片：北卡罗来纳州�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《One of the doffers Vivian Cotton Mills》，作者或署名为Hine, Lewis Wickes，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, c. 1908) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo taken on November 10, 1908, of a doffer at the Vivian Cotton Mills in Cherryville, North
+  Carolina. The record is signed by Lewis Wickes Hine. The photo belongs to the National Child Labor Committee archives and
+  is held in the Library of Congress, cph.3a29762. It is open to the public domain through Wikimedia Commons.
+
+  The subject words recorded on the source site describe the objects in the picture: boys, men, textile factory workers, textile
+  machinery - "doffer" is a low-level job in a textile factory responsible for changing bobbins and carrying cotton rolls.
+  It is dangero'
+why_here_zh: 《One of the doffers Vivian Cotton Mills》（Hine, Lewis Wickes，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：One of the doffers Vivian Cotton Mills，Hine, Lewis Wickes
+- 年代/地区：1908，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: One of the doffers Vivian Cotton Mills — Hine, Lewis Wickes'
+- 'Date/region: 1908 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:One_of_the_doffers_Vivian_Cotton_Mills,_Cherryville,_N.C._Nov._10,_1908._L._W._H._LOC_cph.3a29762.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![One of the doffers Vivian Cotton Mills](https://photo20c.chenhua.net/photos/1900s/auto-28c47b2e-43085b40.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the transregional contexts sequence, One of the doffers Vivian C
 
 ## English
 
-One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, c. 1908) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, One of the doffers Vivian Cotton Mills (Hine, Lewis Wickes, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on November 10, 1908, of a doffer at the Vivian Cotton Mills in Cherryville, North Carolina. The record is signed by Lewis Wickes Hine. The photo belongs to the National Child Labor Committee archives and is held in the Library of Congress, cph.3a29762. It is open to the public domain through Wikimedia Commons.
+The subject words recorded on the source site describe the objects in the picture: boys, men, textile factory workers, textile machinery - "doffer" is a low-level job in a textile factory responsible for changing bobbins and carrying cotton rolls. It is dangerous, laborious, and low-paid, and is often performed by teenagers. Heine took a large number of photos of child workers in factories for the Child Labor Committee. These images directly supported the legislative arguments against child labor; different from pure aesthetics, each of his photos had a clear social purpose: to make invisible labor visible.
+When looking at this photo, first look for the relationship between the machine and the human body - what kind of space does the shuttle changer have to reach into? Then look at the crowding and light at the work station: in the southern cotton mill in 1908, the boy's body was part of the production line.

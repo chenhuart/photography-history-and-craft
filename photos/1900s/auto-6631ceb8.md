@@ -85,13 +85,42 @@ note: '一张约 1900 至 1919 年的黑白纪实照片：上海的一次佛教�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Buddhist procession, Shanghai, Shanghai Shi, China,
-  ca.1900-1919 uses photographic print to address selected themes imagery in the visual culture of China. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (the attributed maker,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A black and white documentary photograph of a Buddhist procession in Shanghai, circa 1900-1919, No. IMP-YDS-RG008-358-0008-0025,
+  unknown author, public domain. The source website records the caption: "This is a photo of some kind of Buddhist parade
+  in Shanghai. Monks with sharp flute bands, they are Buddhists (shaving their heads). A procession of idols." The photo is
+  from the caption of the lantern slides in the file of Olive et al.
+
+  In Shanghai at the turn of the century, Buddhist and folk faith processions were still an important spectacle in urban life:
+  statues of gods, ceremonial guards, b'
+why_here_zh: 《Buddhist procession, Shanghai, Shanghai Shi, China》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the
+  中国 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Buddhist procession, Shanghai, Shanghai ，作者不详（源站未著录）
+- 年代/地区：1900，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Buddhist procession, Shanghai, Shanghai Shi, China — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Buddhist_procession,_Shanghai,_Shanghai_Shi,_China,_ca.1900-1919_(IMP-YDS-RG008-358-0008-0025).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Buddhist procession, Shanghai, Shangha](https://photo20c.chenhua.net/photos/1900s/auto-6631ceb8-2897e633.jpg)
@@ -104,6 +133,6 @@ why_here_en: In the China sequence, Buddhist procession, Shanghai, Shanghai Shi,
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Buddhist procession, Shanghai, Shanghai Shi, China, ca.1900-1919 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph of a Buddhist procession in Shanghai, circa 1900-1919, No. IMP-YDS-RG008-358-0008-0025, unknown author, public domain. The source website records the caption: "This is a photo of some kind of Buddhist parade in Shanghai. Monks with sharp flute bands, they are Buddhists (shaving their heads). A procession of idols." The photo is from the caption of the lantern slides in the file of Olive et al.
+In Shanghai at the turn of the century, Buddhist and folk faith processions were still an important spectacle in urban life: statues of gods, ceremonial guards, bands and pilgrims constituted all the elements of the procession; the record of this photo comes from the slide caption, suggesting that it was used for lecture or teaching display. "Picture captions" on slides were a common form of image knowledge dissemination in that era - photos and text served as footnotes to each other. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the positions of the band and the statues: the order of a procession is determined by the relative positions of the musical instruments, statues and pilgrims.

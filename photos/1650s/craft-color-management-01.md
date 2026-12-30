@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 031cb37396c8199fe8d150a5f44031ea6b55211302532981550acc60ce52c923
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《印刷商印记（1653）》，作者或署名为Scanned by Aristeas (Roman Eisele). Book，年代著录为1653。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1653 and attributed to Scanned by Aristeas (Roman Eisele). Book printed b, Nikolaes Heinsius
-  the Elder, Poemata (Elzevier 1653), Druckermarke.jpg uses photographic print to address selected themes imagery in the visual
-  culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为1653，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas
-  (Roman Eisele). Book, 1653) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A color photograph of a book printer''s mark (Druckermarke) of 1653: from Poemata by Nicholas Hesius the
+  Elder, printed by Officina Elseviriorum; scan signed Aristeas (Roman Eisele), from Wikimedia Commons, public domain. The
+  printer''s mark was the trademark of publishing houses in the early modern period: stamped on the title page of a book,
+  it was both a signature and an advertisement. The Elzevir family was one of the most well-known publishing brands in Europe
+  in the 17th century. It was famous for its small format, portable editions and strict quality control. The mark was a certificate
+  of'
+why_here_zh: 《印刷商印记（1653）》（Scanned by Aristeas (Roman E，1653）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas (Roman Eisele).,
+  1653) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：印刷商印记（1653），Scanned by Aristeas (Roman Eis
+- 年代/地区：1653，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nikolaes Heinsius the Elder, Poemata (Elzevier 165 — Scanned by Aristeas (Roman Eisele).'
+- 'Date/region: 1653 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nikolaes_Heinsius_the_Elder,_Poemata_(Elzevier_1653),_Druckermarke.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 1653, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![印刷商印记（1653）](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikolaes_Heinsius_the_Elder%2C_Poemata_%28Elzevier_1653%29%2C_Druckermarke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -88,6 +113,5 @@ why_here_en: In the Europe sequence, Nikolaes Heinsius the Elder, Poemata (Elzev
 
 ## English
 
-Dated around 1653 and attributed to Scanned by Aristeas (Roman Eisele). Book printed b, Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Nikolaes Heinsius the Elder, Poemata (Elzevier 1653), Druckermarke.jpg (Scanned by Aristeas (Roman Eisele). Book, 1653) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color photograph of a book printer's mark (Druckermarke) of 1653: from Poemata by Nicholas Hesius the Elder, printed by Officina Elseviriorum; scan signed Aristeas (Roman Eisele), from Wikimedia Commons, public domain. The printer's mark was the trademark of publishing houses in the early modern period: stamped on the title page of a book, it was both a signature and an advertisement. The Elzevir family was one of the most well-known publishing brands in Europe in the 17th century. It was famous for its small format, portable editions and strict quality control. The mark was a certificate of authenticity in the circulation of the book industry. Readers recognized the mark as they recognize the brand today. From movable type printing to digital printing, "the same picture can be output consistently on different devices" has always been the core issue of the copy link. Color management is its contemporary form - relying on imprints and craftsmanship reputation in 1653, today relying on ICC profile and calibration; the carrier is changing, but the proposition of "copy consistency" has not changed.
+Let’s first look at the composition and inscription of this imprint: the emblem, motto and press mark together form the visual contract of a four-hundred-year-old brand.

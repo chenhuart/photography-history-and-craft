@@ -157,6 +157,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: 1936-11
+  source_year: 1936
+  license: Public domain
+  object_name: Boy, fourteen, in eighth grade. Now unable to attend because of insufficient food and clothing. Subsisted two
+    days on frozen tomatoes from field nearby
+  description: 'Content: Title and date from Library of Congress. Content: Caption continues: Father said "They call me a
+    road hog and a bum; but if I am, how did that boy get into the eighth grade." American River camp, near Sacramento, California.
+    Versio'
 ---
 
 ## 中文

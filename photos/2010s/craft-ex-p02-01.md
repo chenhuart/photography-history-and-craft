@@ -69,14 +69,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bf86199181589a9459445bc67b5fa89e19ad0b7914394d49632ab29f793b9ec6
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《米诺克斯测光表》，作者或署名为Joe Haupt from USA，年代著录为2016-05-30 21:31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2016 and attributed to Joe Haupt from USA, Vintage Minox Light Exposure Meter, Made In Germany,
-  Circa 1950s (27279850682).jpg uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2016-05-30 21:31，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).j
-  (Joe Haupt from USA, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo of a 1950s West German Minox handheld light meter taken by Joe Haupt from USA on May 30, 2016: Record
+  source Wikimedia Commons, licensed CC BY 2.0. The picture shows the Minox handheld light meter produced in West Germany
+  in the 1950s: an independent metering tool, with no automation between the pointer and the scale - in the era of zoned exposure,
+  the light meter was the judge; Minox was famous for its miniature camera, and this light meter was a precision instrument
+  of that era: pointer reading, dial conversion, and no shortcuts for automatic exposure. The readings were all calculate'
+why_here_zh: 《米诺克斯测光表》（Joe Haupt from USA，2016-05-30 21:31）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (2727 (Joe Haupt from USA, 2016-05-30 21:31)
+  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：米诺克斯测光表，Joe Haupt from USA
+- 年代/地区：2016-05-30 21:31，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vintage Minox Light Exposure Meter, Made In German — Joe Haupt from USA'
+- 'Date/region: 2016-05-30 21:31 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vintage_Minox_Light_Exposure_Meter,_Made_In_Germany,_Circa_1950s_(27279850682).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2016-05-30 21:31, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Vintage Minox Light Exposur
 
 ## English
 
-Dated around 2016 and attributed to Joe Haupt from USA, Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Vintage Minox Light Exposure Meter, Made In Germany, Circa 1950s (27279850682).j (Joe Haupt from USA, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a 1950s West German Minox handheld light meter taken by Joe Haupt from USA on May 30, 2016: Record source Wikimedia Commons, licensed CC BY 2.0. The picture shows the Minox handheld light meter produced in West Germany in the 1950s: an independent metering tool, with no automation between the pointer and the scale - in the era of zoned exposure, the light meter was the judge; Minox was famous for its miniature camera, and this light meter was a precision instrument of that era: pointer reading, dial conversion, and no shortcuts for automatic exposure. The readings were all calculated by humans, and the photographer was a "human light metering computer." Area metering practice: spot metering reads a small area of ​​the picture, and is more accurate than global metering in backlight and dark scenes; the Minox light meter is a classic incident metering from the 1950s - it reads the light shining on the subject, non-reflective metering, and is more stable in dark scenes and backlights; the advantage of the incident meter is that it "does not lie": it does not matter how dark or bright the subject is, it only reads the light shining on the subject.
+For this light meter, first look for the pointer and scale - the mechanical intuition for reading; then look at the incident cover (if equipped) - the principle of reading light but not reflection.

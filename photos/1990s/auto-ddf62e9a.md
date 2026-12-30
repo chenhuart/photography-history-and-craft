@@ -78,12 +78,42 @@ note: '一帧 1998 年 12 月的航天影像：机械臂抓起「统一号」的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity lifted by RMS》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1998 and attributed to NASA, Unity lifted by RMS uses photographic print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Unity lifted by RMS (NASA, 1998) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from December 1998: The early stages of a robotic arm picking up Unity. The source station
+  record shows Unity being hoisted toward the docking system in the foreground, STS-88 mission, record signed NASA, public
+  domain.
+
+  Lifting a several-ton cabin section out of the cargo hold and transferring it to the docking position is one of the heaviest
+  tasks for the robotic arm. This image captures the first few seconds of "lifting": the cabin leaves the cabin and the attitude
+  is fine-tuned. Each step is jointly controlled by the astronauts on the rear flight deck and the ground control; t'
+why_here_zh: 《Unity lifted by RMS》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Unity lifted by RMS (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Unity lifted by RMS，NASA
+- 年代/地区：1998-12，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Unity lifted by RMS — NASA'
+- 'Date/region: 1998-12 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Unity_lifted_by_RMS.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Unity lifted by RMS](https://photo20c.chenhua.net/photos/1990s/auto-ddf62e9a-8c306ac6.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the transregional contexts sequence, Unity lifted by RMS (NASA, 
 
 ## English
 
-Dated around 1998 and attributed to NASA, Unity lifted by RMS uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Unity lifted by RMS (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 1998: The early stages of a robotic arm picking up Unity. The source station record shows Unity being hoisted toward the docking system in the foreground, STS-88 mission, record signed NASA, public domain.
+Lifting a several-ton cabin section out of the cargo hold and transferring it to the docking position is one of the heaviest tasks for the robotic arm. This image captures the first few seconds of "lifting": the cabin leaves the cabin and the attitude is fine-tuned. Each step is jointly controlled by the astronauts on the rear flight deck and the ground control; the operator's hands are on the earth, and the object being operated is in orbit, separated by a radio wave. The assembly history of the International Space Station is made up of countless such "liftings".
+When looking at this image, first look for the connection point between the robotic arm and the cabin: a grasping pin that bears the weight of the entire history - the weight of history is physically a connecting piece. The weight of history is physically a connecting piece, and this image captures its close-up.

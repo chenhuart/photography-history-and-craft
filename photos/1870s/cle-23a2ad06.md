@@ -74,12 +74,42 @@ note: '一张 1873 年的纪实照片：「The Island Pagoda」——一座塔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Island Pagoda》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1873 by John Thomson, The Island Pagoda belongs to the visual tradition of transregional contexts
-  and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Island Pagoda (John Thomson, 1873) serves as a photographic print
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1873: "The Island Pagoda" - a view of the island temple from a tower. Record signed
+  as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 2026.61, Open CC0 1.0. The source
+  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  Thomson was a pioneer of Scottish photography. From 1871 to 1877, he was commissioned to systematically photograph East
+  Asia - China, the Straits Settlements and Japan. He left a large number of images. In 1873, he was in th'
+why_here_zh: 《The Island Pagoda》（John Thomson，1873）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Island Pagoda (John Thomson, 1873) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Island Pagoda，John Thomson
+- 年代/地区：1873，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Island Pagoda — John Thomson'
+- 'Date/region: 1873 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.61
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1873, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1873，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Island Pagoda](https://photo19c.chenhua.net/photos/1870s/cle-23a2ad06-2b126753.jpg)
@@ -92,6 +122,6 @@ Thomson 是苏格兰摄影先驱，1871–77 年间受委托系统拍摄东亚�
 
 ## English
 
-Created around 1873 by John Thomson, The Island Pagoda belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The Island Pagoda (John Thomson, 1873) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1873: "The Island Pagoda" - a view of the island temple from a tower. Record signed as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 2026.61, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Thomson was a pioneer of Scottish photography. From 1871 to 1877, he was commissioned to systematically photograph East Asia - China, the Straits Settlements and Japan. He left a large number of images. In 1873, he was in the middle of his East Asia journey. The combination of island and tower belongs to the theme of religious architecture in his images: the relationship between towers, temples and water is a classic composition of oriental photography - buildings are placed in nature, not in the city. Most of the photos at that time were albumen prints: in silver-brown tones, the outline of the tower, the shadows of the trees, and the reflections on the water were separated by the layers of tones.
+When looking at this photo, first distinguish the three layers: the tower, the island's vegetation and the water surface each occupy the picture - Thomson's religious architectural images never photograph the building alone, the relationship between the building and the environment is the main subject; then look at the eaves and silhouette of the tower, which is the entrance to judge the shape of the building.

@@ -76,13 +76,42 @@ note: '一张 1858 年的照片，源站题名「View of the Small Grotto toward
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《View of the Small Grotto toward the Deer Pond, Bois de Boulogne》，作者或署名为Charles Marville，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'View of the Small Grotto toward the Deer Pond, Bois de Boulogne by Charles Marville (c. 1858) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, View of the Small Grotto toward the Deer Pond, Bois de Boulogne (Charles
-  Marville, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1858 photo, titled "View of the Small Grotto toward the Deer Pond, Bois de Boulogne" - a view of the small
+  Grotto toward the Deer Pond in the Bois de Boulogne. Recorded signed as Charles Marville (French, 1813–1879), now in the
+  collection of the Cleveland Museum of Art (no. 1989.27), open to CC0.
+
+  The Bois de Boulogne is located in the western suburbs of Paris. In the 1850s, it was being transformed into a public garden
+  by Napoleon III and Baron Haussmann: artificial caves, ponds, and paths. It was part of the emperor''s plan to "let Parisians
+  have nature." Marville’s camera recorded the earl'
+why_here_zh: 《View of the Small Grotto toward the Deer Pond, Boi》（Charles Marville，1858）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of the Small Grotto toward the Deer Pond, Bois de Boulogne (Charles Marville, 1858) adds a 纪实照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of the Small Grotto toward the Deer，Charles Marville
+- 年代/地区：1858，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: View of the Small Grotto toward the Deer Pond, Boi — Charles Marville'
+- 'Date/region: 1858 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1989.27
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1858, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of the Small Grotto toward the Deer Pond, Bois de Boulogne](https://photo19c.chenhua.net/photos/1850s/cle-1bb5c57f-8e6cc5cf.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the transregional contexts sequence, View of the Small Grotto to
 
 ## English
 
-View of the Small Grotto toward the Deer Pond, Bois de Boulogne by Charles Marville (c. 1858) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, View of the Small Grotto toward the Deer Pond, Bois de Boulogne (Charles Marville, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1858 photo, titled "View of the Small Grotto toward the Deer Pond, Bois de Boulogne" - a view of the small Grotto toward the Deer Pond in the Bois de Boulogne. Recorded signed as Charles Marville (French, 1813–1879), now in the collection of the Cleveland Museum of Art (no. 1989.27), open to CC0.
+The Bois de Boulogne is located in the western suburbs of Paris. In the 1850s, it was being transformed into a public garden by Napoleon III and Baron Haussmann: artificial caves, ponds, and paths. It was part of the emperor's plan to "let Parisians have nature." Marville’s camera recorded the early stages of this renovation—the “small cave” and “deer pond” were created by landscape engineers, and the photos were later archived by urban historians. The photos are documentary photos, and the specific printing process is not documented on the source site.
+Looking at this photo, first look for the artificial traces in the caves and water: a park was photographed as a "landscape", and it itself is the result of design and construction - Marville photographed an "artificial version" of nature, a subject that was still new in 1858 - the park was a gift from the emperor to Paris, and the photo is a receipt for this gift. Looking at this photo, first look for the artificial traces in the caves and water: a park was photographed as a "landscape", and it itself is the result of design and construction - Marville photographed an "artificial version" of nature, a subject that was still new in 1858 - the park was a gift from the emperor to Paris, and the photo is a receipt for this gift.

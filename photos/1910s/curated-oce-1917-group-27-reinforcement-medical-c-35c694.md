@@ -149,6 +149,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '1917'
+  source_year: 1917
+  license: Public domain
+  object_name: Group, 27 Reinforcement Medical Corps and nurses of the New Zealand Army Nursing Service
+  description: Group, 27 Reinforcement Medical Corps and nurses of the New Zealand Army Nursing Service, photographed on deck.
+    Autographed by 19 of the twenty men in the 27 Reinforcement Medical Corps. The top row has Alexander Watt, Edward McGinley,
+    Will
 ---
 
 ## 中文

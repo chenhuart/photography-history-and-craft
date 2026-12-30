@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: No 9 Army Film & Photographic Unit
+  date_original: 1944 date QS:P571,+1944-00-00T00:00:00Z/9
+  source_year: 1944
+  license: Public domain
+  object_name: INDIAN TROOPS IN BURMA, 1944
+  description: An Indian infantry section of the 2nd Battalion, 7th Rajput Regiment about to go on patrol on the Arakan front
+    in Burma, 1944. An Indian infantry section of the 2nd Battalion, 7th Rajput Regiment about to go on patrol on the Arakan
+    front, B
 ---
 
 ## 中文

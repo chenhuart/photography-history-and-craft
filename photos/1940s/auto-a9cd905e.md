@@ -82,13 +82,42 @@ note: '一张 1944 年 6 月的诺曼底纪实照片：南安普敦码头，为�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Landing craft for Operation OVERLORD at Southampton》，作者或署名为Hampton J A , Royal Navy，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Landing craft for Operation OVERLORD at Southampton by Hampton J A , Royal Navy (c. 1944) is a photographic
-  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Landing craft for Operation OVERLORD at Southampton (Hampton J A , Royal Navy, 1944)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of Normandy in June 1944: Landing craft assembled for Operation Overlord lined up along
+  the berth at Southampton docks, awaiting D-Day. Recorded as Lt Hampton J A, official photographer of the Royal Navy. Image
+  is owned by the Imperial War Museum (No. A 23731) and is in the public domain via Wikimedia Commons.
+
+  Southampton was one of the main staging ports for Operation Overlord: landing craft, vehicles and personnel were boarded
+  here to cross the English Channel to Normandy. In early June 1944, the density of landing craft on the docks reached its
+  peak - these photos are si'
+why_here_zh: 《Landing craft for Operation OVERLORD at Southampto》（Hampton J A , Royal Navy，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Landing craft for Operation OVERLORD at Southampton (Hampton J A , Royal Navy, 1944) adds a 纪实照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Landing craft for Operation OVERLORD at ，Hampton J A , Royal Navy
+- 年代/地区：1944，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Landing craft for Operation OVERLORD at Southampto — Hampton J A , Royal Navy'
+- 'Date/region: 1944 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Landing_craft_for_Operation_OVERLORD_at_Southampton.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Landing craft for Operation OVERLORD a](https://photo20c.chenhua.net/photos/1940s/auto-a9cd905e-8e174dd7.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the Europe sequence, Landing craft for Operation OVERLORD at Sou
 
 ## English
 
-Landing craft for Operation OVERLORD at Southampton by Hampton J A , Royal Navy (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Landing craft for Operation OVERLORD at Southampton (Hampton J A , Royal Navy, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Normandy in June 1944: Landing craft assembled for Operation Overlord lined up along the berth at Southampton docks, awaiting D-Day. Recorded as Lt Hampton J A, official photographer of the Royal Navy. Image is owned by the Imperial War Museum (No. A 23731) and is in the public domain via Wikimedia Commons.
+Southampton was one of the main staging ports for Operation Overlord: landing craft, vehicles and personnel were boarded here to cross the English Channel to Normandy. In early June 1944, the density of landing craft on the docks reached its peak - these photos are sisters to another frame in the series: the same dock, the same build-up, just in a different framing. The battlefield photography team records the stillness before departure, because the real beginning of the battle is not at sea, but at the waiting dock.
+When looking at this photo, first look at the queue: the length and spacing of the landing craft - the berthing capacity of a dock, is the starting scale of the battle - as many ships as the dock can hold, how many soldiers can stand on the beach - the assembly is the battle.

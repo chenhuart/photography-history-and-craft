@@ -75,12 +75,42 @@ note: '一张约 1871 年的纪实照片：「View of the Great Wall, China」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《View of the Great Wall, China》，作者或署名为John Thomson，年代著录为c. 1871。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'View of the Great Wall, China by John Thomson (c. 1871) is a photographic print work in the regional visual
-  tradition tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, View of the Great Wall, China (John Thomson, 1871) serves as a photographic print example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1871: "View of the Great Wall, China" - landscape of the Great Wall of China. Record
+  signed as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 1996.248, Open CC0 1.0. The
+  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  Thomson was a pioneer of Scottish photography. He was commissioned to systematically photograph China from 1871 to 1877.
+  The Great Wall was a landmark that was repeatedly photographed in his images of China. In the'
+why_here_zh: 《View of the Great Wall, China》（John Thomson，c. 1871）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of the Great Wall, China (John Thomson, c. 1871) adds a 纪实照片 sample to the 中国 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of the Great Wall, China，John Thomson
+- 年代/地区：c. 1871，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: View of the Great Wall, China — John Thomson'
+- 'Date/region: c. 1871 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.248
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1871, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1871，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of the Great Wall, China](https://photo19c.chenhua.net/photos/1870s/cle-7edb38bc-032226d9.jpg)
@@ -93,6 +123,6 @@ Thomson 是苏格兰摄影先驱，1871–77 年间受托系统拍摄中国，�
 
 ## English
 
-View of the Great Wall, China by John Thomson (c. 1871) is a photographic print work in the regional visual tradition tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the China sequence, View of the Great Wall, China (John Thomson, 1871) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1871: "View of the Great Wall, China" - landscape of the Great Wall of China. Record signed as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 1996.248, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Thomson was a pioneer of Scottish photography. He was commissioned to systematically photograph China from 1871 to 1877. The Great Wall was a landmark that was repeatedly photographed in his images of China. In the understanding of Western audiences, the Great Wall was the most condensed visual symbol of "China"; by photographing it as a landscape, it became part of the national image. In the 1870s, the Great Wall was in a state of disrepair and part of the wall had collapsed. Therefore, the images have the dual value of recording and evidence. Most of the photos at that time were albumen prints: in silver-brown tones, the direction of the city wall along the ridge and the texture of the masonry were layered through tones.
+When looking at this photo, first read about the relationship between the city wall and the mountain: how the wall rises and falls with the mountain. The highlight of the Great Wall image is that it is "shaped by the terrain": each section of the wall is a part of the mountain. Then look at the watchtowers at the top of the wall and compare them with the intact ones. That is a direct clue to judge the section and age.

@@ -78,12 +78,42 @@ note: '一张 1945 年 8 月的广岛航拍影像：从空中俯瞰原子弹爆�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的官方档案文献《广岛，轰炸之后》，作者或署名为U.S. Navy，年代著录为1945-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 广岛，轰炸之后 (U.S. Navy, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件官方档案样本，年代著录为1945-08，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, 广岛，轰炸之后 (U.S. Navy, 1945) serves as a photographic print example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An aerial image of Hiroshima in August 1945: an aerial view of the city after the atomic bombing, showing
+  almost no detail, just a flattened area. The record is signed by the U.S. Navy and belongs to the official aerial photography
+  archive. It is open through Wikimedia Commons and is in the public domain.
+
+  On August 6, 1945, a U.S. Navy aircraft dropped an atomic bomb, instantly destroying the city of Hiroshima; this type of
+  aerial photography was performed by the military for mission recording and effect assessment. The "flatness" in the picture
+  is not the composition, but the scale of destruc'
+why_here_zh: 《广岛，轰炸之后》（U.S. Navy，1945-08）为东亚序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 广岛，轰炸之后 (U.S. Navy, 1945-08) adds a 官方档案 sample to the 东亚 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：广岛，轰炸之后，U.S. Navy
+- 年代/地区：1945-08，东亚
+- 媒介/来源：官方档案，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 广岛，轰炸之后 — U.S. Navy'
+- 'Date/region: 1945-08 — 东亚'
+- 'Medium/source: 官方档案 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hiroshima_aerial_view_after_atomic_bomb_8-1945.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 官方档案 sample to the 东亚 sequence, dated 1945-08, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件官方档案样本，年代著录为1945-08，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![广岛，轰炸之后](https://photo20c.chenhua.net/photos/1940s/commons-1945-hiroshima-84bebe79.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the East Asia sequence, 广岛，轰炸之后 (U.S. Navy, 1945) 
 
 ## English
 
-广岛，轰炸之后 (U.S. Navy, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, 广岛，轰炸之后 (U.S. Navy, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An aerial image of Hiroshima in August 1945: an aerial view of the city after the atomic bombing, showing almost no detail, just a flattened area. The record is signed by the U.S. Navy and belongs to the official aerial photography archive. It is open through Wikimedia Commons and is in the public domain.
+On August 6, 1945, a U.S. Navy aircraft dropped an atomic bomb, instantly destroying the city of Hiroshima; this type of aerial photography was performed by the military for mission recording and effect assessment. The "flatness" in the picture is not the composition, but the scale of destruction: buildings, streets and trees were completely wiped out in the center of the explosion, leaving only grayish white. Aerial photography allowed this disaster to be seen from a planetary perspective for the first time - from the air, the city looked like a piece of paper that had been erased.
+When looking at this aerial photo, first look for the remaining outlines: where is the boundary between the center and the edge of the explosion, and what structures are still standing - a flattened picture is heavy enough without any details - aerial photography archives therefore become the most special category of atomic bomb images: not the scene, but the scale.

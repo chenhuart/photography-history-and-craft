@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f0a86a0d33e5472d903ed71c9e9927102d3028bb481d5ef928655cf8b7c5e0a1
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《待扫描的幻灯片》，作者或署名为PixelBrûlé，年代著录为2024-01-22 14:11:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2024 and attributed to PixelBrûlé, Diapositive impuretées.jpg uses photographic print to address
-  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2024-01-22 14:11:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Diapositive impuretées.jpg (PixelBrûlé, 2024) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on the afternoon of January 22, 2024: a slide with dirt and scratches, photographed by Pixel
+  Brûlé, licensed under CC BY-SA 4.0; the title of the source site is "Unclean Slide".
+
+  The reading of the original note is "Scanning is the gateway to digitization": Scanning is the gateway to digitizing film
+  information. Dust spots and scratches are invisible after magnification, and cleaning and repair begin here. Before scanning,
+  distinguish the format and type (135/120/instant imaging) to determine the scanning accuracy and process - the larger the
+  format and the finer the particles, th'
+why_here_zh: 《待扫描的幻灯片》（PixelBrûlé，2024-01-22 14:11:22）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Diapositive impuretées.jpg (PixelBrûlé, 2024-01-22 14:11:22) adds a 彩色照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：待扫描的幻灯片，PixelBrûlé
+- 年代/地区：2024-01-22 14:11:22，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Diapositive impuretées.jpg — PixelBrûlé'
+- 'Date/region: 2024-01-22 14:11:22 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Diapositive_impuret%C3%A9es.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-01-22 14:11:22, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the Europe sequence, Diapositive impuretées.jpg (PixelBrûlé, 
 
 ## English
 
-Dated around 2024 and attributed to PixelBrûlé, Diapositive impuretées.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Diapositive impuretées.jpg (PixelBrûlé, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of January 22, 2024: a slide with dirt and scratches, photographed by Pixel Brûlé, licensed under CC BY-SA 4.0; the title of the source site is "Unclean Slide".
+The reading of the original note is "Scanning is the gateway to digitization": Scanning is the gateway to digitizing film information. Dust spots and scratches are invisible after magnification, and cleaning and repair begin here. Before scanning, distinguish the format and type (135/120/instant imaging) to determine the scanning accuracy and process - the larger the format and the finer the particles, the higher the scanning resolution requirement. Dirt-covered slides are an on-the-spot lesson in "clean first, then scan".
+Before scanning, distinguish the format and type (135/120/instant imaging) to determine the scanning accuracy and process - the larger the format and the finer the particles, the higher the scanning resolution requirement.
+When looking at this slide, first look for the location of dust spots and scratches: after magnification, they have nowhere to hide - cleaning and repair start with the scanning step, which is the first process of film digitization; the slide (diapositive) itself is a positive image medium, and when scanning, you must pay more attention to the conspicuousness of dirt on the positive image.

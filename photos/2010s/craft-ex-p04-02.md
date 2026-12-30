@@ -67,13 +67,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98adec4b5e9d711f21d9de6075d5a226f53135d5ac1e29d51bd42864bb39905d
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《洛杉矶车灯轨迹》，作者或署名为Kyle Murfin kwmurf，年代著录为2016-11-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Traffic light trails in LA (Unsplash).jpg by Kyle Murfin kwmurf (c. 2016) is a photographic print work in
-  the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2016-11-17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of headlight trails in Los Angeles by Kyle Murfin kwmurf on November 17, 2016: Record via Unsplash,
+  source Wikimedia Commons, CC0. The picture shows the trajectory of car lights at night in Los Angeles: a second-level shutter
+  turns the traffic into light calligraphy - the still road surface is the skeleton, and the light strips are the handwriting;
+  Los Angeles is a classic scene for traffic photography: under long exposure, the headlights stretch into a continuous strip
+  of light, the geometry of the street and the direction of the light together form the picture, and the city becomes a'
+why_here_zh: 《洛杉矶车灯轨迹》（Kyle Murfin kwmurf，2016-11-17）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016-11-17) adds a 彩色照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：洛杉矶车灯轨迹，Kyle Murfin kwmurf
+- 年代/地区：2016-11-17，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Traffic light trails in LA (Unsplash).jpg — Kyle Murfin kwmurf'
+- 'Date/region: 2016-11-17 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Traffic_light_trails_in_LA_(Unsplash).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2016-11-17, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +110,5 @@ why_here_en: In the North America sequence, Traffic light trails in LA (Unsplash
 
 ## English
 
-Traffic light trails in LA (Unsplash).jpg by Kyle Murfin kwmurf (c. 2016) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Traffic light trails in LA (Unsplash).jpg (Kyle Murfin kwmurf, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of headlight trails in Los Angeles by Kyle Murfin kwmurf on November 17, 2016: Record via Unsplash, source Wikimedia Commons, CC0. The picture shows the trajectory of car lights at night in Los Angeles: a second-level shutter turns the traffic into light calligraphy - the still road surface is the skeleton, and the light strips are the handwriting; Los Angeles is a classic scene for traffic photography: under long exposure, the headlights stretch into a continuous strip of light, the geometry of the street and the direction of the light together form the picture, and the city becomes a luminous abstract painting in the long exposure. Slow motion practice: a second-level shutter pulls the movement into a strip of light, but the frame structure is still clear - the movement and the trajectory are in the same frame; the night rider and the trajectory of the Los Angeles car lights are two forms: the former has a clear background with the main subject forming a band, and the latter the entire screen becomes a calligraphy of light - the same technique, two personalities.
+The slow shutter sample is first divided into two layers: the static road surface and buildings are solid points, and the light strips are flowing lines—the dots and lines are in the same frame, and the slow shutter shot is correct; look at the color of the light strip—the red and white of the car lights are the handwriting of night.

@@ -84,12 +84,42 @@ note: '一帧 2022 年的影像：韦布空间望远镜的首个深场——SMAC
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Webb's First Deep Field》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Webb's First Deep Field (NASA, c. 2022) is a photographic print work from transregional contexts, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Webb's First Deep Field (NASA, 2022) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from 2022: the first deep field of the Webb Space Telescope - the SMACS 0723-73 galaxy cluster.
+  The source record states that this is the deepest and clearest infrared image of the far universe so far. There are thousands
+  of galaxies in the picture, including the faintest objects observed in the infrared band. The record is signed by NASA,
+  ESA, CSA and STScI, public domain.
+
+  Deep field is Webb''s "self-introduction": pointing the telescope at a small area of ​​the sky and exposing it for a long
+  time to reveal the early history of the universe. SMACS 0723 The gravitational lensing effect'
+why_here_zh: 《Webb's First Deep Field》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Webb's First Deep Field (NASA, 2022) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Webb's First Deep Field，NASA
+- 年代/地区：2022，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Webb''s First Deep Field — NASA'
+- 'Date/region: 2022 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Webb's First Deep Field](https://photo21c.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Webb's First Deep Field (NA
 
 ## English
 
-Webb's First Deep Field (NASA, c. 2022) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Webb's First Deep Field (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 2022: the first deep field of the Webb Space Telescope - the SMACS 0723-73 galaxy cluster. The source record states that this is the deepest and clearest infrared image of the far universe so far. There are thousands of galaxies in the picture, including the faintest objects observed in the infrared band. The record is signed by NASA, ESA, CSA and STScI, public domain.
+Deep field is Webb's "self-introduction": pointing the telescope at a small area of ​​the sky and exposing it for a long time to reveal the early history of the universe. SMACS 0723 The gravitational lensing effect of the galaxy cluster pulls the more distant galaxies into arcs - the deep field is therefore not just "deep", but "twice as deep as a magnifying glass." Compared with Hubble's 1995 deep field, Webb's infrared view takes the universe a step further.
+When looking at this image, first look for the distorted arc light: that is gravitational lensing - the mass of the galaxy cluster is "focusing" the telescope.
+Supplement: There are thousands of galaxies in the picture, and the faintest celestial objects are visible; when viewing, first find the center of the galaxy cluster, and then look at the distribution and stretched shape of the surrounding galaxies - each frame of the deep-field image is a slice of time.

@@ -47,12 +47,40 @@ event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: 36ed9b28a982e8bd9aa78ac6cf0b91277e16e11c9181db76534b747423b90375
 description_zh: 本页是一件收录于世界图像序列的摄影文献《瑞士航空111號班機空難 · 影像 4》，作者或署名为FAA，年代著录为1998-09-02。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1998 by FAA, 瑞士航空111號班機空難 · 影像 4 belongs to the visual tradition of the world and is rendered
-  in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light
-  and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1998-09-02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 瑞士航空111號班機空難 · 影像 4 (FAA, 1998) serves as a photography example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the "Swiss Airways Flight 111 crash". Source: Wikimedia Commons. Second theme:
+  Another historical clue from the same day.
+
+  This is a relevant historical image on the subject of the "Swiss Airways Flight 111 crash" on September 2, 1998. The image
+  itself is directly related to the event: from the file name, it can be inferred that it photographed the wreckage of the
+  Swiss Air Lines Flight 111 crash - record signature FAA (Federal Aviation Administration), source Wikimedia Commons, public
+  domain. This is a picture accompanying another record on the same date. The main'
+why_here_zh: 《瑞士航空111號班機空難 · 影像 4》（FAA，1998-09-02）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 瑞士航空111號班機空難 · 影像 4 (FAA, 1998-09-02) adds a 摄影 sample to the 世界 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：瑞士航空111號班機空難 · 影像 4，FAA
+- 年代/地区：1998-09-02，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 瑞士航空111號班機空難 · 影像 4 — FAA'
+- 'Date/region: 1998-09-02 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Swissair_Flight_111_wreckage.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1998-09-02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「瑞士航空111號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -65,6 +93,7 @@ why_here_en: In the the world sequence, 瑞士航空111號班機空難 · 影像
 
 ## English
 
-Created around 1998 by FAA, 瑞士航空111號班機空難 · 影像 4 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the the world sequence, 瑞士航空111號班機空難 · 影像 4 (FAA, 1998) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Historical images related to the "Swiss Airways Flight 111 crash". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a relevant historical image on the subject of the "Swiss Airways Flight 111 crash" on September 2, 1998. The image itself is directly related to the event: from the file name, it can be inferred that it photographed the wreckage of the Swiss Air Lines Flight 111 crash - record signature FAA (Federal Aviation Administration), source Wikimedia Commons, public domain. This is a picture accompanying another record on the same date. The main subject of the picture is the wreckage scene.
+The theme tells the story of the MD-11's shattering disintegration after it crashed into the Atlantic Ocean; judging from the file name, this frame records exactly the image of the wreckage - the distribution of the wreckage is the key evidence to judge the impact angle and the disintegration process. Judging from the source file name, the main body of the picture is debris.
+The relationship between the two is "material evidence of the same event": the subject is the plane crash, and the image is the record of its wreckage. When looking at this picture, first look for the scattered range of the wreckage, and then think about the investigation in the topic - the wreckage images involving the FAA are the most intuitive attachments in the accident report. (Record signatures and permissions are subject to the source website. There may be discrepancies between the image content and the inference. Please refer to the screen when viewing.)

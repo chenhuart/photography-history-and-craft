@@ -79,12 +79,42 @@ note: '一帧 2000 年 12 月的航天影像：STS-97 任务安装 P6 桁架后�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS on 9 December 2000》，作者或署名为NASA，年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2000 and attributed to NASA, ISS on 9 December 2000 uses photographic print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2000，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, ISS on 9 December 2000 (NASA, 2000) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A spaceflight image from December 2000: The International Space Station after the P6 truss was installed
+  on the STS-97 mission, recorded attributable to NASA, public domain. The source recording states that the shooting date
+  was December 9, 2000.
+
+  The P6 truss is the core component of the International Space Station''s power system: with it installed, the solar wing''s
+  power generation capacity is greatly expanded - the truss is not a decoration, but a "skeleton plus blood vessels." December
+  2000 was an intensive period for space station assembly: Dawn and Unity had just completed docking in Nove'
+why_here_zh: 《ISS on 9 December 2000》（NASA，2000）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: ISS on 9 December 2000 (NASA, 2000) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ISS on 9 December 2000，NASA
+- 年代/地区：2000，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: ISS on 9 December 2000 — NASA'
+- 'Date/region: 2000 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:ISS_on_9_December_2000.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![ISS on 9 December 2000](https://photo21c.chenhua.net/photos/2000s/auto-221fe4a6-d8aabb5a.jpg)
@@ -97,6 +127,6 @@ P6 桁架是国际空间站电力系统的核心部件：装上它，太阳翼�
 
 ## English
 
-Dated around 2000 and attributed to NASA, ISS on 9 December 2000 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, ISS on 9 December 2000 (NASA, 2000) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from December 2000: The International Space Station after the P6 truss was installed on the STS-97 mission, recorded attributable to NASA, public domain. The source recording states that the shooting date was December 9, 2000.
+The P6 truss is the core component of the International Space Station's power system: with it installed, the solar wing's power generation capacity is greatly expanded - the truss is not a decoration, but a "skeleton plus blood vessels." December 2000 was an intensive period for space station assembly: Dawn and Unity had just completed docking in November, and modules from various countries were launched into space one after another. This image captures the "process of growing up": the trusses are connected one by one, and the space station grows from "two cabins" to "one structure"; the speed of growth is the speed of assembly.
+Looking at this image, first look for the connection between the truss and the solar wing: the "skeleton" of the space station better explains what it is than the capsule - a construction site set up in space; the construction site has no walls, only tracks. There are no walls on the construction site, only tracks, and the skeletons have grown into a home. The skeleton grows into a home segment by segment, and the trusses are the first bones to grow on the space station.

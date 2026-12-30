@@ -80,14 +80,40 @@ note: 一张 1918 年拍摄的纪实照片：堪萨斯州方斯顿营在流感�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603》，作者或署名为作者不详（源站未著录），年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by the attributed maker, Emergency hospital during Influenza epidemic, Camp Funston,
-  Kansas - NCP 1603 belongs to the visual tradition of North America and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603
-  (the attributed maker, 1918) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: A 1918 documentary photograph of Camp Funston, Kansas, an emergency hospital during the influenza epidemic,
+  NCP 1603, now in the Otis Historical Archives of the National Museum of Medicine and Surgery, in the public domain via Wikimedia
+  Commons. The source site records record that influenza hit military camps during the United States' participation in the
+  war. The beds and patients in the picture are located in the emergency hospital. In the spring of 1918, the influenza pandemic
+  broke out in U.S. military camps, and Camp Funston was one of the early centers of the epidemic. The dense populati
+why_here_zh: 《Emergency hospital during Influenza epidemic, Camp》（作者不详（源站未著录），1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Emergency hospital during Influenza epidemic, Camp Funston, Kansas - N (作者不详（源站未著录）, 1918) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Emergency hospital during Influenza epid，作者不详（源站未著录）
+- 年代/地区：1918，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Emergency hospital during Influenza epidemic, Camp — 作者不详（源站未著录）'
+- 'Date/region: 1918 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Emergency hospital during Influenza ep](https://photo20c.chenhua.net/photos/1910s/auto-5ebfc849-5813ea21.jpg)
@@ -96,6 +122,4 @@ why_here_en: In the North America sequence, Emergency hospital during Influenza 
 
 ## English
 
-Created around 1918 by the attributed maker, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603 (the attributed maker, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1918 documentary photograph of Camp Funston, Kansas, an emergency hospital during the influenza epidemic, NCP 1603, now in the Otis Historical Archives of the National Museum of Medicine and Surgery, in the public domain via Wikimedia Commons. The source site records record that influenza hit military camps during the United States' participation in the war. The beds and patients in the picture are located in the emergency hospital. In the spring of 1918, the influenza pandemic broke out in U.S. military camps, and Camp Funston was one of the early centers of the epidemic. The dense population of U.S. military camps allowed the virus to spread rapidly, and emergency hospitals were large-scale treatment facilities built in a short period of time. Most of these photos are silver salt prints, with simple images and no decoration. They were a common form of hospital records at that time. Looking at this photo, first look for the arrangement density and spacing of hospital beds, and then look at the structure of tents or simple buildings - that is the spatial form of an emergency hospital, and it is also direct evidence of the pressure on the US military's medical system during the pandemic.

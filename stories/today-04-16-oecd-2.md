@@ -41,6 +41,9 @@ chapters:
     caption: 经济合作与发展组织 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 78
+quality_reviewed: '2026-12-30'
 ---
 
 经济合作与发展组织（英语：Organisation for Economic Co-operation and Development，法语：Organization de coopération et de développement économiques），简称经合组织（英语：OECD，法语：OCDE），是全球38个市场经济国家组成的政府间国际组织，总部设在法国巴黎犬舍城堡。 经济合作与发展组织的前身是1947年由美国和加拿大发起，成立于1948年的欧洲经济合作组织（Organisation for European Economic Co-operation，缩写为OEEC），该组织成立的目的是帮助执行致力于第二次世界大战以后欧洲重建的马歇尔计划。后来其成员国逐渐扩展到非欧洲国家。1961年，欧洲经济合作组织改名为经济合作与发展组织。

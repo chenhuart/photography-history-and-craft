@@ -84,12 +84,42 @@ note: '一张 1860 年的纪实照片：《安布罗斯·伯恩赛德》肖像�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ambrose Burnside》，作者或署名为Mathew Benjamin Brady，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ambrose Burnside by Mathew Benjamin Brady (c. 1860) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Ambrose Burnside (Mathew Benjamin Brady, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph from 1860: Portrait of Ambrose Burnside. Record attributed to Mathew Benjamin Brady,
+  open via Wikimedia Commons, public domain. Source site description: This is "Portrait of Major General Ambrose E. Burnside,
+  Union Army Officer." The negative is a glass wet plate; the digital version is available from the Photographic Prints Division
+  of the Library of Congress under the number cwpb.05368.
+
+  Burnside is famous for the battles of Fredericksburg and Petersburg in the early Civil War and his iconic "burnsides". Brady
+  Studio systematically photographed generals in the early d'
+why_here_zh: 《Ambrose Burnside》（Mathew Benjamin Brady，1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ambrose Burnside (Mathew Benjamin Brady, 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Ambrose Burnside，Mathew Benjamin Brady
+- 年代/地区：1860，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ambrose Burnside — Mathew Benjamin Brady'
+- 'Date/region: 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ambrose_Burnside.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ambrose Burnside](https://photo19c.chenhua.net/photos/1860s/auto-9d51e82c-cc193013.jpg)
@@ -102,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Ambrose Burnside (Mathew Be
 
 ## English
 
-Ambrose Burnside by Mathew Benjamin Brady (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Ambrose Burnside (Mathew Benjamin Brady, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph from 1860: Portrait of Ambrose Burnside. Record attributed to Mathew Benjamin Brady, open via Wikimedia Commons, public domain. Source site description: This is "Portrait of Major General Ambrose E. Burnside, Union Army Officer." The negative is a glass wet plate; the digital version is available from the Photographic Prints Division of the Library of Congress under the number cwpb.05368.
+Burnside is famous for the battles of Fredericksburg and Petersburg in the early Civil War and his iconic "burnsides". Brady Studio systematically photographed generals in the early days of the war. This batch of portraits is an image archive of the Union Army leadership. The wet plate process requires the exposure to be completed before the film is dry, so many battlefield studios have mobile darkrooms, and images are mostly produced in camps and stations rather than in formal studios.
+When looking at this photo, first pay attention to the regularity of the military uniforms and swords: the studio portrait portrays the soldiers as well-groomed commanders, and the gap between the studio portraits and their later battlefield images (such as prisoner exchanges and embarrassed retreats) is the focus of the study of Civil War images.

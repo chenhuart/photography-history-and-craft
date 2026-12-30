@@ -82,13 +82,42 @@ note: '一张约 1900 年的黑白纪实照片：第九街与 O’Fallon 街交�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Children on playground at Ninth and O'Fallon Streets》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Children on playground at Ninth and O''Fallon Streets by the attributed maker (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Children on playground at Ninth and O'Fallon Streets (the attributed
-  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A black-and-white documentary photo, circa 1900, of the Children’s Playground at Ninth and O’Fallon Streets.
+  The source recording explains the composition: horizontal composition, with a group of girls surrounding a tetherball post
+  in the foreground, boys playing on the cement floor behind, and a two-story brick apartment building in the background.
+  The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
+
+  Cities at the turn of the century were establishing dedicated play spaces for children—playgrounds were a product of urbanization
+  and public'
+why_here_zh: 《Children on playground at Ninth and O'Fallon Stree》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Children on playground at Ninth and O'Fallon Streets (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Children on playground at Ninth and O'Fa，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Children on playground at Ninth and O''Fallon Stree — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Children_on_playground_at_Ninth_and_O%27Fallon_Streets.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Children on playground at Ninth and O'](https://photo20c.chenhua.net/photos/1900s/auto-aa318af9-3757fd19.jpg)
@@ -99,6 +128,5 @@ why_here_en: In the transregional contexts sequence, Children on playground at N
 
 ## English
 
-Children on playground at Ninth and O'Fallon Streets by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Children on playground at Ninth and O'Fallon Streets (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black-and-white documentary photo, circa 1900, of the Children’s Playground at Ninth and O’Fallon Streets. The source recording explains the composition: horizontal composition, with a group of girls surrounding a tetherball post in the foreground, boys playing on the cement floor behind, and a two-story brick apartment building in the background. The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
+Cities at the turn of the century were establishing dedicated play spaces for children—playgrounds were a product of urbanization and public health concepts. Tetherball was a popular school and community game at the time. When looking at this photo, first look at the group of girls in the foreground and the boys’ area in the back - the division of gender and play is itself a social record; then think about the relationship between the apartment building and the playground in the background, which is a dialogue between urban residential density and public space. Playground images are a young category in urban history: municipal reforms at the turn of the century began to create special spaces for children, and the popularity of games like tetherball coincided with the proliferation of school and community venues. The background of the apartment buildings in the photo reminds us that this is a scarce green space in a high-density city.

@@ -75,14 +75,42 @@ note: '一张 1850 年的盐纸照片：题名「菲莱的伊西斯大神殿（�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie》，作者或署名为Maxime Du Camp，年代著录为1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1850 by Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime
-  Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1850 salt paper photo: titled “Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie” (Grand
+  Temple d’Isis, à Philoe, vue générale prise du nord, Nubie), the subject of the picture is the Temple of Isis on the Egyptian
+  island of Philae. Attribution to Maxime Du Camp (1822–1894), French writer, Cleveland Museum of Art, no. 2022.18, open to
+  CC0.
+
+  Deacon is an unavoidable name in the history of photography: in 1850, he and the painter Flamanni photographed Egypt and
+  Nubia along the Nile River and compiled "Egypt, Nubia and Palestine" - recognized as one of the earliest photographic a'
+why_here_zh: 《Grand Temple D’Isis, à Philoe (vue générale prise 》（Maxime Du Camp，1850）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime Du Camp, 1850) adds a 盐纸 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Grand Temple D’Isis, à Philoe (vue génér，Maxime Du Camp
+- 年代/地区：1850，跨地域
+- 媒介/来源：盐纸，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Grand Temple D’Isis, à Philoe (vue générale prise  — Maxime Du Camp'
+- 'Date/region: 1850 — 跨地域'
+- 'Medium/source: 盐纸 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.18
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie](https://photo19c.chenhua.net/photos/1850s/cle-ede88dcd-4a65dd0b.jpg)
@@ -95,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Grand Temple D’Isis, à P
 
 ## English
 
-Created around 1850 by Maxime Du Camp, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Grand Temple D’Isis, à Philoe (vue générale prise du nord), Nubie (Maxime Du Camp, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1850 salt paper photo: titled “Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie” (Grand Temple d’Isis, à Philoe, vue générale prise du nord, Nubie), the subject of the picture is the Temple of Isis on the Egyptian island of Philae. Attribution to Maxime Du Camp (1822–1894), French writer, Cleveland Museum of Art, no. 2022.18, open to CC0.
+Deacon is an unavoidable name in the history of photography: in 1850, he and the painter Flamanni photographed Egypt and Nubia along the Nile River and compiled "Egypt, Nubia and Palestine" - recognized as one of the earliest photographic albums, older than most of the collections in this batch. The Temple of Isis at Philae, dedicated to Isis, the goddess of fertility and love, was continuously expanded during the Ptolemaic and Roman times, and in the mid-19th century it was still half-hidden by the sand and the water of the Nile. Deacon's lens is also that of a writer: photos accompany text, and pictures thus become specimens of "romantic archeology."
+Looking at this photo, first look for the position of the columns on the temple facade relative to the Nile River: the Temple of Philae was still close to the water in the 1850s, and the rise and fall of the water level and sand dunes are the first-hand evidence to study its preservation status - the photo here is "environmental monitoring".

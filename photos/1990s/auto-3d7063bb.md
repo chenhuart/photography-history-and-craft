@@ -81,12 +81,42 @@ note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya from STS-88》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1998 and attributed to NASA, Zarya from STS-88 uses photographic print to address selected themes
-  imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Zarya from STS-88 (NASA, 1998) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image from December 6, 1998: With the dark space as the background, the Russian-made
+  FGB (known as "Zaya") is approaching the "Endeavor" space shuttle and the American-made Node 1 "Unity" outside the frame.
+  The source standing record stated: In the Endeavor cabin, the STS-88 crew was preparing the robotic arm to capture the Dawn,
+  waiting for the rendezvous. No. STS088-719-059, Record Attribution NASA, Public Domain.
+
+  This frame of image captures "approach": the Dawn itself flew near the orbiter, waiting to be picked up by the robotic arm
+  - rendezvous, capture, and transfer.'
+why_here_zh: 《Zarya from STS-88》（NASA，1998-12-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zarya from STS-88 (NASA, 1998-12-06) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zarya from STS-88，NASA
+- 年代/地区：1998-12-06，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zarya from STS-88 — NASA'
+- 'Date/region: 1998-12-06 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zarya_from_STS-88.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12-06, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12-06，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zarya from STS-88](https://photo20c.chenhua.net/photos/1990s/auto-3d7063bb-489e33ae.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Zarya from STS-88 (NASA, 19
 
 ## English
 
-Dated around 1998 and attributed to NASA, Zarya from STS-88 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Zarya from STS-88 (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image from December 6, 1998: With the dark space as the background, the Russian-made FGB (known as "Zaya") is approaching the "Endeavor" space shuttle and the American-made Node 1 "Unity" outside the frame. The source standing record stated: In the Endeavor cabin, the STS-88 crew was preparing the robotic arm to capture the Dawn, waiting for the rendezvous. No. STS088-719-059, Record Attribution NASA, Public Domain.
+This frame of image captures "approach": the Dawn itself flew near the orbiter, waiting to be picked up by the robotic arm - rendezvous, capture, and transfer. Each of the three actions has its own division of labor. The camera recorded the hovering moment in the middle. All the difficulty of space assembly lies in this "unseen opponent" operation.
+When looking at this image, first look for the docking ports and windows on the cabin: one cabin "swims" to another cabin, and the sense of direction depends entirely on the instrument - the darkness seen by the naked eye is the operator's screen.
+Supplement: In the picture, the cabin shows bright parts in the dark space, and the docking port and portholes are clearly outlined; frame number STS088-719-059, from NASA archive images.

@@ -83,14 +83,42 @@ note: '一张 1943 年的英国战时纪实照片：皇家兵工厂的食堂里�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Welfare Facilities at a Royal Ordnance》，作者或署名为Ministry of Information Photo Division，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, c. 1943) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A 1943 British wartime documentary photo: In the canteen of the Royal Arsenal, female war workers lunched
+  around the table, smoked, and listened to music; the seats were full, and some people could only stand around the room.
+  Record from the Ministry of Information Photo Division. Image is in the Imperial War Museum Collection (no. D 15544) and
+  is in the public domain via Wikimedia Commons.
+
+  During the war, Britain regarded "welfare facilities" as a part of military production: the arsenal was not only responsible
+  for food, but also for entertainment. Music and rest in the canteen were official'
+why_here_zh: 《Welfare Facilities at a Royal Ordnance》（Ministry of Information Phot，1943）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Divis, 1943) adds a 纪实照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Welfare Facilities at a Royal Ordnance，Ministry of Information Photo '
+- 年代/地区：1943，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Welfare Facilities at a Royal Ordnance — Ministry of Information Photo Divis'
+- 'Date/region: 1943 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Welfare_Facilities_at_a_Royal_Ordnance_Factory,_Britain,_1943_D15544.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1943, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Welfare Facilities at a Royal Ordnance](https://photo20c.chenhua.net/photos/1940s/auto-139cc7fb-4bcce31c.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the Europe sequence, Welfare Facilities at a Royal Ordnance (Min
 
 ## English
 
-Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, c. 1943) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Welfare Facilities at a Royal Ordnance (Ministry of Information Photo Division, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1943 British wartime documentary photo: In the canteen of the Royal Arsenal, female war workers lunched around the table, smoked, and listened to music; the seats were full, and some people could only stand around the room. Record from the Ministry of Information Photo Division. Image is in the Imperial War Museum Collection (no. D 15544) and is in the public domain via Wikimedia Commons.
+During the war, Britain regarded "welfare facilities" as a part of military production: the arsenal was not only responsible for food, but also for entertainment. Music and rest in the canteen were officially regarded as serious matters to maintain morale. This photo is a typical subject of the Ministry of Intelligence's propaganda photography: the female workers are not on the production line, but during lunch time, and are photographed as evidence that "life on the home front is functioning normally." Production and rest are framed in the same frame, which is the most common grammar of wartime images; such photos were often used as illustrations of "stability on the home front" in newspapers and magazines.
+When looking at this photo, first look for the source of the sound: where the music comes from, and where the people standing around are looking - the order in a lunch is the other side of the wartime production line.

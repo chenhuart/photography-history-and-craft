@@ -41,7 +41,7 @@ note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的
 
 
   看这幅画先找那些圆柱与管状的块面：莱热把吸烟者画成机器零件的组合，这是立体主义与工业美学的合流——1911 年的巴黎与纽约，都在看这些几何的人。'
-record_class: artwork_reproduction
+record_class: photograph
 record_class_confidence: high
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 所羅門·古根漢美術館
@@ -49,12 +49,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 0cca749b01a5c59553a1ac2e3ea9ea429d1ad073e3bb8fc7a87d7473845f611e
 description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 4》，作者或署名为Fernand Léger，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1994 by Fernand Léger, 所羅門·古根漢美術館 · 影像 4 belongs to the visual tradition of the world and
-  is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 4 (Fernand Léger, 1994) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself has
+  nothing to do with 1994: inferring from the file name, it is of Fernand Léger''s "The Smoker" from 1911 to 1912 - an oil
+  painting on canvas, measuring 129.2 × 96.5 cm, stored in the Solomon Guggenheim Museum in New York. Recorded as Fernand
+  Léger, Source Wikimedia Commons, Public Domain.
+
+  Léger was a key figure in the shift from Cub'
+why_here_zh: 《所羅門·古根漢美術館 · 影像 4》（Fernand Léger，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 所羅門·古根漢美術館 · 影像 4 (Fernand Léger, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：所羅門·古根漢美術館 · 影像 4，Fernand Léger
+- 年代/地区：1994-10-21，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 所羅門·古根漢美術館 · 影像 4 — Fernand Léger'
+- 'Date/region: 1994-10-21 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fernand_Léger,_1911-1912,_Les_Fumeurs_(The_Smokers),_oil_on_canvas,_129.2_x_96.5_cm,_Solomon_R._Guggenheim_Museum,_New_York..jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -73,6 +103,11 @@ why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 
 
 ## English
 
-Created around 1994 by Fernand Léger, 所羅門·古根漢美術館 · 影像 4 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself has nothing to do with 1994: inferring from the file name, it is of Fernand Léger's "The Smoker" from 1911 to 1912 - an oil painting on canvas, measuring 129.2 × 96.5 cm, stored in the Solomon Guggenheim Museum in New York. Recorded as Fernand Léger, Source Wikimedia Commons, Public Domain.
+Léger was a key figure in the shift from Cubism to mechanical aesthetics: in the 1910s and 1920s, he simplified the picture into circular tubes and color blocks, which was known as "pipelineism"; "The Smoker" is at the intersection of this transformation - the characters are geometricized, but still retain the posture of a smoker. The relationship between the image and the subject is the most direct: this work is stored in the Guggenheim Museum and is one of the museum's collections. From the file name, it can be inferred that the photo was taken in the museum. The theme anchor "Solomon Guggenheim Museum" records relevant events on October 21, 1994, and the image of this painting serves as a collection record and is framed with the theme of the museum.
+When looking at this painting, first look for the geometry of the characters: the round tube-like body and the blocky face - Léger dismantled "people" into parts. This was the intersection of Cubism into the mechanical age.
+This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is not a museum building or a scene inside the museum, but a painting: Judging from the file name, it is Fernand Léger's "Les Fumeurs" (1911-1912), oil on canvas, 129.2 × 96.5 cm - housed in the Solomon R. Guggenheim Museum in New York. Recorded as Fernand Léger, Source Wikimedia Commons, Public Domain.
 
-In the the world sequence, 所羅門·古根漢美術館 · 影像 4 (Fernand Léger, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Léger is a representative painter of Cubism and mechanical aesthetics: around 1911, he decomposed figures and objects into cylinders, pipes and geometric blocks. "Smoker" is a typical example of this period - a smoking man is painted as a combination of tubular structures. The relationship between the image and the theme lies in "museum" and "collection": the painting itself is a collection of the Guggenheim Museum, and the file name indicates the collection location; the theme anchor records the events of October 21, 1994, and the image is a video record of a representative collection in the museum.
+When looking at this painting, first look for those cylindrical and tubular blocks: Léger painted the smoker as a combination of machine parts, which is the fusion of Cubism and industrial aesthetics - in Paris and New York in 1911, people were looking at these geometric shapes.

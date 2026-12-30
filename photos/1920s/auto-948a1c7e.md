@@ -92,14 +92,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the N》，作者或署名为Alfred
   Stieglitz，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Po (Alfred Stieglitz,
-  c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print,
-  from the N (Alfred Stieglitz, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A silver halide portrait circa 1920: bust of author Waldo David Frank. Photograph by Alfred Stieglitz, founder
+  of the Photographic Secession and a key figure in putting photography at the heart of modern art; cropped image is in the
+  collection of the National Portrait Gallery (No. NPG-S-NPG 95 393), which released this digital image under CC0 and is open
+  through Wikimedia Commons.
+
+  The picture is a typical modernist portrait: the half-length figure, the face is clearly illuminated, and the background
+  is simple; the tones of the silver salt photo are delicate, and the cropped version puts the fo'
+why_here_zh: 《Waldo David Frank by Alfred Stieglitz, c. 1920, ge》（Alfred Stieglitz，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print,  (Alfred Stieglitz, 1920) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Waldo David Frank by Alfred Stieglitz, c，Alfred Stieglitz
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Waldo David Frank by Alfred Stieglitz, c. 1920, ge — Alfred Stieglitz'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Waldo_David_Frank_by_Alfred_Stieglitz,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-S-NPG_95_393_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG 95 393 (cropped)](https://photo20c.chenhua.net/photos/1920s/auto-948a1c7e-ff2d8aa7.jpg)
@@ -114,6 +142,7 @@ Stieglitz 的肖像以光线与心理刻画著称，被摄者多为作家、艺�
 
 ## English
 
-Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Po (Alfred Stieglitz, c. 1920) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the N (Alfred Stieglitz, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A silver halide portrait circa 1920: bust of author Waldo David Frank. Photograph by Alfred Stieglitz, founder of the Photographic Secession and a key figure in putting photography at the heart of modern art; cropped image is in the collection of the National Portrait Gallery (No. NPG-S-NPG 95 393), which released this digital image under CC0 and is open through Wikimedia Commons.
+The picture is a typical modernist portrait: the half-length figure, the face is clearly illuminated, and the background is simple; the tones of the silver salt photo are delicate, and the cropped version puts the focus entirely on the subject's face, and the environment outside the frame is completely abandoned.
+Stieglitz's portraits are famous for their light and psychological portrayal, and the subjects are mostly writers, artists and other intellectual circles; this cropped version is a product of the gallery's digitization, and the complete frame can be found in the same batch of records (auto-d8931f93). The two versions provide ready-made typographic comparisons.
+When looking at this photo, first look at how the light is distributed on the face - that is the signature of modernist portraits: instead of relying on clothing and scenery to build identity, rely on light and angles to shape people. The difference between cropped and full frame is a lesson in itself in reading photos.

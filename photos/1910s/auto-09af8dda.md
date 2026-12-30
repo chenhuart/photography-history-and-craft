@@ -78,13 +78,41 @@ note: 一张约 1910 年拍摄的纪实照片：齐伯林伯爵在飞艇遇难�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Count Zeppelin at grave of airship victims》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin at grave of airship victims
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Count Zeppelin at grave of airship victims (Bain News Service, publisher,
-  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photograph taken circa 1910: Count Zeppelin at the graves of airship victims, glass dry plate
+  negative, 5 × 7 inches or smaller, Published by Bain News Service, Source: Library of Congress, No. LCCN2014694756, Public
+  Domain via Wikimedia Commons. Bain News Agency was one of the major news photo agencies in the early 20th century, supplying
+  news photos to newspapers around the world. Count Zeppelin was the founder of the German airship industry. Early airship
+  accidents caused casualties. Such commemorative images record the public''s concern for aviation safety. The 1910s was a
+  tim'
+why_here_zh: 《Count Zeppelin at grave of airship victims》（Bain News Service, publisher，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Count Zeppelin at grave of airship victims (Bain News Service, publisher, 1910) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Count Zeppelin at grave of airship victi，Bain News Service, publisher
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Count Zeppelin at grave of airship victims — Bain News Service, publisher'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Count_Zeppelin_at_grave_of_airship_victims_LCCN2014694756.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Count Zeppelin at grave of airship vic](https://photo20c.chenhua.net/photos/1910s/auto-09af8dda-ab6b3e59.jpg)
@@ -93,6 +121,4 @@ why_here_en: In the transregional contexts sequence, Count Zeppelin at grave of 
 
 ## English
 
-Dated around 1910 and attributed to Bain News Service, publisher, Count Zeppelin at grave of airship victims uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Count Zeppelin at grave of airship victims (Bain News Service, publisher, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph taken circa 1910: Count Zeppelin at the graves of airship victims, glass dry plate negative, 5 × 7 inches or smaller, Published by Bain News Service, Source: Library of Congress, No. LCCN2014694756, Public Domain via Wikimedia Commons. Bain News Agency was one of the major news photo agencies in the early 20th century, supplying news photos to newspapers around the world. Count Zeppelin was the founder of the German airship industry. Early airship accidents caused casualties. Such commemorative images record the public's concern for aviation safety. The 1910s was a time when airships were regarded as the "future of transportation", and accidents became the focus of news: early rigid airships had many accidents during trials and early stages of passenger transportation. The public was both curious and worried about the safety of this new means of transportation, and commemorative images became a regular subject of news photo agencies. When looking at this photo, first look for the layout of the tombstones and the crowd, and then look at Zeppelin’s position and posture. The value of news photos lies in recording the on-site relationship between people and events. This photo is an archive of public sentiment in the airship era.

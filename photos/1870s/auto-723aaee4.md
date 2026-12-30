@@ -80,12 +80,42 @@ note: '一张 1876 至 1885 年间的北美纪实照片：行驶在怀俄明州�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Railroad1860》，作者或署名为Charles Roscoe Savage，年代著录为1876。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1876 by Charles Roscoe Savage, Railroad1860 belongs to the visual tradition of North America
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Railroad1860 (Charles Roscoe Savage, 1876) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of North America from 1876 to 1885: a train traveling on the Dale Creek Iron Viaduct
+  in Wyoming. Attribution to American photographer Charles Roscoe Savage, open via Wikimedia Commons, public domain.
+
+  The source station record states: The picture shows a train traveling on the Dale Creek Railway Viaduct. The source is unknown
+  and the date is approximately 1876 to 1885. The Dale Creek Viaduct is an engineering relic of the Union Pacific Railroad:
+  the cast-iron viaduct spans the canyon and is a showcase of the engineering technology of the Transrail era. It is also
+  the mo'
+why_here_zh: 《Railroad1860》（Charles Roscoe Savage，1876）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Railroad1860 (Charles Roscoe Savage, 1876) adds a 纪实照片 sample to the 北美 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Railroad1860，Charles Roscoe Savage
+- 年代/地区：1876，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Railroad1860 — Charles Roscoe Savage'
+- 'Date/region: 1876 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Railroad1860.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1876, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Railroad1860](https://photo19c.chenhua.net/photos/1870s/auto-723aaee4-9bd4eeda.png)
@@ -98,6 +128,6 @@ why_here_en: In the North America sequence, Railroad1860 (Charles Roscoe Savage,
 
 ## English
 
-Created around 1876 by Charles Roscoe Savage, Railroad1860 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Railroad1860 (Charles Roscoe Savage, 1876) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of North America from 1876 to 1885: a train traveling on the Dale Creek Iron Viaduct in Wyoming. Attribution to American photographer Charles Roscoe Savage, open via Wikimedia Commons, public domain.
+The source station record states: The picture shows a train traveling on the Dale Creek Railway Viaduct. The source is unknown and the date is approximately 1876 to 1885. The Dale Creek Viaduct is an engineering relic of the Union Pacific Railroad: the cast-iron viaduct spans the canyon and is a showcase of the engineering technology of the Transrail era. It is also the most common "engineering wonder" subject in railway photography. Savage is a representative figure of Utah and Western photography, and railroad photos are a common subject matter in his works. Railway images in the 1870s were both engineering records and image propaganda of "national expansion": trains connected the continent, and photographs used the trains as evidence.
+Looking at this photo, first look for the structure of the viaduct: the height of the cast iron trusses and piers; then look at the position of the train - the train in the picture is both the protagonist and the scale, and it proves the height of the bridge.

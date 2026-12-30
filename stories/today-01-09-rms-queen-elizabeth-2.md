@@ -42,6 +42,9 @@ chapters:
     caption: 伊利沙伯皇后号邮轮 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 80
+quality_reviewed: '2026-12-30'
 ---
 
 伊丽莎白王后号（英语：RMS Queen Elizabeth）是一艘被冠以“皇家邮船”的远洋班轮。与玛丽王后号远洋班轮一起，她每周提供从英国南安普顿经法国瑟堡到美国纽约的豪华班轮服务。 它于约翰·布朗和他的公司在苏格兰克莱德班克建造于20世纪30年代中期时，该建筑被称为赫尔552号。

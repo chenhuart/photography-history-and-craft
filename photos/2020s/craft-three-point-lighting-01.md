@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e6a3a107b9e218bc783ae40ec5e446499437b60cf60637b5414c319a07ed0598
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光设置（背面视角）》，作者或署名为SweetCanadianMullet，年代著录为2020-01-23 12:43:52。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2020 by SweetCanadianMullet, Three point lighting back.jpg belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:52，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Three point lighting back.jpg (SweetCanadianMullet, 2020) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of the lighting setup taken at noon on January 23, 2020: the back view of the three-point lighting
+  setup, photographed by SweetCanadianMullet, licensed under CC BY-SA 4.0; the title of the source site is "Three-point lighting
+  backside".
+
+  The reading of the original note is "The relationship between the light positions is clear at a glance": the positional
+  relationship between the main light, fill light and outline light is clear at a glance. Three-point lighting: main light
+  to set the tone, fill light to fill in the darkness, and contour light to separate the background. The light ratio'
+why_here_zh: 《三点布光设置（背面视角）》（SweetCanadianMullet，2020-01-23 12:43:52）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Three point lighting back.jpg (SweetCanadianMullet, 2020-01-23 12:43:52) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：三点布光设置（背面视角），SweetCanadianMullet
+- 年代/地区：2020-01-23 12:43:52，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Three point lighting back.jpg — SweetCanadianMullet'
+- 'Date/region: 2020-01-23 12:43:52 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Three_point_lighting_back.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23 12:43:52, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Three point lighting back.j
 
 ## English
 
-Created around 2020 by SweetCanadianMullet, Three point lighting back.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Three point lighting back.jpg (SweetCanadianMullet, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the lighting setup taken at noon on January 23, 2020: the back view of the three-point lighting setup, photographed by SweetCanadianMullet, licensed under CC BY-SA 4.0; the title of the source site is "Three-point lighting backside".
+The reading of the original note is "The relationship between the light positions is clear at a glance": the positional relationship between the main light, fill light and outline light is clear at a glance. Three-point lighting: main light to set the tone, fill light to fill in the darkness, and contour light to separate the background. The light ratio between the main light and the fill light determines the contrast. The contour light pulls the subject out of the background. This is the smallest and complete solution for portrait lighting. Only by looking at the relationship between the lamp positions from the back and front perspectives can we fully understand the triangular structure.
+Looking at the back picture, first look for the triangle: the main light, fill light, and outline light form a triangle around the subject - the light ratio determines the contrast, and the outline light determines the separation; the back perspective is the clearest position to see the light position.
+From the rear perspective, the triangular layout of three lights is fully visible - the relationship between the lamp positions is clearest from this angle, and the geometry of the triangular structure is directly recorded.
+The geometry of the three-light triangle is most complete when viewed from the back - the relationship between lamp positions is the skeleton of lighting. If you understand the triangle, you will understand the starting point of portrait lighting.

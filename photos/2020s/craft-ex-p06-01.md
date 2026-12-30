@@ -71,13 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f792507de3b72ebeebd3fadf0f4d70c28d7a197da6fe3c238d592e97fb69a2de
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《闪灯慢门的玳瑁猫》，作者或署名为Yoshyoshyoshyosh，年代著录为2026-08-27 15:14:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Flash shutter dragging with a tortoiseshell cat.jpg by Yoshyoshyoshyosh (c. 2026) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2026-08-27 15:14:48，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh,
-  2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo taken on the afternoon of August 27, 2026: a tortoiseshell cat with flash and slow shutter shadow,
+  taken by Yoshyoshyoshyosh, licensed under CC0; the title of the source site is "Flash, slow shutter shutter and a tortoiseshell
+  cat".
+
+  The reading of the original note is "a demonstration of fill light and smear in the same frame": the subject is frozen by
+  the flash, and the environment is recorded by the slow door - flash plus slow door smear, the subject is frozen by the flash,
+  and the environment is pulled into a strip of light by the slow door. Front curtain synchronization and rear cu'
+why_here_zh: 《闪灯慢门的玳瑁猫》（Yoshyoshyoshyosh，2026-08-27 15:14:48）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh, 2026-08-27 15:14:48) adds a 彩色照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：闪灯慢门的玳瑁猫，Yoshyoshyoshyosh
+- 年代/地区：2026-08-27 15:14:48，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flash shutter dragging with a tortoiseshell cat.jp — Yoshyoshyoshyosh'
+- 'Date/region: 2026-08-27 15:14:48 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2026-08-27 15:14:48, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Flash shutter dragging with
 
 ## English
 
-Flash shutter dragging with a tortoiseshell cat.jpg by Yoshyoshyoshyosh (c. 2026) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Flash shutter dragging with a tortoiseshell cat.jpg (Yoshyoshyoshyosh, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of August 27, 2026: a tortoiseshell cat with flash and slow shutter shadow, taken by Yoshyoshyoshyosh, licensed under CC0; the title of the source site is "Flash, slow shutter shutter and a tortoiseshell cat".
+The reading of the original note is "a demonstration of fill light and smear in the same frame": the subject is frozen by the flash, and the environment is recorded by the slow door - flash plus slow door smear, the subject is frozen by the flash, and the environment is pulled into a strip of light by the slow door. Front curtain synchronization and rear curtain synchronization determine whether the smear is in front or behind the subject; the built-in flash trigger is the smallest unit of the flash system. The tortoiseshell cat is a common test subject for this technique: its restlessness makes the contrast between solidification and smearing particularly noticeable.
+The tortoiseshell cat is a common test subject for this technique: its active movement makes the contrast between freezing and smearing particularly obvious - the subject is frozen by the flash, the environment is stretched into a strip of light by the slow shutter speed, and the two exposures are superimposed in the same frame.
+When looking at this photo, first look for the boundary between "freezing" and "smear": the edges of the cat are clear (flash freezing), and there is a light band in the background (slow shutter recording) - the two exposures are superimposed in the same frame.

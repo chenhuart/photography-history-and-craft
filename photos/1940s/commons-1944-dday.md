@@ -82,12 +82,42 @@ note: '一张 1944 年 6 月 6 日的诺曼底官方档案照片：D 日凌晨�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的官方档案文献《「走进死亡之口」》，作者或署名为Chief，年代著录为1944-06-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 「走进死亡之口」 (Chief, c. 1944) is a photographic print work from Europe, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件官方档案样本，年代著录为1944-06-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 「走进死亡之口」 (Chief, 1944) serves as a photographic print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An official file photo of Normandy, June 6, 1944: In the early hours of D-Day, soldiers from Company A, 16th
+  Regiment, 16th Regiment, 1st Army Division, were dropped off from the USS Samuel Chase operated by the U.S. Coast Guard
+  and launched an LCVP (landing craft for personnel and vehicles) onto the Fox Green section of Omaha Beach as the soldiers
+  waded toward the beachhead. File number 23-0455M, official title is "Into the Jaws of Death." The record is signed "Chief"
+  (Chief Photographer of the Coast Guard). The image is open to the public domain through Wikimedia Commons.
+
+  Omaha Beach was the'
+why_here_zh: 《「走进死亡之口」》（Chief，1944-06-06）为欧洲序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 「走进死亡之口」 (Chief, 1944-06-06) adds a 官方档案 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：「走进死亡之口」，Chief
+- 年代/地区：1944-06-06，欧洲
+- 媒介/来源：官方档案，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 「走进死亡之口」 — Chief'
+- 'Date/region: 1944-06-06 — 欧洲'
+- 'Medium/source: 官方档案 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 官方档案 sample to the 欧洲 sequence, dated 1944-06-06, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件官方档案样本，年代著录为1944-06-06，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![「走进死亡之口」](https://photo20c.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)
@@ -100,6 +130,6 @@ why_here_en: In the Europe sequence, 「走进死亡之口」 (Chief, 1944) serv
 
 ## English
 
-「走进死亡之口」 (Chief, c. 1944) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 「走进死亡之口」 (Chief, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An official file photo of Normandy, June 6, 1944: In the early hours of D-Day, soldiers from Company A, 16th Regiment, 16th Regiment, 1st Army Division, were dropped off from the USS Samuel Chase operated by the U.S. Coast Guard and launched an LCVP (landing craft for personnel and vehicles) onto the Fox Green section of Omaha Beach as the soldiers waded toward the beachhead. File number 23-0455M, official title is "Into the Jaws of Death." The record is signed "Chief" (Chief Photographer of the Coast Guard). The image is open to the public domain through Wikimedia Commons.
+Omaha Beach was the most tragic place on D-Day: the steep terrain and German firepower caused the landing craft to pay heavy casualties in the surge, and many soldiers fell before they reached the beach. This photo was taken by the U.S. Coast Guard, and the number and title were entered into the official war history files. In the end, all that was left of the big event was a number, a group of figures with their backs to the camera, and a metaphor that even the official could not bear to write down.
+When looking at this photo, first look for the people wading in the water: the soldiers are bent over and out of the water, and the position of the landing craft in the waves - the title of "The Mouth of Death" is written in their postures.

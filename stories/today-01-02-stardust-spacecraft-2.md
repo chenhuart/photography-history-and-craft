@@ -48,6 +48,9 @@ chapters:
     caption: 星尘号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 78
+quality_reviewed: '2026-12-30'
 ---
 
 星尘号（英语：Stardust）是美国发射的行星际宇宙飞船，主要目的是探测维尔特二号彗星。首次完成从彗星采样返回任务，采集的样本质量约1毫克。 1999年2月7日由NASA发射升空。返回舱于2006年1月15日在美国犹他州着陆。[1]主探测器于2011年2月15日飞掠坦普尔一号彗星，3月24日停止工作。

@@ -144,6 +144,16 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Archives New Zealand from New Zealand
+  date_original: 2013-09-05 14:24
+  source_year: 2013
+  license: CC BY 2.0
+  object_name: State Housing, New Zealand (9721745436)
+  description: 'On 18 September 1937, the first State house to be occupied in New Zealand was opened at 12 Fife Lane, Miramar.
+    It was built by the 1935 Labour Government and occupied by David and Mary McGregor (pictured here: www.nzhistory.net.nz/media/pho'
 ---
 
 ## 中文

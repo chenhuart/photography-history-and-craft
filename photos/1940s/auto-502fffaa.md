@@ -82,12 +82,42 @@ note: '一张 1940 年 9 月 9 日的伦敦纪实照片：不列颠空战初期�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《London Blitz 9 September 1940》，作者或署名为H. F. Davis，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1940 by H. F. Davis, London Blitz 9 September 1940 belongs to the visual tradition of Europe
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, London Blitz 9 September 1940 (H. F. Davis, 1940) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of London on September 9, 1940: During the early days of the Battle of Britain, an overturned
+  empty bus leaned against the wall of a row of terraced houses in Harrington Square, Mornington Crescent, London. Attribution
+  of record to H. F. Davis, image available via Wikimedia Commons, public domain.
+
+  Starting from September 1940, the Luftwaffe launched a continuous bombing campaign against London, known in history as "the
+  Blitz", with residential areas becoming the main targets; the source records indicate that the bus was empty when it was
+  bombed, but eleven people were kille'
+why_here_zh: 《London Blitz 9 September 1940》（H. F. Davis，1940）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: London Blitz 9 September 1940 (H. F. Davis, 1940) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：London Blitz 9 September 1940，H. F. Davis
+- 年代/地区：1940，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: London Blitz 9 September 1940 — H. F. Davis'
+- 'Date/region: 1940 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:London_Blitz_9_September_1940.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![London Blitz 9 September 1940](https://photo20c.chenhua.net/photos/1940s/auto-502fffaa-6246a84f.jpg)
@@ -100,6 +130,6 @@ why_here_en: In the Europe sequence, London Blitz 9 September 1940 (H. F. Davis,
 
 ## English
 
-Created around 1940 by H. F. Davis, London Blitz 9 September 1940 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, London Blitz 9 September 1940 (H. F. Davis, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of London on September 9, 1940: During the early days of the Battle of Britain, an overturned empty bus leaned against the wall of a row of terraced houses in Harrington Square, Mornington Crescent, London. Attribution of record to H. F. Davis, image available via Wikimedia Commons, public domain.
+Starting from September 1940, the Luftwaffe launched a continuous bombing campaign against London, known in history as "the Blitz", with residential areas becoming the main targets; the source records indicate that the bus was empty when it was bombed, but eleven people were killed in the surrounding residences. Buses are a symbol of daily life in London. An empty bus was blown up and leaned against a house. It is a concrete representation of this "everyday life being shattered". Such photos were reproduced and disseminated in large numbers during the war, becoming visual memories of the bombing.
+When looking at this photo, first look for the angle of the overturn: the posture of the bus leaning against the residential wall, the damage to the surrounding houses - the position of an empty bus is the coordinates of the impact point of a bomb. Everyday things can best illustrate the depth of bombing - the destruction of everyday things can best illustrate the depth of bombing.

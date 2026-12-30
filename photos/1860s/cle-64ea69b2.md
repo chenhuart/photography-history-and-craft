@@ -78,13 +78,42 @@ note: '一帧摄于 1860 至 70 年代的自然题材照片：枫丹白露森林
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Study of a Birch Tree, Barbizon》，作者或署名为Constant Alexandre Famin，年代著录为1860s-1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Study of a Birch Tree, Barbizon (Constant Alexandre Famin, c. 1860) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860s-1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Study of a Birch Tree, Barbizon (Constant Alexandre Famin, 1860) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A natural photograph taken in the 1860s and 1870s: Study of a Birch Tree, Barbizon on the edge of the Fontainebleau
+  forest. The record is signed Constant Alexandre Famin (1827–1888, French). Currently in the collection of the Cleveland
+  Museum of Art, accession number 1994.93, available under CC0.
+
+  The source site does not include a separate description of the scene; from the title, we can tell that the scene is dominated
+  by a white birch: the texture of the bark, the posture of the branches, and the surrounding woodland constitute a "study
+  of trees." Barbizon is a gathering place for painters -'
+why_here_zh: 《Study of a Birch Tree, Barbizon》（Constant Alexandre Famin，1860s-1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Study of a Birch Tree, Barbizon (Constant Alexandre Famin, 1860s-1870s) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Study of a Birch Tree, Barbizon，Constant Alexandre Famin
+- 年代/地区：1860s-1870s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Study of a Birch Tree, Barbizon — Constant Alexandre Famin'
+- 'Date/region: 1860s-1870s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1994.93
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860s-1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860s-1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Study of a Birch Tree, Barbizon](https://photo19c.chenhua.net/photos/1860s/cle-64ea69b2-8afe831e.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Study of a Birch Tree, Barb
 
 ## English
 
-Study of a Birch Tree, Barbizon (Constant Alexandre Famin, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Study of a Birch Tree, Barbizon (Constant Alexandre Famin, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A natural photograph taken in the 1860s and 1870s: Study of a Birch Tree, Barbizon on the edge of the Fontainebleau forest. The record is signed Constant Alexandre Famin (1827–1888, French). Currently in the collection of the Cleveland Museum of Art, accession number 1994.93, available under CC0.
+The source site does not include a separate description of the scene; from the title, we can tell that the scene is dominated by a white birch: the texture of the bark, the posture of the branches, and the surrounding woodland constitute a "study of trees." Barbizon is a gathering place for painters - Rousseau, Millet, etc. all painted here. Photography here treats nature as a still life. Judging from the age, this picture is mostly an albumen print.
+In the 1860s, the subject matter of landscapes and trees in photography began to break away from the recording function and move towards aesthetics: the camera was used to find "picturesque" compositions, and trees were the purest testing ground - form, texture and light. Faming's works belong to this vein. This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the vertical lines of the tree trunk and the layers of the background: how does photography turn a tree into a "study" - the edge light, the grain of the bark, the blank space in the sky? Then think about the Barbizon painters who were sketching nearby at that time, and the two media are learning from each other.

@@ -81,12 +81,42 @@ note: '一张 1888 年 4 月 10 日拍摄的摄影影像：埃菲尔铁塔，记
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel Tower 1888-04-10》，作者或署名为Théophile Féau，年代著录为1888-04-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1888 by Théophile Féau, Eiffel Tower 1888-04-10 belongs to the visual tradition of Europe
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888-04-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Eiffel Tower 1888-04-10 (Théophile Féau, 1888) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Photographic image of the Eiffel Tower, April 10, 1888, attributed to Théophile Féau, Paris; Source Wikimedia
+  Commons, public domain.
+
+  The record of the source station is very simple - only the title and date. The confirmable information comes from the photographer
+  and the year: Fio was a professional photographer in Paris. In the 1880s, he left a series of dated photos of the Eiffel
+  Tower construction site, which is the most complete set of dates in the Eiffel Tower image archive. In April 1888, the tower
+  was close to the superstructure, and it was about to be completed at the end of March 188'
+why_here_zh: 《Eiffel Tower 1888-04-10》（Théophile Féau，1888-04-10）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Eiffel Tower 1888-04-10 (Théophile Féau, 1888-04-10) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Eiffel Tower 1888-04-10，Théophile Féau
+- 年代/地区：1888-04-10，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Eiffel Tower 1888-04-10 — Théophile Féau'
+- 'Date/region: 1888-04-10 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Eiffel_Tower_1888-04-10.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-04-10, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-04-10，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Eiffel Tower 1888-04-10](https://photo19c.chenhua.net/photos/1880s/auto-12c0c20c-46f61753.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the Europe sequence, Eiffel Tower 1888-04-10 (Théophile Féau, 
 
 ## English
 
-Created around 1888 by Théophile Féau, Eiffel Tower 1888-04-10 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Eiffel Tower 1888-04-10 (Théophile Féau, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Photographic image of the Eiffel Tower, April 10, 1888, attributed to Théophile Féau, Paris; Source Wikimedia Commons, public domain.
+The record of the source station is very simple - only the title and date. The confirmable information comes from the photographer and the year: Fio was a professional photographer in Paris. In the 1880s, he left a series of dated photos of the Eiffel Tower construction site, which is the most complete set of dates in the Eiffel Tower image archive. In April 1888, the tower was close to the superstructure, and it was about to be completed at the end of March 1889 - Feo's records covered the second half of the construction, turning how a bridge tower reaches the sky into an image that can be consulted day by day.
+The value of this type of dated construction site photos lies in the time sequence: the same camera position, different dates, the comparison of the project progress is clear at a glance.
+Looking at this photo, first look at the height of the tower and the progress of the top structure, and then compare it with the early photos of the construction - the growth of the same tower in a few months is the most convincing picture narrative of the industrial era.

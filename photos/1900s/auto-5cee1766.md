@@ -82,14 +82,42 @@ note: '一张约 1900 年的黑白纪实照片：古巴哈瓦那英国酒店（H
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Hotel Inglaterra, corner ground floor, Havana, Cuba》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Hotel Inglaterra, corner ground floor, Havana, Cuba belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hotel Inglaterra, corner ground floor, Havana, Cuba (the attributed maker,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A black and white documentary photo, circa 1900, of the corner ground floor of the Hotel Inglaterra in Havana,
+  Cuba, unknown author (undocumented source), public domain. The source website description only gives the picture title "Hotel
+  Inglaterra, corner ground floor, Havana, Cuba".
+
+  The English Hotel was one of the most famous hotels in Havana at the turn of the century. It was located at the corner of
+  Prado Avenue and San Rafael Street. It was the stage of Havana''s social life at that time - most tourists from North America
+  and Europe stayed here. The hotel itself was also the address of the'
+why_here_zh: 《Hotel Inglaterra, corner ground floor, Havana, Cub》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hotel Inglaterra, corner ground floor, Havana, Cuba (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hotel Inglaterra, corner ground floor, H，作者不详（源站未著录）
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hotel Inglaterra, corner ground floor, Havana, Cub — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hotel_Inglaterra,_corner_ground_floor,_Havana,_Cuba.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hotel Inglaterra, corner ground floor, Havana, Cuba](https://photo20c.chenhua.net/photos/1900s/auto-5cee1766-1ff8d3b3.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Hotel Inglaterra, corner gr
 
 ## English
 
-Created around 1900 by the attributed maker, Hotel Inglaterra, corner ground floor, Havana, Cuba belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Hotel Inglaterra, corner ground floor, Havana, Cuba (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photo, circa 1900, of the corner ground floor of the Hotel Inglaterra in Havana, Cuba, unknown author (undocumented source), public domain. The source website description only gives the picture title "Hotel Inglaterra, corner ground floor, Havana, Cuba".
+The English Hotel was one of the most famous hotels in Havana at the turn of the century. It was located at the corner of Prado Avenue and San Rafael Street. It was the stage of Havana's social life at that time - most tourists from North America and Europe stayed here. The hotel itself was also the address of the city, and it had received dignitaries and literary celebrities. This photo records the ground floor corner of the hotel: the commercial street scene of Havana at the turn of the century. The hotel porch, showcases and street corners are the most recognizable landmarks and showcases of modern life in the city. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the porch and signboard at the corner, and then look for the carriages and pedestrians on the street: the location and facade of a hotel are its coordinates on the city's social map - the corner is the place where the city's eyes are most likely to stay.

@@ -74,12 +74,42 @@ note: '一张 1866–73 年间的照片：《无题（河流，中国香港的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Untitled (River, Hong Kong or Macau, China)》，作者或署名为William Pryor Floyd，年代著录为1866–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1866 and attributed to William Pryor Floyd, Untitled (River, Hong Kong or Macau, China) uses
-  photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1866–73，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from 1866–73: Untitled (River, River in Hong Kong, China). Record signed by British photographer
+  William Pryor Floyd (1834–circa 1900), collected by the Cleveland Museum of Art (No. 2020.235), open to CC0. There is no
+  description attached to the source site, and the picture is based on the title.
+
+  Freud was a practicing photographer in Hong Kong in the 1860s and 1970s. His works cover the street scenes, bays and coastlines
+  of Hong Kong Island. This "river" image belongs to his landscape series. The "or Macau" in the title indicates that the
+  collection cannot completely identify the'
+why_here_zh: 《Untitled (River, Hong Kong or Macau, China)》（William Pryor Floyd，1866–73）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866–73) adds a 纪实照片 sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (River, Hong Kong or Macau, Chi，William Pryor Floyd
+- 年代/地区：1866–73，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (River, Hong Kong or Macau, China) — William Pryor Floyd'
+- 'Date/region: 1866–73 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2020.235
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1866–73, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1866–73，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (River, Hong Kong or Macau, China)](https://photo19c.chenhua.net/photos/1860s/cle-1e6bf358-81ea9e95.jpg)
@@ -93,6 +123,7 @@ why_here_en: In the China sequence, Untitled (River, Hong Kong or Macau, China) 
 
 ## English
 
-Dated around 1866 and attributed to William Pryor Floyd, Untitled (River, Hong Kong or Macau, China) uses photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Untitled (River, Hong Kong or Macau, China) (William Pryor Floyd, 1866) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1866–73: Untitled (River, River in Hong Kong, China). Record signed by British photographer William Pryor Floyd (1834–circa 1900), collected by the Cleveland Museum of Art (No. 2020.235), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+Freud was a practicing photographer in Hong Kong in the 1860s and 1970s. His works cover the street scenes, bays and coastlines of Hong Kong Island. This "river" image belongs to his landscape series. The "or Macau" in the title indicates that the collection cannot completely identify the specific water body - the waterways and hills of colonial ports are common subjects for such images. During the period 1866–73, photography in Hong Kong was shifting from travel documentation to commercial studio operations.
+When looking at this photo, first look for the means of transportation and shoreline settlements on the water: the river is the blood vessel of the port economy. The boats, ferries and houses along the coast in the image form a waterway economic map without words.
+Supplement: The picture shows a river in Hong Kong, with the water surface and shoreline forming the main body. When viewing, first look for the direction of the river, and then look at the arrangement of the shoreline.

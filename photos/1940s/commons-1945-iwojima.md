@@ -78,12 +78,42 @@ note: '一张 1945 年 2 月 23 日的硫磺岛纪实照片：海军陆战队士
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《硫磺岛上的旗》，作者或署名为Joe Rosenthal，年代著录为1945-02-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '硫磺岛上的旗 by Joe Rosenthal (c. 1945) is a photographic print work in the regional visual tradition tradition
-  of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945-02-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, 硫磺岛上的旗 (Joe Rosenthal, 1945) serves as a photographic print example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Iwo Jima on February 23, 1945: Marines raised the American flag on the top of Mount
+  Suribachi, and six flag raisers worked together to hoist the Stars and Stripes to the top of the volcanic rock. Credited
+  to Joe Rosenthal, image public domain via Wikimedia Commons.
+
+  The Battle of Iwo Jima was one of the most tragic battles in the Pacific War. The moment the flag was raised was broadcast
+  by the Associated Press, it became the most famous image of World War II. It was later printed on stamps, cast into a commemorative
+  bronze statue, and reproduced countless times. How a pho'
+why_here_zh: 《硫磺岛上的旗》（Joe Rosenthal，1945-02-23）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 硫磺岛上的旗 (Joe Rosenthal, 1945-02-23) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：硫磺岛上的旗，Joe Rosenthal
+- 年代/地区：1945-02-23，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 硫磺岛上的旗 — Joe Rosenthal'
+- 'Date/region: 1945-02-23 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima,_larger.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945-02-23, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945-02-23，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![硫磺岛上的旗](https://photo20c.chenhua.net/photos/1940s/commons-1945-iwojima-d73062cd.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the East Asia sequence, 硫磺岛上的旗 (Joe Rosenthal, 1945)
 
 ## English
 
-硫磺岛上的旗 by Joe Rosenthal (c. 1945) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, 硫磺岛上的旗 (Joe Rosenthal, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Iwo Jima on February 23, 1945: Marines raised the American flag on the top of Mount Suribachi, and six flag raisers worked together to hoist the Stars and Stripes to the top of the volcanic rock. Credited to Joe Rosenthal, image public domain via Wikimedia Commons.
+The Battle of Iwo Jima was one of the most tragic battles in the Pacific War. The moment the flag was raised was broadcast by the Associated Press, it became the most famous image of World War II. It was later printed on stamps, cast into a commemorative bronze statue, and reproduced countless times. How a photo becomes a memory, and how the memory in turn covers the photo, is itself a history worthy of being archived - Rosenthal's version shows six people raising the flag, while the bronze statue depicts another group of photos.
+When looking at this photo, first count the people: the positions and postures of the six flag-raisers - a photo that has been copied tens of millions of times, and the original composition is still powerful - six people are carrying a flag, and the graininess of the rock is clearly visible - on the slope of the volcanic ash, six figures are holding up a flag.

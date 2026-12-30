@@ -72,12 +72,42 @@ note: '一张约 1882 至 1887 年间的纪实照片「The Viceregal Council」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Viceregal Council》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1882 by Raja Deen Dayal, The Viceregal Council belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Viceregal Council (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo "The Viceregal Council" from about 1882 to 1887: a scene of the Lieutenant Governor''s
+  Council, with the discussants and the venue in the same frame. Recorded as Raja Deen Dayal (1844–1905), now in the collection
+  of the Cleveland Museum of Art (No. 2023.121.21), open to CC0.
+
+  "Viceregal" refers to the meeting place in the Governor''s Office, the shogunate of the Viceroy of British India. The Viceroy
+  regularly convened members for discussions, and Deen Dayal''s studio took over the recording of such official occasions.
+  This is in the same context as the accompanying images he to'
+why_here_zh: 《The Viceregal Council》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Viceregal Council (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Viceregal Council，Raja Deen Dayal
+- 年代/地区：c. 1882–87，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Viceregal Council — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.21
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Viceregal Council](https://photo19c.chenhua.net/photos/1880s/cle-30f13fe4-7b1bbb5a.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the transregional contexts sequence, The Viceregal Council (Raja
 
 ## English
 
-Created around 1882 by Raja Deen Dayal, The Viceregal Council belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The Viceregal Council (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo "The Viceregal Council" from about 1882 to 1887: a scene of the Lieutenant Governor's Council, with the discussants and the venue in the same frame. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.21), open to CC0.
+"Viceregal" refers to the meeting place in the Governor's Office, the shogunate of the Viceroy of British India. The Viceroy regularly convened members for discussions, and Deen Dayal's studio took over the recording of such official occasions. This is in the same context as the accompanying images he took of the Earl and Countess of Davlin in 1887. The photographer's ability to enter the core of power itself illustrates the position of his studio in the colonial official system. The value of meeting photos lies in the politics of space: who is sitting where, who is standing, position is power, and the expressions of people are secondary - the seating chart precedes the meeting minutes. When looking at this photo, first look for the center of the room and the layout of the table - all the information in the meeting image is in the seats, which is a power map arranged with chairs; after the meeting, the chairs are returned to their original places, but the seats remain in the photo.

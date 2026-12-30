@@ -47,12 +47,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 2ba93f6dd441171bda57713ae6749a8e8016aec9ad3f60082f2bcf20c2e2d1a3
 description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 6》，作者或署名为Jim，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 英法海底隧道 · 影像 6 (Jim, c. 1994) is a photography work from the world, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-05-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 英法海底隧道 · 影像 6 (Jim, 1994) serves as a photography example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This is a related historical image on the theme of "Championship Tunnel" on May 6, 1994. The image itself is not directly
+  related to the theme: from the file name, it can be inferred that it photographed a train in Bedford, England - record signed
+  Jim, sourced from Wikimedia Commons, licensed CC BY 2.0.
+
+  The theme is about the Channel Tunnel; judging from the file name, the place name recorded in this frame is Bedford - a
+  town in central England, far away from the'
+why_here_zh: 《英法海底隧道 · 影像 6》（Jim，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 英法海底隧道 · 影像 6 (Jim, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：英法海底隧道 · 影像 6，Jim
+- 年代/地区：1994-05-06，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 英法海底隧道 · 影像 6 — Jim'
+- 'Date/region: 1994-05-06 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:319058_-_Bedford_(8959164642).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -65,6 +95,7 @@ why_here_en: In the the world sequence, 英法海底隧道 · 影像 6 (Jim, 199
 
 ## English
 
-英法海底隧道 · 影像 6 (Jim, c. 1994) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the the world sequence, 英法海底隧道 · 影像 6 (Jim, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the theme of "Championship Tunnel" on May 6, 1994. The image itself is not directly related to the theme: from the file name, it can be inferred that it photographed a train in Bedford, England - record signed Jim, sourced from Wikimedia Commons, licensed CC BY 2.0.
+The theme is about the Channel Tunnel; judging from the file name, the place name recorded in this frame is Bedford - a town in central England, far away from the two ends of the tunnel (Folkstone and Coquelle). Judging from the source file name, the main subject of the picture is a train.
+The relationship between the two is "background images in the same field": the subject is the Channel Tunnel, and the image is an ordinary scene of the British railway network. When looking at this frame, first confirm the relationship between the content of the picture and the tunnel - judging from the file name, there is no direct correlation. It is a general material on the British railway theme. You do not need to regard it as a record of the tunnel when viewing it. (Record signatures and permissions are subject to the source website. There may be discrepancies between the image content and the inference. Please refer to the screen when viewing.)

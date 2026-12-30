@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lusha Nelson
+  date_original: created before 1939
+  source_year: 1939
+  license: Public domain
+  object_name: Lusha Nelson - a42491abce
+  description: 'Lusha Nelson, Babs Lee, Vogue Beauty Editor, 1937, Vintage gelatin silver print, 10" x 8". Artist''s credit
+    stamped on verso. Conde Nast stamps on verso with model and date in pencil. Numbered in pencil on verso. Artist Biography:
+    Lusha Nels'
 ---
 
 ## 中文

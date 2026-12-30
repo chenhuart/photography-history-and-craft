@@ -87,14 +87,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)》，作者或署名为State Library
   of Queensland, Australia，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to State Library of Queensland, Australia, Portrait of Mrs. Gertrude Steindl
-  and baby, ca.1900 (4585009947) uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) (State
-  Library of Queensland, Australia, 1900) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1900: portrait of Mrs. Gertrude Steindl (née Brennan) with her baby. Record
+  from the State Library of Queensland, Australia. Photographed by Olesen and Strong, Maryborough. Open via Wikimedia Commons
+  with no known copyright restrictions. The source station description describes the scene: the mother is wearing an embroidered
+  blouse and a cloth hat; the baby is wearing a dress and a bonnet.
+
+  Mother and child portraits were one of the standard categories in turn-of-the-century photo studios: new life deserves to
+  be recorded, and the frame of mother and child is both'
+why_here_zh: 《Portrait of Mrs. Gertrude Steindl and baby, ca.190》（State Library of Queensland,，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) (State Library of Queensland, Austra, 1900)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of Mrs. Gertrude Steindl and ba，State Library of Queensland, A
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait of Mrs. Gertrude Steindl and baby, ca.190 — State Library of Queensland, Austra'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portrait_of_Mrs._Gertrude_Steindl_and_baby,_ca.1900_(4585009947).jpg
+- title: License / rights reference
+  url: https://www.flickr.com/commons/usage/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)](https://photo20c.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg)
@@ -107,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Portrait of Mrs. Gertrude S
 
 ## English
 
-Dated around 1900 and attributed to State Library of Queensland, Australia, Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947) (State Library of Queensland, Australia, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: portrait of Mrs. Gertrude Steindl (née Brennan) with her baby. Record from the State Library of Queensland, Australia. Photographed by Olesen and Strong, Maryborough. Open via Wikimedia Commons with no known copyright restrictions. The source station description describes the scene: the mother is wearing an embroidered blouse and a cloth hat; the baby is wearing a dress and a bonnet.
+Mother and child portraits were one of the standard categories in turn-of-the-century photo studios: new life deserves to be recorded, and the frame of mother and child is both a family narrative and a commercial product. Maryborough is a local Queensland town, and the archives of local photo studios such as Olesen and Strong often retain a large number of family images - they are the most detailed slices of local history. The photo does not leave a story beyond the name, but the clothing details are a reliable anchor of the era: the style of the embroidered blouse and cloth hat was the daily attire of women from middle-class families around 1900.
+When looking at this photo, first read the pattern of the clothing and the structure of the hat - how the studio setting sets off the characters; then look at the posture of the baby: at the turn of the century, taking photos of young children still required careful placement, and the stillness in the picture is the trace of exposure time.

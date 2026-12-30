@@ -88,14 +88,42 @@ note: '一张约 1900 年的纪实照片：墨西哥城近郊瓜达卢佩圣母�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (the attributed maker, c. 1900)
-  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)
-  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900: the Church of Our Lady of Guadalupe, a suburb of Mexico City. The author
+  of the record is unknown, sourced from Wikimedia Commons, public domain, number CHS-686; the source record completely records
+  the scene: there is a tall bell tower at each of the two front corners of the church, the left tower doubles as a bell tower,
+  and the central dome is also clearly visible; there is a crowd of people in the square in front of the church.
+
+  The Basilica of Our Lady of Guadalupe is one of Mexico''s most important pilgrimage sites: since the 16th century, legends
+  of the Vir'
+why_here_zh: 《Church of Our Lady of Guadalupe, near Mexico City,》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CH (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Church of Our Lady of Guadalupe, near Me，作者不详（源站未著录）
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Church of Our Lady of Guadalupe, near Mexico City, — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_of_Guadalupe,_near_Mexico_City,_Mexico,_ca.1900_(CHS-686).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686)](https://photo20c.chenhua.net/photos/1900s/auto-eb1ab34c-22f3ee83.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, Church of Our Lady of Guada
 
 ## English
 
-Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Church of Our Lady of Guadalupe, near Mexico City, Mexico, ca.1900 (CHS-686) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: the Church of Our Lady of Guadalupe, a suburb of Mexico City. The author of the record is unknown, sourced from Wikimedia Commons, public domain, number CHS-686; the source record completely records the scene: there is a tall bell tower at each of the two front corners of the church, the left tower doubles as a bell tower, and the central dome is also clearly visible; there is a crowd of people in the square in front of the church.
+The Basilica of Our Lady of Guadalupe is one of Mexico's most important pilgrimage sites: since the 16th century, legends of the Virgin of Guadalupe's apparitions have made the shrine the center of faith in New Spain; pilgrimages at the turn of the century were still huge. Looking at this photo, first look for the twin bell towers and the central dome: the two front corner bell towers are the iconic outline of the temple; then look at the crowds in the square - the density of pilgrims is one of the main subjects of this photo.
+In 1900, Mexico was still in the age of Porfirio, and the Basilica of Guadalupe was a symbol of national faith; this photo is cataloged by the Historic Images Service (CHS number) and is in the public domain.
+When looking at this photo, first count the crowd: the size and distribution of the pilgrims; then look at the combination of the bell tower and the dome - the facade composition of the twin towers and the dome is a typical example of Mexican Baroque churches.

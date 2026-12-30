@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Burton Brothers studio; photography studio; 1880s; Dunedin, 1875 / 1895
+  date_original: '1880-01-01'
+  source_year: 1880
+  license: Public domain
+  object_name: Colonial Bank of New Zealand, Oamaru
+  description: Colonial Bank of New Zealand visible on left at junction of Thames, Itchen and Tees Streets
 ---
 
 ## 中文

@@ -154,6 +154,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown
+  date_original: '1922'
+  source_year: 1922
+  license: Public domain
+  object_name: Photograph and paintings of former rulers of Jind State, published in 'Indian States, A Biographical, Historical,
+    and Administrative Survey' (1922)
+  description: Photograph and paintings of former rulers of Jind State, published in 'Indian States, A Biographical, Historical,
+    and Administrative Survey' (1922). There are many paintings and photographs related to Jind State included in the work,
+    such a
 ---
 
 ## 中文

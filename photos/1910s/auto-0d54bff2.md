@@ -73,12 +73,41 @@ note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic coming out Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Titanic coming out Southampton (the attributed maker, c. 1912) is a photographic print work from Europe, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Titanic coming out Southampton (the attributed maker, 1912) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo taken on April 10, 1912: "Titanic" leaving Southampton Harbor, recording the moment the
+  ship left the port. Author unknown, source Wikimedia Commons, public domain. This photo was taken on the same day as the
+  same batch of dock photos - five days later the ship hit an iceberg and sank on its maiden voyage, so these images became
+  one of the last records before she left the UK. The Titanic series of photos were widely reprinted and disseminated after
+  the First World War due to the disaster. Today they can be freely used on Wikimedia Commons. Most of these pier photos were
+  tak'
+why_here_zh: 《Titanic coming out Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Titanic coming out Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Titanic coming out Southampton，作者不详（源站未著录）
+- 年代/地区：1912，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Titanic coming out Southampton — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Titanic_coming_out_Southampton.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Titanic coming out Southampton](https://photo20c.chenhua.net/photos/1910s/auto-0d54bff2-0c7187a0.jpg)
@@ -87,6 +116,4 @@ why_here_en: In the Europe sequence, Titanic coming out Southampton (the attribu
 
 ## English
 
-Titanic coming out Southampton (the attributed maker, c. 1912) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Titanic coming out Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on April 10, 1912: "Titanic" leaving Southampton Harbor, recording the moment the ship left the port. Author unknown, source Wikimedia Commons, public domain. This photo was taken on the same day as the same batch of dock photos - five days later the ship hit an iceberg and sank on its maiden voyage, so these images became one of the last records before she left the UK. The Titanic series of photos were widely reprinted and disseminated after the First World War due to the disaster. Today they can be freely used on Wikimedia Commons. Most of these pier photos were taken by people on shore, seeing off people or nearby ships. There were often cables, gangplanks and gathered people in the pictures, which was a common form of news photography at that time. Looking at this photo, first look for the relationship between the direction of the ship's bow and the position of the dock - the angle away from the port hints at the route; then look at the direction of smoke from the chimney, which often also hints at the ship's action status.

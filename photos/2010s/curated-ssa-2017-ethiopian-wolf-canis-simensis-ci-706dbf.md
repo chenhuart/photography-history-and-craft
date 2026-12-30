@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Charles J. Sharp
+  date_original: '2017-12-25 11:16:24'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Ethiopian wolf (Canis simensis citernii) 2
+  description: Ethiopian wolf ( Canis simensis citernii ) with Helichrysum citrispinum , Sanetti Plateau, Ethiopia
 ---
 
 ## 中文

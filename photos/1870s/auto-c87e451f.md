@@ -84,12 +84,42 @@ note: '一张 1870 年的东南亚纪实照片：曼谷一处水岸边停靠的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Boten aan de kade van een water in Bangkok》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to Rijksmuseum, Boten aan de kade van een water in Bangkok uses photographic
-  print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Boten aan de kade van een water in Bangkok (Rijksmuseum, 1870) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Southeast Asia from 1870: ships docked on a waterfront in Bangkok. Record from the
+  Rijksmuseum of the Netherlands (no. RP-F-F01197-Q), part of the album "50 Frames from Travels in Southeast Asia", stamped
+  G.R. Lambert & Co Singapore, released under CC0.
+
+  The source record states: The front of the photo is stamped by G.R. Lambert & Co in Singapore and belongs to a 50-frame
+  Southeast Asia travel album; the picture shows a boat on the waterfront in Bangkok. Bangkok in the 1870s was a city of rivers:
+  the Chao Phraya River and its tributaries were the arteries of the city, and'
+why_here_zh: 《Boten aan de kade van een water in Bangkok》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Boten aan de kade van een water in Bangkok (Rijksmuseum, 1870) adds a 纪实照片 sample to the 东南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Boten aan de kade van een water in Bangk，Rijksmuseum
+- 年代/地区：1870，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Boten aan de kade van een water in Bangkok — Rijksmuseum'
+- 'Date/region: 1870 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Boten_aan_de_kade_van_een_water_in_Bangkok,_RP-F-F01197-Q.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Boten aan de kade van een water in Ban](https://photo19c.chenhua.net/photos/1870s/auto-c87e451f-55f2f3e3.jpg)
@@ -102,6 +132,6 @@ why_here_en: In the Southeast Asia sequence, Boten aan de kade van een water in 
 
 ## English
 
-Dated around 1870 and attributed to Rijksmuseum, Boten aan de kade van een water in Bangkok uses photographic print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Southeast Asia sequence, Boten aan de kade van een water in Bangkok (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Southeast Asia from 1870: ships docked on a waterfront in Bangkok. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-Q), part of the album "50 Frames from Travels in Southeast Asia", stamped G.R. Lambert & Co Singapore, released under CC0.
+The source record states: The front of the photo is stamped by G.R. Lambert & Co in Singapore and belongs to a 50-frame Southeast Asia travel album; the picture shows a boat on the waterfront in Bangkok. Bangkok in the 1870s was a city of rivers: the Chao Phraya River and its tributaries were the arteries of the city, and boats were the main means of transportation. The docks, warehouses and houseboats on the shore constituted the daily life of the water city - the rivers were streets, boats were vehicles, and the rhythm of the city followed the water. Such photos are mostly taken by travel photographers and included in albums. They are visual witnesses of the trade exchanges between the Straits Settlements and Siam: Bangkok in every album begins with this river.
+When looking at this photo, first look for the type and number of boats: long-tail boats, cargo ships or ferries; then look at the shoreline - the relationship between boats and shore is the first key to understanding life in the water city.

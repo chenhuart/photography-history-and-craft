@@ -89,13 +89,42 @@ note: '一张 1900 年的全景照片：桑给巴尔港口全景，四张连幅�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Rijksmuseum, Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar
-  uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (Rijksmuseum,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A panoramic photo from 1900: a panoramic view of Zanzibar harbor, four consecutive sheets of paper stitched
+  together to form a complete harbor view. The record is signed by the Rijksmuseum, sourced from Wikimedia Commons, open to
+  CC0; there is a stamp on the back of the photo "Coutinho Bros. Photographers Zanzibar", indicating that this set of port
+  views came from the local photo studio of the same name.
+
+  Panoramic photography was the standard way of presenting ports at the turn of the century: piers, masts, shops and ships
+  were connected into a long horizontal scroll, and the viewer seemed to'
+why_here_zh: 《Panorama van de haven van Zanzibar Panorama of Zan》（Rijksmuseum，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (Rijksmuseum, 1900) adds a 纪实照片 sample to the
+  撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Panorama van de haven van Zanzibar Panor，Rijksmuseum
+- 年代/地区：1900，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Panorama van de haven van Zanzibar Panorama of Zan — Rijksmuseum'
+- 'Date/region: 1900 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Panorama_van_de_haven_van_Zanzibar_Panorama_of_Zanzibar_(titel_op_object)_Zanzibar_(titel_op_object),_RP-F-F00999-DD.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Panorama van de haven van Zanzibar Pan](https://photo20c.chenhua.net/photos/1900s/auto-cf2b60e0-a27e8fd7.jpg)
@@ -110,6 +139,7 @@ why_here_en: In the Sub-Saharan Africa sequence, Panorama van de haven van Zanzi
 
 ## English
 
-Dated around 1900 and attributed to Rijksmuseum, Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Sub-Saharan Africa sequence, Panorama van de haven van Zanzibar Panorama of Zanzibar Zanzibar (Rijksmuseum, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A panoramic photo from 1900: a panoramic view of Zanzibar harbor, four consecutive sheets of paper stitched together to form a complete harbor view. The record is signed by the Rijksmuseum, sourced from Wikimedia Commons, open to CC0; there is a stamp on the back of the photo "Coutinho Bros. Photographers Zanzibar", indicating that this set of port views came from the local photo studio of the same name.
+Panoramic photography was the standard way of presenting ports at the turn of the century: piers, masts, shops and ships were connected into a long horizontal scroll, and the viewer seemed to be standing on the shore and slowly turning his head. Four consecutive pieces of photographic paper were the common format for panoramic photos at that time - a single piece of paper is not enough to make a panoramic view, and only when combined together can a full view of the port be obtained. When looking at this photo, first look for the photo studio stamp on the back: the name of a local trading company, indicating that this port view is the product of local commercial photography rather than a casual record of travelers.
+Zanzibar in 1900 was an important port for East Africa's Indian Ocean trade, where spices and imported and exported goods were distributed, and the port view became a fixture in photo studios. This image is collected by the Rijksmuseum and is open under CC0 via Wikimedia Commons and can be freely downloaded and reused.
+When looking at this photo, first count the ship masts in the picture - the density of the masts is how busy the port is; then look at the patchwork: how the four photos are aligned to form a continuous picture of the harbor.

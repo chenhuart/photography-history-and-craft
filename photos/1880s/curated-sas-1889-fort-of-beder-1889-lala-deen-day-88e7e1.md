@@ -141,6 +141,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lala Deen Dayal (1844-1905)
+  date_original: '1889'
+  source_year: 1889
+  license: Public domain
+  object_name: Fort of Beder 1889 - Lala Deen Dayal - JPaulGettyOACollection
+  description: Fort of Beder; Lala Deen Dayal (Indian, 1844 - 1905); India; 1889; Gelatin silver print; 20.2 x 27 cm (7 15/16
+    x 10 5/8 in.); 2008.78.53
 ---
 
 ## 中文

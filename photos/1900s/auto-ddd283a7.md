@@ -85,13 +85,42 @@ note: '一张约 1900 年的纪实照片：阿姆斯特丹罗金（Rokin）84 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A T Rooswinkel, Afb OSIM00001004444》，作者或署名为A. T. Rooswinkel，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, c. 1900) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photograph from around 1900 of the area between 84 and 80 Rokin, Amsterdam, taken by A. T.
+  Rooswinkel, looking northwest towards Dam Square; Enge Kapelsteeg on the left and Wijde Kapelsteeg on the right. Record
+  signed A. T. Rooswinkel, source Wikimedia Commons, public domain, in the Photographs Department of the Amsterdam Municipal
+  Archives.
+
+  Rokin is the core street of the old town of Amsterdam, extending from Central Station to Dam Square; this photo records
+  the street scene of Rojin at the turn of the century: commercial buildings along the street, narrow lanes (Kapelsteeg mean'
+why_here_zh: 《A T Rooswinkel, Afb OSIM00001004444》（A. T. Rooswinkel，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A T Rooswinkel, Afb OSIM00001004444，A. T. Rooswinkel
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A T Rooswinkel, Afb OSIM00001004444 — A. T. Rooswinkel'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_OSIM00001004444.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![A T Rooswinkel, Afb OSIM00001004444](https://photo20c.chenhua.net/photos/1900s/auto-ddd283a7-633c7d5f.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the transregional contexts sequence, A T Rooswinkel, Afb OSIM000
 
 ## English
 
-A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, A T Rooswinkel, Afb OSIM00001004444 (A. T. Rooswinkel, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph from around 1900 of the area between 84 and 80 Rokin, Amsterdam, taken by A. T. Rooswinkel, looking northwest towards Dam Square; Enge Kapelsteeg on the left and Wijde Kapelsteeg on the right. Record signed A. T. Rooswinkel, source Wikimedia Commons, public domain, in the Photographs Department of the Amsterdam Municipal Archives.
+Rokin is the core street of the old town of Amsterdam, extending from Central Station to Dam Square; this photo records the street scene of Rojin at the turn of the century: commercial buildings along the street, narrow lanes (Kapelsteeg means Little Church Lane) and the outline of the water city in the distance. Rooswinkel is a local photographer in Amsterdam, and these street scene photos are preserved by the Photography Department of the Municipal Archives. When looking at this photo, first look for the depth of the street: the ratio of the width of Luo Jin to the height of the building determines the sense of oppression of the streetscape; then look at the entrance to the alleyway - the space of the old city is hidden in these narrow gaps.
+Amsterdam around 1900 was undergoing expansion: the streets of the old city were being transformed by new buildings and new residents; these photos preserve the everyday look of the city along the canal belt. Open to the public domain.
+When looking at this photo, first look for the directional relationship between Rokin and Dam: the perspective looking northwest is the geography lesson of the old city; then look at the names of the lanes on both sides - Enge and Wijde Kapelsteeg are the few remaining historical memories in the street names of the old city.

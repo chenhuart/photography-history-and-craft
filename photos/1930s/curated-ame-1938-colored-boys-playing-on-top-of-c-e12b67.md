@@ -143,6 +143,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: 1938-06
+  source_year: 1938
+  license: Public domain
+  object_name: Colored boys playing on top of Coca Cola stand. Little Rock, Arkansas
+  description: 'TMS ID: 23811 TMS Object Number: 018259-C Universal Unique Identifier (UUID): 4130c340-8d02-0136-5e78-139ee5b1ca68'
 ---
 
 ## 中文

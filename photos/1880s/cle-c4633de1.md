@@ -72,13 +72,42 @@ note: '一张约 1880 至 1890 年代的照片：一名系蕾丝领、手持玩�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (young boy with lace collar and toy rifle)》，作者或署名为Reutlinger Studios，年代著录为1880s–90s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1880 and attributed to Reutlinger Studios, Untitled (young boy with lace collar and toy rifle)
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1880s–90s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (young boy with lace collar and toy rifle) (Reutlinger Studios,
-  1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph circa 1880s-1890s: Untitled portrait of a young boy wearing a lace collar and holding a toy
+  rifle. Record signed Reutlinger Studios (France, active 1850s-1937) - one of the most successful photography studios in
+  Paris during the second half of the 19th century, known for its artistic portraits of children and celebrities; now in the
+  collection of the Cleveland Museum of Art (no. 2022.421), open to CC0.
+
+  The Reutlinger studio turned children''s photography into a product category: the boy''s lace collar and toy rifle were
+  the standard outfits for boys from middle-class families at the'
+why_here_zh: 《Untitled (young boy with lace collar and toy rifle》（Reutlinger Studios，1880s–90s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (young boy with lace collar and toy rifle) (Reutlinger Studios, 1880s–90s) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (young boy with lace collar and，Reutlinger Studios
+- 年代/地区：1880s–90s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (young boy with lace collar and toy rifle — Reutlinger Studios'
+- 'Date/region: 1880s–90s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.421
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1880s–90s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1880s–90s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (young boy with lace collar and toy rifle)](https://photo19c.chenhua.net/photos/1880s/cle-c4633de1-28070bbd.jpg)
@@ -89,6 +118,5 @@ Reutlinger 工作室把儿童摄影做成了商品门类：男孩的蕾丝领与
 
 ## English
 
-Dated around 1880 and attributed to Reutlinger Studios, Untitled (young boy with lace collar and toy rifle) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Untitled (young boy with lace collar and toy rifle) (Reutlinger Studios, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1880s-1890s: Untitled portrait of a young boy wearing a lace collar and holding a toy rifle. Record signed Reutlinger Studios (France, active 1850s-1937) - one of the most successful photography studios in Paris during the second half of the 19th century, known for its artistic portraits of children and celebrities; now in the collection of the Cleveland Museum of Art (no. 2022.421), open to CC0.
+The Reutlinger studio turned children's photography into a product category: the boy's lace collar and toy rifle were the standard outfits for boys from middle-class families at the time - miniature versions of adults. This type of image was widely circulated in the photo album market in Paris. The coexistence of "cuteness" and "solemnity" in the portraits of children is a reflection of the Victorian view of childhood: children were photographed as little adults. When looking at this photo, first look at the juxtaposition of toys and clothing: the contrast between the seriousness of the toy rifle and the size of the child is the entire drama of this type of children's portrait - the childhood in the lens is a small coming-of-age ceremony. The childhood in the camera is a small coming-of-age ceremony - the contrast between the toys and the lace collar is the whole drama.

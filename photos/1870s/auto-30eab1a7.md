@@ -90,14 +90,42 @@ note: '一张 1870 年的东南亚纪实照片：从皇家船坞（Royal Dock Ya
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard M》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to Rijksmuseum, Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf
-  de Royal Dock Yard Menam River uses photographic print to address landscape imagery in the visual culture of Southeast Asia.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard
-  M (Rijksmuseum, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo of Southeast Asia from 1870: View of Bangkok''s Menam River from the Royal Dock Yard,
+  showing buildings and ships along the coast. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-X), part of
+  the album "50 Frames from Travels in Southeast Asia", stamped G.R. Lambert Singapore, open under CC0.
+
+  The source catalog states: The front of the photo is stamped by G.R. Lambert in Singapore and belongs to a 50-frame Southeast
+  Asia travel album; the picture shows a view of the Chao Phraya River, starting from the Royal Dockyard, with buildings and
+  ships on the river bank'
+why_here_zh: 《Menam-rivier in Bangkok met gebouwen en boten, gez》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal D (Rijksmuseum, 1870) adds a 纪实照片 sample
+  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Menam-rivier in Bangkok met gebouwen en ，Rijksmuseum
+- 年代/地区：1870，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Menam-rivier in Bangkok met gebouwen en boten, gez — Rijksmuseum'
+- 'Date/region: 1870 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Menam-rivier_in_Bangkok_met_gebouwen_en_boten,_gezien_vanaf_de_Royal_Dock_Yard_Menam_River_from_the_Royal_Dock_Yard,_B(..)ok_(titel_op_object),_RP-F-F01197-X.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Menam-rivier in Bangkok met gebouwen e](https://photo19c.chenhua.net/photos/1870s/auto-30eab1a7-8d9629af.jpg)
@@ -110,6 +138,6 @@ why_here_en: In the Southeast Asia sequence, Menam-rivier in Bangkok met gebouwe
 
 ## English
 
-Dated around 1870 and attributed to Rijksmuseum, Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard Menam River uses photographic print to address landscape imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Southeast Asia sequence, Menam-rivier in Bangkok met gebouwen en boten, gezien vanaf de Royal Dock Yard M (Rijksmuseum, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Southeast Asia from 1870: View of Bangkok's Menam River from the Royal Dock Yard, showing buildings and ships along the coast. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-X), part of the album "50 Frames from Travels in Southeast Asia", stamped G.R. Lambert Singapore, open under CC0.
+The source catalog states: The front of the photo is stamped by G.R. Lambert in Singapore and belongs to a 50-frame Southeast Asia travel album; the picture shows a view of the Chao Phraya River, starting from the Royal Dockyard, with buildings and ships on the river bank. In the 1870s, Bangkok was the commercial center of the Chao Phraya River Delta. The river was the artery of the city: boats, docks and warehouses along the river constituted the daily life of the water city. Such photos were mostly taken by travel photographers and included in photo albums. They are graphic witnesses of the trade exchanges between the Straits Settlements and Siam.
+When looking at this photo, first look for the layers of the river bank: the arrangement of boats, docks and buildings; then look at the location of the dock - the perspective of the photo is the perspective of power. Looking out from the dock, what you see is a composite space of trade and military.

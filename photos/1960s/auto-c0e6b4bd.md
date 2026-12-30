@@ -85,12 +85,42 @@ note: '一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」支架
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Buzz Aldrin by Neil Armstrong》，作者或署名为Neil Armstrong，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1969 by Neil Armstrong, Buzz Aldrin by Neil Armstrong belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1969 space image: Astronaut Buzz Aldrin stands on the lunar surface next to the Eagle bracket of the Apollo
+  11 lunar module - taken by mission commander Neil Armstrong with a 70mm lunar surface camera; other versions of this famous
+  photo often cropped the edges, but the complete version retains more details of the lunar surface and module legs. Credited
+  to Neil Armstrong, image is in the public domain via Wikimedia Commons.
+
+  After landing at Tranquility Base in the Eagle, Armstrong and Aldrin spent about two hours on the lunar surface. This image
+  next to the module leg is one of the most famo'
+why_here_zh: 《Buzz Aldrin by Neil Armstrong》（Neil Armstrong，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Buzz Aldrin by Neil Armstrong，Neil Armstrong
+- 年代/地区：1969，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Buzz Aldrin by Neil Armstrong — Neil Armstrong'
+- 'Date/region: 1969 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Buzz_Aldrin_by_Neil_Armstrong.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Buzz Aldrin by Neil Armstrong](https://photo20c.chenhua.net/photos/1960s/auto-c0e6b4bd-29459050.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Buzz Aldrin by Neil Armstro
 
 ## English
 
-Created around 1969 by Neil Armstrong, Buzz Aldrin by Neil Armstrong belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Buzz Aldrin by Neil Armstrong (Neil Armstrong, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1969 space image: Astronaut Buzz Aldrin stands on the lunar surface next to the Eagle bracket of the Apollo 11 lunar module - taken by mission commander Neil Armstrong with a 70mm lunar surface camera; other versions of this famous photo often cropped the edges, but the complete version retains more details of the lunar surface and module legs. Credited to Neil Armstrong, image is in the public domain via Wikimedia Commons.
+After landing at Tranquility Base in the Eagle, Armstrong and Aldrin spent about two hours on the lunar surface. This image next to the module leg is one of the most famous images in the history of lunar landings, and was personally taken by the commander on the lunar surface. The difference between the full version and the cropped version is the material for the study of image communication: the cropped edges are traces of repeated use of the photo.
+When looking at this image, first look at the cabin legs and Aldrin: the proportions of the brackets and the grain of the lunar surface - the full version of the first lunar landing has more of the entire moon horizon than the circulated cropped version; the full version retains more of the original composition information, including the ladder and the lunar surface.

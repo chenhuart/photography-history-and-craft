@@ -68,14 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: da7ccf8588418ed71d3988b825c160d3883f65d85d27ae96ac0984a60d96c34b
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相纸漂白与调色样张》，作者或署名为Dmitry Makeev，年代著录为1995。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev, c. 1995) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为1995，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev,
-  1995) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1995 photograph of a sample page of the bleaching and toning process of photographic paper taken by Dmitry
+  Makeev: Record titled "Photographic Paper: Bleaching and Toning Photographs", hosted on Wikimedia Commons and licensed under
+  CC BY-SA 4.0. The picture shows a comparison of the photos before and after processing - the sample pages of bleaching and
+  toning: the same print has been processed with different chemicals, and the hue ranges from brown to blue to selenium gray;
+  the coloring is done before and after fixation, and the gold, selenium, and iron formulas each give different hues. The'
+why_here_zh: 《相纸漂白与调色样张》（Dmitry Makeev，1995）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev, 1995) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：相纸漂白与调色样张，Dmitry Makeev
+- 年代/地区：1995，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photographic papers. Whitening and toning photos.j — Dmitry Makeev'
+- 'Date/region: 1995 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photographic_papers._Whitening_and_toning_photos.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 1995, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +111,5 @@ why_here_en: In the transregional contexts sequence, Photographic papers. Whiten
 
 ## English
 
-Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev, c. 1995) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Photographic papers. Whitening and toning photos.jpg (Dmitry Makeev, 1995) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1995 photograph of a sample page of the bleaching and toning process of photographic paper taken by Dmitry Makeev: Record titled "Photographic Paper: Bleaching and Toning Photographs", hosted on Wikimedia Commons and licensed under CC BY-SA 4.0. The picture shows a comparison of the photos before and after processing - the sample pages of bleaching and toning: the same print has been processed with different chemicals, and the hue ranges from brown to blue to selenium gray; the coloring is done before and after fixation, and the gold, selenium, and iron formulas each give different hues. The sample page is the "color dictionary" of the darkroom. Toning (toning) is to convert the silver shadow into more durable tones - sepia, blue, and selenium. Toning is not only for beauty, but also for archival preservation. The lightfastness of selenium-toned silver salt photos is doubled; in the portrait of Hugo taken by Kalja in 1876, the brown tone temperament was the signature of that era - the choice of tone is the choice of character.
+This set of proofs first compares the hue: how many tones can be mixed from the same negative - the color palette of the formula; then look at the difference in durability - the second meaning of color matching. The combination of bleaching and toning is often used to create an "old" effect in contemporary craftsmanship: the concentration and time of the potion determine how old it is, and the sample page is an experiment log.

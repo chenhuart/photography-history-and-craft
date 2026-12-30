@@ -84,13 +84,42 @@ note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro T
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1948 and attributed to the attributed maker, Avro Tudor at Wunstorf - The Berlin Airlift 1948
-  - 1949 HU98416 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (the attributed maker,
-  1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo of the Berlin airlift in 1948: a civil aviation-registered Avro Tudor C5 transport aircraft
+  G-AKBZ "Star Falcon" belonging to British South American Airways (BSAA) at Winsdorf Airport; the source directory indicates
+  that the aircraft was used as a fuel cargo aircraft during the airlift. The author of the record is unknown (the source
+  site does not record it). The image belongs to the collection of the Imperial War Museum (no. HU 98416), and is open to
+  the public domain through Wikimedia Commons.
+
+  During the Berlin Airlift, British South American Airways'' Tudors, like their c'
+why_here_zh: 《Avro Tudor at Wunstorf - The Berlin Airlift 1948 -》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (作者不详（源站未著录）, 1948) adds a 纪实照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Avro Tudor at Wunstorf - The Berlin Airl，作者不详（源站未著录）
+- 年代/地区：1948，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Avro Tudor at Wunstorf - The Berlin Airlift 1948 - — 作者不详（源站未著录）'
+- 'Date/region: 1948 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Avro_Tudor_at_Wunstorf_-_The_Berlin_Airlift_1948_-_1949_HU98416.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Avro Tudor at Wunstorf - The Berlin Ai](https://photo20c.chenhua.net/photos/1940s/auto-ba8e4bb0-40a6030f.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the Europe sequence, Avro Tudor at Wunstorf - The Berlin Airlift
 
 ## English
 
-Dated around 1948 and attributed to the attributed maker, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Avro Tudor at Wunstorf - The Berlin Airlift 1948 - 1949 HU98416 (the attributed maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the Berlin airlift in 1948: a civil aviation-registered Avro Tudor C5 transport aircraft G-AKBZ "Star Falcon" belonging to British South American Airways (BSAA) at Winsdorf Airport; the source directory indicates that the aircraft was used as a fuel cargo aircraft during the airlift. The author of the record is unknown (the source site does not record it). The image belongs to the collection of the Imperial War Museum (no. HU 98416), and is open to the public domain through Wikimedia Commons.
+During the Berlin Airlift, British South American Airways' Tudors, like their civilian counterparts, were called upon to transport fuel - the fleets of private airlines became part of the airlift network. Winsdorf Airport is a transfer station in northern Germany. The photos captured the moment of taxiing or parking. The fuselage still retains the civil aviation registration number, in contrast to the military transport aircraft.
+When looking at this photo, first look at the registration number and aircraft model: the civil aviation logo of G-AKBZ and the fuselage of Tudor - an airline's star passenger aircraft. Its role in air transport is to deliver fuel - only when the fuel goes into its belly can Berlin have tomorrow's rations - oil is the blood of air transport.

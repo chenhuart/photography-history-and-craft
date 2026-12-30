@@ -47,6 +47,9 @@ chapters:
     caption: 芝加哥公立学校 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 芝加哥公立学校 (Chicago Public Schools, CPS)是芝加哥的学区，总部在卢普区。 CPS是美国第三大的学区。 CPS有675个学校（482个小学，122个高中，和71个“charter schools”）。

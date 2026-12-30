@@ -87,14 +87,42 @@ note: '一张 1925 年的新闻照片：英国戴维特里（Daventry）的 5XX 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《British radio station 5XX, 1925 photo by Kadel & Herbert》，作者或署名为Kadel & Herbert，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, c. 1925) is a photographic print
-  work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1925 press photo of radio station 5XX in Daventry, England. Photography from Kadel & Herbert Photo Agency;
+  source site citation: The station has a power of 25 kilowatts and is located at about 600 feet above sea level. Two 500-foot-tall
+  mast antennas will soon allow "John Bull" and "Uncle Sam" to broadcast entertainment programs to each other. Open domain
+  via Wikimedia Commons.
+
+  The main body of the picture is the radio station facilities: two towering mast antennas and computer room buildings; the
+  photo agency''s captions combine technical parameters with anthropomorphic narratives (John Bull'
+why_here_zh: 《British radio station 5XX, 1925 photo by Kadel & H》（Kadel & Herbert，1925）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925) adds a 纪实照片 sample to the 欧洲
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：British radio station 5XX, 1925 photo by，Kadel & Herbert
+- 年代/地区：1925，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: British radio station 5XX, 1925 photo by Kadel & H — Kadel & Herbert'
+- 'Date/region: 1925 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:British_radio_station_5XX,_1925_photo_by_Kadel_%26_Herbert.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1925, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![British radio station 5XX, 1925 photo by Kadel & Herbert](https://photo20c.chenhua.net/photos/1920s/auto-bfc92e73-384ad4ed.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the Europe sequence, British radio station 5XX, 1925 photo by Ka
 
 ## English
 
-British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, c. 1925) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, British radio station 5XX, 1925 photo by Kadel & Herbert (Kadel & Herbert, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1925 press photo of radio station 5XX in Daventry, England. Photography from Kadel & Herbert Photo Agency; source site citation: The station has a power of 25 kilowatts and is located at about 600 feet above sea level. Two 500-foot-tall mast antennas will soon allow "John Bull" and "Uncle Sam" to broadcast entertainment programs to each other. Open domain via Wikimedia Commons.
+The main body of the picture is the radio station facilities: two towering mast antennas and computer room buildings; the photo agency's captions combine technical parameters with anthropomorphic narratives (John Bull and Uncle Sam), so the technical reports carry the mood of the times.
+The mid-1920s was the era of the predecessor of the British Broadcasting Corporation (BBC), and high-power medium-wave stations were at the forefront of transnational broadcasting experiments; photo agencies followed and photographed radio station facilities for newspapers and magazines to report on "radio wonders" with pictures and texts. This photo is a sample illustration for industry reports and is also graphic evidence of early transnational broadcasting competition.
+Looking at this photo, first look for the two-mast antenna and the computer room - the two poles supported not only the signal, but also the beginning of the transatlantic media competition; the height of the antenna in the photo is the communication ambition of that era.

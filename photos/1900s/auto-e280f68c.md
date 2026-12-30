@@ -86,14 +86,42 @@ note: '一张约 1900 年的明信片：从卡瓦尼亚斯堡（Cabañas Fort）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的明信片文献《Cuba - View of Havana from Cabañas Fort》，作者或署名为La Moderna Poesia, Havana，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, c. 1900) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at
-  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900)
-  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'Postcard circa 1900: View of Havana from Cabañas Fort. Record attribution La Moderna Poesia, Havana; Source
+  Wikimedia Commons, Public Domain; Source listing indicates this is a photomechanical print, collotype, panoramic composition,
+  single-sided backprint, No. 1.
+
+  Havana is one of the most important ports in Spanish America. Castillo de San Salvador del Cabañas (today''s Castillo de
+  Morro) guards the entrance to Havana Port. Looking down from the heights of the fortress, the harbor, city and ships form
+  a panoramic view. Panoramic postcards were a popular format at the turn of the century: long'
+why_here_zh: 《Cuba - View of Havana from Cabañas Fort》（La Moderna Poesia, Havana，1900）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900) adds a 明信片 sample to the 中南美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cuba - View of Havana from Cabañas Fort，La Moderna Poesia, Havana
+- 年代/地区：1900，中南美
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cuba - View of Havana from Cabañas Fort — La Moderna Poesia, Havana'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cuba_-_View_of_Havana_from_Caba%C3%B1as_Fort.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cuba - View of Havana from Cabañas For](https://photo20c.chenhua.net/photos/1900s/auto-e280f68c-4aff36f4.jpg)
@@ -108,6 +136,7 @@ La Moderna Poesia 是哈瓦那的出版机构，这批明信片属于记录古�
 
 ## English
 
-Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Cuba - View of Havana from Cabañas Fort (La Moderna Poesia, Havana, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+Postcard circa 1900: View of Havana from Cabañas Fort. Record attribution La Moderna Poesia, Havana; Source Wikimedia Commons, Public Domain; Source listing indicates this is a photomechanical print, collotype, panoramic composition, single-sided backprint, No. 1.
+Havana is one of the most important ports in Spanish America. Castillo de San Salvador del Cabañas (today's Castillo de Morro) guards the entrance to Havana Port. Looking down from the heights of the fortress, the harbor, city and ships form a panoramic view. Panoramic postcards were a popular format at the turn of the century: long frames unfolding across a city's waterfront. When looking at this postcard, first look for the outline of the harbor: the arc of the harbor, the density of the masts, and the relationship with the city skyline; then look at the way the panorama unfolds—the line of sight moves along the coastline.
+La Moderna Poesia is a publishing organization in Havana. These postcards are image commodities that record the scenery of Cuba; mechanical platemaking (collotype) allows photographic images to be reproduced at a fine level. This postcard is in the public domain.
+When looking at this postcard, first look for the interface between the harbor and the city: Port cities always take up half of the picture with water and buildings; then look at the perspective of the panorama - how the long picture compresses the distance into one card.

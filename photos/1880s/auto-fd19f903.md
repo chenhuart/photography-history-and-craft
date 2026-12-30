@@ -80,12 +80,41 @@ note: '一张 1889 年的纪实照片「Eiffel tower at Exposition Universelle�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel tower at Exposition Universelle》，作者或署名为Neurdein，年代著录为1889。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1889 by Neurdein, Eiffel tower at Exposition Universelle belongs to the visual tradition of
-  Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1889，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Eiffel tower at Exposition Universelle (Neurdein, 1889) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1889 documentary photo "Eiffel tower at Exposition Universelle": a bird''s-eye view of the Paris World''s
+  Fair, with the Seine River and the Jena Bridge across the screen in the foreground, and the newly completed Eiffel Tower
+  and Champ de Mars campus in the distance. The record is signed Neurdein, and the source website description states that
+  this photo is suspected to have been taken from a tethered balloon over Trocadéro. The digital image with the same number
+  is now in the collection of the Photographic Prints Division of the Library of Congress. It is open to the public domain
+  through W'
+why_here_zh: 《Eiffel tower at Exposition Universelle》（Neurdein，1889）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Eiffel tower at Exposition Universelle (Neurdein, 1889) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Eiffel tower at Exposition Universelle，Neurdein
+- 年代/地区：1889，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Eiffel tower at Exposition Universelle — Neurdein'
+- 'Date/region: 1889 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Eiffel_tower_at_Exposition_Universelle,_Paris,_1889.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1889, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1889，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Eiffel tower at Exposition Universelle](https://photo19c.chenhua.net/photos/1880s/auto-fd19f903-3164202d.jpg)
@@ -96,6 +125,5 @@ why_here_en: In the Europe sequence, Eiffel tower at Exposition Universelle (Neu
 
 ## English
 
-Created around 1889 by Neurdein, Eiffel tower at Exposition Universelle belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Eiffel tower at Exposition Universelle (Neurdein, 1889) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1889 documentary photo "Eiffel tower at Exposition Universelle": a bird's-eye view of the Paris World's Fair, with the Seine River and the Jena Bridge across the screen in the foreground, and the newly completed Eiffel Tower and Champ de Mars campus in the distance. The record is signed Neurdein, and the source website description states that this photo is suspected to have been taken from a tethered balloon over Trocadéro. The digital image with the same number is now in the collection of the Photographic Prints Division of the Library of Congress. It is open to the public domain through Wikimedia Commons.
+1889 was the year of the Paris World Expo. The Eiffel Tower was built for the World Expo. When it was first completed, it received mixed reviews and was the most famous controversial building at the time. Taking a bird's-eye view of the venue from a balloon was a typical perspective for recording events in that era - tethered balloons were a common platform for early aerial photography. This photo included the tower, the venue and the Seine River in the same frame, which was equivalent to a panoramic business card for the World Expo. When looking at this photo, first look for the bridge and river in the foreground - they indicate the direction of the overlook, and then follow the line of sight to find the iron tower body: the steel giant structure that has just completed construction still has the awkwardness of the scaffolding era in the photo, and it has become the most famous outline of the city in the future.

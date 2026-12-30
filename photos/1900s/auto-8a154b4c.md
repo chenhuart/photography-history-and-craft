@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National M》，作者或署名为Helga
   Marie Ring Reusch，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of A by Helga Marie
-  Ring Reusch (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts.
-  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
-  how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 -
-  National M (Helga Marie Ring Reusch, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'Barn som leker ute / Children Playing Outdoor (Barn som leker ute / Children Playing Outdoor), circa 1900s,
+  by Helga Marie Ring Reusch, from the collection of the National Museum of Norway (Nasjonalmuseet for kunst, arkitektur og
+  design), NG.K&H.B.07385, in the public domain via Wikimedia Commons. The source site is recorded as "presumably 1900s" (presumably
+  1900s), and the title is bilingual in Norwegian and English, indicating its arrangement after it was collected.
+
+  Children playing outdoors was an increasingly common subject in photography at the turn of the century: with the popularity
+  of'
+why_here_zh: 《Helga Marie Ring Reusch - Children Playing Outdoor》（Helga Marie Ring Reusch，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 -  (Helga Marie Ring Reusch, 1900) adds a
+  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Helga Marie Ring Reusch - Children Playi，Helga Marie Ring Reusch
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Helga Marie Ring Reusch - Children Playing Outdoor — Helga Marie Ring Reusch'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Helga_Marie_Ring_Reusch_-_Children_Playing_Outdoor_-_NG.K%26H.B.07385_-_National_Museum_of_Art,_Architecture_and_Design.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Helga Marie Ring Reusch - Children Pla](https://photo20c.chenhua.net/photos/1900s/auto-8a154b4c-837adf19.jpg)
@@ -111,6 +139,7 @@ why_here_en: In the transregional contexts sequence, Helga Marie Ring Reusch - C
 
 ## English
 
-Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National Museum of A by Helga Marie Ring Reusch (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Helga Marie Ring Reusch - Children Playing Outdoor - NG.K&H.B.07385 - National M (Helga Marie Ring Reusch, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Barn som leker ute / Children Playing Outdoor (Barn som leker ute / Children Playing Outdoor), circa 1900s, by Helga Marie Ring Reusch, from the collection of the National Museum of Norway (Nasjonalmuseet for kunst, arkitektur og design), NG.K&H.B.07385, in the public domain via Wikimedia Commons. The source site is recorded as "presumably 1900s" (presumably 1900s), and the title is bilingual in Norwegian and English, indicating its arrangement after it was collected.
+Children playing outdoors was an increasingly common subject in photography at the turn of the century: with the popularity of photography and changes in children's concepts, "play and growth" began to become independent recording objects. The collection of the Rijksmuseum of Norway is mainly composed of architectural and art photography. This photo is included in the collection as an image of folklore and daily life. It records the scene of children in Nordic society enjoying outdoor activities - the barn (barn/shed) and the outdoor environment form the background of rural or suburban life.
+The author's attribution makes the photograph closer to a "work" than most anonymous archives: Reusch's record bears a personal perspective rather than an institutional mission. Public domain means free to copy.
+When looking at this photo, first look for the positional relationship between the children and the shack, and then think about the significance of "play" becoming the subject of photography in 1900 - children are no longer shrunken adults, but a stage of life that is watched alone.

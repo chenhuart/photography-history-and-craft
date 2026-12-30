@@ -146,6 +146,16 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Pierre Markuse
+  date_original: Taken on 16 July 2020, 17:46:31
+  source_year: 2020
+  license: CC BY 2.0
+  object_name: Floods in the Dhubri district, Assam, India (Lat- 25 86787, Lng- 90 14282) - July 13th, 2020 (50119586196)
+  description: 'Contains modified Copernicus Sentinel data [2020], processed by Pierre Markuse Floods in the Dhubri district,
+    Assam, India (Lat: 25.86787, Lng: 90.14282) - July 13th, 2020 Compare with the following image https://www.flickr.com/photo.gne?sh'
 ---
 
 ## 中文

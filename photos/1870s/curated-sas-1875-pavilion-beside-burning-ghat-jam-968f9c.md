@@ -149,6 +149,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: 1875/1940
+  source_year: 1875
+  license: Public domain
+  object_name: Pavilion Beside Burning Ghat, Jammu, India, ca.1875-ca.1940 (imp-cswc-GB-237-CSWC47-LS10-005)
+  description: Pavilion Beside Burning Ghat, Jammu, India, ca.1875-ca.1940 "Pavilion beside burning ghat". In Hinduism ghat
+    refers to broad steps leading down to one of the sacred rivers. Some of these, known as aburning ghatsa, are used for
+    cremation; Th
 ---
 
 ## 中文

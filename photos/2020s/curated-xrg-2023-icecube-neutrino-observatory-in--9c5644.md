@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christopher Michel
+  date_original: Taken on 6 January 2023, 07:21:57
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: IceCube Neutrino Observatory in 2023 02
+  description: IceCube Neutrino Observatory in 2023 by Christopher Michel
 ---
 
 ## 中文

@@ -84,14 +84,41 @@ note: '一张 1948 年 11 月的柏林空运纪实照片：一架民航注册的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411 (the attributed maker, c. 1948)
-  is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411 (the attributed
-  maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo of Berlin airlift in November 1948: a civil aviation registered Avro Tudor II transport
+  aircraft G-AGRY, owned by Airflight (owned by Air Commodore Donald Bennett, commander of 8th Group RAF during World War
+  II), taxiing at Weinsdorf Airport. The author of the record is unknown (the source site does not record it). The image belongs
+  to the collection of the Imperial War Museum (no. HU 98411), and is open to the public domain through Wikimedia Commons.
+
+  During the Berlin Airlift, Britain requisitioned its civilian fleet to participate in supplies: Airflight, a company formed'
+why_here_zh: 《Avro Tudor - Airflight at Wunstorf - The Berlin Ai》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU (作者不详（源站未著录）, 1948) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Avro Tudor - Airflight at Wunstorf - The，作者不详（源站未著录）
+- 年代/地区：1948，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Avro Tudor - Airflight at Wunstorf - The Berlin Ai — 作者不详（源站未著录）'
+- 'Date/region: 1948 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Avro_Tudor_-_Airflight_at_Wunstorf_-_The_Berlin_Airlift_1948_-_1949_HU98411.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Avro Tudor - Airflight at Wunstorf - T](https://photo20c.chenhua.net/photos/1940s/auto-f82465bb-3ffe0b45.jpg)
@@ -104,6 +131,6 @@ why_here_en: In the Europe sequence, Avro Tudor - Airflight at Wunstorf - The Be
 
 ## English
 
-Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411 (the attributed maker, c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Avro Tudor - Airflight at Wunstorf - The Berlin Airlift 1948 - 1949 HU98411 (the attributed maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Berlin airlift in November 1948: a civil aviation registered Avro Tudor II transport aircraft G-AGRY, owned by Airflight (owned by Air Commodore Donald Bennett, commander of 8th Group RAF during World War II), taxiing at Weinsdorf Airport. The author of the record is unknown (the source site does not record it). The image belongs to the collection of the Imperial War Museum (no. HU 98411), and is open to the public domain through Wikimedia Commons.
+During the Berlin Airlift, Britain requisitioned its civilian fleet to participate in supplies: Airflight, a company formed by people in the wartime aviation industry, used Tudor passenger planes to transport fuel and cargo, and shared transit airports such as Wensdorf with military aircraft. While taxiing, Tudor maintained the registration number of a civil aviation company, but the fuselage was in a cargo-supply configuration - one photo shows the "mixed military and civilian" structure of air transport - the registration number was that of a civil aviation company, and its mission was military.
+When looking at this photo, first look at the aircraft model and registration number: Tudor’s fuselage lines, G-AGRY’s civil aviation logo—the taxiing posture of a civil aviation passenger plane, are a daily frame of the Berlin Air Transport.

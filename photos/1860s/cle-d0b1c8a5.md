@@ -78,12 +78,42 @@ note: '一张约 1860 年代的摄影影像：一位骑在马上的男子。记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Man on a Horse》，作者或署名为Nadar，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Man on a Horse (Nadar, c. 1860) is a photographic print work from transregional contexts, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Man on a Horse (Nadar, 1860) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image of a man on horseback, circa 1860s. Attributed to French photographer Nadar (1820–1910),
+  now in the collection of the Cleveland Museum of Art (No. 1996.336), available under CC0.
+
+  Nadar was the most legendary photographer of his era: a cartoonist, famous for his portraits of celebrities and aerial photography
+  of hot air balloons. He almost single-handedly elevated photography from a skill to an art. This photo of a man on horseback
+  was taken by him. Judging from the title, the content of the picture is just that of a horseback rider - the posture of
+  the horse, the sitting p'
+why_here_zh: 《Man on a Horse》（Nadar，c. 1860s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Man on a Horse (Nadar, c. 1860s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Man on a Horse，Nadar
+- 年代/地区：c. 1860s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Man on a Horse — Nadar'
+- 'Date/region: c. 1860s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.336
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Man on a Horse](https://photo19c.chenhua.net/photos/1860s/cle-d0b1c8a5-3ffd3b8c.jpg)
@@ -98,6 +128,7 @@ Nadar 是那个年代最富传奇色彩的摄影家：漫画家出身，以名�
 
 ## English
 
-Man on a Horse (Nadar, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Man on a Horse (Nadar, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image of a man on horseback, circa 1860s. Attributed to French photographer Nadar (1820–1910), now in the collection of the Cleveland Museum of Art (No. 1996.336), available under CC0.
+Nadar was the most legendary photographer of his era: a cartoonist, famous for his portraits of celebrities and aerial photography of hot air balloons. He almost single-handedly elevated photography from a skill to an art. This photo of a man on horseback was taken by him. Judging from the title, the content of the picture is just that of a horseback rider - the posture of the horse, the sitting posture of the person, and the background. The source of the photo is unknown. However, having famous people take pictures of ordinary people was the norm in the popularization of photography in the 1860s: cameras began to take pictures of celebrities as well as unknown people.
+The original recording does not specify the content of the picture, but from the perspective of craftsmanship, this is a typical documentary photo: the image is directly recorded by photosensitive materials, and the texture, light and shadow of the horse and characters are faithfully preserved.
+When looking at this photo, first look for the movement of the horse: stationary or moving. The coordination between man and horse is a technical difficulty in this type of subject matter - the horse cannot move significantly during the exposure time; then look at whether there are traces of scenery in the background, which is a characteristic of the studio photography era.

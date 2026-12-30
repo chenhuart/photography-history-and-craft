@@ -156,6 +156,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author or not provided
+  date_original: March 1945 date QS:P571,+1945-03-00T00:00:00Z/10
+  source_year: 1945
+  license: Public domain
+  object_name: Navy photographer on Iwo Jima, Capt. Ed. J. Steichen, head of the Navy's combat photography and director of
+    the Naval Photographic Institute. Capt. Steichen and
+  description: ''
 ---
 
 ## 中文

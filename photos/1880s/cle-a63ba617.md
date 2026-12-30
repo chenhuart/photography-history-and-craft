@@ -72,12 +72,42 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：德文郡团驻占�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《B. c/o Devonshire Regiment, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882) is a photographic print work from South
-  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A multi-frame photomontage of the Devonshire Regiment in West Jhansi, circa 1882-1887. This frame is on the
+  front and is a split frame from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the collection of
+  the Cleveland Museum of Art (No. 2023.121.15.1), open to CC0.
+
+  The British army team took group photos together between defense changes, which is a common production method of station
+  images; the Devonshire regiment''s frame is on the same page as the Glover Company staff frame, with split records on the
+  back - the studio''s sample album has multiple items on one page, an'
+why_here_zh: 《B. c/o Devonshire Regiment, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：B. c/o Devonshire Regiment, Jhansi (rect，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: B. c/o Devonshire Regiment, Jhansi (recto) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.15.1
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![B. c/o Devonshire Regiment, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-a63ba617-993a8a10.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (rec
 
 ## English
 
-B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photomontage of the Devonshire Regiment in West Jhansi, circa 1882-1887. This frame is on the front and is a split frame from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.15.1), open to CC0.
+The British army team took group photos together between defense changes, which is a common production method of station images; the Devonshire regiment's frame is on the same page as the Glover Company staff frame, with split records on the back - the studio's sample album has multiple items on one page, and customers can buy on demand - the studio's sample album has multiple items on one page, and customers can buy on demand - the studio's sample album has multiple items on one page, and customers can buy on demand; the value of the team photo lies in its completeness, and the list-based image of the entire company and all positions is the most reliable page in military archives. The value of a team photo lies in its completeness: a list-based image of the entire company and all positions is the most reliable page in military files. When looking at this photo, first count the number of layers and people in the queue: each row is one person, and the entire photo is a verifiable company roster - the photo is the most democratic form of archiving.

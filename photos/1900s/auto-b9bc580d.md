@@ -79,14 +79,42 @@ note: '一张 1900 年的纪实照片：游客正在攀登大金字塔。记录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Egyptian views; The pyramids of Gizeh.》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Egyptian views; The pyramids of Gizeh. (Matson Collection, c. 1900) is a photographic print work from West
-  Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at
-  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from 1900: Tourists climbing the Great Pyramid. Record from the G. Eric and Edith Matson
+  Photograph Collection, Library of Congress, matpc.01498, public domain.
+
+  The source site description is brief: Egyptian landscape, the Pyramids of Giza, tourists climbing the Great Pyramid. At
+  the turn of the century, Giza was one of the pilgrimage sites for European tourists - climbing the pyramids was a popular
+  tourist project at the time, with both danger and excitement. Photographs like these in the Matson collection document the
+  "consumable" side of the landscape: archaeological sit'
+why_here_zh: 《Egyptian views; The pyramids of Gizeh.》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Egyptian views; The pyramids of Gizeh.，Matson Collection
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Egyptian views; The pyramids of Gizeh. — Matson Collection'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Egyptian_views;_The_pyramids_of_Gizeh._Tourists_ascending_the_Great_Pyramid_LOC_matpc.01498.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-b9bc580d-4b8f5a65.jpg)
@@ -97,6 +125,5 @@ why_here_en: In the West Asia and North Africa sequence, Egyptian views; The pyr
 
 ## English
 
-Egyptian views; The pyramids of Gizeh. (Matson Collection, c. 1900) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Tourists climbing the Great Pyramid. Record from the G. Eric and Edith Matson Photograph Collection, Library of Congress, matpc.01498, public domain.
+The source site description is brief: Egyptian landscape, the Pyramids of Giza, tourists climbing the Great Pyramid. At the turn of the century, Giza was one of the pilgrimage sites for European tourists - climbing the pyramids was a popular tourist project at the time, with both danger and excitement. Photographs like these in the Matson collection document the "consumable" side of the landscape: archaeological sites that double as adventure attractions. When looking at this photo, first look for the tourist's position and posture on the pyramid, and then pay attention to the shape of the pyramid steps - the climbing route is the narrative line of the image. Climbing the pyramid was part of a guided tour at the turn of the century: visitors were assisted by porters to climb the steps to the top. Photographs like these in Matson's collection document the ways in which the landscape was consumed, as well as the modern image of the pyramids as objects of adventure. The Matson collection contains a large number of photos of tourists climbing the pyramids, as it was one of the most popular tourist attractions at the time. The climbing routes in the photos contrast with today's protective closures, and the changes in the way the landscape is used are reflected in these frames.

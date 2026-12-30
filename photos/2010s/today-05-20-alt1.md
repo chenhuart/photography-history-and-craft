@@ -48,12 +48,42 @@ event_group_size: 12
 event_audit_review_status: ai_heuristic
 image_sha256: 38264a6174d588ca05d753220f36d4dc7fd371fba83c6f804f8c992cf4b7aa37
 description_zh: 本页是一件收录于世界图像序列的摄影文献《2013年穆尔龙卷风 · 影像 1》，作者或署名为SrA Mark Hybers，年代著录为2013-05-20。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2013 and attributed to SrA Mark Hybers, 2013年穆尔龙卷风 · 影像 1 uses photography to address selected
-  themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2013-05-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the 2013 Moore Tornado. Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This is a related historical image of the May 20, 2013 "Moore Tornado" theme, but the image itself is one day later than
+  the theme anchor: from the file name, it is inferred that it was taken on May 21, 2013, of Moore Medical Center, a part
+  of Norman Regional Health System, which was destroyed by the storm. Record signed by Air Force Senior Sergeant SrA Mark
+  Hybers, source Wikimedia Commons, public domain.
+
+  Topic Anchor Story: An EF5 tornado hit Moore on May 2'
+why_here_zh: 《2013年穆尔龙卷风 · 影像 1》（SrA Mark Hybers，2013-05-20）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013-05-20) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：2013年穆尔龙卷风 · 影像 1，SrA Mark Hybers
+- 年代/地区：2013-05-20，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 2013年穆尔龙卷风 · 影像 1 — SrA Mark Hybers'
+- 'Date/region: 2013-05-20 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_storm-ravaged_Moore_Medical_Center,_part_of_the_Norman_Regional_Health_System,_stands_in_Moore,_Okla.,_May_21,_2013,_a_day_after_an_EF5_tornado_with_winds_exceeding_200_miles_per_hour_tore_through_130521-F-QW604-902.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2013-05-20, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -72,6 +102,11 @@ why_here_en: In the the world sequence, 2013年穆尔龙卷风 · 影像 1 (SrA 
 
 ## English
 
-Dated around 2013 and attributed to SrA Mark Hybers, 2013年穆尔龙卷风 · 影像 1 uses photography to address selected themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+Historical images related to the 2013 Moore Tornado. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image of the May 20, 2013 "Moore Tornado" theme, but the image itself is one day later than the theme anchor: from the file name, it is inferred that it was taken on May 21, 2013, of Moore Medical Center, a part of Norman Regional Health System, which was destroyed by the storm. Record signed by Air Force Senior Sergeant SrA Mark Hybers, source Wikimedia Commons, public domain.
+Topic Anchor Story: An EF5 tornado hit Moore on May 20, killing 24 and injuring 240. Hospitals are among the most vulnerable facilities in a disaster - and the destruction of the facility itself makes matters worse: this image captures the medical dilemma on the day after the disaster, capturing the chain reaction of the disaster rather than the wind itself.
+Looking at this picture, first look for the extent of the damage: whether the building can block the wind and where the injured were moved - the aftermath of a disaster often begins to show up in the hospital. The aftermath of a disaster often begins to show up in the hospital; the destruction of the institution that treated the injured adds to the disaster. The destruction of the institution that treats the wounded adds to the disaster; the survival of the hospital determines the secondary damage of the disaster.
+This is a related historical image of the May 20, 2013 "Moore Tornado" theme, but the image itself is one day later than the theme anchor: from the file name, it is inferred that it was taken on May 21, 2013, of Moore Medical Center, a part of Norman Regional Health System, which was destroyed by the storm. Record signed by Air Force Senior Sergeant SrA Mark Hybers, source Wikimedia Commons, public domain.
 
-In the the world sequence, 2013年穆尔龙卷风 · 影像 1 (SrA Mark Hybers, 2013) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Topic Anchor Story: An EF5 tornado hit Moore on May 20, killing 24 and injuring 240. Hospitals are among the most vulnerable facilities in a disaster - and the destruction of the facility itself makes matters worse: this image captures the medical dilemma on the day after the disaster, capturing the chain reaction of the disaster rather than the wind itself.
+Looking at this picture, first look for the extent of the damage: whether the building can block the wind and where the injured were moved - the aftermath of a disaster often begins to show up in the hospital. The aftermath of a disaster often begins to show up in the hospital; the destruction of the institution that treated the injured adds to the disaster. The destruction of the institution that treats the wounded adds to the disaster; the survival of the hospital determines the secondary damage of the disaster.

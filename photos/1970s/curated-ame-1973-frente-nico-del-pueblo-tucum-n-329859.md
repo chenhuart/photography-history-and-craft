@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hans-Peter Bärtschi
+  date_original: 1973 date QS:P571,+1973-00-00T00:00:00Z/9
+  source_year: 1973
+  license: CC BY-SA 4.0
+  object_name: Argentina Peronistas
+  description: Building with words written in support of Peronism and the political party Frente Único del Pueblo and its
+    candidate Julio César Rodríguez Anido for the Tucumán Province, Argentina.
 ---
 
 ## 中文

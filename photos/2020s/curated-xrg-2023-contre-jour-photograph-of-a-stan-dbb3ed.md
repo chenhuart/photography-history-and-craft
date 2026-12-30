@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Basile Morin
+  date_original: '2023-12-27 17:43:04'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Contre-jour photograph of a standing piglet at sunset with colorful sky in Don Det Laos
+  description: Contre-jour photograph of a standing piglet ( Sus domesticus juvenile) at sunset under a colorful sky, in the
+    dry paddy fields of the countryside of Don Det , Si Phan Don , Laos .
 ---
 
 ## 中文

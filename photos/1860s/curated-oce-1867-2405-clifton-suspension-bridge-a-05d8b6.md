@@ -150,6 +150,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: pellethepoet from Sydney, Australia
+  date_original: 1867-01-01 00:00
+  source_year: 1867
+  license: CC BY 2.0
+  object_name: 2405. Clifton - Suspension Bridge and Leigh Woods, No. 2 by Francis Bedford (late 1860s) (20931138342)
+  description: 'Carte de visite. Studio of <a href=" http://www.ampltd.co.uk/digital_guides/photography_prt1_2/editorial_intro.aspx
+    " rel="noreferrer nofollow">Francis Bedford</a> (1816-1894), Photographer to H.R.H. the Prince of Wales. A tit-for-tat
+    gift '
 ---
 
 ## 中文

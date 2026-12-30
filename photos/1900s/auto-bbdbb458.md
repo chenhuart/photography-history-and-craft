@@ -82,14 +82,42 @@ note: '一张 1906 年的纪实照片：从劳伦斯 captive airship（系留气
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco in ruins from Lawrence Captive Airship, 1906 edit3》，作者或署名为作者不详（源站未著录），年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1906 by the attributed maker, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3
-  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (the attributed
-  maker, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A 1906 documentary photo of San Francisco in ruins from Lawrence''s captive airship. Record attributed to
+  unknown author, open via Wikimedia Commons, public domain; image is a digital copy or scan of the original photo.
+
+  The source station record explains the perspective: shot from the Lawrence Captive Airship - after the 1906 earthquake,
+  the photographer took off in a tethered balloon to capture the entire city''s destruction. This type of aerial photography
+  was the latest in 1906: balloons lifted into the air, with ruins in full view. When looking at this photo, first pay attention
+  to the overh'
+why_here_zh: 《San Francisco in ruins from Lawrence Captive Airsh》（作者不详（源站未著录），1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (作者不详（源站未著录）, 1906) adds a 纪实照片 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：San Francisco in ruins from Lawrence Cap，作者不详（源站未著录）
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: San Francisco in ruins from Lawrence Captive Airsh — 作者不详（源站未著录）'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:San_Francisco_in_ruins_from_Lawrence_Captive_Airship,_1906_edit3.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![San Francisco in ruins from Lawrence C](https://photo20c.chenhua.net/photos/1900s/auto-bbdbb458-8ebcd45a.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the North America sequence, San Francisco in ruins from Lawrence
 
 ## English
 
-Created around 1906 by the attributed maker, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, San Francisco in ruins from Lawrence Captive Airship, 1906 edit3 (the attributed maker, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1906 documentary photo of San Francisco in ruins from Lawrence's captive airship. Record attributed to unknown author, open via Wikimedia Commons, public domain; image is a digital copy or scan of the original photo.
+The source station record explains the perspective: shot from the Lawrence Captive Airship - after the 1906 earthquake, the photographer took off in a tethered balloon to capture the entire city's destruction. This type of aerial photography was the latest in 1906: balloons lifted into the air, with ruins in full view. When looking at this photo, first pay attention to the overhead perspective and smoke distribution, and then look for the outline of the street grid - only from the air can the complete path of the fire's passage be read. Tethered balloon aerial photography was a risky technology in 1906: the photographer took to the sky in a balloon and shot over the ruins. This type of imagery complements ground-level street views—only from a bird's-eye view can one read the full path and block scale of the fire's path. A bird's-eye view is scarce in disaster imagery: only balloons, kites or tall buildings can provide it. The image's distribution of smoke and ruins therefore has intelligence value - the full picture of the city's destruction can only be read from the air.

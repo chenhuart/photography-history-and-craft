@@ -151,6 +151,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Leonhard Lenz
+  date_original: '2020-09-02 11:57:47'
+  source_year: 2020
+  license: CC0
+  object_name: Collage Antifascist protest Memhardstraße Berlin 2020-07-31 02 and Conspiracy theorist protest Berlin 2020-08-01
+    109
+  description: Vergleich Protest von Coronaverschwörungsgläubigen und Rechtsextremen und dem Gegenprotest am 31. Juli und
+    1. August in Berlin.
 ---
 
 ## 中文

@@ -142,6 +142,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: AniketUpasham25
+  date_original: '2016-10-13 22:29:47'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Gate way of India au photography
+  description: It was erected to commemorate the landing in December 1911 at Wellington Pier, Mumbai of King-Emperor George
+    V and Queen-Empress Mary, the first British monarch to visit India.[1] At the time of the royal visit, the gateway was
+    not yet buil
 ---
 
 ## 中文

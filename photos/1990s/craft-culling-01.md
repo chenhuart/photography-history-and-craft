@@ -69,13 +69,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 58a0e6d8de13f8f35b043a85cf828b99e38fe73d103e9fc2b5ae3853bdc30a79
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《新奥尔良接触印相》，作者或署名为Infrogmation of New Orleans，年代著录为1994。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1994 contact sheet New Orleans by Infrogmation.jpg by Infrogmation of New Orleans (c. 1994) is a photographic
-  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为1994，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 1994 contact sheet New Orleans by Infrogmation.jpg (Infrogmation of New Orleans,
-  1994) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1994 color contact print of New Orleans: Records uploaded by Infrogmation of New Orleans, sourced from
+  Wikimedia Commons and licensed under CC BY 2.0. The picture presents a grid of color samples arranged one by one - the city
+  images in the summer of 1994 were contact printed to form a sample, and the selection of the film was made on this web;
+  the contact printing of the color film retained the hue information, and the composition and color could be seen when selecting
+  the film. The grid was the "exam paper" for the day. Film selection is the most underestimated link in the photography work'
+why_here_zh: 《新奥尔良接触印相》（Infrogmation of New Orleans，1994）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1994 contact sheet New Orleans by Infrogmation.jpg (Infrogmation of New Orleans, 1994) adds a 彩色照片 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：新奥尔良接触印相，Infrogmation of New Orleans
+- 年代/地区：1994，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1994 contact sheet New Orleans by Infrogmation.jpg — Infrogmation of New Orleans'
+- 'Date/region: 1994 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1994_contact_sheet_New_Orleans_by_Infrogmation.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 1994, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +112,5 @@ why_here_en: In the North America sequence, 1994 contact sheet New Orleans by In
 
 ## English
 
-1994 contact sheet New Orleans by Infrogmation.jpg by Infrogmation of New Orleans (c. 1994) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, 1994 contact sheet New Orleans by Infrogmation.jpg (Infrogmation of New Orleans, 1994) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1994 color contact print of New Orleans: Records uploaded by Infrogmation of New Orleans, sourced from Wikimedia Commons and licensed under CC BY 2.0. The picture presents a grid of color samples arranged one by one - the city images in the summer of 1994 were contact printed to form a sample, and the selection of the film was made on this web; the contact printing of the color film retained the hue information, and the composition and color could be seen when selecting the film. The grid was the "exam paper" for the day. Film selection is the most underestimated link in the photography workflow: picking out ten frames that can be enlarged from hundreds of frames relies on contact with the printed grid to compare and decisively give up; bad film is also worth printing a sample - the composition lessons from bad films are more direct than the experience from good films; daring to give up is the first skill in film selection.
+For this sample, I practiced grid scanning first: I scanned the entire page at a glance, and the frame that was caught first was the candidate; then I looked at the discarded grid - scrapped pictures are not a waste, but a lesson for the next one. The contact prints of New Orleans in 1994 still retain the texture of the urban images of that era: the latitude and graininess of the film are the "urban texture" that is difficult to reproduce in the digital age.

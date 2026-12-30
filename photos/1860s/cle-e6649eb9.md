@@ -74,12 +74,42 @@ note: '一张约 1860 年的中国纪实照片：万里长城的全景。作者�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Great Wall of China Panorama》，作者或署名为作者不详（源站未著录），年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Great Wall of China Panorama (the attributed maker, c. 1860) is a photographic print work from China, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Great Wall of China Panorama (the attributed maker, 1860) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of China circa 1860: panoramic view of the Great Wall. Author unknown (original
+  site undocumented), now in the collection of the Cleveland Museum of Art (no. 2026.55), open under CC0.
+
+  The 1860s was the year when images of the Great Wall began to appear in batches: before and after the Second Opium War,
+  foreign travelers and photographers entered northern China with missions and armies, and the Great Wall, as the "border
+  of the empire," became one of the most popular subjects for lenses. Local photography also started at this time, and for
+  the first time, city walls and'
+why_here_zh: 《Great Wall of China Panorama》（作者不详（源站未著录），c. 1860）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Great Wall of China Panorama (作者不详（源站未著录）, c. 1860) adds a 纪实照片 sample to the 中国 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Great Wall of China Panorama，作者不详（源站未著录）
+- 年代/地区：c. 1860，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Great Wall of China Panorama — 作者不详（源站未著录）'
+- 'Date/region: c. 1860 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.55
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Great Wall of China Panorama](https://photo19c.chenhua.net/photos/1860s/cle-e6649eb9-eb915d31.jpg)
@@ -92,6 +122,6 @@ why_here_en: In the China sequence, Great Wall of China Panorama (the attributed
 
 ## English
 
-Great Wall of China Panorama (the attributed maker, c. 1860) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, Great Wall of China Panorama (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of China circa 1860: panoramic view of the Great Wall. Author unknown (original site undocumented), now in the collection of the Cleveland Museum of Art (no. 2026.55), open under CC0.
+The 1860s was the year when images of the Great Wall began to appear in batches: before and after the Second Opium War, foreign travelers and photographers entered northern China with missions and armies, and the Great Wall, as the "border of the empire," became one of the most popular subjects for lenses. Local photography also started at this time, and for the first time, city walls and mountains were left on photosensitive materials on a large scale. The source station record does not specify the angle of the picture, but "panoramic" means that the direction of the Great Wall extending along the ridge is completely included in the picture - this is the most classic composition of the Great Wall photo: the wall is man-made, the mountain is natural, the wall runs along the mountain, and the mountain supports the wall.
+When looking at this photo, first look for the relationship between the wall and the ridge: how the direction of the Great Wall is determined by the terrain; and then look at whether there are people - pedestrians on the Great Wall in the 1860s are often the details that best illustrate that "the wall is still in use".

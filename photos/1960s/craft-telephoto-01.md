@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dc220dbc98144ecb6b9bc20fbce01f2c46f1aab87d1bb5eca36927e7b384e006
 description_zh: 本页是一件收录于大洋洲图像序列的彩色照片文献《1966 年自行车长焦相机》，作者或署名为Rochester Optical & Camera Co，年代著录为20 Oct 1966; (1902); 1966。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1966 and attributed to Rochester Optical & Camera Co, Camera, plate (AM 1966.222-6).jpg uses
-  photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为大洋洲序列补充一件彩色照片样本，年代著录为20 Oct 1966; (1902); 1966，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Camera, plate (AM 1966.222-6).jpg (Rochester Optical & Camera Co, 1966) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of a Telephoto Cycle telephoto bicycle camera registered on 20 October 1966: Australian Museum
+  (No. AM 1966.222-6), attributed to Rochester Optical & Camera Co, from Wikimedia Commons, licensed under CC BY 4.0. The
+  picture shows a telephoto camera mounted on a bicycle. The telephoto lens is fixed on the front fork or handlebar of the
+  bicycle, and the rider takes pictures while riding. It is used for shooting sports and wildlife. The original form of this
+  "action camera" appeared in 1966, nearly half a century earlier than GoPro: mechanical fixation and manual focus, which
+  is the p'
+why_here_zh: 《1966 年自行车长焦相机》（Rochester Optical & Camera C，20 Oct 1966; (1902); 1966）为大洋洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Camera, plate (AM 1966.222-6).jpg (Rochester Optical & Camera Co, 20 Oct 1966; (1902); 1966) adds a 彩色照片 sample
+  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1966 年自行车长焦相机，Rochester Optical & Camera Co
+- 年代/地区：20 Oct 1966; (1902); 1966，大洋洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Camera, plate (AM 1966.222-6).jpg — Rochester Optical & Camera Co'
+- 'Date/region: 20 Oct 1966; (1902); 1966 — 大洋洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Camera,_plate_(AM_1966.222-6).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 彩色照片 sample to the 大洋洲 sequence, dated 20 Oct 1966; (1902); 1966, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +115,5 @@ why_here_en: In the Oceania sequence, Camera, plate (AM 1966.222-6).jpg (Rochest
 
 ## English
 
-Dated around 1966 and attributed to Rochester Optical & Camera Co, Camera, plate (AM 1966.222-6).jpg uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Oceania sequence, Camera, plate (AM 1966.222-6).jpg (Rochester Optical & Camera Co, 1966) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a Telephoto Cycle telephoto bicycle camera registered on 20 October 1966: Australian Museum (No. AM 1966.222-6), attributed to Rochester Optical & Camera Co, from Wikimedia Commons, licensed under CC BY 4.0. The picture shows a telephoto camera mounted on a bicycle. The telephoto lens is fixed on the front fork or handlebar of the bicycle, and the rider takes pictures while riding. It is used for shooting sports and wildlife. The original form of this "action camera" appeared in 1966, nearly half a century earlier than GoPro: mechanical fixation and manual focus, which is the prehistory of sports photography. A telephoto lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance closer and flattens the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation" - to separate the subject from the cluttered background.
+For this photo, first look for the mounting position: how the camera is fixed on the bicycle - the wisdom of the mechanical structure; then think about the compression of the telephoto - the distant mountain image sticks to the background. This is a side effect of the telephoto flattening the space, and it is also the charm. The registration date of this collection is 1966, and the camera design dates back to earlier - the museum's documentation records "acquisition" and "manufacture" separately, which is institutional discipline.

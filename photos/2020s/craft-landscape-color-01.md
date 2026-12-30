@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 48847628207cb0722f11a7a816e9c933a62e9977542789a74e6030e580b4c3c9
 description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《琅勃拉邦喀斯特日出》，作者或署名为Basile Morin，年代著录为2020-06-22 05:57:38。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vie by Basile Morin
-  (c. 2020) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a landscape
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2020-06-22 05:57:38，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xa (Basile
-  Morin, 2020) serves as a photographic print example of landscape imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo taken at 5:57 a.m. on June 22, 2020: sunrise in the karst mountains at the top of Namsingwang, Vang
+  Vieng, Laos, photo by Basile Morin, licensed under CC BY-SA 4.0; the source site title fully describes the location and
+  theme.
+
+  The reading of the original note is "color is waiting to come out": the morning fog, colorful clouds and mountain layers,
+  the most colorful scenery is often only half an hour after sunrise. The key to the color of the scenery lies in the light
+  period: the low color temperature of sunrise and sunset warms the sky, and the fog and temperature of the karst landform'
+why_here_zh: 《琅勃拉邦喀斯特日出》（Basile Morin，2020-06-22 05:57:38）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Karst mountains colorful clouds and mist at sunrise from the top of Mo (Basile Morin, 2020-06-22 05:57:38) adds
+  a 彩色照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：琅勃拉邦喀斯特日出，Basile Morin
+- 年代/地区：2020-06-22 05:57:38，东亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Karst mountains colorful clouds and mist at sunris — Basile Morin'
+- 'Date/region: 2020-06-22 05:57:38 — 东亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Karst_mountains_colorful_clouds_and_mist_at_sunrise_from_the_top_of_Mount_Nam_Xay_Vang_Vieng_Laos.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2020-06-22 05:57:38, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +121,7 @@ why_here_en: In the East Asia sequence, Karst mountains colorful clouds and mist
 
 ## English
 
-Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xay Vang Vie by Basile Morin (c. 2020) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Karst mountains colorful clouds and mist at sunrise from the top of Mount Nam Xa (Basile Morin, 2020) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo taken at 5:57 a.m. on June 22, 2020: sunrise in the karst mountains at the top of Namsingwang, Vang Vieng, Laos, photo by Basile Morin, licensed under CC BY-SA 4.0; the source site title fully describes the location and theme.
+The reading of the original note is "color is waiting to come out": the morning fog, colorful clouds and mountain layers, the most colorful scenery is often only half an hour after sunrise. The key to the color of the scenery lies in the light period: the low color temperature of sunrise and sunset warms the sky, and the fog and temperature of the karst landform soften the hardness of the rock walls - the color is not adjusted in the later stage, but waits for it: waiting for the light, the fog, and the clouds.
+When looking at this sunrise, first look for the color period: whether the layers of colorful clouds and morning fog are abundant - the most colorful moment in the landscape is often only half an hour after sunrise, and this photo is exactly what you have been waiting for.
+In the picture, the karst peaks at the foot of Nanxinwang Mountain are floating on the morning mist, and the clouds are dyed orange-red and blue-purple by the sunrise. The fog and temperature soften the hardness of the rock walls, and the color levels unfold on their own during the period, without the need for post-production.

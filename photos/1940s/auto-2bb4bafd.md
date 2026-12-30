@@ -83,12 +83,42 @@ note: '一张 1948 年的柏林空运纪实照片：一架民航注册的 Avro T
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Avro Tudor - The Berlin Airlift 1948 -》，作者或署名为作者不详（源站未著录），年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, c. 1948) is a photographic print work from Europe,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, 1948) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Berlin airlift in 1948: a civil aviation registered Avro Tudor C5 transport aircraft
+  G-AKBZ "Star Falcon", owned by British South American Airways (BSAA), at Winsdorf Airport; the Eagle Air Handley Page Halifax
+  transport aircraft G-ALEF "Red Eagle" can also be seen in the background. The author of the record is unknown (the source
+  site does not record it). The image belongs to the collection of the Imperial War Museum (No. HU 98417), and is open to
+  the public domain through Wikimedia Commons.
+
+  During the Berlin Airlift, the British government requisitioned civil aviation'
+why_here_zh: 《Avro Tudor - The Berlin Airlift 1948 -》（作者不详（源站未著录），1948）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Avro Tudor - The Berlin Airlift 1948 - (作者不详（源站未著录）, 1948) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Avro Tudor - The Berlin Airlift 1948 -，作者不详（源站未著录）
+- 年代/地区：1948，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Avro Tudor - The Berlin Airlift 1948 - — 作者不详（源站未著录）'
+- 'Date/region: 1948 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Avro_Tudor_-_The_Berlin_Airlift_1948_-_1949_HU98417.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Avro Tudor - The Berlin Airlift 1948 -](https://photo20c.chenhua.net/photos/1940s/auto-2bb4bafd-1aa298c5.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the
 
 ## English
 
-Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, c. 1948) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Avro Tudor - The Berlin Airlift 1948 - (the attributed maker, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Berlin airlift in 1948: a civil aviation registered Avro Tudor C5 transport aircraft G-AKBZ "Star Falcon", owned by British South American Airways (BSAA), at Winsdorf Airport; the Eagle Air Handley Page Halifax transport aircraft G-ALEF "Red Eagle" can also be seen in the background. The author of the record is unknown (the source site does not record it). The image belongs to the collection of the Imperial War Museum (No. HU 98417), and is open to the public domain through Wikimedia Commons.
+During the Berlin Airlift, the British government requisitioned civil aviation capacity: these large Douglas and Avro passenger and cargo planes were converted into "fuel freighters" dedicated to transporting aviation kerosene - without oil, air transport itself would stop. In the photo, the Tudor airliner and the Halifax are framed together, which is a microcosm of the transition from civil aviation to military supply system: the fleet of private airlines was requisitioned by the war as part of the supply line, and the fuselage still bears the registration number of the civil aviation, like a civilian on temporary loan.
+When looking at this photo, first identify the two aircraft: the elliptical fuselage of the Tudor and the double launch of the Halifax - an airline's fleet, thus being used as a supply line by the war.

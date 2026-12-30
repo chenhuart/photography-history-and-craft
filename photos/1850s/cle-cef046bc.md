@@ -75,12 +75,42 @@ note: '一张约 1858 至 1862 年的照片：题名「泰姬陵」（The Taj Ma
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Taj Mahal》，作者或署名为Dr. John Murray，年代著录为c. 1858–62。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Taj Mahal by Dr. John Murray (c. 1858) is a photographic print work in the regional visual tradition
-  tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1858–62，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, The Taj Mahal (Dr. John Murray, 1858) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1858-1862: titled "The Taj Mahal", showing the Taj Mahal in Agra. Record signed Dr. John
+  Murray (1809–1898), a Scotsman who has been active in India for a long time. Now in the collection of the Cleveland Museum
+  of Art, No. 2022.10, open to CC0.
+
+  The Taj Mahal is a mausoleum built by the Mughal Emperor Shah Jahan in memory of his late wife Mumtaz Mahal. It was completed
+  in the mid-17th century. In the 19th century, it became a universal nickname for "the wonder of the world". After the British
+  took over India, the Taj Mahal entered the visual consumption of the colonists: its'
+why_here_zh: 《The Taj Mahal》（Dr. John Murray，c. 1858–62）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Taj Mahal (Dr. John Murray, c. 1858–62) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Taj Mahal，Dr. John Murray
+- 年代/地区：c. 1858–62，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Taj Mahal — Dr. John Murray'
+- 'Date/region: c. 1858–62 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.10
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1858–62, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1858–62，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Taj Mahal](https://photo19c.chenhua.net/photos/1850s/cle-cef046bc-47b95dc0.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the South Asia sequence, The Taj Mahal (Dr. John Murray, 1858) s
 
 ## English
 
-The Taj Mahal by Dr. John Murray (c. 1858) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, The Taj Mahal (Dr. John Murray, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1858-1862: titled "The Taj Mahal", showing the Taj Mahal in Agra. Record signed Dr. John Murray (1809–1898), a Scotsman who has been active in India for a long time. Now in the collection of the Cleveland Museum of Art, No. 2022.10, open to CC0.
+The Taj Mahal is a mausoleum built by the Mughal Emperor Shah Jahan in memory of his late wife Mumtaz Mahal. It was completed in the mid-17th century. In the 19th century, it became a universal nickname for "the wonder of the world". After the British took over India, the Taj Mahal entered the visual consumption of the colonists: its images were needed in travel magazines, photo albums and souvenir markets, and amateur and professional photographers like Murray each took what they needed. Such photos are mainly frontal panoramas, and the symmetrical composition echoes the order of the building itself; the images also serve as a "trophy display" - the empire's collection of the beauty of India.
+This kind of image is circulated through channels such as Wikimedia Commons. Most of the licenses are in the public domain and have been repeatedly used in countless books and papers. It is no longer just a photo, but a "gesture" that is viewed globally. When looking at this photo, first look for reflection and symmetry: the classic perspective of the Taj Mahal is water surface plus frontal symmetry - the "miracle of the East" you see is actually a posture customized repeatedly in 19th-century photography.

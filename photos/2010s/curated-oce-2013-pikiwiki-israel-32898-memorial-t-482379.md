@@ -141,6 +141,15 @@ audit:
   reason: CC BY 2.5；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dr. Avishai Teicher
+  date_original: '2013-08-24'
+  source_year: 2013
+  license: CC BY 2.5
+  object_name: PikiWiki Israel 32898 Memorial to New Zealand Mounted Rifles Brigade in
+  description: Memorial to New Zealand Mounted Rifles Brigade in Rishon Lezion
 ---
 
 ## 中文

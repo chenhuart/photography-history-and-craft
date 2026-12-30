@@ -82,12 +82,42 @@ note: '一帧 1972 年的航天影像：阿波罗 17 号任务中，指令长尤
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《NASA Apollo 17 Lunar Roving Vehicle》，作者或署名为NASA，年代著录为1972。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1972 and attributed to NASA, NASA Apollo 17 Lunar Roving Vehicle uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1972，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from 1972: During the Apollo 17 mission, Commander Eugene Cernan conducts a brief inspection
+  of the lunar rover at the beginning of the first extravehicular activity (EVA-1) at the Taurus-Littrow landing site, source
+  station records indicate December 1972. Attribution of record NASA, source Wikimedia Commons, public domain.
+
+  The Lunar Rover (LRV) is the last "additional purchase" equipment of the Apollo project: it was brought to the moon starting
+  from Apollo 15, allowing astronauts to expand the radius of activity from walking a few kilometers to dozens of kilometers.
+  The lunar r'
+why_here_zh: 《NASA Apollo 17 Lunar Roving Vehicle》（NASA，1972）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：NASA Apollo 17 Lunar Roving Vehicle，NASA
+- 年代/地区：1972，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: NASA Apollo 17 Lunar Roving Vehicle — NASA'
+- 'Date/region: 1972 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:NASA_Apollo_17_Lunar_Roving_Vehicle.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1972, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![NASA Apollo 17 Lunar Roving Vehicle](https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the transregional contexts sequence, NASA Apollo 17 Lunar Roving
 
 ## English
 
-Dated around 1972 and attributed to NASA, NASA Apollo 17 Lunar Roving Vehicle uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, NASA Apollo 17 Lunar Roving Vehicle (NASA, 1972) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1972: During the Apollo 17 mission, Commander Eugene Cernan conducts a brief inspection of the lunar rover at the beginning of the first extravehicular activity (EVA-1) at the Taurus-Littrow landing site, source station records indicate December 1972. Attribution of record NASA, source Wikimedia Commons, public domain.
+The Lunar Rover (LRV) is the last "additional purchase" equipment of the Apollo project: it was brought to the moon starting from Apollo 15, allowing astronauts to expand the radius of activity from walking a few kilometers to dozens of kilometers. The lunar rover in the photo is in a "naked" state - it has not been equipped with ground communication equipment and other accessories. The inspection occurred before loading. This was the last time humans drove on the moon.
+Looking at this image, first look for the mesh seats and metal wheels on the car body: there is no rubber, no air, the wheels must be metal mesh - the environment determines the material, and the material determines the shape.
+Supplement: Cernan is standing on the side of the car. The details of the mesh seats and metal wheels of the car are clear, and the dust on the moon has no reflective shadows; the frame is from NASA archives.

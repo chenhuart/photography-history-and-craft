@@ -76,13 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris》，作者或署名为Charles
   Marville，年代著录为1851。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1851 and attributed to Charles Marville, Portico of the Château d'Anet, now at the École des
-  Beaux-Arts, Paris uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as
-  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1851，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville,
-  1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An 1851 photograph, originally titled “Portico of the Château d’Anet, now at the Ecole des Beaux-Arts, Paris”
+  – has now been moved to the portico of the Anet house at the Ecole des Beaux-Arts. Recorded signed as Charles Marville (French,
+  1813–1879), now in the collection of the Cleveland Museum of Art (no. 1989.393), open to CC0.
+
+  The Chateau de Anne was built in the 16th century for Diane Puget, a favorite of Henry II. Its portico was dismantled and
+  rebuilt in the 19th century, and it ended up in the collection of the Ecole des Beaux-Arts (School of Fine Arts) in Paris.
+  Marville was a Paris ci'
+why_here_zh: 《Portico of the Château d'Anet, now at the École de》（Charles Marville，1851）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville, 1851) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portico of the Château d'Anet, now at th，Charles Marville
+- 年代/地区：1851，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portico of the Château d''Anet, now at the École de — Charles Marville'
+- 'Date/region: 1851 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1989.393
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1851, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1851，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris](https://photo19c.chenhua.net/photos/1850s/cle-0b1725cd-a87c7444.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the Europe sequence, Portico of the Château d'Anet, now at the 
 
 ## English
 
-Dated around 1851 and attributed to Charles Marville, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Portico of the Château d'Anet, now at the École des Beaux-Arts, Paris (Charles Marville, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1851 photograph, originally titled “Portico of the Château d’Anet, now at the Ecole des Beaux-Arts, Paris” – has now been moved to the portico of the Anet house at the Ecole des Beaux-Arts. Recorded signed as Charles Marville (French, 1813–1879), now in the collection of the Cleveland Museum of Art (no. 1989.393), open to CC0.
+The Chateau de Anne was built in the 16th century for Diane Puget, a favorite of Henry II. Its portico was dismantled and rebuilt in the 19th century, and it ended up in the collection of the Ecole des Beaux-Arts (School of Fine Arts) in Paris. Marville was a Paris city archival photographer who recorded images of demolitions and monuments in Paris from the 1850s to the 1970s. This photo belongs to the "archive of architectural components" type: the building itself may no longer exist, but its porch is preserved in the photo. The photos are documentary photos, and the specific printing process is not documented on the source site.
+When looking at this photo, first look at the columns and carvings of the porch: an architectural relic that has been moved, and the photo allows it to continue to be viewed in its new location—Marville’s work is to leave a manuscript for the “demolition and construction” of Paris; the porch has changed places, and the photo allows it to stay in place in the form of an image.

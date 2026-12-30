@@ -86,14 +86,42 @@ note: '一帧 2022 年 5 月的航天影像：NASA 宇航员 Bob Hines 拍摄的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022》，作者或署名为NASA，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-c by NASA (c. 2025)
-  is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Astronaut Bob Hines took this picture of the waning crescent moon on
-  May 8, 2022 (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A frame of aerospace image in May 2022: the waning moon captured by NASA astronaut Bob Hines. The source
+  station record states that it was taken on May 8, 2022, when the International Space Station flew into orbit at sunrise,
+  located 418 kilometers above the Atlantic Ocean off the northwest coast of the United States; since the space station was
+  operational in November 2000, the crew has continued to take images of the earth and sky. The record is signed NASA/Bob
+  Hines, public domain.
+
+  "Orbital sunrise" is a phenomenon experienced by the space station crew 16 times a day: transitioning from the'
+why_here_zh: 《Astronaut Bob Hines took this picture of the wanin》（NASA，2025）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Astronaut Bob Hines took this picture of the waning crescent moon on M (NASA, 2025) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Astronaut Bob Hines took this picture of，NASA
+- 年代/地区：2025，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Astronaut Bob Hines took this picture of the wanin — NASA'
+- 'Date/region: 2025 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Astronaut_Bob_Hines_took_this_picture_of_the_waning_crescent_moon_on_May_8,_2022_(waning-crescent-moon).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2025, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2025，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-crescent-moon)](https://photo21c.chenhua.net/photos/2020s/auto-f0aa37fc-1f93f4b3.jpg)
@@ -108,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Astronaut Bob Hines took th
 
 ## English
 
-Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (waning-c by NASA (c. 2025) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Astronaut Bob Hines took this picture of the waning crescent moon on May 8, 2022 (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image in May 2022: the waning moon captured by NASA astronaut Bob Hines. The source station record states that it was taken on May 8, 2022, when the International Space Station flew into orbit at sunrise, located 418 kilometers above the Atlantic Ocean off the northwest coast of the United States; since the space station was operational in November 2000, the crew has continued to take images of the earth and sky. The record is signed NASA/Bob Hines, public domain.
+"Orbital sunrise" is a phenomenon experienced by the space station crew 16 times a day: transitioning from the night side to the day side, the sun quickly jumps above the horizon. This image was taken of the waning moon before and after sunrise - the window of opportunity for the moon and the sun to be in the same frame is very short, and it took luck and persistence to capture it. The tradition of astronaut photography continues: every day of the earth and every sunrise are "everyday" recorded in archives.
+The space station orbits the earth approximately sixteen times every day, and the alternating frequency of sunrise and sunset is much higher than that on the ground. Astronauts' adaptation to "orbital light" is an important part of visual environment management during long-term missions.
+When looking at this image, first look for the angle between the moon and the horizon: whichever way the gap of the waning moon faces is a clue to the direction of the sun - an astronomy lesson in a photo.

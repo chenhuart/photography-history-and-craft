@@ -82,14 +82,42 @@ note: '一张约 1900 年的纪实照片：塔斯马尼亚板球协会（TCA）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Original members stand at TCA Ground, Hobart, c.1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, c. 1900) is a photographic print
-  work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photograph circa 1900: the original members'' stand at the Tasmanian Cricket Association (TCA)
+  ground at the Queen''s Domain in Hobart. Record from Tasmanian Archives, author unknown, open via Wikimedia Commons, public
+  domain.
+
+  The source account describes early spectator facilities and wooden pavilion buildings, where spectators gathered on the
+  verandah. Cricket was one of the most important transplanted sports of the Victorian era, and the stadium stands are monuments
+  to community sport. When looking at this photo, first look for the structure of the stands: the wooden pavilion, v'
+why_here_zh: 《Original members stand at TCA Ground, Hobart, c.19》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Original members stand at TCA Ground, Hobart, c.1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Original members stand at TCA Ground, Ho，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Original members stand at TCA Ground, Hobart, c.19 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Original_members_stand_at_TCA_Ground,_Hobart,_c.1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Original members stand at TCA Ground, Hobart, c.1900](https://photo20c.chenhua.net/photos/1900s/auto-aa8706ae-482bf1dd.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the Oceania sequence, Original members stand at TCA Ground, Hoba
 
 ## English
 
-Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Oceania sequence, Original members stand at TCA Ground, Hobart, c.1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: the original members' stand at the Tasmanian Cricket Association (TCA) ground at the Queen's Domain in Hobart. Record from Tasmanian Archives, author unknown, open via Wikimedia Commons, public domain.
+The source account describes early spectator facilities and wooden pavilion buildings, where spectators gathered on the verandah. Cricket was one of the most important transplanted sports of the Victorian era, and the stadium stands are monuments to community sport. When looking at this photo, first look for the structure of the stands: the wooden pavilion, verandah, and the people gathered - the shapes of early sports facilities are all in the picture; then think about the location of the Queen's Domain, which is the starting point of Hobart's urban public space. Cricket was central to British expatriate culture in 19th-century Tasmania, and the stadium stands were architectural expressions of community identity. The verandah-style grandstand recorded in this photo is a typical form of early Australian sports architecture: shading, ventilation, and social interaction. The social historical value of images of stands is that they record who is watching the game: the division between membership stands and free stands is early evidence of the stratification of sports. The crowd in this photo is gathered at the verandah, and the costumes and gestures are worth a closer look.

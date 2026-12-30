@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96924dbd10b9ce49bf578d5d4de9b2ede080599974cc501a68601eacf3b2ca37
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《蔡司 Triotar 135mm 镜头》，作者或署名为Alexey V. Kurochkin，年代著录为2022-09-11 14:15:45。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, c. 2022) is a photographic print work from
-  Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2022-09-11 14:15:45，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A lens photo taken on the afternoon of September 11, 2022: Carl Zeiss Jena Triotar 135mm medium telephoto
+  lens, photographed by Alexey V. Kurochkin, licensed under CC BY-SA 4.0; the title of the source site is "Carl Zeiss Jena
+  Triotar 135 mm".
+
+  The original note reads "East German classic design": a three-layer structure corrected to a large aperture. A telephoto
+  lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance closer and flattens
+  the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation" -'
+why_here_zh: 《蔡司 Triotar 135mm 镜头》（Alexey V. Kurochkin，2022-09-11 14:15:45）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022-09-11 14:15:45) adds a 彩色照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：蔡司 Triotar 135mm 镜头，Alexey V. Kurochkin
+- 年代/地区：2022-09-11 14:15:45，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Carl Zeiss Jena Triotar 135 mm fr 02.jpg — Alexey V. Kurochkin'
+- 'Date/region: 2022-09-11 14:15:45 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2022-09-11 14:15:45, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the Europe sequence, Carl Zeiss Jena Triotar 135 mm fr 02.jpg (A
 
 ## English
 
-Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, c. 2022) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Carl Zeiss Jena Triotar 135 mm fr 02.jpg (Alexey V. Kurochkin, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A lens photo taken on the afternoon of September 11, 2022: Carl Zeiss Jena Triotar 135mm medium telephoto lens, photographed by Alexey V. Kurochkin, licensed under CC BY-SA 4.0; the title of the source site is "Carl Zeiss Jena Triotar 135 mm".
+The original note reads "East German classic design": a three-layer structure corrected to a large aperture. A telephoto lens compresses space and exaggerates the background: at the same distance, telephoto brings the distance closer and flattens the front and rear scenery; the core of 135mm, 200mm portrait telephoto and sports telephoto is "isolation" - to separate the subject from the cluttered background. The Triotar is a classic three-layer design from Zeiss Yanner that was mass-produced during the East German period.
+Let’s first look at the structure of this lens: Triotar’s three-layer design and 135mm focal length – the telephoto flattens the space and isolates the subject, which is its side effect and charm; during the East German period, Zeiss Yenna Optical Industry made the Triotar’s three-layer design a mass-produced classic – this 135mm on the second-hand market today is exactly the currency of that period of industrial history.
+The inscriptions and structural details of the mirror body are clearly identifiable in the picture - it is a mass-produced classic of the optical industry during the East German period. Its shape is directly recorded, and the origin of the second-hand circulation item is clear at a glance.

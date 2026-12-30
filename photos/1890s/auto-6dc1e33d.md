@@ -87,12 +87,42 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的彩色印刷文献《Tophane Place Istanbul》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Library of Congress, Tophane Place Istanbul uses photographic print to
-  address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Tophane Place Istanbul (Library of Congress, 1890) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photochrom print of Tophane / Place de Tophane, Constantinople (now Istanbul), circa 1890-1900. Record
+  from the Library of Congress, accession number LCCN and reproduction number LC-DIG-ppmsca-03045, public domain via Wikimedia
+  Commons; accredited as "No known restrictions on publication", medium photomechanical print: photochrom, color.
+
+  Tophane is located on the southern shore of the Golden Horn at the entrance to the Bosporus. It has been an ordnance factory
+  (Tophane means arsenal) and port area since the Ottoman era. The square is near the water, and steamships and sailboats
+  dock here, al'
+why_here_zh: 《Tophane Place Istanbul》（Library of Congress，1890）为西亚·北非序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tophane Place Istanbul (Library of Congress, 1890) adds a 彩色印刷 sample to the 西亚·北非 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Tophane Place Istanbul，Library of Congress
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Tophane Place Istanbul — Library of Congress'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tophane_Place_Istanbul.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 彩色印刷 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Tophane Place Istanbul](https://photo19c.chenhua.net/photos/1890s/auto-6dc1e33d-c930b095.jpg)
@@ -105,6 +135,6 @@ why_here_en: In the West Asia and North Africa sequence, Tophane Place Istanbul 
 
 ## English
 
-Dated around 1890 and attributed to Library of Congress, Tophane Place Istanbul uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Tophane Place Istanbul (Library of Congress, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photochrom print of Tophane / Place de Tophane, Constantinople (now Istanbul), circa 1890-1900. Record from the Library of Congress, accession number LCCN and reproduction number LC-DIG-ppmsca-03045, public domain via Wikimedia Commons; accredited as "No known restrictions on publication", medium photomechanical print: photochrom, color.
+Tophane is located on the southern shore of the Golden Horn at the entrance to the Bosporus. It has been an ordnance factory (Tophane means arsenal) and port area since the Ottoman era. The square is near the water, and steamships and sailboats dock here, allowing European tourists to enter the old city. Photochrom marketed the landscape of Constantinople in color prints in the 1890s, and the French title (Place de Tophane, Constantinople) indicated that it was aimed at the international French-speaking market - the "Oriental Landscape" of the Ottoman capital was a stable theme in the European and American publishing markets at that time.
+When looking at this print, first look for the waterfront and ships: the steamships and sailing ships in the same frame are a time capsule of the port in the 1890s; then look at the skyline in the background - the minaret and dome are the outline symbols of Constantinople; finally, look at the overprint color: Photochrom's blue water contrasts with the ocher wall, which is its signature color.

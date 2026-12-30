@@ -82,14 +82,42 @@ note: '一张约 1900 至 1922 年的玻璃底片照片：Knut A. Aaning 拍摄�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Knut A. Aaning Living room interior ca》，作者或署名为Fylkesarkivet i Sogn og Fjordane，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Fylkesarkivet i Sogn og Fjordane, Knut A. Aaning Living room interior ca belongs to
-  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A glass plate photograph from about 1900 to 1922: Living room interior by Knut A. Aaning, No. SFFf-1995033.268556,
+  glass plate 18 × 24 cm, Fylkesarkivet i Sogn og Fjordane, Norway, public domain.
+
+  At the turn of the century, indoor photography was a dual genre of family records and local archives: glass negatives were
+  the standard carrier at the time, and 18×24 cm was the common medium format; internal records of living rooms—furniture,
+  fireplaces, fabrics—were both family memories and local archives’ collection of “everyday life.” Sognen-Fjordane is located
+  on the west coast of Norway, where f'
+why_here_zh: 《Knut A. Aaning Living room interior ca》（Fylkesarkivet i Sogn og Fjor，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane, 1900) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Knut A. Aaning Living room interior ca，Fylkesarkivet i Sogn og Fjorda
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Knut A. Aaning Living room interior ca — Fylkesarkivet i Sogn og Fjordane'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Knut_A._Aaning_Living_room_interior_ca._1900-1922..jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Knut A. Aaning Living room interior ca](https://photo20c.chenhua.net/photos/1900s/auto-6cbddbb0-fbabb8bb.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Knut A. Aaning Living room 
 
 ## English
 
-Created around 1900 by Fylkesarkivet i Sogn og Fjordane, Knut A. Aaning Living room interior ca belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Knut A. Aaning Living room interior ca (Fylkesarkivet i Sogn og Fjordane, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass plate photograph from about 1900 to 1922: Living room interior by Knut A. Aaning, No. SFFf-1995033.268556, glass plate 18 × 24 cm, Fylkesarkivet i Sogn og Fjordane, Norway, public domain.
+At the turn of the century, indoor photography was a dual genre of family records and local archives: glass negatives were the standard carrier at the time, and 18×24 cm was the common medium format; internal records of living rooms—furniture, fireplaces, fabrics—were both family memories and local archives’ collection of “everyday life.” Sognen-Fjordane is located on the west coast of Norway, where fjords and fishing have shaped local society; these negatives belong to the county's local image archive and record the rooms of ordinary people rather than the mansions of celebrities. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the location of the fireplace and fabrics, and then look at the picture frames and candlesticks on the wall: in the living room on the west coast of Norway at the turn of the century, the core of warmth is the stove - the geography of the family begins here, and respectability begins on the wall.

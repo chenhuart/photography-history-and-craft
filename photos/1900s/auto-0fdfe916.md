@@ -84,14 +84,42 @@ note: '一张 1909 年 4 月 7 日的纪实照片：「Robert Peary Sledge Party
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole》，作者或署名为作者不详（源站未著录），年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole by the attributed maker (c.
-  1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photograph of the Robert Peary Sledge Party Posing with Flags at the
-  North Pole (the attributed maker, 1909) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from April 7, 1909: "Robert Peary Sledge Party Posing with Flags at the North Pole" -
+  Robert Peary''s expedition sled party posing with flags at the North Pole. Record from the U.S. National Archives, Accession
+  No. 542472, in the public domain via Wikimedia Commons. The original standing record indicates the original caption: Ooqueh
+  carried the Naval Confederate flag, Ootah carried the D.K.E. Brotherhood flag, Matthew Henson carried the Polar flag, Egingwah
+  carried the D.A.R. Peace flag, and Seeglo carried the Red Cross flag.
+
+  The Pirie Expedition was the central event in the'
+why_here_zh: 《Photograph of the Robert Peary Sledge Party Posing》（作者不详（源站未著录），1909）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of the Robert Peary Sledge Party Posing with Flags at the N (作者不详（源站未著录）, 1909) adds a 纪实照片 sample
+  to the 极地 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of the Robert Peary Sledge Pa，作者不详（源站未著录）
+- 年代/地区：1909，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of the Robert Peary Sledge Party Posing — 作者不详（源站未著录）'
+- 'Date/region: 1909 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flags_at_the_North_Pole_-_NARA_-_542472.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1909, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole](https://photo20c.chenhua.net/photos/1900s/auto-0fdfe916-44f8c770.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Photograph of the Robert Pe
 
 ## English
 
-Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole by the attributed maker (c. 1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole (the attributed maker, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from April 7, 1909: "Robert Peary Sledge Party Posing with Flags at the North Pole" - Robert Peary's expedition sled party posing with flags at the North Pole. Record from the U.S. National Archives, Accession No. 542472, in the public domain via Wikimedia Commons. The original standing record indicates the original caption: Ooqueh carried the Naval Confederate flag, Ootah carried the D.K.E. Brotherhood flag, Matthew Henson carried the Polar flag, Egingwah carried the D.A.R. Peace flag, and Seeglo carried the Red Cross flag.
+The Pirie Expedition was the central event in the dispute over the North Pole; the original caption of the photo lists the five flags and the flag bearers - five team members, including Henson, holding the flags on the ice for a photo, a classic composition for adventure photography. It should be noted: There is still controversy over whether Peary actually reached the North Pole. This photo is part of the evidence of the dispute, not the conclusion; the value of the image lies in recording "what happened at that moment."
+When looking at this photo, first pay attention to the positions of the five flags and the flag bearers: the ice surface, the flags, the people and the sled equipment - in a group photo, the most high-profile moment of an expedition is frozen; the photo is a testimony, but not a verdict.

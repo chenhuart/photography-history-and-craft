@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sheba_Also 43,000 photos
+  date_original: '2017-07-01 11:01:00'
+  source_year: 2017
+  license: CC BY-SA 2.0
+  object_name: Discover Ghana ! Raddacliff Place Brisbane-011 (35516577891)
+  description: Discover Ghana ! Raddacliff Place Brisbane
 ---
 
 ## 中文

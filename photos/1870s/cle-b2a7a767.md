@@ -77,12 +77,42 @@ note: '一张 1875 年的摄影影像，题名《Queen of the May》，作者为
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Queen of the May》，作者或署名为Julia Margaret Cameron，年代著录为1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1875 and attributed to Julia Margaret Cameron, Queen of the May uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Queen of the May (Julia Margaret Cameron, 1875) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from 1875, titled "Queen of the May", by the British photographer Julia Margaret Cameron
+  (1815–1879); the record is cross-regional and is currently in the collection of the Cleveland Museum of Art (collection
+  number 1984.166), open to CC0 1.0.
+
+  The source website does not provide a description of the scene. The confirmable information comes from the title and author:
+  "The May Queen" refers to the girl selected in the British May Day tradition. Since the late 1860s, Cameron has photographed
+  a large number of allegorical themes - mythology, literature and seasonal scenes feat'
+why_here_zh: 《Queen of the May》（Julia Margaret Cameron，1875）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Queen of the May (Julia Margaret Cameron, 1875) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Queen of the May，Julia Margaret Cameron
+- 年代/地区：1875，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Queen of the May — Julia Margaret Cameron'
+- 'Date/region: 1875 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1984.166
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1875, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Queen of the May](https://photo19c.chenhua.net/photos/1870s/cle-b2a7a767-0464ac49.jpg)
@@ -97,6 +127,7 @@ why_here_en: In the transregional contexts sequence, Queen of the May (Julia Mar
 
 ## English
 
-Dated around 1875 and attributed to Julia Margaret Cameron, Queen of the May uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Queen of the May (Julia Margaret Cameron, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from 1875, titled "Queen of the May", by the British photographer Julia Margaret Cameron (1815–1879); the record is cross-regional and is currently in the collection of the Cleveland Museum of Art (collection number 1984.166), open to CC0 1.0.
+The source website does not provide a description of the scene. The confirmable information comes from the title and author: "The May Queen" refers to the girl selected in the British May Day tradition. Since the late 1860s, Cameron has photographed a large number of allegorical themes - mythology, literature and seasonal scenes featuring the people around him on the Isle of Wight. He often combines soft focus, scenery and dramatic gestures into one photo, using photography as a painterly expression.
+Around 1875, Cameron had already established a firm position in the British art world with her "painterly style photography". Her works were frequently criticized by critics at the time, but today they are seen as testimony to the entry of photography into the ranks of art.
+When looking at this photo, first look at the light and soft focus - Cameron's signature processing makes the picture more like a painting; then look at the girl in the picture and the possible flower crown and robe. The ritual sense of the May festival is mostly hidden in these details.

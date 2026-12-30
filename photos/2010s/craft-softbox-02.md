@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cde5ee5af280befe820b1674115729fee69c38028ec64270be5b646dbf7d5394
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《机顶闪外接柔光箱》，作者或署名为Dmitry Makeev，年代著录为2013-03-26 17:22:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Digital studio flash, Mount softbox.jpg (Dmitry Makeev, c. 2013) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-03-26 17:22:53，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An equipment photo taken on March 26, 2013: an external flash on the camera’s hot shoe with a small softbox,
+  photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is “Digital Studio Flash, Softbox
+  Installed”.
+
+  The original note reads "the most common portable connection method of a softbox": a hot shoe flash and a small softbox,
+  showing how the softbox can be moved from a small studio to an outdoor shooting location. The soft light box turns the hard
+  light of the flash into a large area of ​​soft light: the larger the light source area, the softer the shadow;'
+why_here_zh: 《机顶闪外接柔光箱》（Dmitry Makeev，2013-03-26 17:22:53）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013-03-26 17:22:53) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：机顶闪外接柔光箱，Dmitry Makeev
+- 年代/地区：2013-03-26 17:22:53，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Digital studio flash, Mount softbox.jpg — Dmitry Makeev'
+- 'Date/region: 2013-03-26 17:22:53 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Digital_studio_flash,_Mount_softbox.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-03-26 17:22:53, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Digital studio flash, Mount
 
 ## English
 
-Digital studio flash, Mount softbox.jpg (Dmitry Makeev, c. 2013) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Digital studio flash, Mount softbox.jpg (Dmitry Makeev, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An equipment photo taken on March 26, 2013: an external flash on the camera’s hot shoe with a small softbox, photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is “Digital Studio Flash, Softbox Installed”.
+The original note reads "the most common portable connection method of a softbox": a hot shoe flash and a small softbox, showing how the softbox can be moved from a small studio to an outdoor shooting location. The soft light box turns the hard light of the flash into a large area of ​​soft light: the larger the light source area, the softer the shadow; the round light-emitting surface forms a round eye light in the eye, and the square light-emitting surface forms a square eye light.
+The hot shoe flash is the smallest unit of the flash system, and together with the softbox, it is the lightest studio.
+Looking at this equipment photo, first find out the connection between the light surface and the hot shoe: How to block the top flash of a small soft box - the key to the portable connection method is to let the soft box follow the flash.
+The small soft box is stuck on the hot shoe flash, and the connection method and box volume are clearly visible - the key details of the portable connection method are directly recorded, and the shape of the lightest studio is visible.

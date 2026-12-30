@@ -84,12 +84,42 @@ note: '一张约 1900 年的日本明信片：京都知恩院（Chionin）的石
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的明信片文献《Chionin, Kyoto (NYPL Hades-2360229-4044028)》，作者或署名为Scan by NYPL，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Chionin, Kyoto (NYPL Hades-2360229-4044028) by Scan by NYPL (c. 1900) is a photographic print work in the
-  regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-4044028) (Scan by NYPL, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A Japanese postcard circa 1900: View of the Chionin-in Temple in Kyoto, Scan by NYPL, Public Domain via Wikimedia
+  Commons, number Hades-2360229-4044028.
+
+  Chion-in Temple is the headquarters of the Pure Land Sect in Kyoto and the monastery of the Hoen sect. Its stone steps on
+  the approach are grand in scale, and looking up from the top is a classic view of the Kyoto temple landscape since Edo.
+  Postcards were the most popular image medium from the late Meiji to the Taisho era: printed landscape photos with handwritten
+  greetings were sent from Kyoto to various parts of Japan and overseas. The imag'
+why_here_zh: 《Chionin, Kyoto (NYPL Hades-2360229-4044028)》（Scan by NYPL，1900）为东亚序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Chionin, Kyoto (NYPL Hades-2360229-4044028) (Scan by NYPL, 1900) adds a 明信片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Chionin, Kyoto (NYPL Hades-2360229-40440，Scan by NYPL
+- 年代/地区：1900，东亚
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Chionin, Kyoto (NYPL Hades-2360229-4044028) — Scan by NYPL'
+- 'Date/region: 1900 — 东亚'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Chionin,_Kyoto_(NYPL_Hades-2360229-4044028).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 明信片 sample to the 东亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Chionin, Kyoto (NYPL Hades-2360229-4044028)](https://photo20c.chenhua.net/photos/1900s/auto-70da3cf0-6491b311.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-40440
 
 ## English
 
-Chionin, Kyoto (NYPL Hades-2360229-4044028) by Scan by NYPL (c. 1900) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Chionin, Kyoto (NYPL Hades-2360229-4044028) (Scan by NYPL, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Japanese postcard circa 1900: View of the Chionin-in Temple in Kyoto, Scan by NYPL, Public Domain via Wikimedia Commons, number Hades-2360229-4044028.
+Chion-in Temple is the headquarters of the Pure Land Sect in Kyoto and the monastery of the Hoen sect. Its stone steps on the approach are grand in scale, and looking up from the top is a classic view of the Kyoto temple landscape since Edo. Postcards were the most popular image medium from the late Meiji to the Taisho era: printed landscape photos with handwritten greetings were sent from Kyoto to various parts of Japan and overseas. The image on this card belongs to this type of mass-produced landscape image.
+The production of Kyoto postcards at the beginning of the 20th century had been combined with the photographic plate printing process. The image was printed through plate making and ink transfer. The texture was different from that of direct negative printing - the tone was flatter and the outline was more general, but it was therefore more suitable for mass circulation. The New York Public Library's collection makes it a globally searchable resource for Asian literature.
+When looking at this postcard, first look at the direction of the stone steps and the level of the buildings on both sides, and then think about the postcard itself: the size of a card contains the tourism economy of Kyoto in the early 20th century.

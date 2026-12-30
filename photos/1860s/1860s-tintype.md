@@ -78,12 +78,42 @@ note: '一张 1860 年代的美国锡版照（tintype）：画面主体是一位
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的锡版文献《安迪·威尔逊的锡版照》，作者或署名为作者不详（源站未著录），年代著录为1860s。它来自史密森尼 非裔美国人历史文化馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1865 by the attributed maker, 安迪·威尔逊的锡版照 belongs to the visual tradition of North America
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件锡版样本，年代著录为1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 安迪·威尔逊的锡版照 (the attributed maker, 1865) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An American tintype from the 1860s: the subject is a black man named Andy Wilson. Record without attribution
+  to the author, now in the collection of the Smithsonian National Museum of African American History and Culture, open under
+  CC0; the source site is not attached. Collection records describe him as a Civil War-era servant known as a "contraband."
+
+  Patented in 1853, tintypes used cheap iron plates instead of glass negatives. They were the most affordable portraits of
+  the Civil War era: short exposures, reproducible, unafraid of falling, and shot in large numbers by soldiers and freedmen.
+  "'
+why_here_zh: 《安迪·威尔逊的锡版照》（作者不详（源站未著录），1860s）为北美序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 安迪·威尔逊的锡版照 (作者不详（源站未著录）, 1860s) adds a 锡版 sample to the 北美 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：安迪·威尔逊的锡版照，作者不详（源站未著录）
+- 年代/地区：1860s，北美
+- 媒介/来源：锡版，National Museum of Africa
+key_facts_en:
+- 'Title/creator: 安迪·威尔逊的锡版照 — 作者不详（源站未著录）'
+- 'Date/region: 1860s — 北美'
+- 'Medium/source: 锡版 — National Museum of Africa'
+sources_extra:
+- title: National Museum of African American History and Culture source page
+  url: https://www.si.edu/openaccess
+- title: License / rights reference
+  url: https://n2t.net/ark:/65665/fd5001ca8aa-3997-4b59-b7fa-9812fa0e2b16
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 锡版 sample to the 北美 sequence, dated 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件锡版样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![安迪·威尔逊的锡版照](https://photo19c.chenhua.net/photos/1860s/1860s-tintype-1b17a689.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the North America sequence, 安迪·威尔逊的锡版照 (the a
 
 ## English
 
-Created around 1865 by the attributed maker, 安迪·威尔逊的锡版照 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, 安迪·威尔逊的锡版照 (the attributed maker, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An American tintype from the 1860s: the subject is a black man named Andy Wilson. Record without attribution to the author, now in the collection of the Smithsonian National Museum of African American History and Culture, open under CC0; the source site is not attached. Collection records describe him as a Civil War-era servant known as a "contraband."
+Patented in 1853, tintypes used cheap iron plates instead of glass negatives. They were the most affordable portraits of the Civil War era: short exposures, reproducible, unafraid of falling, and shot in large numbers by soldiers and freedmen. "Contraband" was a special status in the early days of the Civil War - in 1861, the Union Army took over slaves who had escaped to the war lines and called them "contraband," thus giving them free status. The name is left behind, and only this small piece of iron is left in life; this picture is "a person who was conveniently written down in the big history."
+When looking at this photo, first look for the clothing and posture: how ordinary people in a tinplate photo borrowed a piece of iron sheet to leave their names in the file - this is the simplest frame of the democratization of photography.

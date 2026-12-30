@@ -85,14 +85,41 @@ note: '一张约 1895 年的照片，荷兰题材「盲眼女街头音乐家」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Blinde vrouwelijke straatmuzikant A Blind Street Musician》，作者或署名为Rijksmuseum，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Blinde vrouwelijke straatmuzikant A Blind Street Musician (Rijksmuseum, c. 1895) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Blinde vrouwelijke straatmuzikant A Blind Street Musician (Rijksmuseum,
-  1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A circa 1895 photograph of the Dutch subject "Blinde vrouwelijke straatmuzikant / A Blind Street Musician":
+  source cataloged as photomechanische afdruk (mechanical print), Rijksmuseum, accession number RP-F-2001-7-1570-47, available
+  via Wikimedia Commons, CC0. The description includes another line of printed text: "Corresponding with (...) humble situation."
+
+  In European cities at the end of the 19th century, street musicians were a typical image of the livelihood of the lower
+  class: accordions, violins and singing were exchanged for copper coins. Blind musicians were even regarded as "parables'
+why_here_zh: 《Blinde vrouwelijke straatmuzikant A Blind Street M》（Rijksmuseum，1895）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Blinde vrouwelijke straatmuzikant A Blind Street Musician (Rijksmuseum, 1895) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Blinde vrouwelijke straatmuzikant A Blin，Rijksmuseum
+- 年代/地区：1895，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Blinde vrouwelijke straatmuzikant A Blind Street M — Rijksmuseum'
+- 'Date/region: 1895 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Blinde_vrouwelijke_straatmuzikant_A_Blind_Street_Musician_(titel_op_object),_RP-F-2001-7-1570-47.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Blinde vrouwelijke straatmuzikant A Bl](https://photo19c.chenhua.net/photos/1890s/auto-1d2f28ec-4c130556.jpg)
@@ -105,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Blinde vrouwelijke straatmu
 
 ## English
 
-Blinde vrouwelijke straatmuzikant A Blind Street Musician (Rijksmuseum, c. 1895) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Blinde vrouwelijke straatmuzikant A Blind Street Musician (Rijksmuseum, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1895 photograph of the Dutch subject "Blinde vrouwelijke straatmuzikant / A Blind Street Musician": source cataloged as photomechanische afdruk (mechanical print), Rijksmuseum, accession number RP-F-2001-7-1570-47, available via Wikimedia Commons, CC0. The description includes another line of printed text: "Corresponding with (...) humble situation."
+In European cities at the end of the 19th century, street musicians were a typical image of the livelihood of the lower class: accordions, violins and singing were exchanged for copper coins. Blind musicians were even regarded as "parables of fate" and were repeatedly photographed by photographers. The seal on this frame, "Appropriate to its humble situation," hints at the context in which it was published—probably from a collection of photo albums on social types (such as a collection of "type photos" from various countries), with each picture accompanied by a moralizing or sentimental inscription. The image of the blind female beggar is therefore not only a documentary, but also a specimen of the "sympathetic viewing" of the Victorian era: the camera focuses on poverty, but tells poverty into a story.
+When looking at this photo, first read the fragments of the printed text, and then look for the musical instruments and hands in the picture: the fingers of the blind are often "listening" to music - that posture is the most touching detail of this type of image; lastly, look at the integrity of the clothing: the contrast between decent clothing and incomplete vision is exactly the story the inscription wants to tell.

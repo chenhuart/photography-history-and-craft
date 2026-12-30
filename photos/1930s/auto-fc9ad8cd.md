@@ -81,12 +81,43 @@ note: '一张 1936 年的东京纪实照片：公园通り（Kōenji）的咖啡
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Cafe Street, Kouenji, 01,1936》，作者或署名为Kōyō Ishikawa，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1936 and attributed to Kōyō Ishikawa, Cafe Street, Kouenji, 01,1936 uses photographic print to
-  address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Tokyo in 1936: Cafe Street in Kōenji. Photography is by Kōyō Ishikawa; image is from
+  "Ishikawa Koyang Photo Exhibition Collection". Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main subject of the picture is Cafe Street: the shops, signboards and pedestrians of Park Street constitute the scene;
+  Ishikawa Mitsuki is an important figure in the history of modern photography in Japan. This photo is from the catalog of
+  his photo exhibition, which shows that the work has been included in the narrative of art history.
+
+  In 1936, Tokyo''s Koen Dori (today'''
+why_here_zh: 《Cafe Street, Kouenji, 01,1936》（Kōyō Ishikawa，1936）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936) adds a 纪实照片 sample to the 东亚 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cafe Street, Kouenji, 01,1936，Kōyō Ishikawa
+- 年代/地区：1936，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cafe Street, Kouenji, 01,1936 — Kōyō Ishikawa'
+- 'Date/region: 1936 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cafe_Street,_Kouenji,_01,1936.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cafe Street, Kouenji, 01,1936](https://photo20c.chenhua.net/photos/1930s/auto-fc9ad8cd-dff5ce79.jpg)
@@ -101,6 +132,7 @@ why_here_en: In the East Asia sequence, Cafe Street, Kouenji, 01,1936 (Kōyō Is
 
 ## English
 
-Dated around 1936 and attributed to Kōyō Ishikawa, Cafe Street, Kouenji, 01,1936 uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the East Asia sequence, Cafe Street, Kouenji, 01,1936 (Kōyō Ishikawa, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Tokyo in 1936: Cafe Street in Kōenji. Photography is by Kōyō Ishikawa; image is from "Ishikawa Koyang Photo Exhibition Collection". Unattributed record, released via Wikimedia Commons, public domain.
+The main subject of the picture is Cafe Street: the shops, signboards and pedestrians of Park Street constitute the scene; Ishikawa Mitsuki is an important figure in the history of modern photography in Japan. This photo is from the catalog of his photo exhibition, which shows that the work has been included in the narrative of art history.
+In 1936, Tokyo's Koen Dori (today's Koenji area) was a mixed residential and commercial area, and the cafe street was an urban leisure and cultural space. The pre-war photography of Ishikawa Mitsuyo (1906–1985) recorded daily life in Tokyo. This photo is therefore a dual archive of the history of urban life and the history of photography. The publication of the exhibition catalog confirms its artistic value.
+When looking at this photo, first look at the signboard and street scale - the casual atmosphere of the cafe street; the street in a photo is a slice of urban life in Showa Tokyo, and the name of the photographer gives the nameless street an artistic life.

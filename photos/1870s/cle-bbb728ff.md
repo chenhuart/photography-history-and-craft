@@ -81,12 +81,42 @@ note: '一张约 1875 年的摄影影像，题名《Opéra (Rostral Column)》�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Opéra (Rostral Column)》，作者或署名为Charles Marville，年代著录为c. 1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1875 and attributed to Charles Marville, Opéra (Rostral Column) uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Opéra (Rostral Column) (Charles Marville, 1875) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from about 1875, entitled "Opéra (Rostral Column)" (Rostral Column, Opera House, Corso
+  Street), by the French photographer Charles Marville (1813–1879); the record is cross-regional and is currently in the collection
+  of the Cleveland Museum of Art (Collection No. 2006.6), open to CC0 1.0.
+
+  The source site does not provide a description of the scene, but the confirmable information comes from the title and author:
+  Marvell was the official recording photographer of Paris during the Haussmannian transformation, leaving thousands of photos
+  of old city street scenes and newly bu'
+why_here_zh: 《Opéra (Rostral Column)》（Charles Marville，c. 1875）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Opéra (Rostral Column) (Charles Marville, c. 1875) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Opéra (Rostral Column)，Charles Marville
+- 年代/地区：c. 1875，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Opéra (Rostral Column) — Charles Marville'
+- 'Date/region: c. 1875 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2006.6
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1875, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1875，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Opéra (Rostral Column)](https://photo19c.chenhua.net/photos/1870s/cle-bbb728ff-c68c93fe.jpg)
@@ -103,6 +133,8 @@ why_here_en: In the transregional contexts sequence, Opéra (Rostral Column) (Ch
 
 ## English
 
-Dated around 1875 and attributed to Charles Marville, Opéra (Rostral Column) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Opéra (Rostral Column) (Charles Marville, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from about 1875, entitled "Opéra (Rostral Column)" (Rostral Column, Opera House, Corso Street), by the French photographer Charles Marville (1813–1879); the record is cross-regional and is currently in the collection of the Cleveland Museum of Art (Collection No. 2006.6), open to CC0 1.0.
+The source site does not provide a description of the scene, but the confirmable information comes from the title and author: Marvell was the official recording photographer of Paris during the Haussmannian transformation, leaving thousands of photos of old city street scenes and newly built streets. "Rostral Column" refers to the columns on the streets around the new opera house. These monumental columns decorate the city with reliefs and inscriptions.
+The 1870s were a period of dramatic change in the face of Paris, and Marvell's work was to leave graphic evidence of this transformation.
+The photograph is thus both a street record and an urban archive.
+When looking at this photo, first look at the relationship between the column and the surrounding street scene, and then think about the dual time behind the photo - the column is up, the city is being transformed, and the photo belongs to two Pariss at the same time. This type of monumental column is both a streetscape decoration and a public symbol of the dynastic narrative.

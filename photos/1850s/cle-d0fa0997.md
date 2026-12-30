@@ -76,13 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的盐纸文献《Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)》，作者或署名为Charles Marville，年代著录为c.
   1850。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) by Charles Marville (c. 1850) is a photographic
-  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件盐纸样本，年代著录为c. 1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, 1850)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A salt paper photograph from about 1850: titled "Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis"
+  (Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis). The main subject of the picture is the fountain landscape
+  in the Luxembourg Gardens in Paris. Record signed by Charles Marville (1813–1879), French photographer, famous for his systematic
+  documentation of Old Paris, now in the collection of the Cleveland Museum of Art, No. 2021.65, open to CC0.
+
+  The Luxembourg Palace and Park were built by Marie de'' Medici in the early 17th century. The grotte in the palace is an
+  artificia'
+why_here_zh: 《Fontaine du Jardin du Luxembourg (grotte de Marie 》（Charles Marville，c. 1850）为欧洲序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, c. 1850) adds a 盐纸 sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fontaine du Jardin du Luxembourg (grotte，Charles Marville
+- 年代/地区：c. 1850，欧洲
+- 媒介/来源：盐纸，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Fontaine du Jardin du Luxembourg (grotte de Marie  — Charles Marville'
+- 'Date/region: c. 1850 — 欧洲'
+- 'Medium/source: 盐纸 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.65
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 盐纸 sample to the 欧洲 sequence, dated c. 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件盐纸样本，年代著录为c. 1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis)](https://photo19c.chenhua.net/photos/1850s/cle-d0fa0997-6b291865.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the Europe sequence, Fontaine du Jardin du Luxembourg (grotte de
 
 ## English
 
-Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) by Charles Marville (c. 1850) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Fontaine du Jardin du Luxembourg (grotte de Marie de Médécis) (Charles Marville, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A salt paper photograph from about 1850: titled "Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis" (Fontaine du Jardin du Luxembourg, grotte de Marie de Médécis). The main subject of the picture is the fountain landscape in the Luxembourg Gardens in Paris. Record signed by Charles Marville (1813–1879), French photographer, famous for his systematic documentation of Old Paris, now in the collection of the Cleveland Museum of Art, No. 2021.65, open to CC0.
+The Luxembourg Palace and Park were built by Marie de' Medici in the early 17th century. The grotte in the palace is an artificial cave-style garden piece decorated with shells and stones. Marvell's lens later focused on Paris before the Wall was demolished: in the late 1850s, he was commissioned to photograph the streets and alleys of the old city before the Haussmann transformation. This photo of the fountain may therefore belong to the early layers of the "Memory of Paris" archive. The salt paper craft has soft tones and a thick paper base, making it suitable for indoor and garden scenes. At this time, Paris was putting the final touches to its system of boulevards and parks along the Seine.
+Looking at this photo, first look for the relationship between rock stacks and water: Artificial "nature" was the grammar of 19th-century gardens—each fake stone in the cool cave seriously tells a true story.

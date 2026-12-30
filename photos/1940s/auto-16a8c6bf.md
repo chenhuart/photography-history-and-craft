@@ -82,13 +82,42 @@ note: '一张约 1940 年的艺人宣传照：美国演员鲁夫·戴维斯（Ru
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rufe Davis Radio Rube press photo c.1940》，作者或署名为N/A studio，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1940 and attributed to N/A studio, Rufe Davis Radio Rube press photo c.1940 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A publicity photo of an artist, circa 1940: radio portrait of American actor Rufe Davis. The source website
+  records indicate that this is a press photo used for publicity and is believed to have entered the public domain; the record
+  is signed "N/A studio" (undocumented studio), and the image is open to the public domain through Wikimedia Commons.
+
+  Around 1940, it was the golden age of American radio: radio promoted popular singers, bands, and comedians, and stars and
+  radio networks mutually achieved each other. Publicity photos therefore became the industry standard—studio lighting, posing,
+  and'
+why_here_zh: 《Rufe Davis Radio Rube press photo c.1940》（N/A studio，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rufe Davis Radio Rube press photo c.1940，N/A studio
+- 年代/地区：1940，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Rufe Davis Radio Rube press photo c.1940 — N/A studio'
+- 'Date/region: 1940 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Rufe_Davis_Radio_Rube_press_photo_c.1940.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rufe Davis Radio Rube press photo c.19](https://photo20c.chenhua.net/photos/1940s/auto-16a8c6bf-517e09d9.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Rufe Davis Radio Rube press
 
 ## English
 
-Dated around 1940 and attributed to N/A studio, Rufe Davis Radio Rube press photo c.1940 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Rufe Davis Radio Rube press photo c.1940 (N/A studio, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A publicity photo of an artist, circa 1940: radio portrait of American actor Rufe Davis. The source website records indicate that this is a press photo used for publicity and is believed to have entered the public domain; the record is signed "N/A studio" (undocumented studio), and the image is open to the public domain through Wikimedia Commons.
+Around 1940, it was the golden age of American radio: radio promoted popular singers, bands, and comedians, and stars and radio networks mutually achieved each other. Publicity photos therefore became the industry standard—studio lighting, posing, and handing over to radio playbills and newspapers for publication. The process was in the same vein as later artist promotional materials. This photo comes from the circulation records of eBay archives, and the original studio is no longer available. It is an example of a promotional photo system with ambiguous origins - the circulation history of celebrity photos is often more interesting than the photo itself.
+When looking at this photo, let’s first look at the lighting and posture: the typical lighting taken in a studio and the expression facing the camera – a photo of a star in 1940 is a visual commodity customized for the era of radio speakers.

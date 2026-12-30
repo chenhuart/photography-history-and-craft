@@ -84,13 +84,42 @@ note: '一张 1900 年的黑白纪实照片：莫兰造船厂（Moran shipyard�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Inside hull of ship under construction》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Inside hull of ship under construction belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Inside hull of ship under construction (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1900 black and white documentary photograph of the interior of a ship under construction at the Moran shipyard,
+  unknown author, from the 1900 commemorative book Seattle and the Orient. Recorded in the edition edited by Alfred D. Bowen,
+  photo unattributed, public domain.
+
+  The source account is very specific: The picture is titled "Moran Bros. Co.—Interior of the ship during the initial construction
+  stage" and is published on page 54 of the volume; Moran Shipyard, located on the Seattle waterfront, was one of the important
+  shipbuilding companies in Puget Sound at the turn of the century, famous'
+why_here_zh: 《Inside hull of ship under construction》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Inside hull of ship under construction (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Inside hull of ship under construction，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Inside hull of ship under construction — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Inside_hull_of_ship_under_construction_in_Moran_shipyard_-_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Inside hull of ship under construction](https://photo20c.chenhua.net/photos/1900s/auto-48bc7f00-b656f441.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Inside hull of ship under c
 
 ## English
 
-Created around 1900 by the attributed maker, Inside hull of ship under construction belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Inside hull of ship under construction (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 black and white documentary photograph of the interior of a ship under construction at the Moran shipyard, unknown author, from the 1900 commemorative book Seattle and the Orient. Recorded in the edition edited by Alfred D. Bowen, photo unattributed, public domain.
+The source account is very specific: The picture is titled "Moran Bros. Co.—Interior of the ship during the initial construction stage" and is published on page 54 of the volume; Moran Shipyard, located on the Seattle waterfront, was one of the important shipbuilding companies in Puget Sound at the turn of the century, famous for the manufacture of wooden sailing ships and later steel-hulled ships. This commemorative book itself is a promotional material - it was published in 1900 to show the outside world the industrial and commercial landscape of Seattle. The shipbuilding industry was listed alongside newspapers and ports as evidence of the city's strength; the disclosure of the shipyard images itself was a kind of advertisement for investors. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the ribs and keel: the hull under construction is a skeleton, and the rhythm of the skeleton is the language of shipbuilding craftsmanship.

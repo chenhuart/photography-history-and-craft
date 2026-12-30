@@ -82,14 +82,42 @@ note: '一张约 1900 年的纪实照片：新西兰 Ngaio 的 Crofton 住宅（
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, c. 1900) is a photographic print
-  work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photograph circa 1900: Crofton House (21 Kenya Street), Ngaio, New Zealand, taken from the
+  northeast. The record, signed by an unknown author, is from the New Zealand History Collection, open to the public domain
+  via Wikimedia Commons; the relevant record can be found in the biographical article on John Holmes in the 1979 issue of
+  Onslow Historian.
+
+  The source site description contains only one location description: Crofton House viewed from the northeast. Residential
+  images are the basic materials of community history: houses, gardens, and streets record the starting point for im'
+why_here_zh: 《Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Crofton, 21 Kenya Street, Ngaio (New Zea，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Crofton,_21_Kenya_Street,_Ngaio_(New_Zealand)_c._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900](https://photo20c.chenhua.net/photos/1900s/auto-b11de7df-68abd99c.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the Oceania sequence, Crofton, 21 Kenya Street, Ngaio (New Zeala
 
 ## English
 
-Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Oceania sequence, Crofton, 21 Kenya Street, Ngaio (New Zealand) c. 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: Crofton House (21 Kenya Street), Ngaio, New Zealand, taken from the northeast. The record, signed by an unknown author, is from the New Zealand History Collection, open to the public domain via Wikimedia Commons; the relevant record can be found in the biographical article on John Holmes in the 1979 issue of Onslow Historian.
+The source site description contains only one location description: Crofton House viewed from the northeast. Residential images are the basic materials of community history: houses, gardens, and streets record the starting point for immigrants to settle down and start a business in a foreign land. When looking at this photo, first look for the shape of the house and the surrounding environment - Ngaio was still a rural village on the outskirts of Wellington at the turn of the century. The relationship between the house and the land is the key to interpreting this photo. In the 1900s, Ngaio was a rural neighborhood across from Wellington, and residential images were the smallest units of community history: houses, streets, and neighbors together formed the starting point of immigrant settlement. Such photos are often compiled into public archives by local historical societies. The local history value of residential photos lies in their verifiability: house numbers, streets and neighboring buildings can be compared one by one on historical maps, so a single photo can restore the chronology of the entire neighborhood. Photographs of suburban neighborhoods such as Ngaio are plentiful in the Wellington Local Archives.

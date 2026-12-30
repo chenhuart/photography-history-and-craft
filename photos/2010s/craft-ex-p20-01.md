@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2c9e5a24b22cac9c86951055d03b2eeec0655d9e6a8745a2f62ad1a425a13e21
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《彩色负片条》，作者或署名为LoMit，年代著录为2018-09-23 12:50:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Color print film strip 01 - negative.jpg (LoMit, c. 2018) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2018-09-23 12:50:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Color print film strip 01 - negative.jpg (LoMit, 2018) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A color negative strip photo taken on September 23, 2018, photographed by LoMit, licensed under CC BY 4.0;
+  the title of the source site is "Color Negative Strip 01 - Negative Image".
+
+  The original note positions it as the starting point of scanning teaching: the original negative image of a color negative
+  film, with an orange film base wrapping the silver shadow - the first lesson in scanning is to read the negative image back
+  to the positive image. The base of color negative film itself has an orange mask, which is used to correct the color deviation
+  of the emulsion layer; this layer of orange'
+why_here_zh: 《彩色负片条》（LoMit，2018-09-23 12:50:24）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Color print film strip 01 - negative.jpg (LoMit, 2018-09-23 12:50:24) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：彩色负片条，LoMit
+- 年代/地区：2018-09-23 12:50:24，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Color print film strip 01 - negative.jpg — LoMit'
+- 'Date/region: 2018-09-23 12:50:24 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Color_print_film_strip_01_-_negative.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-09-23 12:50:24, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Color print film strip 01 -
 
 ## English
 
-Color print film strip 01 - negative.jpg (LoMit, c. 2018) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Color print film strip 01 - negative.jpg (LoMit, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color negative strip photo taken on September 23, 2018, photographed by LoMit, licensed under CC BY 4.0; the title of the source site is "Color Negative Strip 01 - Negative Image".
+The original note positions it as the starting point of scanning teaching: the original negative image of a color negative film, with an orange film base wrapping the silver shadow - the first lesson in scanning is to read the negative image back to the positive image. The base of color negative film itself has an orange mask, which is used to correct the color deviation of the emulsion layer; this layer of orange is the identity card of the negative film, not the color of the image. Comparing negatives with positives allows people to intuitively understand the logic of color inversion in scanning software.
+To digitize film, start by understanding the negative image.
+Comparing the negative and positive films allows people to intuitively understand the logic of color inversion by the scanning software - the orange mask is the identity mark of the color negative, and the true color will be restored only after scanning and inversion.
+When looking at this negative film, first recognize the orange base, and then look at the complementary color direction of the silver shadow - the orange mask is the identity mark of the color negative film, and the true color will be restored only after scanning and inversion. Reading the positive image of the negative image is the first lesson in scanning.

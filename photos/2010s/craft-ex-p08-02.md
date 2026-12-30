@@ -69,13 +69,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 91a1f0240ba3c6492b9e90775d2f4f1b31ff5c15aa2e0d5ee2e8a9834158cb5d
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《旧金山过街》，作者或署名为Oliver Propst，年代著录为4 September 2014, 18:15:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2014 by Oliver Propst, Crossing In Central San Francisco (84006163).jpeg belongs to the visual
-  tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为4 September 2014, 18:15:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Crossing In Central San Francisco (84006163).jpeg (Oliver Propst, 2014) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of a street in San Francisco taken by Oliver Propst on September 4, 2014: Recorded via Wikimedia
+  Commons, licensed under CC BY-SA 3.0. The picture shows the moment of crossing the street in San Francisco: umbrellas, shadows
+  and pedestrians brushing against each other - the relationship happens in half a second of misalignment; the ramp and the
+  foggy light and shadow in San Francisco make the crossing scene dramatic: the umbrella is a rainproof prop, the shadow is
+  the handwriting of light, the rubbing is an accidental relationship on the street, the fog grinds the distant buildings
+  into'
+why_here_zh: 《旧金山过街》（Oliver Propst，4 September 2014, 18:15:22）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Crossing In Central San Francisco (84006163).jpeg (Oliver Propst, 4 September 2014, 18:15:22) adds a 彩色照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：旧金山过街，Oliver Propst
+- 年代/地区：4 September 2014, 18:15:22，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Crossing In Central San Francisco (84006163).jpeg — Oliver Propst'
+- 'Date/region: 4 September 2014, 18:15:22 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Crossing_In_Central_San_Francisco_(84006163).jpeg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 4 September 2014, 18:15:22, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +114,5 @@ why_here_en: In the North America sequence, Crossing In Central San Francisco (8
 
 ## English
 
-Created around 2014 by Oliver Propst, Crossing In Central San Francisco (84006163).jpeg belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Crossing In Central San Francisco (84006163).jpeg (Oliver Propst, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a street in San Francisco taken by Oliver Propst on September 4, 2014: Recorded via Wikimedia Commons, licensed under CC BY-SA 3.0. The picture shows the moment of crossing the street in San Francisco: umbrellas, shadows and pedestrians brushing against each other - the relationship happens in half a second of misalignment; the ramp and the foggy light and shadow in San Francisco make the crossing scene dramatic: the umbrella is a rainproof prop, the shadow is the handwriting of light, the rubbing is an accidental relationship on the street, the fog grinds the distant buildings into a background, leaving all the drama in the foreground. Street timing practice: Umbrellas on zebra crossings, shadows brushing against pedestrians - the relationship lies in the half-second when the person is wrong; the core of street photography is prediction: stand in the right position before the relationship happens, and wait for it to walk into the frame - positioning is half of photography, the other half is waiting.
+When looking for street photos, first look for the decisive half-second: the moment when the umbrella opens, the moment when two people rub shoulders - if it is one second earlier and one second later, the relationship will not be established; then look at the shadow - the image on the ground is another layer of composition. The ramps in San Francisco give the street crossing scene a tilting momentum: the pedestrians' bodies lean forward in the same direction as the umbrella's tilt, and the picture has an "uphill collective posture."

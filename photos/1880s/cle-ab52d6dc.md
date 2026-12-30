@@ -72,12 +72,42 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：莫里斯医生及�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Dr. Morris and party, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dr. Morris and party, Jhansi (recto) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional
-  visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A multi-frame photograph circa 1882-1887: Dr. Morris and his entourage in Jhansi, front. Record signed as
+  Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.12.1), open to CC0.
+
+  This frame and the image of Mr. McNair on the back form a group on the same page: one frame of a group and one frame of
+  a single image, which is an example of the studio providing additional shooting services to group customers; in the 1880s,
+  doctors in British India had both professional and social roles, and the accompanying images recorded the radius of their
+  activities in'
+why_here_zh: 《Dr. Morris and party, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Dr. Morris and party, Jhansi (recto)，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Dr. Morris and party, Jhansi (recto) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.12.1
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Dr. Morris and party, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-ab52d6dc-c9496d01.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the South Asia sequence, Dr. Morris and party, Jhansi (recto) (R
 
 ## English
 
-Dr. Morris and party, Jhansi (recto) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Dr. Morris and party, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photograph circa 1882-1887: Dr. Morris and his entourage in Jhansi, front. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.12.1), open to CC0.
+This frame and the image of Mr. McNair on the back form a group on the same page: one frame of a group and one frame of a single image, which is an example of the studio providing additional shooting services to group customers; in the 1880s, doctors in British India had both professional and social roles, and the accompanying images recorded the radius of their activities in the community where they were resident. The doctor traveled from village to village, and the entourage was a record of his work. In the 1880s, doctors in British India had both professional and social roles, and the accompanying images recorded the radius of their activities in the community where they were stationed—the doctor traveled from village to village, and the entourage was a record of his work. When looking at this photo, first look for the individuals in the group: the contrast between the group frame and the single frame on the same page is an intuitive example of the "dual functions of archives and commemoration" of images in the 19th century - the same shot, two uses.

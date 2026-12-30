@@ -73,13 +73,42 @@ note: '一张 1886 年的肖像照片「His Highness the Maharaja of Rewa」：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《His Highness the Maharaja of Rewa》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1886 and attributed to Raja Deen Dayal, His Highness the Maharaja of Rewa uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1886 portrait "His Highness the Maharaja of Rewa": a formal portrait of His Highness the Maharaja of Rewa.
+  Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.17), open to
+  CC0.
+
+  In 1886, Deen Dayal made a group photo shoot for the Rewa court: a single portrait of the prince, a prayer portrait, a photo
+  with the chief, and a photo with his classmates co-existed in the same album. This "Prince Image Archive" is functionally
+  close to the palace''s orthodox portrait collection - the prince needs to be recorded, and the photographer needs to b'
+why_here_zh: 《His Highness the Maharaja of Rewa》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：His Highness the Maharaja of Rewa，Raja Deen Dayal
+- 年代/地区：1886，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: His Highness the Maharaja of Rewa — Raja Deen Dayal'
+- 'Date/region: 1886 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2016.266.17
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![His Highness the Maharaja of Rewa](https://photo19c.chenhua.net/photos/1880s/cle-ba751bbb-7d7335e0.jpg)
@@ -90,6 +119,5 @@ why_here_en: In the transregional contexts sequence, His Highness the Maharaja o
 
 ## English
 
-Dated around 1886 and attributed to Raja Deen Dayal, His Highness the Maharaja of Rewa uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, His Highness the Maharaja of Rewa (Raja Deen Dayal, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1886 portrait "His Highness the Maharaja of Rewa": a formal portrait of His Highness the Maharaja of Rewa. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.17), open to CC0.
+In 1886, Deen Dayal made a group photo shoot for the Rewa court: a single portrait of the prince, a prayer portrait, a photo with the chief, and a photo with his classmates co-existed in the same album. This "Prince Image Archive" is functionally close to the palace's orthodox portrait collection - the prince needs to be recorded, and the photographer needs to be trusted. The single frame portrait is the highest specification frame among them. When looking at this photo, let’s first look at the regulations of the portrait: the prince’s crest, sash, and sitting posture. The formal portraits of the princes of the 19th century had a highly ritualized visual language—everything is a statement of power; the value of the portrait is not in the expression, but in the integrity of the entire set of symbols. The value of the portrait lies not in the expression, but in the integrity of the entire set of symbols - a model of ritualized visual language. The prince needs to be recorded and the photographer needs to be trusted. This set of files is a contract between both parties.

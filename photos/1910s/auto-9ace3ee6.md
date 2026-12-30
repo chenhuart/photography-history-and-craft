@@ -84,14 +84,42 @@ note: '一张约 1912 年的照片：飞行员 Farnum Fish 驾驶莱特双翼机
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 by the attributed maker (c.
-  1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912
-  CHS-11708 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A circa 1912 photo of pilot Farnum Fish flying a Wright biplane during the Dominguez Hills Flying Rally.
+  Record without author, open via Wikimedia Commons, public domain; source website description: wooden frame with cloth control
+  surface, double skids and four-wheel landing gear, the aircraft is centered and climbing to the left, spectators and early
+  vehicles are gathered on the ground.
+
+  The Dominguez Flying Rally in California in the 1910s was an annual event in the early aviation industry in the United States.
+  The Wright series biplane was one of the mainstream models at the time: wooden fra'
+why_here_zh: 《Farnum Fish in a Wright biplane at the Dominguez H》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 C (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Farnum Fish in a Wright biplane at the D，作者不详（源站未著录）
+- 年代/地区：1912，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Farnum Fish in a Wright biplane at the Dominguez H — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Farnum_Fish_in_a_Wright_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11708.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708](https://photo20c.chenhua.net/photos/1910s/auto-9ace3ee6-92d7d78a.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Farnum Fish in a Wright bip
 
 ## English
 
-Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 by the attributed maker (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Farnum Fish in a Wright biplane at the Dominguez Hills Air Meet 1912 CHS-11708 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1912 photo of pilot Farnum Fish flying a Wright biplane during the Dominguez Hills Flying Rally. Record without author, open via Wikimedia Commons, public domain; source website description: wooden frame with cloth control surface, double skids and four-wheel landing gear, the aircraft is centered and climbing to the left, spectators and early vehicles are gathered on the ground.
+The Dominguez Flying Rally in California in the 1910s was an annual event in the early aviation industry in the United States. The Wright series biplane was one of the mainstream models at the time: wooden frame, cloth covering, front and rear sculls. This photo captures the moment Fish climbed in the air - in 1912, being able to shoot a biplane in flight from the ground was already a professional photography position.
+Source is Wikimedia Commons, public domain. When looking at this photo, first look for the up-down relationship between the aircraft and the crowd: the aircraft is in the air and the crowd is in the stands below. The picture turns the new event of "flight" into a vertical product display - whatever the audience looks up to, the photo records.

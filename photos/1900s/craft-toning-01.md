@@ -70,13 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 32cea88f281ad73cd7c9480f3b6f8fc7c6067407994a005b95a8b041205d1125
 description_zh: 本页是一件收录于北美图像序列的摄影文献《Jicarilla 男子棕调肖像》，作者或署名为Edward S. Curtis，年代著录为circa 1904 date QS:P571,+1904-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1904 by Edward S. Curtis, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg belongs
-  to the visual tradition of North America and is rendered in photography. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为circa 1904 date QS:P571,+1904-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis,
-  1904) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'A portrait of a man from Jicarilla, circa 1904, by Edward S. Curtis: restored in sepia, credited to Wikimedia
+  Commons, public domain. The man in the picture is captured with traditional ornaments and facial patterns - Curtis'' "North
+  American Indians" catalog is famous for its portraits of hundreds of people of all ethnic groups. These photos are both
+  anthropological archives and portraits of the times; sepia tone is the most common toning process for photo printing: converting
+  silver shadow into a more durable tone, both slowing down the slowdown and changing the temperament. The lifespan of t'
+why_here_zh: 《Jicarilla 男子棕调肖像》（Edward S. Curtis，circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis, circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279)
+  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jicarilla 男子棕调肖像，Edward S. Curtis
+- 年代/地区：circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A Jicarilla Man, 1904, Edward S. Curtis (sepia res — Edward S. Curtis'
+- 'Date/region: circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_Jicarilla_Man,_1904,_Edward_S._Curtis_(sepia_restored).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the North America sequence, A Jicarilla Man, 1904, Edward S. Cur
 
 ## English
 
-Created around 1904 by Edward S. Curtis, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg belongs to the visual tradition of North America and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, A Jicarilla Man, 1904, Edward S. Curtis (sepia restored).jpg (Edward S. Curtis, 1904) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A portrait of a man from Jicarilla, circa 1904, by Edward S. Curtis: restored in sepia, credited to Wikimedia Commons, public domain. The man in the picture is captured with traditional ornaments and facial patterns - Curtis' "North American Indians" catalog is famous for its portraits of hundreds of people of all ethnic groups. These photos are both anthropological archives and portraits of the times; sepia tone is the most common toning process for photo printing: converting silver shadow into a more durable tone, both slowing down the slowdown and changing the temperament. The lifespan of the archive and the temperature of the image are simultaneously changed by toning. Color toning is not only for aesthetics, but also for archival preservation: the lightfastness of selenium-toned silver salt photos is doubled; brown, blue, and selenium tones each have their own chemical pathways and personalities. The brown-toned temperament of Kalja’s portrait of Hugo in 1876 was the signature of that era—brown was the “standard skin tone” of photos at the end of the 19th century.
+In this portrait, we first look at the tones: how the brown tones unify the skin tone and the background in warm colors; then we look at the eyes and accessories—the individual faces in the anthropological archives.

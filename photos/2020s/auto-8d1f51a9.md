@@ -86,13 +86,42 @@ note: '一帧 2022 年的影像：韦布空间望远镜近红外相机拍摄的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Jupiter Showcases Auroras, Hazes (NIRCam Closeup)》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Jupiter Showcases Auroras, Hazes (NIRCam Closeup) by NASA (c. 2022) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image from 2022: A close-up of Jupiter captured by the Webb Space Telescope''s near-infrared camera. Source
+  standing recording shows Jupiter in enhanced color. The Great Red Spot appears white in the frame, with bands of neon cyan,
+  periwinkle blue-violet, light pink and cream. Record signed by NASA James Webb Space Telescope. Image processing Judy Schmidt,
+  public domain.
+
+  The infrared image of Jupiter is completely different from that of visible light: the enhanced color makes the bright red
+  "red spot" fade to white, making the high-level haze belt appear layered - the focus of infrared obser'
+why_here_zh: 《Jupiter Showcases Auroras, Hazes (NIRCam Closeup)》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jupiter Showcases Auroras, Hazes (NIRCam，NASA
+- 年代/地区：2022，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jupiter Showcases Auroras, Hazes (NIRCam Closeup) — NASA'
+- 'Date/region: 2022 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jupiter_Showcases_Auroras,_Hazes_(NIRCam_Closeup).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jupiter Showcases Auroras, Hazes (NIRCam Closeup)](https://photo21c.chenhua.net/photos/2020s/auto-8d1f51a9-976e449a.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Jupiter Showcases Auroras, 
 
 ## English
 
-Jupiter Showcases Auroras, Hazes (NIRCam Closeup) by NASA (c. 2022) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Jupiter Showcases Auroras, Hazes (NIRCam Closeup) (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 2022: A close-up of Jupiter captured by the Webb Space Telescope's near-infrared camera. Source standing recording shows Jupiter in enhanced color. The Great Red Spot appears white in the frame, with bands of neon cyan, periwinkle blue-violet, light pink and cream. Record signed by NASA James Webb Space Telescope. Image processing Judy Schmidt, public domain.
+The infrared image of Jupiter is completely different from that of visible light: the enhanced color makes the bright red "red spot" fade to white, making the high-level haze belt appear layered - the focus of infrared observation is "height", not "color". This image was completed by independent processor Judy Schmidt, which illustrates that after the Webb data was made public, community processing has become a routine part of scientific communication: the raw data is the ingredients, and the processor is the chef.
+Enhanced color is not random coloring: each band corresponds to a color, and the temperature differences of the strips are mapped into hue differences. The "color" that the audience sees is actually the encoding of height and composition.
+Looking at this image, first look for the edges of the strips: the intersection of the strips is like butter being stirred - Jupiter's "weather" is a temperature map in infrared.

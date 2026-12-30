@@ -75,13 +75,42 @@ note: '一张 1859 年的照片：题名「合众国第一银行，费城」（F
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First Bank of the United States, Philadelphia》，作者或署名为Frederick DeBourg Richards，年代著录为1859。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1859 and attributed to Frederick DeBourg Richards, First Bank of the United States, Philadelphia
-  uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1859，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, First Bank of the United States, Philadelphia (Frederick DeBourg Richards, 1859)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An 1859 photo: Titled "First Bank of the United States, Philadelphia," the subject of the picture is Philadelphia''s
+  historic buildings. Attribution to Frederick DeBourg Richards (1822–1903), American photographer, Cleveland Museum of Art,
+  no. 2002.41, open to CC0.
+
+  The First Bank of the United States Building is a landmark in Philadelphia''s financial history: a relic of Hamilton''s
+  financial system and one of the earliest national bank sites in the United States. In the United States in the 1850s, historical
+  urban buildings began to be treated as "cultural relics" - photography assumed a dual fu'
+why_here_zh: 《First Bank of the United States, Philadelphia》（Frederick DeBourg Richards，1859）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: First Bank of the United States, Philadelphia (Frederick DeBourg Richards, 1859) adds a 纪实照片 sample to the 北美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：First Bank of the United States, Philade，Frederick DeBourg Richards
+- 年代/地区：1859，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: First Bank of the United States, Philadelphia — Frederick DeBourg Richards'
+- 'Date/region: 1859 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.41
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1859, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1859，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![First Bank of the United States, Philadelphia](https://photo19c.chenhua.net/photos/1850s/cle-a2c10c34-869eff12.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the North America sequence, First Bank of the United States, Phi
 
 ## English
 
-Dated around 1859 and attributed to Frederick DeBourg Richards, First Bank of the United States, Philadelphia uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, First Bank of the United States, Philadelphia (Frederick DeBourg Richards, 1859) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1859 photo: Titled "First Bank of the United States, Philadelphia," the subject of the picture is Philadelphia's historic buildings. Attribution to Frederick DeBourg Richards (1822–1903), American photographer, Cleveland Museum of Art, no. 2002.41, open to CC0.
+The First Bank of the United States Building is a landmark in Philadelphia's financial history: a relic of Hamilton's financial system and one of the earliest national bank sites in the United States. In the United States in the 1850s, historical urban buildings began to be treated as "cultural relics" - photography assumed a dual function here: it was both a news and business record, and an archive of citizen memory. Richards was an active photographer in Philadelphia, and his urban images preserve rare negatives of urban America before and after the Civil War. The composition of architectural photos is often frontal and symmetrical, as this was the viewing habit of the time.
+Looking at this photo, first look for the relationship between the facade and the street: how the bank building dominates the street corner - the power of American cities in the 19th century always spoke with stones first and then filled it with photos.

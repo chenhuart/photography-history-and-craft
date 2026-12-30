@@ -146,6 +146,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: COD Newsroom
+  date_original: 2019-05-06 19:04
+  source_year: 2019
+  license: CC BY 2.0
+  object_name: COD’s Photography Program Celebrates Student Work at ‘Exposed’ Showcase 28 (32918782467)
+  description: Guests turned out to view the works of College of DuPage Photography students and local high school students
+    at “Exposed,” the Photography program’s fifth annual student showcase. The event included a variety of work, including
+    fine art, co
 ---
 
 ## 中文

@@ -81,12 +81,43 @@ note: '一张 1930 年的东京街景照片：霞关（Kasumigaseki）左侧街�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Kasumigaseki》，作者或署名为大東京写真帖，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Kasumigaseki (the attributed maker, c. 1930) is a photographic print work from East Asia, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Kasumigaseki (the attributed maker, 1930) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1930 Tokyo street photo: Kasumigaseki, left. Image from "Grand Tokyo Photo Post" (1930). Unattributed record,
+  released via Wikimedia Commons, public domain.
+
+  The main part of the picture is streets and buildings: a street view of government agencies in the Kasumigaseki area; Kasumigaseki
+  was already a gathering place for bureaucracy in the early 1930s, so the streets recorded in the photos have a political
+  and geographical meaning - although the picture itself may be just an ordinary street scene.
+
+  In 1930, the Kasumigaseki area of ​​Tokyo was the center of central government offices; the "Gre'
+why_here_zh: 《Kasumigaseki》（大東京写真帖，1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Kasumigaseki (大東京写真帖, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kasumigaseki，大東京写真帖
+- 年代/地区：1930，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Kasumigaseki — 大東京写真帖'
+- 'Date/region: 1930 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kasumigaseki.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kasumigaseki](https://photo20c.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg)
@@ -101,6 +132,7 @@ why_here_en: In the East Asia sequence, Kasumigaseki (the attributed maker, 1930
 
 ## English
 
-Kasumigaseki (the attributed maker, c. 1930) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Kasumigaseki (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1930 Tokyo street photo: Kasumigaseki, left. Image from "Grand Tokyo Photo Post" (1930). Unattributed record, released via Wikimedia Commons, public domain.
+The main part of the picture is streets and buildings: a street view of government agencies in the Kasumigaseki area; Kasumigaseki was already a gathering place for bureaucracy in the early 1930s, so the streets recorded in the photos have a political and geographical meaning - although the picture itself may be just an ordinary street scene.
+In 1930, the Kasumigaseki area of ​​Tokyo was the center of central government offices; the "Greater Tokyo Photo Post" systematically registered various districts in the city. Therefore, Kasumigaseki photos are urban archives of administrative spaces, contrasting with photos of commercial and cultural districts such as Ginza and Jimbocho.
+The government buildings in the Kasumigaseki area had already begun to take shape in the early 1930s, and the streets were more regular than those in the commercial district. The editorial intention of the photo post was to register each district as a city archive. The photos of Kasumigaseki were compared with those of Ginza and Jimbocho to form a map of Tokyo's zoning. When looking at this photo, first look at the building facades and street scales - the streets in the official district are more regular than those in the commercial district; Kasumigaseki in this photo is the starting point of Tokyo's power geography.

@@ -80,12 +80,42 @@ note: '一帧 2012 年 8 月的火星影像：好奇号火星车以桅杆相机�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph of Mars by NASA's Curiosity》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2012 by NASA, Photograph of Mars by NASA''s Curiosity belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of Mars in August 2012: The Martian surface captured by the Curiosity rover''s Mast Camera (left),
+  source station recorded as Mars Sol 3 (05:40:29 UT on August 9, 2012), recorded by NASA/JPL-Caltech/Malvern Space Science
+  Systems, public domain.
+
+  Sol 3''s panning sequence continues: a few minutes at a time, angles gradually changing until the entire horizon is covered.
+  These images were later used to create a 360-degree panorama of Curiosity’s landing site—and looking back today, each frame
+  is a brick in the panorama. The working method of Mars photography is the same as that of earth surv'
+why_here_zh: 《Photograph of Mars by NASA's Curiosity》（NASA，2012）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of Mars by NASA's Curiosity (NASA, 2012) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of Mars by NASA's Curiosity，NASA
+- 年代/地区：2012，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of Mars by NASA''s Curiosity — NASA'
+- 'Date/region: 2012 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_Mars_by_NASA%27s_Curiosity_rover_using_Mastcam_Left_-_20120809-04.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of Mars by NASA's Curiosity](https://photo21c.chenhua.net/photos/2010s/auto-627dec30-66751446.jpg)
@@ -99,6 +129,7 @@ Sol 3 的环拍序列继续进行：几分钟一帧，角度渐转，直到覆�
 
 ## English
 
-Created around 2012 by NASA, Photograph of Mars by NASA's Curiosity belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Photograph of Mars by NASA's Curiosity (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of Mars in August 2012: The Martian surface captured by the Curiosity rover's Mast Camera (left), source station recorded as Mars Sol 3 (05:40:29 UT on August 9, 2012), recorded by NASA/JPL-Caltech/Malvern Space Science Systems, public domain.
+Sol 3's panning sequence continues: a few minutes at a time, angles gradually changing until the entire horizon is covered. These images were later used to create a 360-degree panorama of Curiosity’s landing site—and looking back today, each frame is a brick in the panorama. The working method of Mars photography is the same as that of earth surveying and mapping: first capture the "point", then put together the "surface", and finally the "place".
+When looking at this image, first look for the slope of the distant horizon: Curiosity is parked on a gentle slope - the "terrain" of the landing site is read out from this type of single frame.
+Supplement: The picture is the surface of Mars taken by the left camera of Curiosity's mast camera; when viewing, first look for the direction of the horizon, and then look at the distribution of rocks - it complements another frame of the same mission, and the two camera positions form the initial three-dimensional perspective.

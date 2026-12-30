@@ -79,12 +79,42 @@ note: '一张 1969 年的官方档案照片：土星五号（Saturn V）运载�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的官方档案文献《土星五号》，作者或署名为NASA，年代著录为1969-07-01。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1969 and attributed to NASA, 土星五号 uses photographic print to address selected themes imagery
-  in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface
-  with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件官方档案样本，年代著录为1969-07-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 土星五号 (NASA, 1969) serves as a photographic print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'An official archival photo from 1969 of the Saturn V launch vehicle, the rocket that put men on the moon.
+  The record is signed NASA, and the source is NASA. It is a U.S. government work and in the public domain.
+
+  Saturn V is the heavy-lift launch vehicle of the Apollo program. It is about 110 meters high. It is the first human carrier
+  to send a manned spacecraft out of the earth''s gravity well; in July 1969, Apollo 11 was sent to the moon by it. Historical
+  events often require one thing to prove: a document, an artifact, a photo. There is no human face in this frame, only a
+  manufactured machine'
+why_here_zh: 《土星五号》（NASA，1969-07-01）为北美序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: 土星五号 (NASA, 1969-07-01) adds a 官方档案 sample to the 北美 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：土星五号，NASA
+- 年代/地区：1969-07-01，北美
+- 媒介/来源：官方档案，NASA
+key_facts_en:
+- 'Title/creator: 土星五号 — NASA'
+- 'Date/region: 1969-07-01 — 北美'
+- 'Medium/source: 官方档案 — NASA'
+sources_extra:
+- title: NASA source page
+  url: https://images.nasa.gov/details/6900937
+- title: License / rights reference
+  url: https://www.nasa.gov/nasa-brand-center/images-and-media/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 1969-07-01, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为1969-07-01，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![土星五号](https://photo20c.chenhua.net/photos/1960s/1969-saturn-71cd375a.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the North America sequence, 土星五号 (NASA, 1969) serves as 
 
 ## English
 
-Dated around 1969 and attributed to NASA, 土星五号 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, 土星五号 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An official archival photo from 1969 of the Saturn V launch vehicle, the rocket that put men on the moon. The record is signed NASA, and the source is NASA. It is a U.S. government work and in the public domain.
+Saturn V is the heavy-lift launch vehicle of the Apollo program. It is about 110 meters high. It is the first human carrier to send a manned spacecraft out of the earth's gravity well; in July 1969, Apollo 11 was sent to the moon by it. Historical events often require one thing to prove: a document, an artifact, a photo. There is no human face in this frame, only a manufactured machine. It is probably the most honest self-portrait of that era: Mankind decided to go to the moon, relying on such steel. The thrust of each stage of the rocket must be produced by dozens of engines. The appearance of the five F-1 engines igniting at the same time in the first stage is the loudest silence in the history of spaceflight.
+When looking at this photo, first look at the size of the rocket: the proportions of the multi-stage rocket body, the number of engine nozzles - the scale of a machine is the ambition of an era.

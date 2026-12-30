@@ -89,14 +89,42 @@ note: '一张约 1930–1940 年代的船上合影照片：中国乘客群体。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s》，作者或署名为Museums Victoria Collections，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1930 by Museums Victoria Collections, Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s
-  belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s (Museums Victoria Collections,
-  1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo of a group of Chinese passengers on board a ship, circa 1930s–1940s. The image is from the collection
+  of Museums Victoria; source website description: In the photo, adults and children are photographed on a boat. The characters
+  are mainly Chinese-faced and may be members of the Gung family - the family traveled between Australia and China from the
+  1920s to the 1950s, and their collection records their experiences. Unattributed record, released via Wikimedia Commons,
+  public domain.
+
+  The main body of the picture is group portraits on the ship: adults and children are photographed on the s'
+why_here_zh: 《Photograph - Group Aboard Ship, Chinese, circa 193》（Museums Victoria Collections，1930）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s (Museums Victoria Collections, 1930) adds a 纪实照片 sample
+  to the 中国 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph - Group Aboard Ship, Chinese,，Museums Victoria Collections
+- 年代/地区：1930，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph - Group Aboard Ship, Chinese, circa 193 — Museums Victoria Collections'
+- 'Date/region: 1930 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_-_Group_Aboard_Ship,_Chinese,_circa_1930s-1940s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph - Group Aboard Ship, Chines](https://photo20c.chenhua.net/photos/1930s/auto-f501f17a-a776780c.jpg)
@@ -111,6 +139,7 @@ why_here_en: In the China sequence, Photograph - Group Aboard Ship, Chinese, cir
 
 ## English
 
-Created around 1930 by Museums Victoria Collections, Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Photograph - Group Aboard Ship, Chinese, circa 1930s-1940s (Museums Victoria Collections, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a group of Chinese passengers on board a ship, circa 1930s–1940s. The image is from the collection of Museums Victoria; source website description: In the photo, adults and children are photographed on a boat. The characters are mainly Chinese-faced and may be members of the Gung family - the family traveled between Australia and China from the 1920s to the 1950s, and their collection records their experiences. Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is group portraits on the ship: adults and children are photographed on the ship; the cabin or deck environment forms the background. The photos record the voyages of Chinese immigrants to and from China and Australia - the circulation of family collections illustrates their community history value.
+In the 1930s and 1940s, Chinese immigrants sailed between Australia and China, and ships were the main mode of transportation; the Gung family collection (collected by Museums Victoria) is a private archive of the history of Chinese immigration; this photo is therefore a cross-section of immigration history and family history, and group photos on board are a common record form of diasporic communities.
+When looking at this photo, first look for the arrangement and clothing of the people on the boat - images of the family on the voyage; the boat in the photo is the mobile home of the separated community, and the group photo is their insistence on "being together".

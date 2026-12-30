@@ -88,14 +88,42 @@ note: '一张 1920 年的棒球肖像照片：克利夫兰队球员 Bill Wambsga
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by the attributed maker, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full
-  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (the attributed
-  maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A 1920 baseball portrait of Cleveland player Bill Wambsganss (1894–1985) in uniform. Source site notes: This
+  photo was taken during the season in which he recorded an unassisted three-kill game against Brooklyn; image from the collection
+  of Charles Willard Mears (1874–1942). Unattributed record, released via Wikimedia Commons, public domain.
+
+  The picture is a portrait of a player: the team uniform, posture and face form the main body; the photographer of the portrait
+  is a person in the collection record. The photo has entered public circulation through the sports archive system and belongs
+  to t'
+why_here_zh: 《Bill Wambsganss in Cleveland Uniform, 1920 p4014co》（作者不详（源站未著录），1920）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bill Wambsganss in Cleveland Uniform, 19，作者不详（源站未著录）
+- 年代/地区：1920，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bill Wambsganss in Cleveland Uniform, 1920 p4014co — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bill_Wambsganss_in_Cleveland_Uniform,_1920_p4014coll27_117_full.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full](https://photo20c.chenhua.net/photos/1920s/auto-f96631dc-de3726cb.jpg)
@@ -110,6 +138,7 @@ Wambsganss 在 1920 年世界大赛上完成棒球史上唯一的无助攻三杀
 
 ## English
 
-Created around 1920 by the attributed maker, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Bill Wambsganss in Cleveland Uniform, 1920 p4014coll27 117 full (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1920 baseball portrait of Cleveland player Bill Wambsganss (1894–1985) in uniform. Source site notes: This photo was taken during the season in which he recorded an unassisted three-kill game against Brooklyn; image from the collection of Charles Willard Mears (1874–1942). Unattributed record, released via Wikimedia Commons, public domain.
+The picture is a portrait of a player: the team uniform, posture and face form the main body; the photographer of the portrait is a person in the collection record. The photo has entered public circulation through the sports archive system and belongs to the production chain of player cards and newspaper images.
+Wambsganss completed the only unassisted triple kill in baseball history in the 1920 World Series. This photo was taken during that season. Celebrity portraits were mostly mass-photographed by photography agencies for use in cards and newspapers. It was an early form of the sports star industry. Photos and baseball cards jointly shaped the first sports star system.
+When looking at this photo, let’s first look at the team uniforms and postures – the stereotypical posture of player portraits (hands behind the back, chin slightly tucked) was the universal grammar of sports photography in the 1920s; the champion in a portrait was the starting point of commercial sports.

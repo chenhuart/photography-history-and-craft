@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e2e47985589d75c6d1c54c7a0174ff75c7613544fbc4c1f4b42238fa957d3796
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《X-Rite ColorChecker Passport》，作者或署名为MrDerrik，年代著录为2014-10-26 08:21:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2014 and attributed to MrDerrik, X-rite ColorChecker Passport.jpg uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2014-10-26 08:21:18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, X-rite ColorChecker Passport.jpg (MrDerrik, 2014) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A color card photo taken on the morning of October 26, 2014: X-Rite ColorChecker Passport actual shot, photographed
+  by MrDerrik, licensed under CC BY-SA 4.0; the title of the source site is "X-Rite ColorChecker Passport".
+
+  The original note reads "the physical anchor point of white balance": grayscale and standard color blocks are the physical
+  benchmarks of white balance - define "white" against it, so that other colors will not be biased. White balance is the benchmark
+  for color reproduction: white balance without a benchmark just "doesn''t look blue". Only with a benchmark can the color
+  cast b'
+why_here_zh: 《X-Rite ColorChecker Passport》（MrDerrik，2014-10-26 08:21:18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: X-rite ColorChecker Passport.jpg (MrDerrik, 2014-10-26 08:21:18) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：X-Rite ColorChecker Passport，MrDerrik
+- 年代/地区：2014-10-26 08:21:18，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: X-rite ColorChecker Passport.jpg — MrDerrik'
+- 'Date/region: 2014-10-26 08:21:18 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:X-rite_ColorChecker_Passport.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-10-26 08:21:18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +123,8 @@ ColorChecker Passport 的便携尺寸，正是为「随手拍一张基准」设�
 
 ## English
 
-Dated around 2014 and attributed to MrDerrik, X-rite ColorChecker Passport.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, X-rite ColorChecker Passport.jpg (MrDerrik, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color card photo taken on the morning of October 26, 2014: X-Rite ColorChecker Passport actual shot, photographed by MrDerrik, licensed under CC BY-SA 4.0; the title of the source site is "X-Rite ColorChecker Passport".
+The original note reads "the physical anchor point of white balance": grayscale and standard color blocks are the physical benchmarks of white balance - define "white" against it, so that other colors will not be biased. White balance is the benchmark for color reproduction: white balance without a benchmark just "doesn't look blue". Only with a benchmark can the color cast be quantified and corrected; the color card is the physical anchor point of the white balance. Take a picture and sample it with the software, and the white balance changes from perception to data. Each grid on the color card is a color value calibrated by the laboratory. Calibrating against it is equivalent to setting up a ruler between the screen and the document.
+ColorChecker Passport's portable size is designed for "taking a quick reference".
+When looking at this color card, first look for the grayscale and standard color blocks: the "white" defined against it is the color origin of the entire set of photos - only when the anchor point is fixed, other colors have coordinates.
+The portable form of the color card and the array of color blocks are directly recorded - the role of grayscale and standard color blocks as physical anchor points for white balance has a physical counterpart in this equipment photo.

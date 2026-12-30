@@ -76,12 +76,42 @@ note: '一张约 1870 年的照片：「Dragon Boat Race」——龙舟竞渡。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Dragon Boat Race》，作者或署名为A Chan，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dragon Boat Race by A Chan (c. 1870) is a photographic print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Dragon Boat Race (A Chan, 1870) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from around 1870: Dragon Boat Race. Record signed A Chan (also Ya Zhen?, China, active 1870s–80s),
+  from Cleveland Museum of Art, Collection No. 2026.73, open to CC0 1.0. The source station is recorded in a simplified form,
+  and the pictures are described in accordance with the title and the conventions of this batch of photos.
+
+  A Chan was a Chinese photographer in Guangzhou in the late 19th century. He was one of the first Chinese people to make
+  a career in photography. His works, together with those of Lai Fong and others, were mostly sold through export channels,
+  and he was an early re'
+why_here_zh: 《Dragon Boat Race》（A Chan，c. 1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dragon Boat Race (A Chan, c. 1870) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Dragon Boat Race，A Chan
+- 年代/地区：c. 1870，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Dragon Boat Race — A Chan'
+- 'Date/region: c. 1870 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.73
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Dragon Boat Race](https://photo19c.chenhua.net/photos/1870s/cle-65febf73-a138d7d5.jpg)
@@ -94,6 +124,6 @@ A Chan（阿陈）是十九世纪后期广州一带的华人摄影师，属最�
 
 ## English
 
-Dragon Boat Race by A Chan (c. 1870) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Dragon Boat Race (A Chan, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from around 1870: Dragon Boat Race. Record signed A Chan (also Ya Zhen?, China, active 1870s–80s), from Cleveland Museum of Art, Collection No. 2026.73, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+A Chan was a Chinese photographer in Guangzhou in the late 19th century. He was one of the first Chinese people to make a career in photography. His works, together with those of Lai Fong and others, were mostly sold through export channels, and he was an early representative of "China through the lens of the Chinese themselves." Dragon boat racing is a seasonal scene in the Pearl River Delta and South China water networks: boats, paddlers, drum flags and spectators on the shore form a dynamic folklore picture. Such subjects were used in images from the 1870s both for export albums and for local records. Most of the photos at that time were albumen prints: in silvery-brown tones, the whiteness of the water splashes and the movement of the oarsmen were presented through faster capture and tonal contrast.
+When looking at this photo, first read the momentum: how the inclination direction of the oars and the shape of the water represent "race" - the highlight of the dragon boat photo is the instantaneous freezing of speed; then look at the relationship between the boat and the shore: how much of the viewing crowd occupies in the picture determines whether it is a race record or a festival scene.

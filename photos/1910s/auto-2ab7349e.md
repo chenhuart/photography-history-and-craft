@@ -77,13 +77,40 @@ note: 一张约 1910 至 1920 年间拍摄的纪实照片：巴拿马科隆的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Street scene, Colón, Panama, ca. 1910-1920》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by the attributed maker, Street scene, Colón, Panama, ca. 1910-1920 belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Street scene, Colón, Panama, ca. 1910-1920 (the attributed maker, 1910)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo taken circa 1910-1920: a street scene in Colon, Panama. Author unknown. Source: Library
+  of Congress, no. det.4a24675. Public domain via Wikimedia Commons. Colon is the gateway city on the Atlantic side of the
+  Panama Canal. It was officially established as a city in 1904. The construction and management of the canal brought a large
+  number of international people and business activities, and the street scene therefore presented a multicultural intersection
+  - Caribbean workers, merchants and local residents lived in the same city. The city also became an important entrepot and'
+why_here_zh: 《Street scene, Colón, Panama, ca. 1910-1920》（作者不详（源站未著录），1910）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Street scene, Colón, Panama, ca. 1910-1920 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Street scene, Colón, Panama, ca. 1910-19，作者不详（源站未著录）
+- 年代/地区：1910，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Street scene, Colón, Panama, ca. 1910-1920 — 作者不详（源站未著录）'
+- 'Date/region: 1910 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Street_scene,_Col%C3%B3n,_Panama,_ca._1910-1920.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Street scene, Colón, Panama, ca. 1910-](https://photo20c.chenhua.net/photos/1910s/auto-2ab7349e-9c52e5b9.png)
@@ -92,6 +119,4 @@ why_here_en: In the transregional contexts sequence, Street scene, Colón, Panam
 
 ## English
 
-Created around 1910 by the attributed maker, Street scene, Colón, Panama, ca. 1910-1920 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Street scene, Colón, Panama, ca. 1910-1920 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken circa 1910-1920: a street scene in Colon, Panama. Author unknown. Source: Library of Congress, no. det.4a24675. Public domain via Wikimedia Commons. Colon is the gateway city on the Atlantic side of the Panama Canal. It was officially established as a city in 1904. The construction and management of the canal brought a large number of international people and business activities, and the street scene therefore presented a multicultural intersection - Caribbean workers, merchants and local residents lived in the same city. The city also became an important entrepot and supply port in the Western Hemisphere because of the canal. Most of these street scene photos are silver salt prints, which were a common form of urban records at that time. The pictures often include shops facing the street, hanging signboards and sunshade facilities unique to tropical areas. When looking at this photo, first look for the types of buildings on both sides of the street - the differences in arcades, signboards and shading facilities hint at the business forms of different ethnic groups; then look at the layout of pedestrians and vehicles, which is the daily rhythm of the city during the canal era and the traces of multiculturalism left on the same street.

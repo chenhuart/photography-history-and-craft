@@ -83,13 +83,44 @@ note: '一张约 1950 年的哈瓦那明信片：格兰美洲酒店（Hotel Gran
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Gran America Hotel》，作者或署名为Hotel "Gran America", Havana，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1950 and attributed to Hotel "Gran America", Havana, Havana - Gran America Hotel uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A circa 1950 Havana postcard: Hotel Gran America, photomechanical print, divided back, self-published by
+  the hotel. The original site record states its location: the junction of Industry Street and Barcelona Street (Industria,
+  esq. Barcelona street).
+
+  Record signed Hotel "Gran America", Havana (publisher), the image is a digital scan of the postcard, opened through Wikimedia
+  Commons, and is in the public domain.
+
+  In 1950, the hotel industry in Havana was booming. The Grand America Hotel was located at the junction of Industrial Street
+  and Barcelona Street. Streets in Havana were often named afte'
+why_here_zh: 《Havana - Gran America Hotel》（Hotel "Gran America", Havana，1950）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) adds a 明信片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Havana - Gran America Hotel，Hotel "Gran America", Havana
+- 年代/地区：1950，中南美
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Havana - Gran America Hotel — Hotel "Gran America", Havana'
+- 'Date/region: 1950 — 中南美'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Havana_-_Gran_America_Hotel.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1950, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Havana - Gran America Hotel](https://photo20c.chenhua.net/photos/1950s/auto-6bba5607-6bac8279.jpg)
@@ -104,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Havana - Gran America Hotel
 
 ## English
 
-Dated around 1950 and attributed to Hotel "Gran America", Havana, Havana - Gran America Hotel uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Havana - Gran America Hotel (Hotel "Gran America", Havana, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1950 Havana postcard: Hotel Gran America, photomechanical print, divided back, self-published by the hotel. The original site record states its location: the junction of Industry Street and Barcelona Street (Industria, esq. Barcelona street).
+Record signed Hotel "Gran America", Havana (publisher), the image is a digital scan of the postcard, opened through Wikimedia Commons, and is in the public domain.
+In 1950, the hotel industry in Havana was booming. The Grand America Hotel was located at the junction of Industrial Street and Barcelona Street. Streets in Havana were often named after Spanish cities or occupations. The street name "Industria" itself was a trace of urban planning. Street names in Havana were often named after occupations and directions. The hotel's self-printed postcards are self-sold promotional methods. The hotel's appearance is printed on the front and tourists can write on the back. It is the face of the hospitality industry. The hotel's self-printed postcards are self-sold promotional methods, with the hotel's appearance printed on the front and tourists writing on the back.
+When looking at this postcard, first look at the front view: the printing style of the hotel facade and the location of the street corner - a hotel postcard is the facade of Havana's hospitality industry in 1950 - the location of the street corner is clearly visible on the map.

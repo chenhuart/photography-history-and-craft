@@ -86,14 +86,42 @@ note: '一张约 1890 至 1900 年的照片：洛杉矶好莱坞大道（Hollywo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742)》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) by the attributed maker (c. 1890) is
-  a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) (the attributed
-  maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo of the DeLongpre residence on Hollywood Boulevard, Los Angeles, circa 1890-1900. Author unknown (undocumented
+  on the source site), public domain via Wikimedia Commons; number CHS-2742, from the collection of the California Historical
+  Society. Description from the source site: The paths on the edge of Paul de Longpré''s house and garden are filled with
+  daisy-like flowers (marguerites). The camera is looking west at the entrance of Cahuenga Avenue. There is a row of trees
+  growing along the high wall on the left.
+
+  Paul de Longpre was a flower painter born in France. He moved to Los Angeles'
+why_here_zh: 《DeLongpre residence on Hollywood Boulevard, ca.189》（作者不详（源站未著录），1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) (作者不详（源站未著录）, 1890) adds a 纪实照片 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：DeLongpre residence on Hollywood Bouleva，作者不详（源站未著录）
+- 年代/地区：1890，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: DeLongpre residence on Hollywood Boulevard, ca.189 — 作者不详（源站未著录）'
+- 'Date/region: 1890 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:DeLongpre_residence_on_Hollywood_Boulevard,_ca.1890-1900_(CHS-2742).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![DeLongpre residence on Hollywood Boule](https://photo19c.chenhua.net/photos/1890s/auto-3f17e2a8-41f70ab4.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the North America sequence, DeLongpre residence on Hollywood Bou
 
 ## English
 
-DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) by the attributed maker (c. 1890) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, DeLongpre residence on Hollywood Boulevard, ca.1890-1900 (CHS-2742) (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the DeLongpre residence on Hollywood Boulevard, Los Angeles, circa 1890-1900. Author unknown (undocumented on the source site), public domain via Wikimedia Commons; number CHS-2742, from the collection of the California Historical Society. Description from the source site: The paths on the edge of Paul de Longpré's house and garden are filled with daisy-like flowers (marguerites). The camera is looking west at the entrance of Cahuenga Avenue. There is a row of trees growing along the high wall on the left.
+Paul de Longpre was a flower painter born in France. He moved to Los Angeles in the 1890s and built a house and garden at the intersection of Hollywood Boulevard and Covington Avenue. This place was not named "Hollywood Land" long ago, and the house and garden had already become a country house. This frame is therefore a "picture in front of a house" in early Hollywood: an avenue, a garden, and a painter, foreshadowing the logic of the film industry's selection of this valley twenty years later - sunshine, land and away from the hustle and bustle.
+When looking at this photo, first look for the arrangement of flowers: the flower belts on both sides of the path are the order of gardening and an extension of the painter's aesthetic; then look at the silhouettes of high walls and trees - private houses are inside the walls, and avenues are outside the walls. The direction of urban expansion is hidden in one frame of the picture.

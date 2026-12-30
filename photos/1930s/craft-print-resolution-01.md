@@ -73,14 +73,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 521f9c2c92c094f7e6b18a0920ed537a48290b1f2b9d84d307ed6c15b045712d
 description_zh: 本页是一件收录于北美图像序列的摄影文献《雕刻印刷局的圣诞加班》，作者或署名为Harris & Ewing, photographer，年代著录为1939。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8.  (Harris & Ewing,
-  photographer, c. 1939) is a photography work from North America, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1939，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C.
-  (Harris & Ewing, photographer, 1939) serves as a photography example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo of the U.S. Office of Engraving and Printing working overtime for the Christmas season on November
+  8, 1939: Record signed Harris-Ewing Photography Studio, Library of Congress (No. LCCN2016876575), public domain. The picture
+  shows the printing scene of the Printing Bureau working overtime to cope with the Christmas rush - the Engraving and Printing
+  Bureau is responsible for the printing of banknotes, stamps and government bonds. The Christmas season is the peak season
+  for "gifts and stamps", and the machines and manpower are at full capacity at the same time. The concepts of resolution'
+why_here_zh: 《雕刻印刷局的圣诞加班》（Harris & Ewing, photographer，1939）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washin (Harris & Ewing, photographer, 1939) adds
+  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：雕刻印刷局的圣诞加班，Harris & Ewing, photographer
+- 年代/地区：1939，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Christmas ''spirits'' rush hits Bureau of Engraving  — Harris & Ewing, photographer'
+- 'Date/region: 1939 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington,_D.C.,_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush,_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1939, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![雕刻印刷局的圣诞加班](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington%2C_D.C.%2C_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush%2C_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -91,6 +115,5 @@ why_here_en: In the North America sequence, Christmas 'spirits' rush hits Bureau
 
 ## English
 
-Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C., Nov. 8.  (Harris & Ewing, photographer, c. 1939) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Christmas 'spirits' rush hits Bureau of Engraving and Printing. Washington, D.C. (Harris & Ewing, photographer, 1939) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the U.S. Office of Engraving and Printing working overtime for the Christmas season on November 8, 1939: Record signed Harris-Ewing Photography Studio, Library of Congress (No. LCCN2016876575), public domain. The picture shows the printing scene of the Printing Bureau working overtime to cope with the Christmas rush - the Engraving and Printing Bureau is responsible for the printing of banknotes, stamps and government bonds. The Christmas season is the peak season for "gifts and stamps", and the machines and manpower are at full capacity at the same time. The concepts of resolution and density grew out of this kind of work: the engraved lines of banknotes and the dot density of stamps are both benchmarks for precision in industrial printing. Printing resolution determines the level of detail of the finished product: in the era of postcard printers, the resolution was limited. In the digital era, 300dpi is the bottom line, but resolution is not the only one - photo paper, ink, and viewing distance all determine "whether it is clear enough."
+This photo first looks at the machine and paper flow - the rhythm of industrial printing; and then looks at the scheduling of workers - the histology of peak production. The printing density standard for banknotes and stamps later became the accuracy benchmark for the entire industrial printing industry - the words "government level" are an endorsement of resolution.

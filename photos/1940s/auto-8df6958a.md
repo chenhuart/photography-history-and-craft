@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The Invasion of Normandy 1944 B5258 retouched》，作者或署名为Midgley , No 5 Army Film & Photographic
   ，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1944 by Midgley , No 5 Army Film & Photographic Unit, The Invasion of Normandy 1944 B5258
-  retouched belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Invasion of Normandy 1944 B5258 retouched (Midgley , No 5 Army Film & Photographic
-  , 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo of Normandy in 1944: a redacted version with the same title as the original negative
+  - a Sherman tank emerging from a landing craft onto Gold Beach on June 7, 1944. Record signed by Sgt Midgley, 5th Army Film
+  and Photography Unit, British Army. Image is in the collection of the Imperial War Museum (No. B 5258) and is in the public
+  domain via Wikimedia Commons.
+
+  The coexistence of "original" and "revised" versions of the same negative is itself evidence of the production process of
+  battlefield images: after the original negative is developed and reviewed, it is often revised'
+why_here_zh: 《The Invasion of Normandy 1944 B5258 retouched》（Midgley , No 5 Army Film & P，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Invasion of Normandy 1944 B5258 retouched (Midgley , No 5 Army Film & Photogra, 1944) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Invasion of Normandy 1944 B5258 reto，Midgley , No 5 Army Film & Pho
+- 年代/地区：1944，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Invasion of Normandy 1944 B5258 retouched — Midgley , No 5 Army Film & Photogra'
+- 'Date/region: 1944 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Invasion_of_Normandy_1944_B5258_retouched.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Invasion of Normandy 1944 B5258 re](https://photo20c.chenhua.net/photos/1940s/auto-8df6958a-c46095ba.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Europe sequence, The Invasion of Normandy 1944 B5258 retouch
 
 ## English
 
-Created around 1944 by Midgley , No 5 Army Film & Photographic Unit, The Invasion of Normandy 1944 B5258 retouched belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, The Invasion of Normandy 1944 B5258 retouched (Midgley , No 5 Army Film & Photographic , 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Normandy in 1944: a redacted version with the same title as the original negative - a Sherman tank emerging from a landing craft onto Gold Beach on June 7, 1944. Record signed by Sgt Midgley, 5th Army Film and Photography Unit, British Army. Image is in the collection of the Imperial War Museum (No. B 5258) and is in the public domain via Wikimedia Commons.
+The coexistence of "original" and "revised" versions of the same negative is itself evidence of the production process of battlefield images: after the original negative is developed and reviewed, it is often revised by the library or editor. The purpose of the revision may be to remove stains, adjust the tone, or delete content that is not suitable for disclosure. Comparing the original version and the revised version, you can see how a battlefield photo was processed into a public image. The archive therefore has a double face - the original version and the revised version are each products of an era.
+When looking at this photo, first compare the differences between the two versions: whether the tone, details and composition have been changed - the comparison before and after the revision is evidence of photography as "production".

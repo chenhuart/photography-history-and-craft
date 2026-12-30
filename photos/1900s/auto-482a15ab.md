@@ -80,12 +80,42 @@ note: '一张 1900 年的黑白纪实照片：西班牙圣伊尔德丰索拉格�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Teatro La Granja 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Teatro La Granja 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Teatro La Granja 1900 (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1900 black and white documentary photograph of the theater interior of La Granja de San Ildefonso, Spain,
+  unknown author (undocumented source), public domain. The source record is clear: Infanta Isabel de Borbón of the Bourbon
+  royal family is shown sitting in the royal box; the photo is from the commemorative album "Memories of Time: La Granja and
+  Varsain, 1850–1950".
+
+  La Granja Palace is the summer residence of the Spanish royal family, and the Chinese-style theater in the palace has been
+  preserved to this day. The source of the standing recording points out two key points: first, the pictur'
+why_here_zh: 《Teatro La Granja 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Teatro La Granja 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Teatro La Granja 1900，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Teatro La Granja 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Teatro_La_Granja_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Teatro La Granja 1900](https://photo20c.chenhua.net/photos/1900s/auto-482a15ab-c1c593df.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Teatro La Granja 1900 (the 
 
 ## English
 
-Teatro La Granja 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Teatro La Granja 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 black and white documentary photograph of the theater interior of La Granja de San Ildefonso, Spain, unknown author (undocumented source), public domain. The source record is clear: Infanta Isabel de Borbón of the Bourbon royal family is shown sitting in the royal box; the photo is from the commemorative album "Memories of Time: La Granja and Varsain, 1850–1950".
+La Granja Palace is the summer residence of the Spanish royal family, and the Chinese-style theater in the palace has been preserved to this day. The source of the standing recording points out two key points: first, the picture records a performance attended by the royal family - the princess visited the box in person, which shows the standard of the performance; second, around 1900 was the period of Alfonso XIII, and the royal family's records of the entertainment life in the palace formed part of the history of the Spanish court during this period. Photo released from memorial album via Wikimedia Commons, public domain.
+Looking at this photo, first look for the box: the location and orientation of the royal box are the center of a theater's power map.

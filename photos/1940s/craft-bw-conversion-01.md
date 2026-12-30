@@ -69,12 +69,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 83ef4afc2df1f0714ea8cf9a096f3a6cbe1e7e84682f96f3e474c8d82396da35
 description_zh: 本页是一件收录于北美图像序列的摄影文献《特顿山与蛇河（亚当斯）》，作者或署名为Ansel Adams，年代著录为1942。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1942 by Ansel Adams, Adams The Tetons and the Snake River.jpg belongs to the visual tradition
-  of North America and is rendered in photography. It can be read as a landscape image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1942，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) serves as a photography
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1942 black-and-white photograph of the Teton Mountains and Snake River by Ansel Adams: Documented Source
+  Wikimedia Commons, Public Domain. The picture shows the sharp ridges of the Teton Mountains and the winding waters of the
+  Snake River - this is one of Adams'' most famous works: he shot it from a helicopter in 1942. The ridges of the ridges and
+  the curves of the river form a rare geometric composition; the area exposure method pushed the black and white tonal grading
+  to the extreme, setting a benchmark for black and white conversion. Black and white does not remove color, but redistributes'
+why_here_zh: 《特顿山与蛇河（亚当斯）》（Ansel Adams，1942）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) adds a 摄影 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：特顿山与蛇河（亚当斯），Ansel Adams
+- 年代/地区：1942，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Adams The Tetons and the Snake River.jpg — Ansel Adams'
+- 'Date/region: 1942 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1942, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the North America sequence, Adams The Tetons and the Snake River
 
 ## English
 
-Created around 1942 by Ansel Adams, Adams The Tetons and the Snake River.jpg belongs to the visual tradition of North America and is rendered in photography. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Adams The Tetons and the Snake River.jpg (Ansel Adams, 1942) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A 1942 black-and-white photograph of the Teton Mountains and Snake River by Ansel Adams: Documented Source Wikimedia Commons, Public Domain. The picture shows the sharp ridges of the Teton Mountains and the winding waters of the Snake River - this is one of Adams' most famous works: he shot it from a helicopter in 1942. The ridges of the ridges and the curves of the river form a rare geometric composition; the area exposure method pushed the black and white tonal grading to the extreme, setting a benchmark for black and white conversion. Black and white does not remove color, but redistributes tones: when a color scene is converted to black and white, the red mirror darkens the sky, the yellow mirror brightens the skin, and the green mirror spreads the vegetation - the filter determines which color becomes brighter and which darkens. Adams' area exposure method pushed the black and white tonal grading to the extreme: it was divided into ten zones from pure black to pure white, and each zone had an independent exposure and development strategy - how deep the blue of the sky became and how much of the highlights of the clouds were retained were all calculated.
+In this photo, first look for ten areas: from the sky to the ridge to the water, the tones are divided into several levels; then look at the ridges - the geometry of the composition is hidden in the framing.

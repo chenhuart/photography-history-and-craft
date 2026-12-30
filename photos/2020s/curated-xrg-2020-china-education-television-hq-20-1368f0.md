@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 維基小霸王
+  date_original: '2020-09-02 14:37:24'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: China Education Television HQ 20200902
+  description: ​中国教育电视台总部
 ---
 
 ## 中文

@@ -75,12 +75,42 @@ note: '一张约 1858 年的照片：题名「孔孟布」（Kom Ombo），画�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kom Ombo》，作者或署名为Francis Frith，年代著录为c. 1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1858 by Francis Frith, Kom Ombo belongs to the visual tradition of transregional contexts
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Kom Ombo (Francis Frith, 1858) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1858: titled "Kom Ombo" (Kom Ombo), the main subject of the picture is the Temple of Kom Ombo
+  on the east bank of the Nile River in Egypt. Attribution to Francis Frith (1822–1898), British photographer, Cleveland Museum
+  of Art, no. 1986.193, open CC0.
+
+  Kongmenbu is a twin temple remaining from the Ptolemaic era, dedicated to Sobek, the crocodile god, and Horus, the falcon
+  god. It is located on the Nile River between Aswan and Luxor. Frith''s photographic journal of the Nile was one of the most
+  important photographic publications of the 19th century: he made many expeditions to Nubi'
+why_here_zh: 《Kom Ombo》（Francis Frith，c. 1858）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kom Ombo (Francis Frith, c. 1858) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kom Ombo，Francis Frith
+- 年代/地区：c. 1858，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Kom Ombo — Francis Frith'
+- 'Date/region: c. 1858 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1986.193
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1858, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1858，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kom Ombo](https://photo19c.chenhua.net/photos/1850s/cle-d7f53ee6-0e92e563.jpg)
@@ -93,6 +123,6 @@ Frith 后来把尼罗河影像做成商业出版，「看见埃及」从此成�
 
 ## English
 
-Created around 1858 by Francis Frith, Kom Ombo belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Kom Ombo (Francis Frith, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1858: titled "Kom Ombo" (Kom Ombo), the main subject of the picture is the Temple of Kom Ombo on the east bank of the Nile River in Egypt. Attribution to Francis Frith (1822–1898), British photographer, Cleveland Museum of Art, no. 1986.193, open CC0.
+Kongmenbu is a twin temple remaining from the Ptolemaic era, dedicated to Sobek, the crocodile god, and Horus, the falcon god. It is located on the Nile River between Aswan and Luxor. Frith's photographic journal of the Nile was one of the most important photographic publications of the 19th century: he made many expeditions to Nubia and Egypt, and his photos were published in albums via albumen prints, allowing European living rooms to "see" the upstream civilization. Temples are often framed together with rivers and date palms in the camera - a collage of nature and ancient monuments, which is the standard expression of Victorian Egyptology.
+Frith later commercially published the Nile River images, and "Seeing Egypt" became a business. When looking at this photo, first look for the dual structure of the temple facade: Kong Mengbu is "one temple with two gods", and the symmetry of the colonnades and niches hides two sets of worship - the camera takes this order into one frame for you.

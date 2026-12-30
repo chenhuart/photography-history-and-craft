@@ -75,13 +75,42 @@ note: '一张约 1853 至 1854 年的照片：题名「圣安东尼瀑布，隔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《St. Anthony Falls from Across the River》，作者或署名为作者不详（源站未著录），年代著录为c. 1853–54。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'St. Anthony Falls from Across the River by the attributed maker (c. 1853) is a photographic print work in
-  the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1853–54，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, St. Anthony Falls from Across the River (the attributed maker, 1853)
-  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph from about 1853 to 1854: titled "St. Anthony Falls from Across the River," the subject of the
+  picture is St. Anthony Falls on the Minnesota River. Records without authorship, now in the collection of the Cleveland
+  Museum of Art, number 2002.40, open under CC0.
+
+  St. Anthony Falls is the only natural waterfall in the upper reaches of the Mississippi River. It is located in present-day
+  Minneapolis. In the mid-19th century, it was becoming the engine of the flour industry and hydropower - the waterfall was
+  the energy source and the image was the industrial archive. In the 1850s, the we'
+why_here_zh: 《St. Anthony Falls from Across the River》（作者不详（源站未著录），c. 1853–54）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: St. Anthony Falls from Across the River (作者不详（源站未著录）, c. 1853–54) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：St. Anthony Falls from Across the River，作者不详（源站未著录）
+- 年代/地区：c. 1853–54，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: St. Anthony Falls from Across the River — 作者不详（源站未著录）'
+- 'Date/region: c. 1853–54 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.40
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1853–54, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1853–54，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![St. Anthony Falls from Across the River](https://photo19c.chenhua.net/photos/1850s/cle-8e2890bd-a5b722b0.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the transregional contexts sequence, St. Anthony Falls from Acro
 
 ## English
 
-St. Anthony Falls from Across the River by the attributed maker (c. 1853) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, St. Anthony Falls from Across the River (the attributed maker, 1853) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from about 1853 to 1854: titled "St. Anthony Falls from Across the River," the subject of the picture is St. Anthony Falls on the Minnesota River. Records without authorship, now in the collection of the Cleveland Museum of Art, number 2002.40, open under CC0.
+St. Anthony Falls is the only natural waterfall in the upper reaches of the Mississippi River. It is located in present-day Minneapolis. In the mid-19th century, it was becoming the engine of the flour industry and hydropower - the waterfall was the energy source and the image was the industrial archive. In the 1850s, the westward expansion of the United States coincided with the development of river transportation. The "Great Falls" was a frontier wonder for readers on the east coast: water-powered mills, sawmills and waterfall mist constitute the earliest landscape photos of the industrial era. Most of these photos are anonymous, but the subject matter itself shows that photography has begun to "create portraits" of emerging towns.
+When looking at this photo, first look for the buildings and mist on the water: how the waterfall is photographed as both a "landscape" and a "resource" at the same time - the overlapping image of the two identities is a true record of the United States in 1853. The anonymous photographer's records later became the first layer of Minneapolis urban history.

@@ -79,12 +79,42 @@ note: '一张 1965 年 6 月 3 日的航天影像：鱼眼镜头下的双子星 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 McDivitt and White fisheye view》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1965 by NASA, Gemini 4 McDivitt and White fisheye view belongs to the visual tradition of
-  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gemini 4 McDivitt and White fisheye view (NASA, 1965) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A June 3, 1965 aerospace image: fisheye lens of the Gemini 4 cockpit - astronauts James A. McDivitt and Edward
+  H. White II inside the spacecraft, conducting a simulation exercise at Launch Pad 19 (Cape Canaveral, Florida). Record attribution
+  NASA, image available via Wikimedia Commons, public domain.
+
+  The fisheye lens is a commonly used tool to record the panoramic view of the cockpit: the distorted picture brings the entire
+  cabin space into one frame, and the relationship between the astronauts, instruments and the bulkhead is clear at a glance.
+  Photos of the simulation drill before the launch'
+why_here_zh: 《Gemini 4 McDivitt and White fisheye view》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gemini 4 McDivitt and White fisheye view (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gemini 4 McDivitt and White fisheye view，NASA
+- 年代/地区：1965-06-03，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gemini 4 McDivitt and White fisheye view — NASA'
+- 'Date/region: 1965-06-03 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gemini_4_McDivitt_and_White_fisheye_view.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gemini 4 McDivitt and White fisheye view](https://photo20c.chenhua.net/photos/1960s/auto-f0fa40f4-5273ed7c.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the transregional contexts sequence, Gemini 4 McDivitt and White
 
 ## English
 
-Created around 1965 by NASA, Gemini 4 McDivitt and White fisheye view belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Gemini 4 McDivitt and White fisheye view (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A June 3, 1965 aerospace image: fisheye lens of the Gemini 4 cockpit - astronauts James A. McDivitt and Edward H. White II inside the spacecraft, conducting a simulation exercise at Launch Pad 19 (Cape Canaveral, Florida). Record attribution NASA, image available via Wikimedia Commons, public domain.
+The fisheye lens is a commonly used tool to record the panoramic view of the cockpit: the distorted picture brings the entire cabin space into one frame, and the relationship between the astronauts, instruments and the bulkhead is clear at a glance. Photos of the simulation drill before the launch of Gemini 4 are technical records of the mission archives; fisheye lenses are often used to record the panoramic view of the cockpit to facilitate inspection of equipment layout.
+Let’s first look at the fisheye distortion when looking at this image: the annular space of the cockpit and the positions of the two people - a fisheye lens captures the entire interior of the Gemini spacecraft; the distortion turns the bulkhead into a circle surrounding the two people. Fisheye is a common tool for cockpit panoramic views. One frame captures the entire interior of the Gemini spacecraft, so simulation exercises can be reviewed.

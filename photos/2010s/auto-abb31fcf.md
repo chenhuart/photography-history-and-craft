@@ -86,13 +86,42 @@ note: '一帧 2015 年 10 月的影像：好奇号火星车在「Big Sky」钻�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Curiosity Self-Portrait at 'Big Sky' Drilling Site》，作者或署名为NASA，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Curiosity Self-Portrait at ''Big Sky'' Drilling Site by NASA (c. 2015) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2015，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image from October 2015: a selfie taken by the Curiosity rover at the "Big Sky" drilling site. The source
+  station record states that this is a composite of dozens of frames taken by the Mars Handheld Lens Imager (MAHLI) at the
+  end of the robotic arm on Martian Sol 1126 (October 6, 2015, Pacific Daylight Time). The mission was to drill the "Fifth
+  Port" sample of Mount Sharp. The record is signed NASA and is in the public domain.
+
+  "Big Sky" is a drilling site on Mount Sharp: Curiosity drilled holes here to sample changes in the composition of the Gale
+  Crater rock formations. A selfie is taken'
+why_here_zh: 《Curiosity Self-Portrait at 'Big Sky' Drilling Site》（NASA，2015）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Curiosity Self-Portrait at 'Big Sky' Dri，NASA
+- 年代/地区：2015，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Curiosity Self-Portrait at ''Big Sky'' Drilling Site — NASA'
+- 'Date/region: 2015 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2015, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2015，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Curiosity Self-Portrait at 'Big Sky' D](https://photo21c.chenhua.net/photos/2010s/auto-abb31fcf-c90e61e6.jpg)
@@ -107,6 +136,7 @@ Big Sky 钻探点是夏普山上较高海拔的采样点之一，好奇号在此
 
 ## English
 
-Curiosity Self-Portrait at 'Big Sky' Drilling Site by NASA (c. 2015) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Curiosity Self-Portrait at 'Big Sky' Drilling Site (NASA, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from October 2015: a selfie taken by the Curiosity rover at the "Big Sky" drilling site. The source station record states that this is a composite of dozens of frames taken by the Mars Handheld Lens Imager (MAHLI) at the end of the robotic arm on Martian Sol 1126 (October 6, 2015, Pacific Daylight Time). The mission was to drill the "Fifth Port" sample of Mount Sharp. The record is signed NASA and is in the public domain.
+"Big Sky" is a drilling site on Mount Sharp: Curiosity drilled holes here to sample changes in the composition of the Gale Crater rock formations. A selfie is taken every time a drilling is completed - it is a "work log" photo of the task: where the car is, what was drilled, and its status, all are explained in one selfie. The rover's selfie is therefore not a staged photo, but an engineering record.
+Cores drilled by Curiosity at the Big Sky drilling site, one of the higher elevation sampling sites on Mount Sharp, helped scientists identify trends in moisture content in the Gale Crater rock formations.
+When looking at this selfie, first look for drilling traces: holes in the ground and loose tailings next to them - the "construction site" left by a machine on another planet.

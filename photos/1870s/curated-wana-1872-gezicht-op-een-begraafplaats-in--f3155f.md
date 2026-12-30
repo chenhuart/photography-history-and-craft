@@ -154,6 +154,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rijksmuseum
+  date_original: '1872'
+  source_year: 1872
+  license: CC0
+  object_name: Gezicht op een begraafplaats in Damascus (SyrieGroupes de Tombeaux - Damas) Architecture antique Égypte, Grèce,
+    Asie Mineure album de photographies (serietitel)
+  description: 'Identificatie Titel(s): Gezicht op een begraafplaats in Damascus (Syrie/Groupes de Tombeaux - Damas). Architecture
+    antique : Égypte, Grèce, Asie Mineure : album de photographies (serietitel) Objecttype: foto Objectnummer: BI-F-B-SCHOLEN-009'
 ---
 
 ## 中文

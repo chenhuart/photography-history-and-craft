@@ -75,13 +75,41 @@ note: '一张约 1857 年的照片：题名「本顺克里的水塘与寺庙」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tank and Temples at Bunshunkuree》，作者或署名为Col. Thomas Biggs，年代著录为c. 1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Tank and Temples at Bunshunkuree (Col. Thomas Biggs, 1857) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo circa 1857: titled "Tank and Temples at Bunshunkuree" (Tank and Temples at Bunshunkuree), the subject
+  of the picture is the tank and Hindu temple complex in the Deccan region of India. Record signed as Col. Thomas Biggs (1822–1905),
+  British military officer and photographer, now in the collection of the Cleveland Museum of Art, no. 1992.221, open to CC0.
+
+  Biggs was one of the pioneers of photography in 19th-century India: he continued to shoot while serving in the Madras prefecture,
+  leaving one of the most systematic early photographic records in South Asia, covering temples, water cons'
+why_here_zh: 《Tank and Temples at Bunshunkuree》（Col. Thomas Biggs，c. 1857）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Tank and Temples at Bunshunkuree，Col. Thomas Biggs
+- 年代/地区：c. 1857，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Tank and Temples at Bunshunkuree — Col. Thomas Biggs'
+- 'Date/region: c. 1857 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.221
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1857, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1857，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Tank and Temples at Bunshunkuree](https://photo19c.chenhua.net/photos/1850s/cle-801d6cd8-8faf5f5e.jpg)
@@ -94,6 +122,6 @@ Biggs 是 19 世纪印度摄影的先驱之一：他在孟博来（Madras）管�
 
 ## English
 
-Tank and Temples at Bunshunkuree (Col. Thomas Biggs, c. 1857) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Tank and Temples at Bunshunkuree (Col. Thomas Biggs, 1857) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1857: titled "Tank and Temples at Bunshunkuree" (Tank and Temples at Bunshunkuree), the subject of the picture is the tank and Hindu temple complex in the Deccan region of India. Record signed as Col. Thomas Biggs (1822–1905), British military officer and photographer, now in the collection of the Cleveland Museum of Art, no. 1992.221, open to CC0.
+Biggs was one of the pioneers of photography in 19th-century India: he continued to shoot while serving in the Madras prefecture, leaving one of the most systematic early photographic records in South Asia, covering temples, water conservancy and marketplaces. "Tanks" are the lifeblood of the Deccan Plateau - water storage in the rainy season and irrigation in the dry season. Artificial reservoirs and temples often form the same landscape order: spiritual life revolves around water sources. The lens of the military photographer has its own archival character: first record geography, then record faith.
+When looking at this photo, first look at the layers: water surface, temple outline, distant skyline - how the reflection of the pond and the stone sculptures on the shore confirm each other in the same frame is the best thing about this type of image. Biggs’s camera was also part of his identity: the colonel carried a darkroom with him in his luggage, marching and shooting with him.

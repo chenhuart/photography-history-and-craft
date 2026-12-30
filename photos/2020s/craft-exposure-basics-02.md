@@ -73,12 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e4a467259ef3ea46862cdb78c6ac2ad208ee0dd287bb5448f293d2ebeaa0e11f
 description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《富士 X-E4 顶部拨盘》，作者或署名为金琛玮，年代著录为2021-03-19 16:56:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Fujifilm X-E4 top dial.jpg by the attributed maker (c. 2021) is a photographic print work in the regional
-  visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2021-03-19 16:56:18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Fujifilm X-E4 top dial.jpg (the attributed maker, 2021) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on the afternoon of March 19, 2021: a close-up of the top dial of Fuji X-E4, photographed by
+  Jin Chenwei, licensed under CC BY-SA 4.0; the title of the source site is "Fuji X-E4 Top Dial".
+
+  The reading of the original note is "physical mapping of exposure logic": shutter speed and exposure compensation are directly
+  controlled with dials, which is an intuitive teaching aid for understanding "which one to decide first". The shutter, aperture,
+  and sensitivity are linked in the exposure triangle. Move one corner and the other two will pay for you. The turntable layout
+  on the top cover'
+why_here_zh: 《富士 X-E4 顶部拨盘》（金琛玮，2021-03-19 16:56:18）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fujifilm X-E4 top dial.jpg (金琛玮, 2021-03-19 16:56:18) adds a 彩色照片 sample to the 东亚 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：富士 X-E4 顶部拨盘，金琛玮
+- 年代/地区：2021-03-19 16:56:18，东亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fujifilm X-E4 top dial.jpg — 金琛玮'
+- 'Date/region: 2021-03-19 16:56:18 — 东亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fujifilm_X-E4_top_dial.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2021-03-19 16:56:18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +124,8 @@ why_here_en: In the East Asia sequence, Fujifilm X-E4 top dial.jpg (the attribut
 
 ## English
 
-Fujifilm X-E4 top dial.jpg by the attributed maker (c. 2021) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Fujifilm X-E4 top dial.jpg (the attributed maker, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of March 19, 2021: a close-up of the top dial of Fuji X-E4, photographed by Jin Chenwei, licensed under CC BY-SA 4.0; the title of the source site is "Fuji X-E4 Top Dial".
+The reading of the original note is "physical mapping of exposure logic": shutter speed and exposure compensation are directly controlled with dials, which is an intuitive teaching aid for understanding "which one to decide first". The shutter, aperture, and sensitivity are linked in the exposure triangle. Move one corner and the other two will pay for you. The turntable layout on the top cover of the fuselage is the physical mapping of these three elements. Being familiar with the layout is equivalent to having the exposure logic in your hand.
+Fujifilm
+Being familiar with the layout is equivalent to having the exposure logic in your hands - shutter, aperture, and sensitivity are linked, and if you move one corner, the other two will pay the bill for you; the dial layout is the physical mapping of these three elements.
+Look at the top cover of the fuselage and first look for the three element dials: shutter, aperture, and exposure compensation each occupy a position - the layout is logical, and you can adjust it with your eyes closed once you are familiar with it.

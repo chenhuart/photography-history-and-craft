@@ -81,12 +81,42 @@ note: '一帧航天影像：挑战者号残骸中的气闸舱段，编号 GPN-20
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L Debris (Airlock) - GPN-2004-00015》，作者或署名为NASA，年代著录为1986。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, c. 1986) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image: the airlock section in the Challenger wreckage, numbered GPN-2004-00015. The
+  source station record states: On January 28, 1986, the Challenger and seven crew members crashed due to the failure of the
+  O-ring of the right solid rocket booster. The search and rescue team later salvaged the wreckage from the Atlantic Ocean;
+  the airlock section connecting the payload module and the crew module was stored together with other wreckage for subsequent
+  investigation.
+
+  Salvage and storage are the physical basis of accident investigation: every piece of the wreckage must be loca'
+why_here_zh: 《STS-51-L Debris (Airlock) - GPN-2004-00015》（NASA，1986）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-51-L Debris (Airlock) - GPN-2004-000，NASA
+- 年代/地区：1986，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-51-L Debris (Airlock) - GPN-2004-00015 — NASA'
+- 'Date/region: 1986 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-51-L_Debris_%28Airlock%29_-_GPN-2004-00015.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-51-L Debris (Airlock) - GPN-2004-00015](https://photo20c.chenhua.net/photos/1980s/auto-88a12b3f-448ebe7f.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the transregional contexts sequence, STS-51-L Debris (Airlock) -
 
 ## English
 
-STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, c. 1986) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, STS-51-L Debris (Airlock) - GPN-2004-00015 (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image: the airlock section in the Challenger wreckage, numbered GPN-2004-00015. The source station record states: On January 28, 1986, the Challenger and seven crew members crashed due to the failure of the O-ring of the right solid rocket booster. The search and rescue team later salvaged the wreckage from the Atlantic Ocean; the airlock section connecting the payload module and the crew module was stored together with other wreckage for subsequent investigation.
+Salvage and storage are the physical basis of accident investigation: every piece of the wreckage must be located, numbered, and compared to reconstruct the disintegration sequence. The airlock is the passageway for the crew to enter and exit the load bay. Its preservation status is directly related to the judgment of the way the crew cabin disintegrated. The image in the file is not about the disaster itself, but about the "evidence management" after the disaster.
+When looking at this image, first look for the cabin number and deformation: the wreckage is not a relic, but data.
+Supplement: The cabin deformation and number mark in the picture are clear, and other debris is scattered around; the frame number is GPN-2004-00015, from NASA archive images.

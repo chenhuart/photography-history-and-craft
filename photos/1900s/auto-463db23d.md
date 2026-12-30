@@ -82,13 +82,42 @@ note: '一张约 1900 至 1920 年代的黑白纪实照片：苏格兰设得兰�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lerwick fishing boat early 1900s》，作者或署名为Bain News Service，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Bain News Service, Lerwick fishing boat early 1900s belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lerwick fishing boat early 1900s (Bain News Service, 1900) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A black and white documentary photo, circa 1900-1920s, of a fishing boat in the harbor of Lerwick, Shetland
+  Islands, Scotland, with people on board and on the dock. Attribution of record: Bain News Service—a news agency in New York;
+  image courtesy of the Library of Congress, Prints and Photographs Division, cph.3c25901, public domain.
+
+  Lerwick is the northernmost port in the UK and an important town in the fishing era of the Shetland Islands: during the
+  North Sea cod and herring fishing seasons, this port gathers fishing boats, dockworkers and the fish industry, and is an
+  important fishing base'
+why_here_zh: 《Lerwick fishing boat early 1900s》（Bain News Service，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lerwick fishing boat early 1900s (Bain News Service, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lerwick fishing boat early 1900s，Bain News Service
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lerwick fishing boat early 1900s — Bain News Service'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lerwick_fishing_boat_early_1900s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lerwick fishing boat early 1900s](https://photo20c.chenhua.net/photos/1900s/auto-463db23d-0d38a384.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Lerwick fishing boat early 
 
 ## English
 
-Created around 1900 by Bain News Service, Lerwick fishing boat early 1900s belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Lerwick fishing boat early 1900s (Bain News Service, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photo, circa 1900-1920s, of a fishing boat in the harbor of Lerwick, Shetland Islands, Scotland, with people on board and on the dock. Attribution of record: Bain News Service—a news agency in New York; image courtesy of the Library of Congress, Prints and Photographs Division, cph.3c25901, public domain.
+Lerwick is the northernmost port in the UK and an important town in the fishing era of the Shetland Islands: during the North Sea cod and herring fishing seasons, this port gathers fishing boats, dockworkers and the fish industry, and is an important fishing base in northern Scotland. The standing record is very specific: there are people on the boats, docks and embankments - the scenes of daily operations of fishing boats are also included in the picture. This type of news agency photos are mostly used for archives in newsrooms. They have random composition and high information density. They are the most realistic slices of daily life in the port. Image is in the public domain via Wikimedia Commons.
+Looking at this photo, first identify the three positions of people - on the boat, on the dock and on the embankment: the division of labor in the fishing port is written in these three positions.

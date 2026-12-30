@@ -141,6 +141,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Arild Vågen
+  date_original: '2020-09-22 16:54:24'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Domkyrkan Visby September 2020 07
+  description: 'Visby Cathedral (Swedish: Visby domkyrka, officially Visby S:ta Maria domkyrka) is a cathedral in Visby in
+    Sweden. Belonging to Visby Cathedral Parish of the Church of Sweden, it serves the Diocese of Visby, and was inaugurated
+    on 27 July 1'
 ---
 
 ## 中文

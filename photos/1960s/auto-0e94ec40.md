@@ -80,12 +80,42 @@ note: '一张 1965 年 6 月 3 日至 7 日的航天档案影像：双子星 4 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Gemini 4 White aboard spacecraft》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gemini 4 White aboard spacecraft by NASA (c. 1965) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gemini 4 White aboard spacecraft (NASA, 1965) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An archival spaceflight image from June 3 to 7, 1965: Gemini IV astronaut Edward H. White II in the Gemini-Titan
+  4 cabin, taken by the commander of the same ship during a four-day Earth orbit mission. Image number S65-30548, recorded
+  attribution NASA, available via Wikimedia Commons, public domain.
+
+  Gemini 4 was the United States'' first four-day orbital flight, orbiting the Earth 62 times for a total of 97 hours and
+  56 minutes; White completed the United States'' first extravehicular activity (spacewalk) during the mission. This cabin
+  portrait records the status of astronauts in orbit: white cab'
+why_here_zh: 《Gemini 4 White aboard spacecraft》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gemini 4 White aboard spacecraft (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gemini 4 White aboard spacecraft，NASA
+- 年代/地区：1965-06-03，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gemini 4 White aboard spacecraft — NASA'
+- 'Date/region: 1965-06-03 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gemini_4_White_aboard_spacecraft.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gemini 4 White aboard spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-0e94ec40-9662fda8.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Gemini 4 White aboard space
 
 ## English
 
-Gemini 4 White aboard spacecraft by NASA (c. 1965) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Gemini 4 White aboard spacecraft (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An archival spaceflight image from June 3 to 7, 1965: Gemini IV astronaut Edward H. White II in the Gemini-Titan 4 cabin, taken by the commander of the same ship during a four-day Earth orbit mission. Image number S65-30548, recorded attribution NASA, available via Wikimedia Commons, public domain.
+Gemini 4 was the United States' first four-day orbital flight, orbiting the Earth 62 times for a total of 97 hours and 56 minutes; White completed the United States' first extravehicular activity (spacewalk) during the mission. This cabin portrait records the status of astronauts in orbit: white cabin suits, narrow cockpit - the cockpit of the Gemini spacecraft can only accommodate two people sitting side by side, and the living space during the mission is so large.
+When looking at this image, first look at the space inside the cabin: the position of the astronauts in the cockpit, the arrangement of instruments and windows - one day of the four-day orbital flight is in this two-square-meter cockpit; there is a vacuum outside the cabin, and all life inside the cabin; White's cockpit is located next to the commander, and the two are always in the same cabin during the four-day mission.

@@ -85,13 +85,42 @@ note: '一张 1906 年的纪实照片：旧金山大地震后的火灾景象。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fire damage after San Francisco earthquake 1906》，作者或署名为George R. Lawrence，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Fire damage after San Francisco earthquake 1906 by George R. Lawrence (c. 1906) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1906 showing the aftermath of the San Francisco Earthquake. Record signed George
+  R. Lawrence, source Wikimedia Commons, public domain; the source site notes: San Francisco fire after the 1906 earthquake,
+  looking from the direction of Golden Gate Park on the Marin County side of California, image preserved by the United States
+  Geological Survey (USGS).
+
+  In the early morning of April 18, 1906, San Francisco was hit by an earthquake with a moment magnitude of about 7.9. The
+  fire in the city burned for three days and nights, leaving about 50,000 people homeless. The photo r'
+why_here_zh: 《Fire damage after San Francisco earthquake 1906》（George R. Lawrence，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fire damage after San Francisco earthqua，George R. Lawrence
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fire damage after San Francisco earthquake 1906 — George R. Lawrence'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fire_damage_after_San_Francisco_earthquake_1906.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fire damage after San Francisco earthq](https://photo20c.chenhua.net/photos/1900s/auto-e1ea068a-1f6b41bb.jpg)
@@ -106,6 +135,7 @@ Lawrence 的照片经 USGS 档案流传，后由《大西洋月刊》等出版�
 
 ## English
 
-Fire damage after San Francisco earthquake 1906 by George R. Lawrence (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Fire damage after San Francisco earthquake 1906 (George R. Lawrence, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1906 showing the aftermath of the San Francisco Earthquake. Record signed George R. Lawrence, source Wikimedia Commons, public domain; the source site notes: San Francisco fire after the 1906 earthquake, looking from the direction of Golden Gate Park on the Marin County side of California, image preserved by the United States Geological Survey (USGS).
+In the early morning of April 18, 1906, San Francisco was hit by an earthquake with a moment magnitude of about 7.9. The fire in the city burned for three days and nights, leaving about 50,000 people homeless. The photo records the view from the other side after the disaster: looking from the direction of Golden Gate Park, the city's firelight illuminates the sky. When looking at this photo, first look for the distribution of smoke and firelight: the smoke column in the distant view is the city map of the fire; then look at the integrity of the skyline - which buildings are still standing and which are in ruins.
+Lawrence's photo circulated through the USGS archives and was later quoted in publications such as The Atlantic Monthly; it is one of the key images to understand the scale of the 1906 disaster: the compound destruction of earthquake and fire made the "city disappear" a literal fact. Open to the public domain.
+When looking at this photo, first look for the direction of the fire: looking at San Francisco from Marin County, the position of the smoke column corresponds to the burning state of different neighborhoods in the city; then look at the absence of the Golden Gate Bridge - it was only built in 1937, and in 1906 there were only ferries in the Golden Gate Strait.

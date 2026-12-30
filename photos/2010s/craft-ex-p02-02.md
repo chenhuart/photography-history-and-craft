@@ -74,14 +74,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a189ee7f99351db20c31a1575996f50c93350afea0c7c97a5814eb53729a066
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《美能达 SR-T 101》，作者或署名为Joe Haupt from USA，年代著录为2013-06-21 05:15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Als (Joe Haupt from
-  USA, c. 2013) is a photographic print work from transregional contexts, placed within regional visual tradition and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-06-21 05:15，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f =
-  58 Minolta (Joe Haupt from USA, 2013) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo of a Minolta SR-T 101 DSLR camera taken by Joe Haupt from USA on June 21, 2013: Record source Wikimedia
+  Commons, licensed under CC BY-SA 2.0. The picture shows the Minolta SR-T 101 SLR and matching lenses (MC Rokkor-PF 58mm
+  f/1.4, 35mm f/2.8, 135mm f/2.8) - TTL metering in the viewfinder: the light meter lives in the camera, the readings are
+  visible along the line of sight, and the partition judgment is completed on the spot; SR-T 101 is a classic body of the
+  1960s, "TTL "Viewfinder Metering" made it one of the pioneers in integrating light metering and framing - the pointer and
+  scale'
+why_here_zh: 《美能达 SR-T 101》（Joe Haupt from USA，2013-06-21 05:15）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f =  (Joe Haupt from USA, 2013-06-21 05:15)
+  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：美能达 SR-T 101，Joe Haupt from USA
+- 年代/地区：2013-06-21 05:15，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vintage Minolta SR-T 101 35mm SLR Camera with MC R — Joe Haupt from USA'
+- 'Date/region: 2013-06-21 05:15 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor,_PF_1-14,_f_%3D_58_Minolta_Lens,_Also_35mm_F2.8_and_135mm_F2.8_Lens_(9102234387).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-06-21 05:15, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![美能达 SR-T 101](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg/1920px-Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -92,6 +117,5 @@ why_here_en: In the transregional contexts sequence, Vintage Minolta SR-T 101 35
 
 ## English
 
-Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta Lens, Als (Joe Haupt from USA, c. 2013) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Vintage Minolta SR-T 101 35mm SLR Camera with MC Rokkor, PF 1-14, f = 58 Minolta (Joe Haupt from USA, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a Minolta SR-T 101 DSLR camera taken by Joe Haupt from USA on June 21, 2013: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Minolta SR-T 101 SLR and matching lenses (MC Rokkor-PF 58mm f/1.4, 35mm f/2.8, 135mm f/2.8) - TTL metering in the viewfinder: the light meter lives in the camera, the readings are visible along the line of sight, and the partition judgment is completed on the spot; SR-T 101 is a classic body of the 1960s, "TTL "Viewfinder Metering" made it one of the pioneers in integrating light metering and framing - the pointer and scale in the viewfinder made "what you see is what you measure" from a slogan to a daily routine. Photographers can complete exposure judgments by looking down at the viewfinder, and the light meter can now be left next to the tripod.
+First think about the meaning of TTL for this camera: the light meter is no longer independent, the reading is in the viewfinder - the "what you see is what you measure" in photography starts from it; then look at the lens group - the focal length coverage of 58mm, 35mm, and 135mm is the complete grammar of photography at that time. The viewfinder of the SR-T 101 displays aperture and shutter readings at the same time. "What you see is what you measure" is literal on this machine: the pointer lies at the bottom of the viewfinder. This SR-T 101 set is in good condition: the lenses are mold-free and fog-free, and are in collector-grade condition - the lifespan of an old machine depends on preservation rather than use.

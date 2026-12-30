@@ -87,14 +87,42 @@ note: '一帧 2022 年 7 月的影像：韦布空间望远镜首批影像发布�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS1》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Web by NASA (c. 2022)
-  is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The James Webb Space Telescope First Image Release Broadcast July 12,
-  2022 (SVS1 (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A frame of images from July 2022: Part 5 of the media briefing for the release broadcast of the first images
+  from the Webb Space Telescope. The source site record states that it was released on July 12, 2022. The upload date was
+  July 25. The record is attributed to NASA Scientific Visualization Studio and KBR Wyle Services Team. Public domain.
+
+  The fifth part of the briefing enters the second half of the release: moving from deep fields and nebulae to exoplanets
+  and further cosmological issues. NASA split the press conference into six archives, which itself shows the density of information
+  in t'
+why_here_zh: 《The James Webb Space Telescope First Image Release》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The James Webb Space Telescope First Image Release Broadcast July 12,  (NASA, 2022) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The James Webb Space Telescope First Ima，NASA
+- 年代/地区：2022，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The James Webb Space Telescope First Image Release — NASA'
+- 'Date/region: 2022 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_James_Webb_Space_Telescope_First_Image_Release_Broadcast_July_12,_2022_(SVS14180_-_Webb_First_Image_Broadcast_Media_Briefing_Pt_5).png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-cefcf93c-27e15c84.png)
@@ -109,6 +137,7 @@ why_here_en: In the transregional contexts sequence, The James Webb Space Telesc
 
 ## English
 
-The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS14180 - Web by NASA (c. 2022) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, The James Webb Space Telescope First Image Release Broadcast July 12, 2022 (SVS1 (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of images from July 2022: Part 5 of the media briefing for the release broadcast of the first images from the Webb Space Telescope. The source site record states that it was released on July 12, 2022. The upload date was July 25. The record is attributed to NASA Scientific Visualization Studio and KBR Wyle Services Team. Public domain.
+The fifth part of the briefing enters the second half of the release: moving from deep fields and nebulae to exoplanets and further cosmological issues. NASA split the press conference into six archives, which itself shows the density of information in this release - one press conference contains the entire "beginning" of a telescope era. The images are archived in segments, and the audience's review path is therefore designed as a "replay conference".
+The fifth part is followed by the sixth part, and the entire press conference is organized according to the narrative arc of the "telescope era" - from deep fields to nebulae, from stars to planets, the six paragraphs constitute a complete "opening statement."
+When looking at this image, first look for the continuity with the previous frame: the same person, the same screen, different pictures - the "sense of continuity" of the series is the "sense of rhythm" of the press conference.

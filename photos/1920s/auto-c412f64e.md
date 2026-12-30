@@ -87,14 +87,44 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Damascus and environs. Damascus. The main boulevard LOC matpc.00228》，作者或署名为Matson
   Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to Matson Collection, Damascus and environs. Damascus. The main boulevard
-  LOC matpc.00228 uses photographic print to address selected themes imagery in the visual culture of West Asia and North
-  Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Damascus and environs. Damascus. The main boulevard LOC matpc.00228
-  (Matson Collection, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo of the main boulevard in Damascus, circa 1920. From the Matson Photographic Collection
+  of G. Eric and Edith Matson (Library of Congress, no. matpc.00228, negatives on dry glass), public domain via Wikimedia
+  Commons.
+
+  The picture is a street view: a wide main road, street facades and street trees form the main body; the Mattson Collection
+  is famous for its systematic street views. This photo is one of the few records of Damascus, and its location and subject
+  matter have clear archival labels.
+
+  The Mattsons systematically photographed the Middle East and the Mediterranean world'
+why_here_zh: 《Damascus and environs. Damascus. The main boulevar》（Matson Collection，1920）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Damascus and environs. Damascus. The main boulevard LOC matpc.00228 (Matson Collection, 1920) adds a 纪实照片 sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Damascus and environs. Damascus. The mai，Matson Collection
+- 年代/地区：1920，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Damascus and environs. Damascus. The main boulevar — Matson Collection'
+- 'Date/region: 1920 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Damascus_and_environs._Damascus._The_main_boulevard_LOC_matpc.00228.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Damascus and environs. Damascus. The m](https://photo20c.chenhua.net/photos/1920s/auto-c412f64e-2a859ec8.jpg)
@@ -109,6 +139,7 @@ why_here_en: In the West Asia and North Africa sequence, Damascus and environs. 
 
 ## English
 
-Dated around 1920 and attributed to Matson Collection, Damascus and environs. Damascus. The main boulevard LOC matpc.00228 uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Damascus and environs. Damascus. The main boulevard LOC matpc.00228 (Matson Collection, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the main boulevard in Damascus, circa 1920. From the Matson Photographic Collection of G. Eric and Edith Matson (Library of Congress, no. matpc.00228, negatives on dry glass), public domain via Wikimedia Commons.
+The picture is a street view: a wide main road, street facades and street trees form the main body; the Mattson Collection is famous for its systematic street views. This photo is one of the few records of Damascus, and its location and subject matter have clear archival labels.
+The Mattsons systematically photographed the Middle East and the Mediterranean world in the 1920s. These photos are an important archive of urban images at that time. In 1920, at the beginning of the French mandate on Syria, the street renovations of Damascus coexisted with daily life. The lens recorded the modern aspects of an ancient city.
+When looking at this photo, first look at the facades and street trees along the street - the width and greening of a main road record the intensity of urban transformation in the early days of trusteeship; the streets in the photo are the most readable interface of urban power.

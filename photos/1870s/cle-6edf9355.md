@@ -75,13 +75,41 @@ note: '一张 1878–80 年间的蛋白印相照片：「The Kabul River, Jellal
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的蛋白印相文献《The Kabul River, Jellalabad, Scene of the Disaster》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Kabul River, Jellalabad, Scene of the Disaster (John Burke, c. 1878) is a albumen print work from South
-  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为南亚序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878) serves as a
-  albumen print example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'An albumen print from 1878–80: “The Kabul River, Jellalabad, Scene of the Disaster.” Recorded signed as John
+  Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.ll, open CC0 1.0. The source station is recorded
+  in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  Geralabad is located along the Kabul River. The "disaster scene" refers to the destruction that the British army su'
+why_here_zh: 《The Kabul River, Jellalabad, Scene of the Disaster》（John Burke，1878–80）为南亚序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878–80) adds a 蛋白印相 sample to the 南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：The Kabul River, Jellalabad, Scene of th，John Burke
+- 年代/地区：1878–80，南亚
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Kabul River, Jellalabad, Scene of the Disaster — John Burke'
+- 'Date/region: 1878–80 — 南亚'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.ll
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 蛋白印相 sample to the 南亚 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Kabul River, Jellalabad, Scene of the Disaster](https://photo19c.chenhua.net/photos/1870s/cle-6edf9355-f92f1b7c.jpg)
@@ -94,6 +122,6 @@ why_here_en: In the South Asia sequence, The Kabul River, Jellalabad, Scene of t
 
 ## English
 
-The Kabul River, Jellalabad, Scene of the Disaster (John Burke, c. 1878) is a albumen print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, The Kabul River, Jellalabad, Scene of the Disaster (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: “The Kabul River, Jellalabad, Scene of the Disaster.” Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.ll, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: Geralabad is located along the Kabul River. The "disaster scene" refers to the destruction that the British army suffered in this area when they retreated through the Khyber Pass in the First Anglo-Afghan War in 1842. The title marks this place as a scar of military memory. The photographer revisited the place and captured how a river became a container of "events." This is a rare emotional theme in surveying and mapping images: the overprint of topography and history. Albumen printing was the mainstream process for photo reproduction at that time, and the picture has a warm silver-brown tone.
+When looking at this photo, first look at the river: the width and flow direction of the Kabul River in the picture - the point of disaster narrative is that "the scenery has not moved and the story has dispersed": the gap between the calmness of the river bank and the heaviness of the title is the most moving part of this type of image.

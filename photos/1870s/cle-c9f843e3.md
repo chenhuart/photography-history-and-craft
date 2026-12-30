@@ -82,13 +82,42 @@ note: '一张 1870 年的蛋白印相照片，题名《Kadm Villages and Pass, L
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Kadm Villages and Pass, Left of Jumrood》，作者或署名为John Burke，年代著录为1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by John Burke, Kadm Villages and Pass, Left of Jumrood belongs to the visual tradition
-  of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Kadm Villages and Pass, Left of Jumrood (John Burke, 1870) serves as
-  a albumen print example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'An 1870 albumen print titled Kadm Villages and Pass, Left of Jumrood, recorded as John Burke; source: Cleveland
+  Museum of Art (Collection No. 2024.6.g), open CC0 1.0.
+
+  The source website does not provide a description of the scene, but the confirmable information comes from the title and
+  author''s background: Burke was an Irish photographer based in India, and these photos of South Asia belong to his travel
+  records in the 1870s; he later accompanied the British army from 1878 to 1880 to take images of the Second Anglo-Afghan
+  War, and many photos collected in the same batch by the museum belong t'
+why_here_zh: 《Kadm Villages and Pass, Left of Jumrood》（John Burke，1870）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kadm Villages and Pass, Left of Jumrood (John Burke, 1870) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Kadm Villages and Pass, Left of Jumrood，John Burke
+- 年代/地区：1870，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Kadm Villages and Pass, Left of Jumrood — John Burke'
+- 'Date/region: 1870 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.g
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kadm Villages and Pass, Left of Jumrood](https://photo19c.chenhua.net/photos/1870s/cle-c9f843e3-686a582a.jpg)
@@ -105,6 +134,8 @@ why_here_en: In the transregional contexts sequence, Kadm Villages and Pass, Lef
 
 ## English
 
-Created around 1870 by John Burke, Kadm Villages and Pass, Left of Jumrood belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Kadm Villages and Pass, Left of Jumrood (John Burke, 1870) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1870 albumen print titled Kadm Villages and Pass, Left of Jumrood, recorded as John Burke; source: Cleveland Museum of Art (Collection No. 2024.6.g), open CC0 1.0.
+The source website does not provide a description of the scene, but the confirmable information comes from the title and author's background: Burke was an Irish photographer based in India, and these photos of South Asia belong to his travel records in the 1870s; he later accompanied the British army from 1878 to 1880 to take images of the Second Anglo-Afghan War, and many photos collected in the same batch by the museum belong to that group. The words Jumrood and Kadm in the title are both transliterations of place names, pointing to the border area around the Khyber Pass—the photos record the terrain of mountain villages and road junctions.
+Albumen printing was the mainstream process for military and commercial photography at that time, making it easier to make books and archives.
+The value of such images is that they are often among the earliest systematic image records of a region.
+When looking at this photo, first look for the direction of the mountain passes and the distribution of villages, and then think about the purpose of the photo - border geography was part of military and diplomatic intelligence in the 1870s, and the photos are archives.

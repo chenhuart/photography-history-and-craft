@@ -82,12 +82,42 @@ note: '一帧 2007 年的影像：「蓝色弹珠」东半球版，源站著录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble Eastern Hemisphere》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Blue Marble Eastern Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2007，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Blue Marble Eastern Hemisphere (NASA, 2007) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from 2007: The Eastern Hemisphere version of "The Blue Marble." The source station description states
+  that it was synthesized from data from the MODIS instruments of the Terra and Aqua satellites, the Defense Meteorological
+  Satellite Program, the Space Shuttle Endeavor, and the Radarsat Antarctic mapping project. It was completed by scientists
+  and visualization personnel. The date is October 2, 2007. The record is signed Reto Stöckli/NASA, and it is in the public
+  domain.
+
+  The composite map of the eastern and western hemispheres is part of the Twin Blue Marbles project: global satellite'
+why_here_zh: 《Blue Marble Eastern Hemisphere》（NASA，2007）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Blue Marble Eastern Hemisphere (NASA, 2007) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Blue Marble Eastern Hemisphere，NASA
+- 年代/地区：2007，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Blue Marble Eastern Hemisphere — NASA'
+- 'Date/region: 2007 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Blue_Marble_Eastern_Hemisphere.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2007, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2007，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Blue Marble Eastern Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-6bea2f0e-592ccc18.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the transregional contexts sequence, Blue Marble Eastern Hemisph
 
 ## English
 
-Blue Marble Eastern Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Blue Marble Eastern Hemisphere (NASA, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 2007: The Eastern Hemisphere version of "The Blue Marble." The source station description states that it was synthesized from data from the MODIS instruments of the Terra and Aqua satellites, the Defense Meteorological Satellite Program, the Space Shuttle Endeavor, and the Radarsat Antarctic mapping project. It was completed by scientists and visualization personnel. The date is October 2, 2007. The record is signed Reto Stöckli/NASA, and it is in the public domain.
+The composite map of the eastern and western hemispheres is part of the Twin Blue Marbles project: global satellite data is presented in two halves, each 180 degrees longitude. Like the 2007 Western Hemisphere version, this frame is also a "synthesis of a day" rather than a single shot - the more data, the more "complete" the earth is, so complete that it does not require the presence of any camera.
+The value of the Blue Marbles series of images lies in the fact that it liberates the concept of "global" from map projection - the spherical view without distortion is the most intuitive image of the Earth as a planet.
+When looking at this image, first look for the boundary between the Indian Ocean and Australia: the ocean is "homogeneous" in the composite image, while the land is textured - the first impression of the data image.

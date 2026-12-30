@@ -74,14 +74,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 185b84e5aa19b232bd52e242b0741694e4d27403542be923901aec90b4aedd71
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《白羽羽轴微距》，作者或署名为Franz van Duns，年代著录为2021-04-04 12:51:13。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2021 by Franz van Duns, Detail of white dove feather - rhachis with gap between barbs - DSG2101-1
-  - 2021-04-04 (ma belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can
-  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-04-04 12:51:13，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Detail of white dove feather - rhachis with gap between barbs - DSG2101-1
-  - 2021 (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A macro photo taken at noon on April 4, 2021: details of the feather rachis of a white pigeon - the barbs
+  are arranged parallel and the fracture is clear, photographed by Franz van Duns, licensed under CC BY-SA 4.0; the title
+  of the source site fully describes the 3x magnification and high-resolution output.
+
+  The original note reads "the touchstone of output sharpening": the sharpness of macro is the touchstone of output sharpening,
+  and halo has nowhere to hide here. The enlarged details are both under-sharpened and over-sharpened, and must be sharpened
+  according to size before output - screen'
+why_here_zh: 《白羽羽轴微距》（Franz van Duns，2021-04-04 12:51:13）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Detail of white dove feather - rhachis with gap between barbs - DSG210 (Franz van Duns, 2021-04-04 12:51:13)
+  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：白羽羽轴微距，Franz van Duns
+- 年代/地区：2021-04-04 12:51:13，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Detail of white dove feather - rhachis with gap be — Franz van Duns'
+- 'Date/region: 2021-04-04 12:51:13 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_(magnification_ratio_3x_-_HiRes).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-04-04 12:51:13, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![白羽羽轴微距](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg/1920px-Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -96,6 +122,7 @@ why_here_en: In the transregional contexts sequence, Detail of white dove feathe
 
 ## English
 
-Created around 2021 by Franz van Duns, Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021-04-04 (ma belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Detail of white dove feather - rhachis with gap between barbs - DSG2101-1 - 2021 (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A macro photo taken at noon on April 4, 2021: details of the feather rachis of a white pigeon - the barbs are arranged parallel and the fracture is clear, photographed by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site fully describes the 3x magnification and high-resolution output.
+The original note reads "the touchstone of output sharpening": the sharpness of macro is the touchstone of output sharpening, and halo has nowhere to hide here. The enlarged details are both under-sharpened and over-sharpened, and must be sharpened according to size before output - screen sharpness is not equal to print sharpness, and inkjet will eat away a bit of the edge; the boundary between the break of the barbule and the feather rachis is the finest scale to check whether the sharpening is excessive.
+When looking at this macro shot, first look for the break of the barbule: whether the edge of the break is clean and whether there is any white edge - halos and over-sharpening have nowhere to hide in macro, which is the touchstone for output sharpening.
+The boundary between the barbs and the rachis is clearly visible in the 3x magnification picture - the cleanliness of the fracture edge is a direct reading of the sharpening quality, and the scale property of macro is fully established here.

@@ -82,12 +82,42 @@ note: '一张约 1880 年的摄影影像：人物肖像，题名 Zushi Tamiyoshi
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Zushi Tamiyoshi》，作者或署名为作者不详（源站未著录），年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Zushi Tamiyoshi by the attributed maker (c. 1880) is a photographic print work in the regional visual tradition
-  tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Zushi Tamiyoshi (the attributed maker, 1880) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image circa 1880: portrait, titled Zushi Tamiyoshi, author unknown, East Asia; source Wikimedia
+  Commons, public domain.
+
+  The source station record explains the source: This photo is included in the "Photographs of People" compiled by the Imperial
+  Household Agency Sannomaru Shozokan (2015 issue) - that is, the photo album compiled by the emperor in the twelfth year
+  of Meiji (1879), and the photo is circulated as an integral part of this post. The photo album is a systematic compilation
+  of images of figures in the court and cultural circles in the early Meiji period. Each album con'
+why_here_zh: 《Zushi Tamiyoshi》（作者不详（源站未著录），1880）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zushi Tamiyoshi (作者不详（源站未著录）, 1880) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zushi Tamiyoshi，作者不详（源站未著录）
+- 年代/地区：1880，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zushi Tamiyoshi — 作者不详（源站未著录）'
+- 'Date/region: 1880 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zushi_Tamiyoshi.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1880, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zushi Tamiyoshi](https://photo19c.chenhua.net/photos/1880s/auto-2d611cbd-40eb8bb0.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the East Asia sequence, Zushi Tamiyoshi (the attributed maker, 1
 
 ## English
 
-Zushi Tamiyoshi by the attributed maker (c. 1880) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Zushi Tamiyoshi (the attributed maker, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image circa 1880: portrait, titled Zushi Tamiyoshi, author unknown, East Asia; source Wikimedia Commons, public domain.
+The source station record explains the source: This photo is included in the "Photographs of People" compiled by the Imperial Household Agency Sannomaru Shozokan (2015 issue) - that is, the photo album compiled by the emperor in the twelfth year of Meiji (1879), and the photo is circulated as an integral part of this post. The photo album is a systematic compilation of images of figures in the court and cultural circles in the early Meiji period. Each album contains several portraits and has both archival and publishing properties.
+Around 1880, Japanese portrait photography was supported by photo studio craftsmanship. It was a new phenomenon that portrait photos entered official compilations—photography began to assume the traditional function of "preserving images."
+When looking at this photo, first look at the character's clothing and posture - the portrait in the photo post should be upright and clear, and the clothing and expression are all clues to the identity and temperament. The portraits in photo posts are front-facing and clear, in line with the studio tradition of commercial photo studios.

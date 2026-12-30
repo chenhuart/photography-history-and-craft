@@ -82,12 +82,44 @@ note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧。摄影�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg burning》，作者或署名为Gus Pasquerella，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hindenburg burning by Gus Pasquerella (c. 1937) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hindenburg burning (Gus Pasquerella, 1937) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A press photo from May 6, 1937: Hindenburg burning. Photograph by Gus Pasquarella; Source site description:
+  Airship Hindenburg (LZ 129) caught fire at Naval Air Station Lakehurst, New Jersey, May 6, 1937. Image sourced from U.S.
+  Navy website archive circulation. Open domain via Wikimedia Commons.
+
+  The main subject of the picture is a burning airship: flames, hull structure and site environment constitute the scene;
+  Gus Pasquarella''s Hindenburg photos are famous for their on-site perspective, and this one records the state of the hull
+  during the fire stage.
+
+  The Hindenburg disaster occurred on Ma'
+why_here_zh: 《Hindenburg burning》（Gus Pasquerella，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hindenburg burning (Gus Pasquerella, 1937) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hindenburg burning，Gus Pasquerella
+- 年代/地区：1937，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hindenburg burning — Gus Pasquerella'
+- 'Date/region: 1937 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hindenburg_burning.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hindenburg burning](https://photo20c.chenhua.net/photos/1930s/auto-a6bd4501-ae0ff0f5.jpg)
@@ -102,6 +134,7 @@ Pasquarella 的兴登堡照片以现场视角著称，这张记录的是起火�
 
 ## English
 
-Hindenburg burning by Gus Pasquerella (c. 1937) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Hindenburg burning (Gus Pasquerella, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from May 6, 1937: Hindenburg burning. Photograph by Gus Pasquarella; Source site description: Airship Hindenburg (LZ 129) caught fire at Naval Air Station Lakehurst, New Jersey, May 6, 1937. Image sourced from U.S. Navy website archive circulation. Open domain via Wikimedia Commons.
+The main subject of the picture is a burning airship: flames, hull structure and site environment constitute the scene; Gus Pasquarella's Hindenburg photos are famous for their on-site perspective, and this one records the state of the hull during the fire stage.
+The Hindenburg disaster occurred on May 6, 1937; archival collections at the U.S. Naval Base Lakehurst illustrate the military's involvement in documenting the disaster; Pasquarella's series of photographs form the core of the Hindenburg Image Archive and are cross-referenced with other editions from the same collection.
+Pasquarella's Hindenburg photo is famous for its on-site perspective. This photo records the state of the hull during the fire stage; the archival collection of the US Navy Lakehurst Base illustrates the military's involvement in recording the disaster, and the series of photos are referenced for each other. When looking at this photo, first look for the relationship between the flame and the hull—the structural state of the fire stage; the fire in a photo is a visual testimony of the end of the airship era.

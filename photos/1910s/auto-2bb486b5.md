@@ -76,14 +76,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918》，作者或署名为State
   Library of Queensland，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by State Library of Queensland, StateLibQld 2 240950 Hubmobile Red Cross ambulance with
-  driver, ca. 1918 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can
-  be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the
-  source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918
-  (State Library of Queensland, 1918) serves as a photographic print example of landscape imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1918, of a Haberford Red Cross ambulance and driver. In the John Oxley Library,
+  State Library of Queensland, accession number StateLibQld 2 240950, from Wikimedia Commons, public domain. During World
+  War I, the Red Cross ambulance system introduced automobiles into the evacuation of casualties: the vehicles were modified
+  into ambulance platforms that could carry personnel, and drivers and volunteers formed a transportation network. This photo
+  records exactly this combination of ambulance vehicles and drivers, and is a cross-image between vehicle archives and ambulanc'
+why_here_zh: 《StateLibQld 2 240950 Hubmobile Red Cross ambulance》（State Library of Queensland，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 19 (State Library of Queensland, 1918) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 2 240950 Hubmobile Red Cross，State Library of Queensland
+- 年代/地区：1918，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 2 240950 Hubmobile Red Cross ambulance — State Library of Queensland'
+- 'Date/region: 1918 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_2_240950_Hubmobile_Red_Cross_ambulance_with_driver,_ca._1918.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 2 240950 Hubmobile Red Cro](https://photo20c.chenhua.net/photos/1910s/auto-2bb486b5-89a8bd7b.jpg)
@@ -92,6 +118,4 @@ why_here_en: In the transregional contexts sequence, StateLibQld 2 240950 Hubmob
 
 ## English
 
-Created around 1918 by State Library of Queensland, StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, StateLibQld 2 240950 Hubmobile Red Cross ambulance with driver, ca. 1918 (State Library of Queensland, 1918) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1918, of a Haberford Red Cross ambulance and driver. In the John Oxley Library, State Library of Queensland, accession number StateLibQld 2 240950, from Wikimedia Commons, public domain. During World War I, the Red Cross ambulance system introduced automobiles into the evacuation of casualties: the vehicles were modified into ambulance platforms that could carry personnel, and drivers and volunteers formed a transportation network. This photo records exactly this combination of ambulance vehicles and drivers, and is a cross-image between vehicle archives and ambulance system records at that time. The photographs at the State Library of Queensland are part of the digitized local collection and are mostly silver halide prints. When looking at this photo, first look for the vehicle's brand logo and body painting - the position and size of the red cross mark were how ambulance vehicles were identified at that time; then look at the driver's sitting posture and the state of the vehicle, which are the daily use of this ambulance tool.

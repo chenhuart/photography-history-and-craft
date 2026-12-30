@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Original daguerreotype by Augustus Washington , photo by Rufus Anson
+  date_original: circa 1851 date QS:P571,+1851-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1851
+  license: Public domain
+  object_name: Joseph Jenkins Roberts
+  description: Joseph Jenkins Roberts , the first and seventh president of Liberia.
 ---
 
 ## 中文

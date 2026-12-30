@@ -79,12 +79,41 @@ note: '一帧 1986 年 1 月 28 日的航天影像：「挑战者号」从肯尼
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1986 by NASA, STS-51-L belongs to the visual tradition of transregional contexts and is rendered
-  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-51-L (NASA, 1986) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image on January 28, 1986: "Challenger" lifted off from launch pad 39B at the Kennedy
+  Space Center, and the STS-51-L mission began. The record is signed by NASA, sourced from Wikimedia Commons, public domain.
+
+  It was Challenger''s final launch: minutes later, the spacecraft broke apart during liftoff, killing all seven crew members.
+  There is only one sentence in the source station recording, but the weight of this sentence exceeds any description - the
+  launch scene and the explosion scene were from the same day and the same live broadcast, with only 73 seconds between them.'
+why_here_zh: 《STS-51-L》（NASA，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: STS-51-L (NASA, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-51-L，NASA
+- 年代/地区：1986-01-28，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-51-L — NASA'
+- 'Date/region: 1986-01-28 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-51-L.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-51-L](https://photo20c.chenhua.net/photos/1980s/auto-687fce3e-c1f7254e.jpg)
@@ -98,6 +127,7 @@ why_here_en: In the transregional contexts sequence, STS-51-L (NASA, 1986) serve
 
 ## English
 
-Created around 1986 by NASA, STS-51-L belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, STS-51-L (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image on January 28, 1986: "Challenger" lifted off from launch pad 39B at the Kennedy Space Center, and the STS-51-L mission began. The record is signed by NASA, sourced from Wikimedia Commons, public domain.
+It was Challenger's final launch: minutes later, the spacecraft broke apart during liftoff, killing all seven crew members. There is only one sentence in the source station recording, but the weight of this sentence exceeds any description - the launch scene and the explosion scene were from the same day and the same live broadcast, with only 73 seconds between them. This frame of image therefore becomes a testimony of "beginning": it records the most ordinary start of humankind's space mission before the disaster.
+When looking at this image, first remember the timeline: there are only 73 seconds from this frame to the disintegration - half of the meaning of the image is in the frame and half is outside the frame.
+Supplement: The launch tower and smoke plume are clear in the picture, the fuselage is just leaving the launch pad, and the background is the morning sky; the frame is from NASA archives, taken in the early days after the launch on January 28, 1986, and is the first frame of the STS-51-L mission.

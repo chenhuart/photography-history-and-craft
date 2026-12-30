@@ -73,14 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a44e9f4985efaa3eb168122a5f0f892a10da826ae34309ec1a37b0d7eb4177d3
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 L-308S 测光表》，作者或署名为Wolfgang Lonien from Moerfelden-Walldorf，年代著录为2012-02-18 09:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from Moerfelden-Walldorf, Germany, c. 2012)
-  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2012-02-18 09:48，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from
-  Moerfelden-Walldorf, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo of a light meter taken on February 18, 2012: Sekonic L-308S digital light meter, photographed by
+  Wolfgang Lonien from Morfeld-Walldorf, Germany, licensed under CC BY-SA 2.0; the title of the source site is "Sekonic L-308S
+  digital light meter".
+
+  The reading of the original note is "the mode determines the meaning of the reading": one-click switching between center-weighted
+  and spot metering - the selection of the metering mode directly changes the meaning of the reading. In the metering mode,
+  the evaluative metering looks at the overall situation, the center-weighted metering looks at th'
+why_here_zh: 《世光 L-308S 测光表》（Wolfgang Lonien from Moerfel，2012-02-18 09:48）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from Moerfelden-Wal, 2012-02-18 09:48) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：世光 L-308S 测光表，Wolfgang Lonien from Moerfelde
+- 年代/地区：2012-02-18 09:48，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sekonic L-308S Flashmate digital light meter.jpg — Wolfgang Lonien from Moerfelden-Wal'
+- 'Date/region: 2012-02-18 09:48 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sekonic_L-308S_Flashmate_digital_light_meter.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-02-18 09:48, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -98,6 +124,8 @@ L-308S 是数字测光表的代表型号，一键切换中央重点与点测。
 
 ## English
 
-Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from Moerfelden-Walldorf, Germany, c. 2012) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Sekonic L-308S Flashmate digital light meter.jpg (Wolfgang Lonien from Moerfelden-Walldorf, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a light meter taken on February 18, 2012: Sekonic L-308S digital light meter, photographed by Wolfgang Lonien from Morfeld-Walldorf, Germany, licensed under CC BY-SA 2.0; the title of the source site is "Sekonic L-308S digital light meter".
+The reading of the original note is "the mode determines the meaning of the reading": one-click switching between center-weighted and spot metering - the selection of the metering mode directly changes the meaning of the reading. In the metering mode, the evaluative metering looks at the overall situation, the center-weighted metering looks at the center, and the spot metering looks at small areas; the dual-pointer metering meter indicates the aperture and shutter combination respectively, and the mode differences are clearly visible on the dial. If you choose the wrong mode, no matter how accurate the reading is, it will be in vain.
+L-308S is a representative model of digital light meter, which can switch between center-weighted and spot measurement with one click.
+When looking at this watch, first distinguish the pointer and mode: where is the switch key between center focus and spot measurement, and which mode the reading falls on - only when reading in the correct mode can the reading be correct.
+The watch body and dials are fully presented on the screen, and the position of the mode switching key is discernible - the interface language of the digital light meter can be read directly from this watch.

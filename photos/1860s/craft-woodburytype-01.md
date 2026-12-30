@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1d5e46b7310cd1983ee901c121494548114f3110289c07e58054843658b02948
 description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《波德莱尔 woodburytype 肖像》，作者或署名为Étienne Carjat，年代著录为circa 1862 date QS:P571,+1862-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, c. 1862) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件印刷品样本，年代著录为circa 1862 date QS:P571,+1862-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, 1862)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An 1862 portrait of Charles Baudelaire (woodburytype version) by the French photographer Étienne Carjaillo:
+  Record source Wikimedia Commons, Public Domain. In the picture, Baudelaire sits sideways, his eyes slanted, with a gloomy
+  and keen expression - this face later became the standard image of the poet in "Flowers of Evil" and is one of the most
+  famous portraits of literary figures in the history of photography. Karlja was an "imager" in the Parisian literary world
+  in the 19th century. He took a large number of portraits of his contemporary poets and painters. For the first time, photography'
+why_here_zh: 《波德莱尔 woodburytype 肖像》（Étienne Carjat，circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279)
+  adds a 印刷品 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：波德莱尔 woodburytype 肖像，Étienne Carjat
+- 年代/地区：circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279，欧洲
+- 媒介/来源：印刷品，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Étienne Carjat, Portrait of Charles Baudelaire, ci — Étienne Carjat'
+- 'Date/region: circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279 — 欧洲'
+- 'Medium/source: 印刷品 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat,_Portrait_of_Charles_Baudelaire,_circa_1862.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279, for
+  comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![波德莱尔 woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -88,6 +113,5 @@ why_here_en: In the Europe sequence, Étienne Carjat, Portrait of Charles Baudel
 
 ## English
 
-Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, c. 1862) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg (Étienne Carjat, 1862) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1862 portrait of Charles Baudelaire (woodburytype version) by the French photographer Étienne Carjaillo: Record source Wikimedia Commons, Public Domain. In the picture, Baudelaire sits sideways, his eyes slanted, with a gloomy and keen expression - this face later became the standard image of the poet in "Flowers of Evil" and is one of the most famous portraits of literary figures in the history of photography. Karlja was an "imager" in the Parisian literary world in the 19th century. He took a large number of portraits of his contemporary poets and painters. For the first time, photography became a public memory machine in the literary circle. The woodburytype was the highest-quality photographic plate printing process in the 1860s and 1870s: a gelatin relief plate was used to transfer ink, with continuous tones and no dots, and could faithfully restore every gray level of the negative. Using it to print portraits of poets was equivalent to using the most sophisticated language of the time to take photos of literature.
+First look at the distribution of light and shadow in this portrait: the dark background swallows up the shoulders below, and the face and hands are the only bright parts - the continuous tones of the woodblock printing process make this transition between light and dark without any sense of steps; look at the eyes again - Kalja is best at capturing the sense of confrontation in the literati.

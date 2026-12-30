@@ -39,6 +39,9 @@ chapters:
     caption: 威廉·赫歇尔 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 77
+quality_reviewed: '2026-12-30'
 ---
 
 弗里德里希·威廉·赫歇尔爵士，FRS，KH（德语：Friedrich Wilhelm Herschel，英语：Frederick William Herschel，1738年11月15日—1822年8月25日），出生于德国汉诺威，英国天文学家及音乐家，曾作出多项天文发现，包括天王星等。被誉为“恒星天文学之父”。 威廉·赫歇尔生于属于神圣罗马帝国中汉诺威选侯国的汉诺威，赫歇尔家中共有十兄弟姐妹，但其中四个早夭。当时，汉诺威王朝与英国组成共主邦联。1757年，威廉·赫歇尔参加的乐团被派到英国。威廉·赫歇尔很快便学懂英语，并在19岁那年将原来的德名文字Friedrich Wilhelm Herschel英语化为Frederick William Herschel。

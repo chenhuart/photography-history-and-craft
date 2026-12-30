@@ -43,7 +43,7 @@ note: '这是主题锚 2010-03-11「2011 年日本东北地方太平洋近海地
 
 
   看这张图先找红色区域：海啸洪水在卫星图上的颜色，就是它退去后留下的沉积与破坏范围——一场海啸的长度，用卫星图量最准：卫星照片的价值，在于它把灾难变成一份「地图」。'
-record_class: map_or_document
+record_class: photograph
 record_class_confidence: high
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 2011年日本東北地方太平洋近海地震
@@ -51,12 +51,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: af31c09a5b280c88a54bc327215c5a2ebd23820861d9c561f7757eb0eee06f86
 description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 2》，作者或署名为Jesse Allen and Robert Simmon，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, c. 2010) is a photography work from the world, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2010-03-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
+  Second theme: Another historical clue from the same day.
+
+  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred
+  from the file name, it is a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake
+  and tsunami - a disaster comparison map produced by NASA''s Earth Observatory (EO). Recorded as Jesse Allen and Robert Simmon,
+  public domain.
+
+  The relationship between the two is direct'
+why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 2》（Jesse Allen and Robert Simmo，2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010-03-11) adds a 摄影 sample to the 世界 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：2011年日本東北地方太平洋近海地震 · 影像 2，Jesse Allen and Robert Simmon
+- 年代/地区：2010-03-11，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 2011年日本東北地方太平洋近海地震 · 影像 2 — Jesse Allen and Robert Simmon'
+- 'Date/region: 2010-03-11 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:2011_Earthquake_and_Tsunami_near_Sendai,_Japan.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -103,6 +133,26 @@ why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海
 
 ## English
 
-2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, c. 2010) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred from the file name, it is a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake and tsunami - a disaster comparison map produced by NASA's Earth Observatory (EO). Recorded as Jesse Allen and Robert Simmon, public domain.
+The relationship between the two is direct: the earthquake on March 11, 2011 triggered a tsunami, and the Sendai Plain was flooded; this picture is a post-disaster satellite image, and the red and white color blocks are the tsunami alluvial areas - the theme anchor describes the earthquake, and this picture describes the ground evidence left by the tsunami.
+Topic anchor 2010-03-11 is the record ownership date and the image belongs to the 2011 Disaster Satellite Record.
+When looking at this picture, first look for the red area: the color of the tsunami flood on the satellite picture is the scope of sedimentation and damage left after it recedes - the length of a tsunami, which can be measured most accurately using satellite pictures.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred from the file name, it is a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake and tsunami - a disaster comparison map produced by NASA's Earth Observatory (EO). Recorded as Jesse Allen and Robert Simmon, public domain.
+The relationship between the two is direct: the earthquake on March 11, 2011 triggered a tsunami, and the Sendai Plain was flooded; this picture is a post-disaster satellite image, and the red and white color blocks are the tsunami alluvial areas - the theme anchor describes the earthquake, and this picture describes the ground evidence left by the tsunami.
 
-In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 2 (Jesse Allen and Robert Simmon, 2010) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Topic anchor 2010-03-11 is the record ownership date and the image belongs to the 2011 Disaster Satellite Record.
+When looking at this picture, first look for the red area: the color of the tsunami flood on the satellite picture is the scope of sedimentation and damage left after it recedes - the length of a tsunami, which can be measured most accurately using satellite pictures.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred from the file name, it is a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake and tsunami - a disaster comparison map produced by NASA's Earth Observatory (EO). Recorded as Jesse Allen and Robert Simmon, public domain.
+The relationship between the two is direct: the earthquake on March 11, 2011 triggered a tsunami, and the Sendai Plain was flooded; this picture is a post-disaster satellite image, and the red and white color blocks are the tsunami alluvial areas - the theme anchor describes the earthquake, and this picture describes the ground evidence left by the tsunami.
+Topic anchor 2010-03-11 is the record ownership date and the image belongs to the 2011 Disaster Satellite Record.
+When looking at this picture, first look for the red area: the color of the tsunami flood on the satellite picture is the scope of sedimentation and damage left after it recedes - the length of a tsunami, which can be measured most accurately using satellite pictures.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Inferred from the file name, it is a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake and tsunami - a disaster comparison map produced by NASA's Earth Observatory (EO). Recorded as Jesse Allen and Robert Simmon, public domain.
+The relationship between the two is direct: the earthquake on March 11, 2011 triggered a tsunami, and the Sendai Plain was flooded; this picture is a post-disaster satellite image, and the red and white color blocks are the tsunami alluvial areas - the theme anchor describes the earthquake, and this picture describes the ground evidence left by the tsunami.
+
+Topic anchor 2010-03-11 is the record ownership date and the image belongs to the 2011 Disaster Satellite Record.
+When looking at this picture, first look for the red area: the color of the tsunami flood on the satellite picture is the scope of sedimentation and damage left after it recedes - the length of a tsunami, which can be measured most accurately using satellite pictures.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake": Judging from the file name, it takes a satellite image (processed by Jesse Allen and Robert Simmon) near Sendai after the 2011 earthquake and tsunami - a disaster comparison map produced by NASA's Earth Observatory (EO), which is a satellite record. Recorded as Jesse Allen and Robert Simmon, public domain.
+The relationship between the two is direct: the earthquake on March 11, 2011 triggered a tsunami, and the Sendai Plain was flooded; this picture is a post-disaster satellite image, and the red and white color blocks are the tsunami alluvial areas - the theme anchor describes the earthquake, and this picture describes the ground evidence left by the tsunami: The value of satellite photos lies in that it turns the "submerged range" into readable colors.
+The topic anchor 2010-03-11 is the record ownership date, and the image belongs to the 2011 disaster satellite record and is included as evidence of the scope of the disaster.
+When looking at this picture, first look for the red area: The color of the tsunami flood on the satellite image is the scope of sedimentation and destruction left after it recedes - the length of a tsunami can be measured most accurately using satellite images: the value of satellite photos lies in turning the disaster into a "map".

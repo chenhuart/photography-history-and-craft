@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102》，作者或署名为No 5
   Army Film & Photographic Unit, Maph，年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1944 by No 5 Army Film & Photographic Unit, Mapham J, D-day - British Forces during the Invasion
-  of Normandy 6 June 1944 B5102 belongs to the visual tradition of Europe and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 (No 5 Army Film
-  & Photographic Unit, Maph, 1944) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo of Normandy on June 6, 1944: At about 0840 in the early morning of D-Day, commandos of
+  the British 1st Special Marine Brigade approached the "Queen Red" beach in the Sword area; on the beach ahead, Sherman DD
+  tanks of the 13th/18th Royal Hussars Regiment and special armored vehicles of the 79th Armored Division were assembling.
+  Record signed by Sgt Mapham J, 5th Army Film and Photography Unit, British Army. Image is in the Imperial War Museum Collection
+  (No. B 5102) and is in the public domain via Wikimedia Commons.
+
+  In the early morning of D-Day, British and Canadian troops'
+why_here_zh: 《D-day - British Forces during the Invasion of Norm》（No 5 Army Film & Photographi，1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: D-day - British Forces during the Invasion of Normandy 6 June 1944 B51 (No 5 Army Film & Photographic Unit,,
+  1944) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：D-day - British Forces during the Invasi，No 5 Army Film & Photographic '
+- 年代/地区：1944，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: D-day - British Forces during the Invasion of Norm — No 5 Army Film & Photographic Unit,'
+- 'Date/region: 1944 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:D-day_-_British_Forces_during_the_Invasion_of_Normandy_6_June_1944_B5102.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![D-day - British Forces during the Inva](https://photo20c.chenhua.net/photos/1940s/auto-c9bb727b-30748760.jpg)
@@ -107,6 +135,6 @@ D 日凌晨，英加部队在剑滩与居诺滩方向登陆；DD（Duplex Drive�
 
 ## English
 
-Created around 1944 by No 5 Army Film & Photographic Unit, Mapham J, D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, D-day - British Forces during the Invasion of Normandy 6 June 1944 B5102 (No 5 Army Film & Photographic Unit, Maph, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Normandy on June 6, 1944: At about 0840 in the early morning of D-Day, commandos of the British 1st Special Marine Brigade approached the "Queen Red" beach in the Sword area; on the beach ahead, Sherman DD tanks of the 13th/18th Royal Hussars Regiment and special armored vehicles of the 79th Armored Division were assembling. Record signed by Sgt Mapham J, 5th Army Film and Photography Unit, British Army. Image is in the Imperial War Museum Collection (No. B 5102) and is in the public domain via Wikimedia Commons.
+In the early morning of D-Day, British and Canadian troops landed in the direction of Sword Beach and Juno Beach; the DD (Duplex Drive) Sherman tank was a specialized model that could be floated, operated by the 79th Armored Division, and used to provide direct firepower when seizing the beach. This batch of photos comes from the photography team accompanying the army and records the density of equipment on the beach of the first wave of landings - before the assault boats have even landed on the beach, tanks have already gathered on the beach - this is how equipment landed first.
+When looking at this photo, first look at the beachhead assembly: the arrangement of DD tanks and armored vehicles, the direction of the commando advance—all the belongings of the first wave of landing are all in the camera.

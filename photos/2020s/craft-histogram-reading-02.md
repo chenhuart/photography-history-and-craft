@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 98b429485b5276cce72b31b49105b1b48c326747120f1475922b4456bd831393
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《手持引闪器设置屏》，作者或署名为Shixart1985，年代著录为2020-05-05 16:51:18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg (Shixart1985, c.
-  2020) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the
-  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-05-05 16:51:18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Detailed view of a camera flash trigger held in hand with settings displayed
-  on  (Shixart1985, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo taken on the afternoon of May 5, 2020: the setting screen of a handheld flash trigger, photographed
+  by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Details of a handheld camera flash trigger, settings
+  displayed on the screen."
+
+  The reading of the original note is "replace the feeling with the reading": the parameter screen is the same as the histogram,
+  both replace the "feeling" with the "reading", and the exposure judgment will now be based on evidence. The histogram is
+  an objective reading of exposure: the left end is the shadow, the right end is the highlig'
+why_here_zh: 《手持引闪器设置屏》（Shixart1985，2020-05-05 16:51:18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Detailed view of a camera flash trigger held in hand with settings dis (Shixart1985, 2020-05-05 16:51:18) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：手持引闪器设置屏，Shixart1985
+- 年代/地区：2020-05-05 16:51:18，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Detailed view of a camera flash trigger held in ha — Shixart1985'
+- 'Date/region: 2020-05-05 16:51:18 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-05-05 16:51:18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Detailed view of a camera f
 
 ## English
 
-Detailed view of a camera flash trigger held in hand with settings displayed on screen.jpg (Shixart1985, c. 2020) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Detailed view of a camera flash trigger held in hand with settings displayed on  (Shixart1985, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of May 5, 2020: the setting screen of a handheld flash trigger, photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Details of a handheld camera flash trigger, settings displayed on the screen."
+The reading of the original note is "replace the feeling with the reading": the parameter screen is the same as the histogram, both replace the "feeling" with the "reading", and the exposure judgment will now be based on evidence. The histogram is an objective reading of exposure: the left end is the shadow, the right end is the highlight, and the peak on the right indicates adequate exposure (under the premise of not overexposing); the parameter screen of the flash trigger turns the output and channels into readable numbers - the exposure judgment changes from "it looks right" to "the reading is right".
+When looking at this parameter screen, first look for the reading: the output gear, channel, and group are all on the screen - the parameter screen is the same as the histogram. Only by replacing the feeling with the reading can the judgment be based.
+The setting items on the flash trigger screen occupy a central position in the screen - the output gears, channels and groups are arranged in numerical form, which is the embodiment of the phrase "replace feelings with readings" on the equipment.

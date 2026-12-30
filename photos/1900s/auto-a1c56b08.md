@@ -78,13 +78,42 @@ note: '一张 1900 年的明信片：突尼斯凯鲁万大清真寺庭院里的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Wells - Mosque of Kairouan - Postcard 1900》，作者或署名为Orientalist，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Orientalist, Wells - Mosque of Kairouan - Postcard 1900 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wells - Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1900 postcard: Well in the courtyard of the Great Mosque in Kairouan, Tunisia. Recorded as Orientalist
+  (a customary signature for Orientalist-themed postcards), from Wikimedia Commons, public domain.
+
+  The source is brief: Well in the courtyard of the Great Mosque of Kairouan, postcard from 1900. Kairouan is one of the oldest
+  towns in North Africa, with its great mosque dating from the 9th century and a well in its courtyard that has served for
+  centuries as ablution before prayers—an accepted configuration of Islamic architecture. Postcards were standardized tourist
+  souvenirs at the turn of th'
+why_here_zh: 《Wells - Mosque of Kairouan - Postcard 1900》（Orientalist，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wells - Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) adds a 明信片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wells - Mosque of Kairouan - Postcard 19，Orientalist
+- 年代/地区：1900，跨地域
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wells - Mosque of Kairouan - Postcard 1900 — Orientalist'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wells_-_Mosque_of_Kairouan_-_Postcard_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wells - Mosque of Kairouan - Postcard 1900](https://photo20c.chenhua.net/photos/1900s/auto-a1c56b08-ebd8ae41.jpg)
@@ -95,6 +124,5 @@ why_here_en: In the transregional contexts sequence, Wells - Mosque of Kairouan 
 
 ## English
 
-Dated around 1900 and attributed to Orientalist, Wells - Mosque of Kairouan - Postcard 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Wells - Mosque of Kairouan - Postcard 1900 (Orientalist, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 postcard: Well in the courtyard of the Great Mosque in Kairouan, Tunisia. Recorded as Orientalist (a customary signature for Orientalist-themed postcards), from Wikimedia Commons, public domain.
+The source is brief: Well in the courtyard of the Great Mosque of Kairouan, postcard from 1900. Kairouan is one of the oldest towns in North Africa, with its great mosque dating from the 9th century and a well in its courtyard that has served for centuries as ablution before prayers—an accepted configuration of Islamic architecture. Postcards were standardized tourist souvenirs at the turn of the century: printed landscapes with a few inscriptions, compressing distant religious spaces into a size that could be mailed. When looking at this card, first look for the relative positions of the courtyard and the well, and then think about the scene of the purification ceremony - water is both a facility and a part of the ceremony in the picture. At the turn of the century, Tunisia was a French protectorate, and the postcard industry was at its peak: European tourists packed up mosques, markets and wells from North Africa and sent them home. Such images document the commodification of sacred landscapes and leave a mark on what religious spaces look like under the tourist gaze. When looking at this card, first look for the relationship between the wellhead and the courtyard paving - water is never just a project in Islamic architecture.

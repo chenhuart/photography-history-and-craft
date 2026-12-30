@@ -81,13 +81,42 @@ note: '一张 1965 年 6 月 7 日的航天影像：双子星 4 号宇航员被�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)》，作者或署名为NASA，年代著录为1965-06-07。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) by NASA (c. 1965) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-07，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image from June 7, 1965: Gemini 4 astronauts are hoisted onto the deck of the USS Wasp - the flotation
+  collar is still attached to the spacecraft during recovery, in the Atlantic Ocean recovery area, black and white image.
+  Image number S65-19532, recorded attribution NASA Johnson Space Center, public domain via Wikimedia Commons.
+
+  Gemini 4 splashed down in the Atlantic Ocean on June 7, 1965. The recovery fleet hoisted the spacecraft onto the deck of
+  the aircraft carrier USS Wasp; the flotation collar was filled with water to make the cockpit float on the water, and the
+  recovery operatio'
+why_here_zh: 《RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-195》（NASA，1965-06-07）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965-06-07) adds a 航天影像 sample to the 太空 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTI，NASA
+- 年代/地区：1965-06-07，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-195 — NASA'
+- 'Date/region: 1965-06-07 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:RECOVERY_-_GEMINI-TITAN_%28GT%29-4_-_ATLANTIC_%28s65-19532%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-07, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-07，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532)](https://photo20c.chenhua.net/photos/1960s/auto-d4dd6868-04fc2a38.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, RECOVERY - GEMINI-TITAN (GT
 
 ## English
 
-RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) by NASA (c. 1965) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, RECOVERY - GEMINI-TITAN (GT)-4 - ATLANTIC (s65-19532) (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from June 7, 1965: Gemini 4 astronauts are hoisted onto the deck of the USS Wasp - the flotation collar is still attached to the spacecraft during recovery, in the Atlantic Ocean recovery area, black and white image. Image number S65-19532, recorded attribution NASA Johnson Space Center, public domain via Wikimedia Commons.
+Gemini 4 splashed down in the Atlantic Ocean on June 7, 1965. The recovery fleet hoisted the spacecraft onto the deck of the aircraft carrier USS Wasp; the flotation collar was filled with water to make the cockpit float on the water, and the recovery operation began immediately. This photo is the final image of the mission: at the end of the four-day flight, the astronauts were hoisted back to the ship.
+When looking at this image, first look at the sling and collar: the position where the cockpit is hoisted, and the shape of the floating collar - the final action of a splashdown recovery was filmed on this sling; the collar is still connected to the spacecraft, indicating that the recovery operation is being completed. The black and white image is the final record of the mission. The four-day flight ended on the deck. The recovery ship is the Wasp, and an aircraft carrier is the sea base for recovery.

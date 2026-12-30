@@ -78,13 +78,42 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅照片：《上喜马拉�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View on the New Road Near Rogi》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Upper Himmalayahs. View on the New Road Near Rogi by Samuel Bourne (c. 1863) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne,
-  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph of the Himalayas taken between 1863 and 1870: "Upper Himalayas." The Upper Himmalayahs. View
+  on the New Road Near Rogi. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the
+  Cleveland Museum of Art, accession number 2024.5.20, open under CC0.
+
+  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a landscape
+  of a section of the mountain road near Rogi: the road, hillsides and distant mountains form a typical composition of travel
+  images. Rogi is the name of a place on the Himalaya'
+why_here_zh: 《The Upper Himmalayahs. View on the New Road Near R》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Upper Himmalayahs. View on the New R，Samuel Bourne
+- 年代/地区：1863–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Upper Himmalayahs. View on the New Road Near R — Samuel Bourne'
+- 'Date/region: 1863–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.20
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Upper Himmalayahs. View on the New Road Near Rogi](https://photo19c.chenhua.net/photos/1860s/cle-8e94a03a-0c9c8170.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. View
 
 ## English
 
-The Upper Himmalayahs. View on the New Road Near Rogi by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, The Upper Himmalayahs. View on the New Road Near Rogi (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the Himalayas taken between 1863 and 1870: "Upper Himalayas." The Upper Himmalayahs. View on the New Road Near Rogi. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.20, open under CC0.
+The source site does not include a separate description of the scene; from the title, we can tell that the scene is a landscape of a section of the mountain road near Rogi: the road, hillsides and distant mountains form a typical composition of travel images. Rogi is the name of a place on the Himalayan trail that appears in the captions of Bourne's albums. Judging from the age, this picture is mostly an albumen print.
+The opening of the Himalayan trails in the 1860s made travel photography possible: photographers traveled deep into the mountains along trade routes and post roads, and their photos documented the scale of the roadworks and the ruggedness of the mountains. CC0 means the photo can be freely downloaded and reused.
+When looking at this photo, first look for traces of the road: where the road turns and where the slope protection is reinforced; then look at the vegetation and rocks on the hillside - the background of the mountain road photo will always be evidence of the mutual transformation of man and the mountain.

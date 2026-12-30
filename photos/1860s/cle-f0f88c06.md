@@ -75,12 +75,42 @@ note: '一张约 1865 年的欧洲纪实照片：法国杜菲尼河（Doufine）
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pont-de-Buis, on the Doufine, France》，作者或署名为Jules DuClos，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1865 and attributed to Jules DuClos, Pont-de-Buis, on the Doufine, France uses photographic print
-  to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Pont-de-Buis, on the Doufine, France (Jules DuClos, 1865) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A European documentary photo circa 1865: Pont-de-Buis on the Doufine River in France. Attributed to French
+  photographer Jules DuClos (1824–1879), now in the collection of the Cleveland Museum of Art (No. 1996.242), open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. In France in the
+  1860s, bridges and rivers were the most classic subjects of landscape photography: bridges are man-made order, and rivers
+  are natural flows. The two in the same frame create tension in the picture - the bridge connects the two banks, and the
+  river'
+why_here_zh: 《Pont-de-Buis, on the Doufine, France》（Jules DuClos，c. 1865）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pont-de-Buis, on the Doufine, France (Jules DuClos, c. 1865) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pont-de-Buis, on the Doufine, France，Jules DuClos
+- 年代/地区：c. 1865，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Pont-de-Buis, on the Doufine, France — Jules DuClos'
+- 'Date/region: c. 1865 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.242
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1865, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1865，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pont-de-Buis, on the Doufine, France](https://photo19c.chenhua.net/photos/1860s/cle-f0f88c06-7d6b4d9f.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the Europe sequence, Pont-de-Buis, on the Doufine, France (Jules
 
 ## English
 
-Dated around 1865 and attributed to Jules DuClos, Pont-de-Buis, on the Doufine, France uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Pont-de-Buis, on the Doufine, France (Jules DuClos, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A European documentary photo circa 1865: Pont-de-Buis on the Doufine River in France. Attributed to French photographer Jules DuClos (1824–1879), now in the collection of the Cleveland Museum of Art (No. 1996.242), open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. In France in the 1860s, bridges and rivers were the most classic subjects of landscape photography: bridges are man-made order, and rivers are natural flows. The two in the same frame create tension in the picture - the bridge connects the two banks, and the river separates the two banks. The photo puts this contradiction into one frame. This batch of images by DuClos were mostly taken in various French provinces, and they belong to the trend of incorporating "countryside" into photo albums - the photos not only record geography, but also satisfy urban readers' imagination of the countryside: the bridge along the Dufiny River was one of the most typical subjects in French rural photos of that era.
+When looking at this photo, first look for the structure of the bridge: the number of arches, the relationship between the piers and the water flow; then look at the two sides - photos of French rural bridges in the 1860s often hide the most specific traces of life: roads, houses, people crossing the river.

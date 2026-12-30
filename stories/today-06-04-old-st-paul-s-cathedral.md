@@ -50,6 +50,9 @@ chapters:
     caption: 旧圣保罗座堂 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 67
+quality_reviewed: '2026-12-30'
 ---
 
 旧圣保罗座堂（英语：Old St Paul's Cathedral）是中世纪时期位于伦敦市的一座教堂，修建于1087年至1314年期间，是拉得盖特山的第四座教堂。教堂的修建工作耗时200年以上，是当时世界最长的和最高的教堂之一。16世纪时期，教堂已经严重老化。1666年，教堂先被雷击摧毁了中央尖塔，后毁于伦敦大火。之后伦敦修建了新的圣保罗座堂。 Baron, Xavier. London 1066-1914: Literary Sources and Documents. London: Helm Information. 1997. ISBN 978-1-873403-43-3.

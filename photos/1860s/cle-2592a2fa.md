@@ -75,13 +75,42 @@ note: '一张 1864 年的照片：《约塞米蒂：教堂岩与倒影》（Cath
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cathedral Rocks and Reflections, Yosemite》，作者或署名为Charles Leander Weed，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, c. 1864) is a photographic print work from
-  North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1864 photograph: "Cathedral Rocks and Reflections, Yosemite." Attribution to American photographer Charles
+  Leander Weed (1824–1903), Cleveland Museum of Art (No. 1995.78), open CC0. There is no description attached to the source
+  site, and the picture is based on the title.
+
+  The 1860s is the starting point of the history of Yosemite photography: Weed was one of the first photographers to enter
+  Yosemite (1864), a contemporary of Kilbride and Watkins; Cathedral Rocks is a group of granite boulders at the bottom of
+  Yosemite Valley, and the reflection image uses the water to replicate the rock ma'
+why_here_zh: 《Cathedral Rocks and Reflections, Yosemite》（Charles Leander Weed，1864）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cathedral Rocks and Reflections, Yosemit，Charles Leander Weed
+- 年代/地区：1864，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Cathedral Rocks and Reflections, Yosemite — Charles Leander Weed'
+- 'Date/region: 1864 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1995.78
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cathedral Rocks and Reflections, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-2592a2fa-1663ded2.jpg)
@@ -95,6 +124,7 @@ why_here_en: In the North America sequence, Cathedral Rocks and Reflections, Yos
 
 ## English
 
-Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, c. 1864) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1864 photograph: "Cathedral Rocks and Reflections, Yosemite." Attribution to American photographer Charles Leander Weed (1824–1903), Cleveland Museum of Art (No. 1995.78), open CC0. There is no description attached to the source site, and the picture is based on the title.
+The 1860s is the starting point of the history of Yosemite photography: Weed was one of the first photographers to enter Yosemite (1864), a contemporary of Kilbride and Watkins; Cathedral Rocks is a group of granite boulders at the bottom of Yosemite Valley, and the reflection image uses the water to replicate the rock mass. The images circulated in Eastern publications and provided visual evidence for the Yosemite conservation movement.
+When looking at this photo, first look for the symmetry between the water line and the rock mass: the reflection turns "photography" into "reproduction", and the picture is so tranquil that it is almost cartographic - the 1864 Yosemite photo is both a landscape and a geological archive.
+Supplement: The picture shows Yosemite Chapel Rock and its reflection. The rock wall and water surface form the main body. When viewing, first look for the shape of the rock wall, and then look at the completeness of the reflection.

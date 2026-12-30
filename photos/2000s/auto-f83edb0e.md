@@ -85,12 +85,42 @@ note: '一帧 2002 年的影像：「蓝色弹珠」2002 版，源站著录写�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble 2002》，作者或署名为NASA，年代著录为2002。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2002 by NASA, Blue Marble 2002 belongs to the visual tradition of transregional contexts and
-  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2002，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Blue Marble 2002 (NASA, 2002) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from 2002: The 2002 version of "Blue Marbles". The source site record states that this was the most
+  detailed true-color image of the Earth at that time: scientists and visualization staff used satellite observation data
+  such as the Terra satellite MODIS to stitch together months of land, ocean, sea ice and cloud observations into a seamless
+  true-color mosaic for every square kilometer. The record is signed by NASA Goddard Space Flight Center, public domain.
+
+  "Months of observations put together into one day" is the core of this image: it is not a shooting, but a reconstruction
+  - using'
+why_here_zh: 《Blue Marble 2002》（NASA，2002）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Blue Marble 2002 (NASA, 2002) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Blue Marble 2002，NASA
+- 年代/地区：2002，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Blue Marble 2002 — NASA'
+- 'Date/region: 2002 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Blue_Marble_2002.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2002, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2002，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Blue Marble 2002](https://photo21c.chenhua.net/photos/2000s/auto-f83edb0e-967e766a.png)
@@ -105,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Blue Marble 2002 (NASA, 200
 
 ## English
 
-Created around 2002 by NASA, Blue Marble 2002 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Blue Marble 2002 (NASA, 2002) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 2002: The 2002 version of "Blue Marbles". The source site record states that this was the most detailed true-color image of the Earth at that time: scientists and visualization staff used satellite observation data such as the Terra satellite MODIS to stitch together months of land, ocean, sea ice and cloud observations into a seamless true-color mosaic for every square kilometer. The record is signed by NASA Goddard Space Flight Center, public domain.
+"Months of observations put together into one day" is the core of this image: it is not a shooting, but a reconstruction - using a whole year of data to pick out the "best day" and then stitching it into a seamless global picture. With a resolution of one pixel per square kilometer, the Earth can be seen in its entirety for the first time in an "equidistant, isochronous, and seamless" manner. This image thus became a cornerstone image for climate communication.
+The 2002 version of Blue Marble's seamless puzzle of every square kilometer is the "best collection" of all previous Earth observation data - it is not a snapshot of a single day, but a distilled compilation of months of data.
+When looking at this image, first look for the seams between the clouds and the land: Seamlessness does not mean that there are no seams, but the seams are hidden by the algorithm - the beauty of the composite image is based on the "hidden workload".

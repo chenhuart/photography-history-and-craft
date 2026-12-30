@@ -81,13 +81,42 @@ note: '一张约 1960 年代的纪实照片：意大利阿科尔（Arcore）的 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gilera assembly line - ca. 1960s》，作者或署名为作者不详（源站未著录），年代著录为1959。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1959 and attributed to the attributed maker, Gilera assembly line - ca. 1960s uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1959，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gilera assembly line - ca. 1960s (the attributed maker, 1959) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo, circa 1960s, of the Gilera Giubileo motorcycle assembly line at the Gilera factory in
+  Arcore, Italy. Recorded by unknown author (undocumented on the source site), image provided by gilera.com, open via Wikimedia
+  Commons, public domain. The source site records date from 1959 to 1970.
+
+  The 1950s and 1960s were Italy''s "economic miracle" period, and motorcycles were one of the protagonists of the post-war
+  European mobility revolution: Gilera is an Italian motorcycle brand with a long history, and Giubileo is its classic model.
+  The assembly line of the Acol factory records the'
+why_here_zh: 《Gilera assembly line - ca. 1960s》（作者不详（源站未著录），1959）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gilera assembly line - ca. 1960s (作者不详（源站未著录）, 1959) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gilera assembly line - ca. 1960s，作者不详（源站未著录）
+- 年代/地区：1959，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gilera assembly line - ca. 1960s — 作者不详（源站未著录）'
+- 'Date/region: 1959 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gilera_assembly_line_-_ca._1960s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1959, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1959，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gilera assembly line - ca. 1960s](https://photo20c.chenhua.net/photos/1950s/auto-3c08aea0-1efd8881.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Gilera assembly line - ca. 
 
 ## English
 
-Dated around 1959 and attributed to the attributed maker, Gilera assembly line - ca. 1960s uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Gilera assembly line - ca. 1960s (the attributed maker, 1959) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1960s, of the Gilera Giubileo motorcycle assembly line at the Gilera factory in Arcore, Italy. Recorded by unknown author (undocumented on the source site), image provided by gilera.com, open via Wikimedia Commons, public domain. The source site records date from 1959 to 1970.
+The 1950s and 1960s were Italy's "economic miracle" period, and motorcycles were one of the protagonists of the post-war European mobility revolution: Gilera is an Italian motorcycle brand with a long history, and Giubileo is its classic model. The assembly line of the Acol factory records the assembly line production of post-war Italian industry - conveyor belts, workstations, and rows of frames, which are the picture of the manufacturing industry of that era; Giubileo's name is taken from the commemoration (giubileo), and the naming of a car is also the history of the brand.
+When looking at this photo, first look at the assembly line: the frame on the conveyor belt, the workers at the work station - an assembly line is a cross-section of the Italian industrial miracle after the war. People and frames follow the same rhythm. This is how Italian manufacturing in the 1960s flowed. The assembly line is the economic miracle.

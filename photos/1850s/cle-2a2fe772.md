@@ -76,14 +76,42 @@ note: '一张 1858 年的照片，源站题名「Avenue of the Banian Trees, Ser
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Avenue of the Banian Trees, Seringham, India》，作者或署名为Captain Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, c. 1858) is a photographic print work
-  from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from 1858, titled "Avenue of the Banian Trees, Seringham, India" - Banyan Tree Avenue in Seringham.
+  Record signed Captain Linnaeus Tripe (British, 1822–1902), now in the collection of the Cleveland Museum of Art (no. 1994.18),
+  open CC0.
+
+  Thiriam (today''s Srirangam) is a religious center near Thanjavur in South India. The temple complex coexists with banyan
+  trees: huge banyan branches hang down to the ground and form pillars, forming a natural "boulevard". As an official photographer,
+  Tripe photographed a large number of temples and natural themes in South India. This "Avenue of Trees" i'
+why_here_zh: 《Avenue of the Banian Trees, Seringham, India》（Captain Linnaeus Tripe，1858）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) adds a 纪实照片 sample to the 南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Avenue of the Banian Trees, Seringham, I，Captain Linnaeus Tripe
+- 年代/地区：1858，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Avenue of the Banian Trees, Seringham, India — Captain Linnaeus Tripe'
+- 'Date/region: 1858 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1994.18
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1858, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Avenue of the Banian Trees, Seringham, India](https://photo19c.chenhua.net/photos/1850s/cle-2a2fe772-dabee405.jpg)
@@ -96,6 +124,6 @@ why_here_en: In the South Asia sequence, Avenue of the Banian Trees, Seringham, 
 
 ## English
 
-Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, c. 1858) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Avenue of the Banian Trees, Seringham, India (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1858, titled "Avenue of the Banian Trees, Seringham, India" - Banyan Tree Avenue in Seringham. Record signed Captain Linnaeus Tripe (British, 1822–1902), now in the collection of the Cleveland Museum of Art (no. 1994.18), open CC0.
+Thiriam (today's Srirangam) is a religious center near Thanjavur in South India. The temple complex coexists with banyan trees: huge banyan branches hang down to the ground and form pillars, forming a natural "boulevard". As an official photographer, Tripe photographed a large number of temples and natural themes in South India. This "Avenue of Trees" is one of his masterpieces in which he extended architectural records to nature. The photos are documentary photos, and the specific printing process is not documented on the source site.
+When looking at this photo, first look at the coverage of the tree canopy and the path of light falling through the gaps in the leaves: the avenue of banyan trees is a "natural arcade" - the space of nature and faith overlap in a photo. This subject matter was only available to official photographers in 1858 - the same frame of the tree and the temple is a unique perspective of South Indian images. When looking at this photo, first look at the coverage of the tree canopy and the path of light falling through the gaps in the leaves: the avenue of banyan trees is a "natural arcade" - the space of nature and faith overlap in a photo. This subject matter was only available to official photographers in 1858 - the same frame of the tree and the temple is a unique perspective of South Indian images.

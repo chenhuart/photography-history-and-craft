@@ -84,12 +84,42 @@ note: '一张约 1909 年的纪实照片：一名男子在店铺门前 sleeping�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Man sleeping in front of shop》，作者或署名为William James，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1909 and attributed to William James, Man sleeping in front of shop uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Man sleeping in front of shop (William James, 1909) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1909 of a man sleeping in front of a shop in The Ward, Toronto, Canada, from the
+  City of Toronto Archives, reference number Fonds 1244, Item 2547, signed William James, open to the public domain via Wikimedia
+  Commons.
+
+  The Ward is a historic district in downtown Toronto. At the turn of the century, it was an area where immigrants and low-income
+  workers lived. The streets are densely packed with commercial and residential functions. This photo records not an event
+  but daily life: a person falls asleep in front of a shop. Therefore, the picture has social historical valu'
+why_here_zh: 《Man sleeping in front of shop》（William James，1909）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Man sleeping in front of shop (William James, 1909) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Man sleeping in front of shop，William James
+- 年代/地区：1909，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Man sleeping in front of shop — William James'
+- 'Date/region: 1909 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Man_sleeping_in_front_of_shop.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1909, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Man sleeping in front of shop](https://photo20c.chenhua.net/photos/1900s/auto-80bb5bd7-f04d61d2.jpg)
@@ -104,6 +134,7 @@ The Ward 是多伦多市中心的历史街区，世纪之交这里是移民与�
 
 ## English
 
-Dated around 1909 and attributed to William James, Man sleeping in front of shop uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Man sleeping in front of shop (William James, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1909 of a man sleeping in front of a shop in The Ward, Toronto, Canada, from the City of Toronto Archives, reference number Fonds 1244, Item 2547, signed William James, open to the public domain via Wikimedia Commons.
+The Ward is a historic district in downtown Toronto. At the turn of the century, it was an area where immigrants and low-income workers lived. The streets are densely packed with commercial and residential functions. This photo records not an event but daily life: a person falls asleep in front of a shop. Therefore, the picture has social historical value - urban poverty, labor fatigue and the boundaries of public space are all in this scene. The source site records only one sentence about the location and scene, leaving details blank. This is the power of this kind of snapshot.
+The City of Toronto's archives have a large collection of street scenes and city images, and this is one of them that records ordinary people. Public domain means free for research and citation.
+When looking at this photo, first look at the spatial relationship between the characters and the store front, and then think about Toronto in 1909: the back of a sleeping building may be closer to the history of this city than any statistics.

@@ -83,13 +83,42 @@ note: '一张 1906 年的幻灯照片（幻灯片，4 × 5 英寸或更小）：
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco earthquake and fire of 1906 - Genthe - LOC》，作者或署名为Arnold Genthe，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'San Francisco earthquake and fire of 1906 - Genthe - LOC by Arnold Genthe (c. 1906) is a photographic print
-  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, San Francisco earthquake and fire of 1906 - Genthe - LOC (Arnold Genthe, 1906)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A 1906 slide photo (slide, 4 × 5 inches or smaller): San Francisco Earthquake and Fire by Arnold Genthe.
+  Record from Library of Congress Genthe Collection, LCCN2006682131 Related Series, Public Domain; photo April 1906, slides
+  produced between 1906 and 1942.
+
+  The source station records explain the form and origin: 1 slide: lantern, a slide glass dry plate, from the collection of
+  Arnold Genthe (1869–1942). Genthe was one of the most famous documenters of the San Francisco earthquake, and his photos
+  were taken during the fire and later released as slides. Slide images were the news media of the t'
+why_here_zh: 《San Francisco earthquake and fire of 1906 - Genthe》（Arnold Genthe，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: San Francisco earthquake and fire of 1906 - Genthe - LOC (Arnold Genthe, 1906) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：San Francisco earthquake and fire of 190，Arnold Genthe
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: San Francisco earthquake and fire of 1906 - Genthe — Arnold Genthe'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![San Francisco earthquake and fire of 1](https://photo20c.chenhua.net/photos/1900s/auto-c2d5c180-0eeb2f79.png)
@@ -100,6 +129,5 @@ why_here_en: In the North America sequence, San Francisco earthquake and fire of
 
 ## English
 
-San Francisco earthquake and fire of 1906 - Genthe - LOC by Arnold Genthe (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, San Francisco earthquake and fire of 1906 - Genthe - LOC (Arnold Genthe, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1906 slide photo (slide, 4 × 5 inches or smaller): San Francisco Earthquake and Fire by Arnold Genthe. Record from Library of Congress Genthe Collection, LCCN2006682131 Related Series, Public Domain; photo April 1906, slides produced between 1906 and 1942.
+The source station records explain the form and origin: 1 slide: lantern, a slide glass dry plate, from the collection of Arnold Genthe (1869–1942). Genthe was one of the most famous documenters of the San Francisco earthquake, and his photos were taken during the fire and later released as slides. Slide images were the news media of the time: images were projected through a slide projector, accompanied by narration, to "show" distant disasters to the audience. When looking at this slide, first pay attention to the composition of the picture, and then think about the scene in which the slide is viewed - this is how "news images" entered the public eye at the turn of the century. Genthe took his camera on the street to take pictures during the earthquake, and his glass negatives and slides were later collected by the library. The format of the slides indicates that these images were used in lectures and teaching, and are an important part of the publicization of disaster images.

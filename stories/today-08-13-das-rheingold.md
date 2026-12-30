@@ -42,6 +42,9 @@ chapters:
     caption: 莱茵的黄金 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 83
+quality_reviewed: '2026-12-30'
 ---
 
 《莱茵的黄金》 （Das Rheingold）是《尼伯龙根的指环》 （Der Ring des Nibelungen）系列中四部歌剧的第一部，由瓦格纳作曲及编剧。《莱茵的黄金》于1869年9月22日于Munich Court Theatre首演，由August Kindermann 饰演Wotan，Heinrich Vogl饰演Loge，Wilhelm Fischer 饰演Alberich。 前奏曲缓缓的开始演奏，如平静的莱茵河水面。一连串的低音仿佛终年沉于河底的岩石，两个“自然的动机”相互纠缠涌出，接着出现了起伏音阶状的“波浪的动机”，三者结合掀起了水花。

@@ -75,12 +75,42 @@ note: '一张约 1874 年的纪实照片：「Untitled (The Forest of Fontainebl
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (The Forest of Fontainebleau)》，作者或署名为Constant Alexandre Famin，年代著录为c. 1874。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1874 by Constant Alexandre Famin, Untitled (The Forest of Fontainebleau) belongs to the visual
-  tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1874，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Untitled (The Forest of Fontainebleau) (Constant Alexandre Famin, 1874) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1874: "Untitled (The Forest of Fontainebleau)". Recorded as Constant Alexandre
+  Famin (French, 1827–1888), from Cleveland Museum of Art, collection number 1988.167, open CC0 1.0. The source station is
+  recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch
+  of photos.
+
+  The Fontainebleau Forest is a famous woodland southeast of Paris. It has been a location for painters and photographers
+  since the Romantic era - the Barbizon School sketched here. After the birth of photography, it became the "standard st'
+why_here_zh: 《Untitled (The Forest of Fontainebleau)》（Constant Alexandre Famin，c. 1874）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (The Forest of Fontainebleau) (Constant Alexandre Famin, c. 1874) adds a 纪实照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (The Forest of Fontainebleau)，Constant Alexandre Famin
+- 年代/地区：c. 1874，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (The Forest of Fontainebleau) — Constant Alexandre Famin'
+- 'Date/region: c. 1874 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1988.167
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1874, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1874，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (The Forest of Fontainebleau)](https://photo19c.chenhua.net/photos/1870s/cle-16769bae-5ba80e37.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the Europe sequence, Untitled (The Forest of Fontainebleau) (Con
 
 ## English
 
-Created around 1874 by Constant Alexandre Famin, Untitled (The Forest of Fontainebleau) belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Untitled (The Forest of Fontainebleau) (Constant Alexandre Famin, 1874) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1874: "Untitled (The Forest of Fontainebleau)". Recorded as Constant Alexandre Famin (French, 1827–1888), from Cleveland Museum of Art, collection number 1988.167, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+The Fontainebleau Forest is a famous woodland southeast of Paris. It has been a location for painters and photographers since the Romantic era - the Barbizon School sketched here. After the birth of photography, it became the "standard studio" for landscape photography. Famin's photos belong to this tradition: the depth of the forest, the clearings in the forest, and the slanting light are all compositions that have been manipulated repeatedly. Most of the photos at that time were albumen prints: in silvery-brown tones, the texture of the bark and the fallen leaves on the ground were presented in detailed gradations of tone - without the aid of color, the layers of the forest were entirely left to the light.
+When looking at this photo, first look for the entrance of light: which direction does the sunlight enter the forest, and whether the tree trunks become silhouettes or bright surfaces in the backlight - the history of Fontainebleau's images is essentially a history of "how light passes through the canopy"; then look at the fallen leaves and moss marks in the foreground, which are the texture base of this type of landscape photo.

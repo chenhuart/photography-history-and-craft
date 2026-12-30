@@ -82,13 +82,42 @@ note: '一张 1898 年的纪实照片：「Actresses travelling on the Klondike 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Actresses travelling on the Klondike Gold Rush》，作者或署名为F. La Roche，年代著录为1898。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1898 and attributed to F. La Roche, Actresses travelling on the Klondike Gold Rush uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1898，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Actresses travelling on the Klondike Gold Rush (F. La Roche, 1898) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1898 documentary photo of "Actresses traveling on the Klondike Gold Rush." Record signed F. La Roche,
+  published circa 1898, available via Wikimedia Commons, in the public domain. The source record shows that the title of the
+  picture is "Actresses en route to the Klondike" and that it was published in the book "En Route to the Klondike" published
+  in 1898. The publisher was the Conkey Company of Chicago. The photo was taken from the illustrations in the book.
+
+  After gold was discovered in the Klondike in 1896, tens of thousands of gold prospectors flocked to the Northwest Passage;
+  the road was'
+why_here_zh: 《Actresses travelling on the Klondike Gold Rush》（F. La Roche，1898）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Actresses travelling on the Klondike Gold Rush (F. La Roche, 1898) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Actresses travelling on the Klondike Gol，F. La Roche
+- 年代/地区：1898，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Actresses travelling on the Klondike Gold Rush — F. La Roche'
+- 'Date/region: 1898 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Actresses_travelling_on_the_Klondike_Gold_Rush.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1898, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1898，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Actresses travelling on the Klondike G](https://photo19c.chenhua.net/photos/1890s/auto-b9b41b6b-a07d195b.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Actresses travelling on the
 
 ## English
 
-Dated around 1898 and attributed to F. La Roche, Actresses travelling on the Klondike Gold Rush uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Actresses travelling on the Klondike Gold Rush (F. La Roche, 1898) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1898 documentary photo of "Actresses traveling on the Klondike Gold Rush." Record signed F. La Roche, published circa 1898, available via Wikimedia Commons, in the public domain. The source record shows that the title of the picture is "Actresses en route to the Klondike" and that it was published in the book "En Route to the Klondike" published in 1898. The publisher was the Conkey Company of Chicago. The photo was taken from the illustrations in the book.
+After gold was discovered in the Klondike in 1896, tens of thousands of gold prospectors flocked to the Northwest Passage; the road was windy, snowy, and expensive to supply, making it one of the most arduous migration routes of the late 19th century. Acting was one of the most recognizable professions at that time. Actresses formed a group and went north. It was not only an episode of the era of chasing the gold rush, but also a natural fit for being photographed and published by publishers - the photos were circulated in batches with the book, so they survived.
+When looking at this photo, first look for the luggage: how the luggage, clothing and personal packages explain the magnitude of the journey, and then look at the posture and direction of the people - in this photo, a famous road is being walked.

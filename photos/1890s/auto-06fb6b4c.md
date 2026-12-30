@@ -85,13 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland》，作者或署名为Photochrom Print
   Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland,
-  Switzerland uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection,
-  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'Photochrom print circa 1890-1900: Alpine view of the Bernese Oberland from the Stanserhorn in Switzerland.
+  Record from Photochrom Print Collection, No. 16989, Library of Congress; negatives and prints cataloged by Detroit Publishing
+  Co., 1905, now in the public domain via Wikimedia Commons.
+
+  Photochrom was the most sensational color printing process in the 1890s: color separation plates were made from black and
+  white negatives, and overprinted landscapes that were close to watercolors. The cost was much lower than hand-painted color
+  lithographs, and each piece could be sold for a few cents. Swi'
+why_here_zh: 《Bernese Alps, from Stanserhorn, Bernese Oberland, 》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) adds a 彩色印刷
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bernese Alps, from Stanserhorn, Bernese ，Photochrom Print Collection
+- 年代/地区：1890，欧洲
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bernese Alps, from Stanserhorn, Bernese Oberland,  — Photochrom Print Collection'
+- 'Date/region: 1890 — 欧洲'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bernese_Alps,_from_Stanserhorn,_Bernese_Oberland,_Switzerland-LCCN2001701118.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bernese Alps, from Stanserhorn, Bernes](https://photo19c.chenhua.net/photos/1890s/auto-06fb6b4c-e32cb190.jpg)
@@ -104,6 +133,6 @@ Photochrom 是 1890 年代最轰动的彩色印刷工艺：以黑白底片分色
 
 ## English
 
-Dated around 1890 and attributed to Photochrom Print Collection, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Bernese Alps, from Stanserhorn, Bernese Oberland, Switzerland (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Photochrom print circa 1890-1900: Alpine view of the Bernese Oberland from the Stanserhorn in Switzerland. Record from Photochrom Print Collection, No. 16989, Library of Congress; negatives and prints cataloged by Detroit Publishing Co., 1905, now in the public domain via Wikimedia Commons.
+Photochrom was the most sensational color printing process in the 1890s: color separation plates were made from black and white negatives, and overprinted landscapes that were close to watercolors. The cost was much lower than hand-painted color lithographs, and each piece could be sold for a few cents. Switzerland is Photochrom's largest subject library - the snowy peaks, lakes and chalets of the Bernese Oberland have been turned into postcards and travel souvenirs in batches for tourists on "big trips" to send home. The frame's serial number and Detroit catalog indicate that it was reprinted through the American publishing system, evidence of the "American commodification" of a Swiss landscape.
+When looking at this print, first look for the layering of colors: Photochrom's colors are composed of overprinted dots, with fine textures when viewed up close; and look at the height of the snow line - the shape of the glacier around 1900 was different from today's, and the exposed rocks and glacier coverage on the ridge are climate records.

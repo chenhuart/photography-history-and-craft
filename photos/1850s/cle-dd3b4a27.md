@@ -76,12 +76,42 @@ note: '一张约 1852 至 1853 年的照片：题名「亨利埃特·罗贝尔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Henriette Robert》，作者或署名为Louis-Rémy Robert，年代著录为1852–1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Henriette Robert (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1852–1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Henriette Robert (Louis-Rémy Robert, 1852) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1852-53: titled Henriette Robert, the subject has the same name as the photographer -
+  most likely a member of the photographer''s family, Louis-Rémy Robert. Record signed Louis-Rémy Robert (1811–1882), French
+  photographer and painter, now in the Cleveland Museum of Art, No. 1999.214, open to CC0; the source site is not attached.
+
+  Robert is a versatile figure in the history of French photography: his training in painting made him particularly sensitive
+  to composition and light, and his portraits and landscapes were frequently exhibited at the French Salons of the 1850s.
+  Taking'
+why_here_zh: 《Henriette Robert》（Louis-Rémy Robert，1852–1853）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Henriette Robert (Louis-Rémy Robert, 1852–1853) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Henriette Robert，Louis-Rémy Robert
+- 年代/地区：1852–1853，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Henriette Robert — Louis-Rémy Robert'
+- 'Date/region: 1852–1853 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1999.214
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1852–1853, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1852–1853，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Henriette Robert](https://photo19c.chenhua.net/photos/1850s/cle-dd3b4a27-a637735f.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Henriette Robert (Louis-Ré
 
 ## English
 
-Henriette Robert (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Henriette Robert (Louis-Rémy Robert, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1852-53: titled Henriette Robert, the subject has the same name as the photographer - most likely a member of the photographer's family, Louis-Rémy Robert. Record signed Louis-Rémy Robert (1811–1882), French photographer and painter, now in the Cleveland Museum of Art, No. 1999.214, open to CC0; the source site is not attached.
+Robert is a versatile figure in the history of French photography: his training in painting made him particularly sensitive to composition and light, and his portraits and landscapes were frequently exhibited at the French Salons of the 1850s. Taking photos of family members was a private practice for photographers, and it was also the norm in the album culture of that era—photos were categorized and bound by family, friends, and scenery, which was the prototype of a “visual diary.” From 1852 to 1853, when the wet plate process was spreading in France, most of Robert's works were printed from collodion negatives, giving them warm tones.
+When looking at this photo, first look for the background and light: the "non-performance" in private images is the most touching - Henriette Robert is not nervous about facing the camera, which shows that the photographer has enough familiarity with her, and familiarity itself is another kind of lighting.

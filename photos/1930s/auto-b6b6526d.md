@@ -82,14 +82,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fort Point, the Golden Gate bridge construction, and Crissy Field》，作者或署名为US National
   Park Service，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1935 by US National Park Service, Fort Point, the Golden Gate bridge construction, and Crissy
-  Field belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1935，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Fort Point, the Golden Gate bridge construction, and Crissy Field (US National
-  Park Service, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1935 documentary photo of the United States: Fort Point, the Golden Gate Bridge under construction, and
+  Crissy Field. Photography by the US National Park Service. Open domain via Wikimedia Commons.
+
+  The main part of the picture is three locations in the same frame: Fort Point, bridge construction and Crissy Field constitute
+  the scene; this perspective juxtaposes military history (fort), contemporary engineering (bridge) and airport land (Crissy
+  Field), and is a multi-layered landscape record of the Port of San Francisco.
+
+  Construction of the bridge was underway in 1935; Crissy Field was a Worl'
+why_here_zh: 《Fort Point, the Golden Gate bridge construction, a》（US National Park Service，1935）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fort Point, the Golden Gate bridge construction, and Crissy Field (US National Park Service, 1935) adds a 纪实照片
+  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fort Point, the Golden Gate bridge const，US National Park Service
+- 年代/地区：1935，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fort Point, the Golden Gate bridge construction, a — US National Park Service'
+- 'Date/region: 1935 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fort_Point%2C_the_Golden_Gate_bridge_construction%2C_and_Crissy_Field.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1935, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1935，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fort Point, the Golden Gate bridge construction, and Crissy Field](https://photo20c.chenhua.net/photos/1930s/auto-b6b6526d-38fbbb24.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the North America sequence, Fort Point, the Golden Gate bridge c
 
 ## English
 
-Created around 1935 by US National Park Service, Fort Point, the Golden Gate bridge construction, and Crissy Field belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Fort Point, the Golden Gate bridge construction, and Crissy Field (US National Park Service, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1935 documentary photo of the United States: Fort Point, the Golden Gate Bridge under construction, and Crissy Field. Photography by the US National Park Service. Open domain via Wikimedia Commons.
+The main part of the picture is three locations in the same frame: Fort Point, bridge construction and Crissy Field constitute the scene; this perspective juxtaposes military history (fort), contemporary engineering (bridge) and airport land (Crissy Field), and is a multi-layered landscape record of the Port of San Francisco.
+Construction of the bridge was underway in 1935; Crissy Field was a World War I water airport that later became a national recreation area; and the National Park Service's photographic record system covers the park lands, so this photo serves as a cross-archive of the history of landscape and engineering.
+In 1935, when the bridge was under construction, Crissy Field was a World War I water airport; the National Park Service's photographic record system covered the park land, so this photo is a cross-archive of landscape history and engineering history, featuring three locations in the same frame. When looking at this photo, first look for the spatial relationship between the three locations - the fortress, the bridge and the airport are in the same frame; the Port of San Francisco in one photo is the superposition of three layers of time.

@@ -89,13 +89,43 @@ note: '一幅约 1883 至 1884 年的彩色石印海报：《Excelsior Poster 18
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的海报文献《Excelsior Poster 1883 Brooklyn Bridge New York City》，作者或署名为Forbes Co，年代著录为约 1883–1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, c. 1883) is a photographic print work from
-  North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件海报样本，年代著录为约 1883–1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, 1883) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'Excelsior Poster 1883 Brooklyn Bridge New York City, circa 1883-1884, a chromolithographic poster printed
+  by Forbes Co. (Boston and New York), associated with the Kiralfy Brothers'' circus show; Source Wikimedia Commons, Public
+  Domain.
+
+  The source station description explains the medium and source: lithograph, color, approximately 53 × 74 cm, 1883, printed
+  by Imre Kiralfy copyrights, Forbes Co., from the Library of Congress (No. POS-TH-KIR, no. 21). Excelsior is the name of
+  the large-scale spectacle play performed by the Kiralfy brothers in New York. When the bridge opened to traffic in 1883,
+  pe'
+why_here_zh: 《Excelsior Poster 1883 Brooklyn Bridge New York Cit》（Forbes Co，约 1883–1884）为北美序列提供一件海报样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, 约 1883–1884) adds a 海报 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Excelsior Poster 1883 Brooklyn Bridge Ne，Forbes Co
+- 年代/地区：约 1883–1884，北美
+- 媒介/来源：海报，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Excelsior Poster 1883 Brooklyn Bridge New York Cit — Forbes Co'
+- 'Date/region: 约 1883–1884 — 北美'
+- 'Medium/source: 海报 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Excelsior_Poster_1883_Brooklyn_Bridge_New_York_City.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 海报 sample to the 北美 sequence, dated 约 1883–1884, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件海报样本，年代著录为约 1883–1884，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Excelsior Poster 1883 Brooklyn Bridge New York City](https://photo19c.chenhua.net/photos/1880s/auto-c4d62e3c-2040cff8.jpg)
@@ -110,6 +140,7 @@ why_here_en: In the North America sequence, Excelsior Poster 1883 Brooklyn Bridg
 
 ## English
 
-Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, c. 1883) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Excelsior Poster 1883 Brooklyn Bridge New York City (Forbes Co, 1883) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Excelsior Poster 1883 Brooklyn Bridge New York City, circa 1883-1884, a chromolithographic poster printed by Forbes Co. (Boston and New York), associated with the Kiralfy Brothers' circus show; Source Wikimedia Commons, Public Domain.
+The source station description explains the medium and source: lithograph, color, approximately 53 × 74 cm, 1883, printed by Imre Kiralfy copyrights, Forbes Co., from the Library of Congress (No. POS-TH-KIR, no. 21). Excelsior is the name of the large-scale spectacle play performed by the Kiralfy brothers in New York. When the bridge opened to traffic in 1883, performance posters titled "The Bridge" borrowed the engineering spectacle into the entertainment market. Most of the posters revolved around the bridge.
+Lithographic posters of the late 19th century served as a vehicle for mass entertainment advertising, and color lithographic printing made the posters eye-catching on the streets.
+When looking at this poster, first look for the image of the bridge and the title word, and then look at the color and composition - the information level of the poster: what to look at first and what to look at last are all designed. The image hierarchy design of posters - what to look at first and what to look at second - is the key to street advertising. The combination of title words and images determines how eye-catching the poster is on the street.

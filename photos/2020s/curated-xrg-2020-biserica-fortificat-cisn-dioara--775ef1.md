@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Adrian Arsu
+  date_original: '2020-01-07 15:49:34'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Biserica fortificată Cisnădioara, iarna. Ianuarie 2020
+  description: The fortified church of Cisnădioara / Michelsberg / Kisdisznód, Sibiu county
 ---
 
 ## 中文

@@ -141,6 +141,16 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Julian Herzog ( Website )
+  date_original: '2023-09-23 18:19:01'
+  source_year: 2023
+  license: CC BY 4.0
+  object_name: Sheldonian Theatre Oxford 2023 03
+  description: North facade of the Sheldonian Theatre in Oxford seen from Broad Street, in evening light. The theatre was
+    built between 1664 and 1669 after a design by Sir Christopher Wren, and the building has been Grade I listed since 1954.
 ---
 
 ## 中文

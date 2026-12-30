@@ -85,14 +85,42 @@ note: '一张 1944 年 8 月 26 日的巴黎纪实照片：自由法国名将菲
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler》，作者或署名为作者不详（源站未著录），年代著录为1944。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de haute by the attributed
-  maker (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1944，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler (the
-  attributed maker, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo of Paris on August 26, 1944: portrait of Free French general Jacques-Philippe Leclerc
+  de Hauteclocque (1902–1947). The author of the record is unknown (the source site is not documented). The image belongs
+  to the collection of the Carnavalet Museum in Paris and is open through Wikimedia Commons, CC0 1.0.
+
+  Leclerc was the commander of the French 2nd Armored Division (2e DB) at the time. In August 1944, he led his troops into
+  Paris and passed the Arc de Triomphe. He was a key figure in the liberation of Paris. This portrait came from wartime documentary
+  photography and was lat'
+why_here_zh: 《Liberation de paris - 26 aout 1944 - portrait du g》（作者不详（源站未著录），1944）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Liberation de paris - 26 aout 1944 - portrait du general jacques-phili (作者不详（源站未著录）, 1944) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Liberation de paris - 26 aout 1944 - por，作者不详（源站未著录）
+- 年代/地区：1944，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Liberation de paris - 26 aout 1944 - portrait du g — 作者不详（源站未著录）'
+- 'Date/region: 1944 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Liberation_de_paris_-_26_aout_1944_-_portrait_du_general_jacques-philippe_leclerc_de_hautecl_427563.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1944, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Liberation de paris - 26 aout 1944 - p](https://photo20c.chenhua.net/photos/1940s/auto-36abd231-f4d0087b.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Europe sequence, Liberation de paris - 26 aout 1944 - portra
 
 ## English
 
-Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe leclerc de haute by the attributed maker (c. 1944) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Liberation de paris - 26 aout 1944 - portrait du general jacques-philippe lecler (the attributed maker, 1944) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Paris on August 26, 1944: portrait of Free French general Jacques-Philippe Leclerc de Hauteclocque (1902–1947). The author of the record is unknown (the source site is not documented). The image belongs to the collection of the Carnavalet Museum in Paris and is open through Wikimedia Commons, CC0 1.0.
+Leclerc was the commander of the French 2nd Armored Division (2e DB) at the time. In August 1944, he led his troops into Paris and passed the Arc de Triomphe. He was a key figure in the liberation of Paris. This portrait came from wartime documentary photography and was later collected by the museum as a cultural relic of the history of liberation: the general’s face, together with the results of the armored division, constitute a core page in the narrative of France’s World War II history; in August 1944, the liberation of Paris was first the result of the march of this unit, so the portrait has commemorative significance – Parisians remember this face. CC0 means that the image has no rights restrictions and can be used freely.
+When looking at this portrait, first pay attention to the military uniforms and insignia: the logo of the 2nd Armored Division, the style of the epaulettes - the portrait of a general, in Paris in 1944, was a footnote to the liberation itself.

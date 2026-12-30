@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Agnes Monkelbaan
+  date_original: Taken on 11 October 2024, 10:47:27
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Scuol-Motta Naluns, 11-10-2024. (actm.) 21
+  description: Scuol-Motta Naluns, View from Motta Naluns on the environment (Piz Nuna, Piz d'Arpiglias).
 ---
 
 ## 中文

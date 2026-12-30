@@ -83,13 +83,42 @@ note: '一张 1906 年的纪实照片：旧金山地震废墟中的士兵。记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Soldiers in San Francisco 1906 ruins DA-SN-03-00962》，作者或署名为U.S. Department of Defense，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Soldiers in San Francisco 1906 ruins DA-SN-03-00962 by U.S. Department of Defense (c. 1906) is a photographic
-  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense,
-  1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1906 documentary photo of soldiers amid the earthquake ruins of San Francisco. Record from the U.S. Department
+  of Defense, No. DA-SN-03-00962, in the public domain via Wikimedia Commons.
+
+  The original station record illustrates the scene: soldiers from the Presidio standing among the ruins of a collapsed building,
+  with the domed Hall of Records on the right in the background. An earthquake measuring 8.25 on the Richter scale struck
+  San Francisco at 5:15 a.m. on April 18, 1906, and subsequent fires devastated the city for three days, destroying approximately
+  490 blocks. The military was one of'
+why_here_zh: 《Soldiers in San Francisco 1906 ruins DA-SN-03-0096》（U.S. Department of Defense，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense, 1906) adds a 纪实照片 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Soldiers in San Francisco 1906 ruins DA-，U.S. Department of Defense
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Soldiers in San Francisco 1906 ruins DA-SN-03-0096 — U.S. Department of Defense'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Soldiers_in_San_Francisco_1906_ruins_DA-SN-03-00962.JPEG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Soldiers in San Francisco 1906 ruins D](https://photo20c.chenhua.net/photos/1900s/auto-c6d67f90-4f58e854.jpg)
@@ -100,6 +129,5 @@ why_here_en: In the North America sequence, Soldiers in San Francisco 1906 ruins
 
 ## English
 
-Soldiers in San Francisco 1906 ruins DA-SN-03-00962 by U.S. Department of Defense (c. 1906) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Soldiers in San Francisco 1906 ruins DA-SN-03-00962 (U.S. Department of Defense, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1906 documentary photo of soldiers amid the earthquake ruins of San Francisco. Record from the U.S. Department of Defense, No. DA-SN-03-00962, in the public domain via Wikimedia Commons.
+The original station record illustrates the scene: soldiers from the Presidio standing among the ruins of a collapsed building, with the domed Hall of Records on the right in the background. An earthquake measuring 8.25 on the Richter scale struck San Francisco at 5:15 a.m. on April 18, 1906, and subsequent fires devastated the city for three days, destroying approximately 490 blocks. The military was one of the first organizations to enter the ruins, and military images documented the restoration of order. When looking at this photo, first pay attention to the relationship between the soldiers and the ruins, and then look for the location of the dome building in the background—the landmark building is the spatial coordinate in the disaster image. Presidio soldiers were one of the first forces of order to enter the ruins of San Francisco, and military images therefore assumed the dual functions of recording and stabilizing people's hearts. The dome of the Archives Building in the background is still visible amid the ruins, a rare landmark anchor in disaster images. Another value of military imagery is the time stamp: the date when Presidio soldiers stationed themselves in the ruins can be pinpointed, making the photo a node in the timeline of the disaster. The soldiers are in the same frame as the dome landmark, so the spatial relationship can be used to infer the shooting location.

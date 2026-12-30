@@ -71,13 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 01a97481b4f6014dd52e8c1a2626be5c63ce7c4393b21b0c5568266b3421ab6e
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《广角镜头器材杂项》，作者或署名为Alex Stargazer，年代著录为14 June 2018, 21:21:56 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2018 by Alex Stargazer, Odd Paraphernalia (262284947).jpeg belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为14 June 2018, 21:21:56 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 2018) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of miscellaneous equipment taken on the night of June 14, 2018, taken by Alex Stargazer, licensed
+  under CC BY-SA 3.0; the title of the source site is "Odd Paraphernalia" - a collection of strange equipment.
+
+  The original note reads "The Power and Price of Wide Angle": A miscellaneous collection of camera equipment, including wide-angle
+  lenses - wide-angle lenses capture more of the scene at the same distance and have greater edge distortion. The ultra-wide-angle
+  zoom (11-22mm) is equivalent to about 22-44mm on APS-C; the power of wide-angle is tolerance, at the expense of edge stretchin'
+why_here_zh: 《广角镜头器材杂项》（Alex Stargazer，14 June 2018, 21:21:56 (UTC)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 14 June 2018, 21:21:56 (UTC)) adds a 彩色照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：广角镜头器材杂项，Alex Stargazer
+- 年代/地区：14 June 2018, 21:21:56 (UTC)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Odd Paraphernalia (262284947).jpeg — Alex Stargazer'
+- 'Date/region: 14 June 2018, 21:21:56 (UTC) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Odd_Paraphernalia_(262284947).jpeg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 14 June 2018, 21:21:56 (UTC), for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Odd Paraphernalia (26228494
 
 ## English
 
-Created around 2018 by Alex Stargazer, Odd Paraphernalia (262284947).jpeg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Odd Paraphernalia (262284947).jpeg (Alex Stargazer, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of miscellaneous equipment taken on the night of June 14, 2018, taken by Alex Stargazer, licensed under CC BY-SA 3.0; the title of the source site is "Odd Paraphernalia" - a collection of strange equipment.
+The original note reads "The Power and Price of Wide Angle": A miscellaneous collection of camera equipment, including wide-angle lenses - wide-angle lenses capture more of the scene at the same distance and have greater edge distortion. The ultra-wide-angle zoom (11-22mm) is equivalent to about 22-44mm on APS-C; the power of wide-angle is tolerance, at the expense of edge stretching and perspective exaggeration. Every piece of equipment in the collection corresponds to a perspective of looking at the world; the wide angle plays the role of "taking in the entire scene", and the price is written in the distortion at the edges.
+Looking at this pile of miscellaneous items, first look for the wide-angle lens: its focal length and aperture - the power of the wide-angle lens is tolerance, but the price is edge stretching. People who collect it obviously recognize both.
+The physical layout of the miscellaneous collection is directly documented - the role and volume of the wide-angle lens within it is visible, and the collector's preference for perspective diversity is written in the layout.

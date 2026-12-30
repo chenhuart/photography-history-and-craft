@@ -75,12 +75,42 @@ note: '一张约 1870 年代的照片：「Kenilworth Castle, Warwickshire, Engl
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Kenilworth Castle, Warwickshire, England》，作者或署名为Adolphe Braun，年代著录为c. 1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Kenilworth Castle, Warwickshire, England by Adolphe Braun (c. 1870) is a photographic print work in the regional
-  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Kenilworth Castle, Warwickshire, England (Adolphe Braun, 1870) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1870s: "Kenilworth Castle, Warwickshire, England" - Kenilworth Castle, Warwickshire, England.
+  Recorded as Adolphe Braun (French, 1812–1877), Source Cleveland Museum of Art, Accession No. 2021.62, Open CC0 1.0. The
+  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  Adolphe Braun was a photography pioneer and art reproduction king in Alsace: he organized a studio to photograph buildings,
+  landscapes and artworks in batches, and made albums and engravings for sale throughout Eu'
+why_here_zh: 《Kenilworth Castle, Warwickshire, England》（Adolphe Braun，c. 1870s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kenilworth Castle, Warwickshire, England (Adolphe Braun, c. 1870s) adds a 纪实照片 sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kenilworth Castle, Warwickshire, England，Adolphe Braun
+- 年代/地区：c. 1870s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Kenilworth Castle, Warwickshire, England — Adolphe Braun'
+- 'Date/region: c. 1870s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.62
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kenilworth Castle, Warwickshire, England](https://photo19c.chenhua.net/photos/1870s/cle-3b9ce064-e5e76a4f.jpg)
@@ -93,6 +123,6 @@ Adolphe Braun 是阿尔萨斯的摄影先驱与艺术复制大王：他组织摄
 
 ## English
 
-Kenilworth Castle, Warwickshire, England by Adolphe Braun (c. 1870) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Kenilworth Castle, Warwickshire, England (Adolphe Braun, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1870s: "Kenilworth Castle, Warwickshire, England" - Kenilworth Castle, Warwickshire, England. Recorded as Adolphe Braun (French, 1812–1877), Source Cleveland Museum of Art, Accession No. 2021.62, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Adolphe Braun was a photography pioneer and art reproduction king in Alsace: he organized a studio to photograph buildings, landscapes and artworks in batches, and made albums and engravings for sale throughout Europe. Medieval ruins such as Kenilworth Castle were a standard category in his "historic photography" catalogue. In the Victorian era, the castle ruins had both romantic and textual aspects: the romantics looked at its desolation, while the textualists looked at its arches and walls. Most of the photos at that time were albumen prints: in silver-brown tones, the rough surface of the stone wall contrasted with the dark tones of the ivy.
+When looking at this photo, first read the remaining logic of the architecture: which walls are still standing and which are only the foundations - the point of historical photography is "pictures read out by time"; then look at the distance of the scene: Braun's series of reproduction photography prefers frontal, panoramic, unobstructed "archival" compositions.

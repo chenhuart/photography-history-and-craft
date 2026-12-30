@@ -55,13 +55,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 1b1942f1cfd407bd714e1ba9e04f5bb23bf679cb7e5f54978ec18313ff44e4db
 description_zh: 本页是一件收录于世界图像序列的摄影文献《Flash Airlines Flight 604 · 影像 3》，作者或署名为Aero Icarus from Zürich, Switzerland，年代著录为2004-01-03。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Flash Airlines Flight 604 · 影像 3 by Aero Icarus from Zürich, Switzerland (c. 2004) is a photography work
-  in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2004-01-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, Flash Airlines Flight 604 · 影像 3 (Aero Icarus from Zürich, Switzerland, 2004) serves
-  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'Historical images related to "Flash Airlines Flight 604". Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This picture is not directly related to the theme of "Flash Airlines Flight 604" on 2004-01-03: from the file name, it is
+  inferred that it is a Flash Airlines Boeing 737-3Q8 - registration number SU-ZCF - at Zurich Airport (ZRH) on March 30,
+  2002. Attribution of record to Aero Icarus (from Zurich, Switzerland), from Wikimedia Commons, licensed under CC BY-SA 2.0.
+
+  The themed anchor documents the aviation accident of January 3, 2004, when Flash Airlines Fl'
+why_here_zh: 《Flash Airlines Flight 604 · 影像 3》（Aero Icarus from Zürich, Swi，2004-01-03）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flash Airlines Flight 604 · 影像 3 (Aero Icarus from Zürich, Switzerlan, 2004-01-03) adds a 摄影 sample to the 世界
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Flash Airlines Flight 604 · 影像 3，Aero Icarus from Zürich, Switz
+- 年代/地区：2004-01-03，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flash Airlines Flight 604 · 影像 3 — Aero Icarus from Zürich, Switzerlan'
+- 'Date/region: 2004-01-03 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:174ak_-_Flash_Airlines_Boeing_737-3Q8,_SU-ZCF@ZRH,30.03.2002_-_Flickr_-_Aero_Icarus.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2004-01-03, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -80,6 +108,11 @@ why_here_en: In the the world sequence, Flash Airlines Flight 604 · 影像 3 (A
 
 ## English
 
-Flash Airlines Flight 604 · 影像 3 by Aero Icarus from Zürich, Switzerland (c. 2004) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Historical images related to "Flash Airlines Flight 604". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This picture is not directly related to the theme of "Flash Airlines Flight 604" on 2004-01-03: from the file name, it is inferred that it is a Flash Airlines Boeing 737-3Q8 - registration number SU-ZCF - at Zurich Airport (ZRH) on March 30, 2002. Attribution of record to Aero Icarus (from Zurich, Switzerland), from Wikimedia Commons, licensed under CC BY-SA 2.0.
+The themed anchor documents the aviation accident of January 3, 2004, when Flash Airlines Flight 604 crashed into the sea after taking off from Sharm el-Sheikh, Egypt; the image documents the parking lot of one of the airline's 737-300 fleet in Zurich, taken nearly two years before the accident. The relationship between the image and the subject can only be marked as "contemporaneous background image": the same airline, the same batch of aircraft models, daily life before the accident and post-accident records are juxtaposed - the two have no direct spatiotemporal connection, and are presented as relevant background images retrieved.
+Looking at this picture, first think about the trajectory of the fleet: SU-ZCF from Paris to Zurich - the records of the same aircraft at various airports in Europe belong to the same company as the routes it subsequently performed; the value of fleet photos lies in this "daily" continuity.
+This is a historical image related to the theme "Flash Airlines Flight 604" on January 3, 2004. The image itself is not a crash scene, but an aircraft photography: as inferred from the file name, it is of a Flash Airlines Boeing 737-3Q8 (SU-ZCF) at Zurich Airport (ZRH) on March 30, 2002. Attribution of record Aero Icarus, source Wikimedia Commons, open under CC BY-SA 2.0.
 
-In the the world sequence, Flash Airlines Flight 604 · 影像 3 (Aero Icarus from Zürich, Switzerland, 2004) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+This photo captures Zurich from the same aircraft (SU-ZCF) a year before the crash: taken at ZRH in March 2002. The relationship between the image and the theme is in "the same airline": the theme anchor records the flight theme of 2004-01-03, and the image is a record of the company's aircraft involved-the fleet image of the year before the incident.
+Looking at this picture, first look for the fuselage and registration number: the SU-ZCF logo; then look at the environment of Zurich Airport - the apron of the European hub; and finally think about the time: one year before the crash, the plane was still flying on European routes - the daily life in the photo contrasts with the subsequent ending.

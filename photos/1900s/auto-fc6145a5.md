@@ -82,13 +82,42 @@ note: '一张 1900 年的黑白照片：照相馆里的全家福摆拍（studio 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Family tableau in photo studio (1900).》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Family tableau in photo studio (1900). (the attributed maker, c. 1900) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Family tableau in photo studio (1900). (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A black and white photo from 1900: a studio tableau photo. Record from the Fortepan Hungarian Photo Archive
+  (no. 21997), donated by Lakatos Mária; source Wikimedia Commons, public domain.
+
+  At the turn of the century, "tableau" (tableau) was the norm for family photography in Central Europe: In the photo studio,
+  the whole family was arranged according to age and gender - the elders sat in the middle and the younger ones stood or surrounded
+  by them. The background was a canvas setting or props. The "black and white, staged" feature of this photo was the standard
+  form of family commemorative photo'
+why_here_zh: 《Family tableau in photo studio (1900).》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Family tableau in photo studio (1900). (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Family tableau in photo studio (1900).，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Family tableau in photo studio (1900). — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Family_tableau_in_photo_studio_(1900)._Fortepan_21997.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Family tableau in photo studio (1900).](https://photo20c.chenhua.net/photos/1900s/auto-fc6145a5-4204b6ca.jpg)
@@ -103,6 +132,7 @@ why_here_en: In the transregional contexts sequence, Family tableau in photo stu
 
 ## English
 
-Family tableau in photo studio (1900). (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Family tableau in photo studio (1900). (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white photo from 1900: a studio tableau photo. Record from the Fortepan Hungarian Photo Archive (no. 21997), donated by Lakatos Mária; source Wikimedia Commons, public domain.
+At the turn of the century, "tableau" (tableau) was the norm for family photography in Central Europe: In the photo studio, the whole family was arranged according to age and gender - the elders sat in the middle and the younger ones stood or surrounded by them. The background was a canvas setting or props. The "black and white, staged" feature of this photo was the standard form of family commemorative photos at that time. When looking at this photo, first look for the arrangement of the people: who is sitting, who is standing, and who is in the center - the posed queue is a representation of family order; then look at the formality of the clothing - a family portrait means wearing the best clothes.
+Around 1900, photo studios were the infrastructure of domestic memory in the cities and towns of Central Europe; the Fortepan archive preserves these photographs as a donation and in the public domain.
+When looking at this photo, first look at the generations and positions: the relationship between elders and younger generations is arranged; then look at the photo studio setting - the posed grammar of the canvas background and props is evidence of family rituals in the photo era.

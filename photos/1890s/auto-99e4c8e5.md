@@ -84,12 +84,42 @@ note: '一张 1893 年的照片：芝加哥世博会的「阿拉斯加村」（A
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Alaskan Village - Chicago World's Fair》，作者或署名为Aussie~mobs，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Alaskan Village - Chicago World's Fair (Aussie~mobs, c. 1893) is a photographic print work from North America,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Alaskan Village - Chicago World's Fair (Aussie~mobs, 1893) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1893 photo of Alaskan Village at the Chicago World''s Fair. The author of the record is unknown (the source
+  site is not recorded), it is open to the public domain through Wikimedia Commons; it is from a book published by the Historical
+  Publishing Company in January 1894 and written by J. W. Buel - a book containing 300 photos of the World''s Fair; this picture
+  was borrowed by a friend and then uploaded and shared on Flickr, now signed Aussie~mobs.
+
+  The "middle ground" and ethnic display area of ​​the 1893 World Expo moved "frontier peoples" into Chicago: Alaska had just
+  been purchased from Rus'
+why_here_zh: 《Alaskan Village - Chicago World's Fair》（Aussie~mobs，1893）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Alaskan Village - Chicago World's Fair (Aussie~mobs, 1893) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Alaskan Village - Chicago World's Fair，Aussie~mobs
+- 年代/地区：1893，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Alaskan Village - Chicago World''s Fair — Aussie~mobs'
+- 'Date/region: 1893 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Alaskan_Village_-_Chicago_World%27s_Fair_1893.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1893, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Alaskan Village - Chicago World's Fair](https://photo19c.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg)
@@ -102,6 +132,6 @@ why_here_en: In the North America sequence, Alaskan Village - Chicago World's Fa
 
 ## English
 
-Alaskan Village - Chicago World's Fair (Aussie~mobs, c. 1893) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Alaskan Village - Chicago World's Fair (Aussie~mobs, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1893 photo of Alaskan Village at the Chicago World's Fair. The author of the record is unknown (the source site is not recorded), it is open to the public domain through Wikimedia Commons; it is from a book published by the Historical Publishing Company in January 1894 and written by J. W. Buel - a book containing 300 photos of the World's Fair; this picture was borrowed by a friend and then uploaded and shared on Flickr, now signed Aussie~mobs.
+The "middle ground" and ethnic display area of ​​the 1893 World Expo moved "frontier peoples" into Chicago: Alaska had just been purchased from Russia in 1867 and was still a "new territory" when the World Expo opened. The Alaska Village displayed the lives of the "Northern Aboriginals" with Inuit/Yupik residences, ships and artifacts. It was a common "ethnological display" at World Expos: reality and performance coexisted, and the audience "watched the other" from a distance. This batch of 300 photos covers the entire World Expo, and Alaska Village is a page of its "Frontier Exhibition Area."
+When looking at this photo, first look for the shapes of residences and boats: igloos, kayaks and reindeer sleighs are the symbolic scenery of the "North"; then look at the clothes and movements of the characters - "daily life" in the scene is often choreographed; finally look for the interpretive sign or fence, which is the boundary of "being watched".

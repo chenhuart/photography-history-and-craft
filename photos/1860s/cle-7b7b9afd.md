@@ -78,12 +78,42 @@ note: '一帧摄于 1863 至 1870 年间的山景照片：西姆拉，雅罗河�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. The Yarrows and Neighboring Hills》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to Samuel Bourne, Shimla. The Yarrows and Neighboring Hills uses photographic
-  print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of a mountain scene, Shimla, The Yarrows and Neighboring Hills, taken between 1863 and 1870.
+  The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art,
+  accession number 2024.5.2, open under CC0.
+
+  The source site does not include a separate description of the scene; from the title, we know that the scene is of the mountainous
+  landscape around Shimla: river valleys, ridges and forests form the landscape of the southern slopes of the Himalayas. The
+  Yarrow Valley, an important valley near Shimla, was becoming a resort and tra'
+why_here_zh: 《Shimla. The Yarrows and Neighboring Hills》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Shimla. The Yarrows and Neighboring Hill，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Shimla. The Yarrows and Neighboring Hills — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.2
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Shimla. The Yarrows and Neighboring Hills](https://photo19c.chenhua.net/photos/1860s/cle-7b7b9afd-2db91968.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the South Asia sequence, Shimla. The Yarrows and Neighboring Hil
 
 ## English
 
-Dated around 1863 and attributed to Samuel Bourne, Shimla. The Yarrows and Neighboring Hills uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Shimla. The Yarrows and Neighboring Hills (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a mountain scene, Shimla, The Yarrows and Neighboring Hills, taken between 1863 and 1870. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.2, open under CC0.
+The source site does not include a separate description of the scene; from the title, we know that the scene is of the mountainous landscape around Shimla: river valleys, ridges and forests form the landscape of the southern slopes of the Himalayas. The Yarrow Valley, an important valley near Shimla, was becoming a resort and travel destination for the hill stations of British India in the 1860s. Judging from the age, this picture is mostly an albumen print.
+Construction of Shimla was just beginning in the 1860s, and photographs document how the mountainous terrain was re-read by colonial society as a "healing place"; Byrne's Shimla series is an important part of his Himalayan work. CC0 means the photo can be freely downloaded and reused.
+When looking at this photo, first look for the direction of the river valley: how the stacking of ridges creates depth; and then look at the height of forest cover - the vegetation boundary on the southern slopes of the Himalayas is the most honest geographical information in the photo.

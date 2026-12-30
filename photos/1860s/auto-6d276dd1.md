@@ -80,14 +80,41 @@ note: '一张 1869 年的照片：《犹他州魔鬼滑坡附近的铁路》。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Railroad, near Devil's Slide, Utah - NARA - 519551》，作者或署名为Timothy H. O'Sullivan，年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1869 by Timothy H. O''Sullivan, Railroad, near Devil''s Slide, Utah - NARA - 519551 belongs
-  to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An 1869 photo: Railroad near Devil''s Slide, Utah. Record attributed to Timothy H. O Sullivan, National Archives
+  Collection of the United States (NARA 519551), public domain via Wikimedia Commons. The original station description only
+  has the title and year, and the main subject of the picture is the railway project passing through the mountain rock wall.
+
+  In 1869, the year when the first transcontinental railroad in the United States was completed, O''Sullivan was a photographer
+  for the Geological Survey Corps. He accompanied Cook and others to take photos of the western survey and mapping, leav'
+why_here_zh: 《Railroad, near Devil's Slide, Utah - NARA - 519551》（Timothy H. O'Sullivan，1869）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869) adds a 纪实照片 sample to the 北美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Railroad, near Devil's Slide, Utah - NAR，Timothy H. O'Sullivan
+- 年代/地区：1869，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Railroad, near Devil''s Slide, Utah - NARA - 519551 — Timothy H. O''Sullivan'
+- 'Date/region: 1869 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Railroad,_near_Devil%27s_Slide,_Utah_-_NARA_-_519551.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1869, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Railroad, near Devil's Slide, Utah - N](https://photo19c.chenhua.net/photos/1860s/auto-6d276dd1-c9a8794a.jpg)
@@ -101,6 +128,7 @@ why_here_en: In the North America sequence, Railroad, near Devil's Slide, Utah -
 
 ## English
 
-Created around 1869 by Timothy H. O'Sullivan, Railroad, near Devil's Slide, Utah - NARA - 519551 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Railroad, near Devil's Slide, Utah - NARA - 519551 (Timothy H. O'Sullivan, 1869) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1869 photo: Railroad near Devil's Slide, Utah. Record attributed to Timothy H. O Sullivan, National Archives Collection of the United States (NARA 519551), public domain via Wikimedia Commons. The original station description only has the title and year, and the main subject of the picture is the railway project passing through the mountain rock wall.
+In 1869, the year when the first transcontinental railroad in the United States was completed, O'Sullivan was a photographer for the Geological Survey Corps. He accompanied Cook and others to take photos of the western survey and mapping, leaving behind a number of key images of the railway line and the western landforms. "Devil's landslide" refers to a dangerous section where rock mass collapses. Railways often have to use roadbeds and retaining walls to break through in such sections. This photo is thus a record of both transportation and geological history.
+Looking at this photo, first look at how the track follows the rock wall: the route selection logic of the project compromises with the natural cracks in the mountain. The photo fixes this compromise in the relationship between the rock formation and the rail.
+Supplement: The picture shows the railway near the Devil's Landslide. The project and the mountain rock wall form the main body. When viewing, first look for the direction of the railway, and then look at the shape of the rock wall.

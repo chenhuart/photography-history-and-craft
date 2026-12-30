@@ -78,12 +78,42 @@ note: '一张 1900 年的纪实照片：苏黎世 Seefeld 湖区的最后一班�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rösslitram Seefeld 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Rösslitram Seefeld 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rösslitram Seefeld 1900 (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1900: The last horse-drawn tram (Rösslitram) in the Seefeld Lake District of Zurich,
+  August 5, 1900, in front of the Friedensburg restaurant. Record attributed by unknown author, from the digital collection
+  of the ETH Zurich Library, open via Wikimedia Commons, in the public domain.
+
+  The source stood and recorded the historical moment: "Zurich''s last Rösslitram" - the moment when the horse-drawn rail
+  car was handed over to electric transportation was captured in the photo. The Rösslitram was an early form of public transportation
+  with horse-drawn carriages running on tr'
+why_here_zh: 《Rösslitram Seefeld 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rösslitram Seefeld 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rösslitram Seefeld 1900，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Rösslitram Seefeld 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:R%C3%B6sslitram_Seefeld_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rösslitram Seefeld 1900](https://photo20c.chenhua.net/photos/1900s/auto-a8cb42e3-c51c16da.jpg)
@@ -94,6 +124,5 @@ why_here_en: In the transregional contexts sequence, Rösslitram Seefeld 1900 (t
 
 ## English
 
-Rösslitram Seefeld 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Rösslitram Seefeld 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: The last horse-drawn tram (Rösslitram) in the Seefeld Lake District of Zurich, August 5, 1900, in front of the Friedensburg restaurant. Record attributed by unknown author, from the digital collection of the ETH Zurich Library, open via Wikimedia Commons, in the public domain.
+The source stood and recorded the historical moment: "Zurich's last Rösslitram" - the moment when the horse-drawn rail car was handed over to electric transportation was captured in the photo. The Rösslitram was an early form of public transportation with horse-drawn carriages running on tracks, which were being replaced by electric trams at the turn of the century. When looking at this photo, first look for the relationship between the horse and the track, and then pay attention to the positions of the passengers and passers-by - the curtain call of a mode of transportation happened in such a street scene. Rösslitram is a product of the transformation of European urban transportation in the second half of the 19th century: horse-drawn carriages drove onto the railway tracks, and their transportation capacity and speed exceeded that of public carriages. This line in Zurich was replaced by electrification at the turn of the century. This photo records the last train on the eve of the technological change. Photos taken on the eve of a technological change often have a farewell meaning: the carriage is still running, but the electric age is at the end of the track. When looking at this kind of photos, you can ask a question: If the tram comes tomorrow, what are the carriage passengers thinking today? The people in the photos will not answer, but the answer is in the gestures.

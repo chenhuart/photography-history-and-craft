@@ -74,12 +74,41 @@ note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic leaving Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1912 and attributed to the attributed maker, Titanic leaving Southampton uses photographic print
-  to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Titanic leaving Southampton (the attributed maker, 1912) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo taken on April 10, 1912: "Titanic" leaving the port of Southampton, recording the day
+  of the White Star Line''s luxury liner''s maiden voyage. Author unknown, source Wikimedia Commons, public domain. Five days
+  later, the ship hit an iceberg in the North Atlantic and sank, becoming one of the most famous images of the disaster. Most
+  of these pier photos were silver prints taken on the shore or from nearby ships, which were a common recording method for
+  news photography at the time. The Titanic series of photos were widely reprinted and disseminated after the First World
+  War du'
+why_here_zh: 《Titanic leaving Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Titanic leaving Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Titanic leaving Southampton，作者不详（源站未著录）
+- 年代/地区：1912，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Titanic leaving Southampton — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Titanic_leaving_Southampton.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Titanic leaving Southampton](https://photo20c.chenhua.net/photos/1910s/auto-02eedc9b-c46cc78c.png)
@@ -88,6 +117,4 @@ why_here_en: In the Europe sequence, Titanic leaving Southampton (the attributed
 
 ## English
 
-Dated around 1912 and attributed to the attributed maker, Titanic leaving Southampton uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Titanic leaving Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on April 10, 1912: "Titanic" leaving the port of Southampton, recording the day of the White Star Line's luxury liner's maiden voyage. Author unknown, source Wikimedia Commons, public domain. Five days later, the ship hit an iceberg in the North Atlantic and sank, becoming one of the most famous images of the disaster. Most of these pier photos were silver prints taken on the shore or from nearby ships, which were a common recording method for news photography at the time. The Titanic series of photos were widely reprinted and disseminated after the First World War due to the disaster. Today they can be freely used on Wikimedia Commons. Four days later, on the night of April 14, the ship hit an iceberg and sank in the early morning of the 15th. Only about 700 of the 2,200 people on board were rescued. The images of her departure that day became direct proof of her existence. When looking at this photo, first look for the proportional relationship between the hull, the dock, and the tugboat—that was the sense of scale of the largest passenger ship at that time. Then look at the direction of the smoke coming out of the chimney, which often hints at the direction of the ship's movement.

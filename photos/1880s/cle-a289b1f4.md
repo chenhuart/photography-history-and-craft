@@ -73,14 +73,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)》，作者或署名为Raja Deen
   Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882) is a photographic
-  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen
-  Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A multi-frame photo circa 1882-1887: the front shows a group photo of civil servants in Jhansi, and the back
+  shows Mr. William’s House in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland
+  Museum of Art (No. 2023.121.9), open to CC0.
+
+  The front and back respectively carry people and buildings - the juxtaposition of civil servant groups and private residences,
+  exactly showing two dimensions of the resident image: who the people are and where they live. Deen Dayal photographed the
+  exteriors of residences for European residents as a business for keeping re'
+why_here_zh: 《Civil officers at Jhansi (recto); Mr. William's Ho》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Civil officers at Jhansi (recto); Mr. Wi，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Civil officers at Jhansi (recto); Mr. William''s Ho — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.9
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)
@@ -91,6 +119,5 @@ why_here_en: In the South Asia sequence, Civil officers at Jhansi (recto); Mr. W
 
 ## English
 
-Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photo circa 1882-1887: the front shows a group photo of civil servants in Jhansi, and the back shows Mr. William’s House in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.9), open to CC0.
+The front and back respectively carry people and buildings - the juxtaposition of civil servant groups and private residences, exactly showing two dimensions of the resident image: who the people are and where they live. Deen Dayal photographed the exteriors of residences for European residents as a business for keeping records in their customers' families; these architectural images, together with the city street scenes, reconstructed the townscape of Jhansi in the 1880s - the buildings are the skeleton of the community, and the images are the drawings of the skeleton. To look at this photo, first compare the front and back frames: the queue order of the character frame and the spatial depth of the architectural frame. The two image languages ​​complement each other on one page; the civil servant and the mansion are on the same page, implying the identity of the customer. The civil servants and the mansion are on the same page, implying the identity of the customer - the architectural image is the skeleton drawing of the community. Architecture is the skeleton of a community, and images are the drawings of the skeleton.

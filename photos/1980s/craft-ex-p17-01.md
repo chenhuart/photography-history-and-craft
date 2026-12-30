@@ -73,14 +73,40 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: aac3ca7666744323cba78c1684883689f7a03a52dd4fda16a5769b4084e89746
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《实验室里的放大机操作》，作者或署名为Department of Defense. American Forces I，年代著录为23 October 1983 date
   QS:P571,+1983-10-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1983 and attributed to Department of Defense. American Forces Information, A photographer uses
-  a print enlarger while processing film inside a lab at the American Co uses photographic print to address selected themes
-  imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为23 October 1983 date QS:P571,+1983-10-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, A photographer uses a print enlarger while processing film inside a lab at the
-  A (Department of Defense. American Forces I, 1983) serves as a photographic print example of selected themes imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'A photo enlarged by a photographer in the laboratory of the U.S. Consulate in Honduras during Operation Ahuas
+  Tara II (Big Pine) on October 23, 1983: Records from the U.S. Department of Defense (DOD 1994), made public domain via Wikimedia
+  Commons via the Digital Public Library (DPLA). The picture shows a photographer using an enlarger to print pictures in the
+  laboratory - the test strips are at hand: the enlarged exposure starts with the test strips, which is the iron law of the
+  darkroom; the printing conditions in the consulate laboratory are limited, and the photographer completes the entire'
+why_here_zh: 《实验室里的放大机操作》（Department of Defense. Ameri，23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A photographer uses a print enlarger while processing film inside a la (Department of Defense. American For,
+  23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11) adds a 彩色照片 sample to the 北美 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：实验室里的放大机操作，Department of Defense. America
+- 年代/地区：23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A photographer uses a print enlarger while process — Department of Defense. American For'
+- 'Date/region: 23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_(Big_Pine)_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![实验室里的放大机操作](https://upload.wikimedia.org/wikipedia/commons/8/83/A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_%28Big_Pine%29_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -91,6 +117,5 @@ why_here_en: In the North America sequence, A photographer uses a print enlarger
 
 ## English
 
-Dated around 1983 and attributed to Department of Defense. American Forces Information, A photographer uses a print enlarger while processing film inside a lab at the American Co uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, A photographer uses a print enlarger while processing film inside a lab at the A (Department of Defense. American Forces I, 1983) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo enlarged by a photographer in the laboratory of the U.S. Consulate in Honduras during Operation Ahuas Tara II (Big Pine) on October 23, 1983: Records from the U.S. Department of Defense (DOD 1994), made public domain via Wikimedia Commons via the Digital Public Library (DPLA). The picture shows a photographer using an enlarger to print pictures in the laboratory - the test strips are at hand: the enlarged exposure starts with the test strips, which is the iron law of the darkroom; the printing conditions in the consulate laboratory are limited, and the photographer completes the entire process from negatives to photos in a temporary space. No matter how simple the conditions are, the process cannot be omitted. The significance of test strip practice is that the cost of trial and error is the lowest: a small piece of paper is used to test the exposure and development time, so that the entire photo paper will not be wasted when officially enlarging the photo; the test strip is the "draft paper" in the darkroom, and every piece saved is a budget.
+In this photo, first look for the test strip: the small piece of paper next to the enlarger - the location of the test print is the entrance to experience; then look at the light path of the enlarger - the complete process of laboratory printing.

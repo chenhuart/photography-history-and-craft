@@ -71,13 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 07df866c2247bf8d5275833a97e4b143b92ef59ddee73210a845bfd2e0015409
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《柔焦中的白花》，作者或署名为Derk29，年代著录为2025-12-01 10:36:04。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Tranquil White Blossoms in Soft Focus.jpg by Derk29 (c. 2025) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-12-01 10:36:04，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A soft-focus flower photo taken on the morning of December 1, 2025: white flower clusters in soft focus,
+  taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "White Flowers in Soft Focus".
+
+  The original note reads "Blurring is a choice, not a failure": If the same lens is stopped down, these flowers will all
+  stand up straight. The large aperture and shallow depth of field make the subject sharp and everything outside the focal
+  plane dissolves; soft focus is a choice, not a failure - this white flower cluster with full soft focus is an extreme example
+  of "selective blur"'
+why_here_zh: 《柔焦中的白花》（Derk29，2025-12-01 10:36:04）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025-12-01 10:36:04) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：柔焦中的白花，Derk29
+- 年代/地区：2025-12-01 10:36:04，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Tranquil White Blossoms in Soft Focus.jpg — Derk29'
+- 'Date/region: 2025-12-01 10:36:04 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tranquil_White_Blossoms_in_Soft_Focus.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-12-01 10:36:04, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Tranquil White Blossoms in 
 
 ## English
 
-Tranquil White Blossoms in Soft Focus.jpg by Derk29 (c. 2025) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Tranquil White Blossoms in Soft Focus.jpg (Derk29, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A soft-focus flower photo taken on the morning of December 1, 2025: white flower clusters in soft focus, taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "White Flowers in Soft Focus".
+The original note reads "Blurring is a choice, not a failure": If the same lens is stopped down, these flowers will all stand up straight. The large aperture and shallow depth of field make the subject sharp and everything outside the focal plane dissolves; soft focus is a choice, not a failure - this white flower cluster with full soft focus is an extreme example of "selective blur": there is no clear subject, and the entire frame is just atmosphere. The other side of the depth-of-field control exercise is here: when to close the aperture, and when to let it go.
+This fully soft-focus white flower cluster is an extreme example of "selective blur": there is no clear subject, and the entire frame is just atmosphere - the other side of the depth-of-field control exercise is here: when to close the aperture, and when to let it go.
+When looking at this photo, first look for the intention of "blurring": there is no sharp point in the entire frame - this is a deliberate choice, not a mistake; with the same lens, when the aperture is closed down, the flowers will all stand upright.

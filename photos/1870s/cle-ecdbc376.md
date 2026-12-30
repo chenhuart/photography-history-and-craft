@@ -81,12 +81,42 @@ note: '一张约 1870 年的摄影影像，题名《Cliff Faces in the Wuyi Moun
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Cliff Faces in the Wuyi Mountains》，作者或署名为Tung Hing，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Cliff Faces in the Wuyi Mountains by Tung Hing (c. 1870) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Cliff Faces in the Wuyi Mountains (Tung Hing, 1870) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image circa 1870, titled "Cliff Faces in the Wuyi Mountains", recorded and signed by Tung
+  Hing (a Chinese photographer active in the 1860s and 1870s); sourced from the Cleveland Museum of Art (collection number
+  2026.64), open to CC0 1.0.
+
+  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
+  Wuyi Mountain is located at the junction of Fujian and Jiangxi. It is famous for its Danxia cliffs and Jiuqu River. It is
+  a famous mountain in southern China. In the mid-to-late 19th century, after Xiamen opened as a port, lo'
+why_here_zh: 《Cliff Faces in the Wuyi Mountains》（Tung Hing，c. 1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cliff Faces in the Wuyi Mountains (Tung Hing, c. 1870) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cliff Faces in the Wuyi Mountains，Tung Hing
+- 年代/地区：c. 1870，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Cliff Faces in the Wuyi Mountains — Tung Hing'
+- 'Date/region: c. 1870 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.64
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cliff Faces in the Wuyi Mountains](https://photo19c.chenhua.net/photos/1870s/cle-ecdbc376-674fec0a.jpg)
@@ -103,6 +133,8 @@ why_here_en: In the transregional contexts sequence, Cliff Faces in the Wuyi Mou
 
 ## English
 
-Cliff Faces in the Wuyi Mountains by Tung Hing (c. 1870) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Cliff Faces in the Wuyi Mountains (Tung Hing, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photographic image circa 1870, titled "Cliff Faces in the Wuyi Mountains", recorded and signed by Tung Hing (a Chinese photographer active in the 1860s and 1870s); sourced from the Cleveland Museum of Art (collection number 2026.64), open to CC0 1.0.
+The source site does not provide a description of the scene. The confirmable information comes from the title and author: Wuyi Mountain is located at the junction of Fujian and Jiangxi. It is famous for its Danxia cliffs and Jiuqu River. It is a famous mountain in southern China. In the mid-to-late 19th century, after Xiamen opened as a port, local photographers began to take photos of mountain scenery for Chinese and foreign buyers. Tung Hing is the name of a Chinese photographer who was active during this period. These photos record the cliff landscape of Wuyi Mountain.
+Most of the mountainous images of China in the 1870s were connected to the export network of treaty ports, and they belonged to the early stage when "Chinese landscapes" entered global circulation.
+The photograph thus functions both as a geographical record and as an export commodity.
+When looking at this photo, first look for the layering of the cliff and the distribution of vegetation, and then look at the relationship between water and mountains - the highlight of the Wuyi Mountain theme is the contrast between the Danxia cliffs and the valley.

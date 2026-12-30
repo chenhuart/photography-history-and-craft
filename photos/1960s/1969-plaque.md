@@ -79,12 +79,42 @@ note: '一张 1969 年 7 月 20 日的阿波罗 11 号官方档案影像：一�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《留在月面的那块铭牌》，作者或署名为NASA，年代著录为1969-07-20。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1969 and attributed to NASA, 留在月面的那块铭牌 uses photographic print to address selected themes imagery
-  in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969-07-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 留在月面的那块铭牌 (NASA, 1969) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An official Apollo 11 archival image from July 20, 1969: A metal plaque was left on the moon with the words
+  "Here from Planet Earth, men of peace: we came in peace for all mankind." The record is signed NASA, and the source is NASA.
+  It is a U.S. government work and in the public domain.
+
+  On July 20, 1969, Apollo 11''s lunar module "Eagle" landed at Tranquility Base, marking the first time humans set foot on
+  the moon. This nameplate is a souvenir left by the mission on the moon. It was placed by the astronauts themselves: the
+  date is accurate to the day, and the subject is "us" - for the first ti'
+why_here_zh: 《留在月面的那块铭牌》（NASA，1969-07-20）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 留在月面的那块铭牌 (NASA, 1969-07-20) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：留在月面的那块铭牌，NASA
+- 年代/地区：1969-07-20，太空
+- 媒介/来源：航天影像，NASA
+key_facts_en:
+- 'Title/creator: 留在月面的那块铭牌 — NASA'
+- 'Date/region: 1969-07-20 — 太空'
+- 'Medium/source: 航天影像 — NASA'
+sources_extra:
+- title: NASA source page
+  url: https://images.nasa.gov/details/as11-40-5899
+- title: License / rights reference
+  url: https://www.nasa.gov/nasa-brand-center/images-and-media/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969-07-20, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969-07-20，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![留在月面的那块铭牌](https://photo20c.chenhua.net/photos/1960s/1969-plaque-6328acdb.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the transregional contexts sequence, 留在月面的那块铭牌
 
 ## English
 
-Dated around 1969 and attributed to NASA, 留在月面的那块铭牌 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, 留在月面的那块铭牌 (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An official Apollo 11 archival image from July 20, 1969: A metal plaque was left on the moon with the words "Here from Planet Earth, men of peace: we came in peace for all mankind." The record is signed NASA, and the source is NASA. It is a U.S. government work and in the public domain.
+On July 20, 1969, Apollo 11's lunar module "Eagle" landed at Tranquility Base, marking the first time humans set foot on the moon. This nameplate is a souvenir left by the mission on the moon. It was placed by the astronauts themselves: the date is accurate to the day, and the subject is "us" - for the first time, mankind has placed a sentence addressed to all people outside the earth. The most standard look of a major event is probably this: a piece of metal, a declaration, a precise date - the nameplate was later left on the moon with the lunar module, and no one has taken it back to this day - a word for all mankind, just left on another planet.
+When looking at this file, first look for the text on the nameplate and the background of the moon: the clarity of the lettering and the traces of the lunar soil - a brand left in another world is the quietest relic of that mission.

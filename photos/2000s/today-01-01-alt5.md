@@ -55,12 +55,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 4fdaa1618e5ba7197ab17aa01b063acd214e326eb80ba8ae9234b238abbaff11
 description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 5》，作者或署名为作者不详（源站未著录），年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 亞當航空574號班機空難 · 影像 5 (the attributed maker, c. 2007) is a photography work from the world, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2007-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像 5 (the attributed maker, 2007) serves as a photography example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a related historical image on the subject of the "Adam Air Flight 574 crash" on January 1, 2007, but the image itself
+  is not the scene of the accident: inferring from the file name, it captured an Adam Air Boeing 737-4Q8 passenger plane -
+  registration number PK-KKW. The author of the record is unknown (the source site is not documented), sourced from Wikimedia
+  Commons, licensed under CC BY 4.0.
+
+  The relationship between the image and the theme i'
+why_here_zh: 《亞當航空574號班機空難 · 影像 5》（作者不详（源站未著录），2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 亞當航空574號班機空難 · 影像 5 (作者不详（源站未著录）, 2007-01-01) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：亞當航空574號班機空難 · 影像 5，作者不详（源站未著录）
+- 年代/地区：2007-01-01，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 亞當航空574號班機空難 · 影像 5 — 作者不详（源站未著录）'
+- 'Date/region: 2007-01-01 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Adam_Air_Boeing_737-4Q8_PK-KKW.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -79,6 +109,11 @@ why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像
 
 ## English
 
-亞當航空574號班機空難 · 影像 5 (the attributed maker, c. 2007) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the subject of the "Adam Air Flight 574 crash" on January 1, 2007, but the image itself is not the scene of the accident: inferring from the file name, it captured an Adam Air Boeing 737-4Q8 passenger plane - registration number PK-KKW. The author of the record is unknown (the source site is not documented), sourced from Wikimedia Commons, licensed under CC BY 4.0.
+The relationship between the image and the theme is on the "fleet background" level: the theme anchor 2007-01-01 records the crash of Flight 574 - a Boeing 737-400 that lost contact while flying from Surabaya to Manado with 102 people on board; the image of this 737-4Q8 passenger plane, which also belongs to Adam Air, records the daily status of the same fleet. As a historical image related to the theme of air crashes, it presents "everything was business as usual before the accident" - the fleet parked and took off at the airport as usual, and the accident only occurred on a specific flight.
+When looking at this picture, first look for the livery and registration number: Adam Air fleet photos - looking at this type of image after the accident, the daily pictures have another layer of meaning: the same batch of aircraft are still flying, and risk and luck are at the same time.
+This is a historical image related to the theme of "Adam Air Flight 574 crash" on January 1, 2007. The image itself is not a plane crash scene, but a photograph of an aircraft: judging from the file name, it is of an Adam Air Boeing 737-4Q8 (PK-KKW). Author of record unknown, source Wikimedia Commons, CC BY 4.0 open.
+This photo and the same set of images record the Adam Air fleet: Boeing 737-4Q8, registration number PK-KKW; according to the record field, it is converged into "images of the same type of aircraft", and no details are fictitious. The relationship between the image and the theme is in "the same airline": the theme anchor records the air crash theme of 2007-01-01, and the image is a record of the company's fleet involved - a juxtaposition of the incident and the company.
 
-In the the world sequence, 亞當航空574號班機空難 · 影像 5 (the attributed maker, 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Looking at this picture, first look for the fuselage and registration number: the PK-KKW logo; then look at the painting - the color of the Adam Air fuselage; and finally think about the incident: this photo of the aircraft and the fate of Flight 574 are in the same company's fleet history.

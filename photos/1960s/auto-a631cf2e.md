@@ -81,12 +81,42 @@ note: '一张 1969 年 4 月 14 日的航天影像：阿波罗 11 号登月任�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 11 Crew》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Apollo 11 Crew by NASA (c. 1969) is a photographic print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Apollo 11 Crew (NASA, 1969) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from April 14, 1969: The Apollo 11 lunar landing mission crew - from left to right, commander
+  Neil A. Armstrong, command module pilot Michael Collins, and lunar module pilot Edwin E. Aldrin. Record attributed to NASA,
+  image from NASA Human Space Flight Gallery, open via Wikimedia Commons, public domain.
+
+  The three crew members of Apollo 11 had a clear division of labor: Armstrong and Aldrin landed on the moon, and Collins
+  alone orbited the moon in the command module. This crew portrait was taken before the mission and is the "departure photo"
+  in the history of manned spaceflight;'
+why_here_zh: 《Apollo 11 Crew》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Apollo 11 Crew (NASA, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Apollo 11 Crew，NASA
+- 年代/地区：1969，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Apollo 11 Crew — NASA'
+- 'Date/region: 1969 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Apollo 11 Crew](https://photo20c.chenhua.net/photos/1960s/auto-a631cf2e-3eed8f82.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Apollo 11 Crew (NASA, 1969)
 
 ## English
 
-Apollo 11 Crew by NASA (c. 1969) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Apollo 11 Crew (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from April 14, 1969: The Apollo 11 lunar landing mission crew - from left to right, commander Neil A. Armstrong, command module pilot Michael Collins, and lunar module pilot Edwin E. Aldrin. Record attributed to NASA, image from NASA Human Space Flight Gallery, open via Wikimedia Commons, public domain.
+The three crew members of Apollo 11 had a clear division of labor: Armstrong and Aldrin landed on the moon, and Collins alone orbited the moon in the command module. This crew portrait was taken before the mission and is the "departure photo" in the history of manned spaceflight; Armstrong and Aldrin completed the moon landing, and Collins orbited the moon alone in the command module. All three of them later entered the Hall of Fame.
+When looking at this image, first look at the arrangement of the three people: uniforms, name tags and positions - a crew photo before departure is the manpower composition list of the moon landing mission; the division of labor among the three people is clearly stated in a description from left to right. The portrait is the mission structure, and one frame of three people is the entire configuration of the mission.

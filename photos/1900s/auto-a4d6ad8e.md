@@ -80,13 +80,42 @@ note: '一张约 1900 年的纪实照片：悉尼渡轮 FAIRLIGHT 号停在道�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Sydney Ferry FAIRLIGHT at Dawes Point circa 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 belongs to
-  the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photograph circa 1900: Sydney ferry FAIRLIGHT docked at Dawes Point. Record signed Graeme Andrews,
+  City of Sydney Archives, No. A-00076220, Public domain via Wikimedia Commons.
+
+  The source station description has only one location description: FAIRLIGHT at Tawes Point, circa 1900. Dawes Point is located
+  at the entrance of Sydney Harbor and is the node of port transportation; ferries have been the backbone of transportation
+  in Sydney Harbor for hundreds of years. The value of this photo lies in documenting the everyday side of urban infrastructure:
+  boats, docks, shorelines, no cere'
+why_here_zh: 《Sydney Ferry FAIRLIGHT at Dawes Point circa 1900》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sydney Ferry FAIRLIGHT at Dawes Point ci，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sydney_Ferry_FAIRLIGHT_at_Dawes_Point_circa_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sydney Ferry FAIRLIGHT at Dawes Point circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-a4d6ad8e-5e51907d.jpg)
@@ -97,6 +126,5 @@ why_here_en: In the Oceania sequence, Sydney Ferry FAIRLIGHT at Dawes Point circ
 
 ## English
 
-Created around 1900 by the attributed maker, Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Oceania sequence, Sydney Ferry FAIRLIGHT at Dawes Point circa 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: Sydney ferry FAIRLIGHT docked at Dawes Point. Record signed Graeme Andrews, City of Sydney Archives, No. A-00076220, Public domain via Wikimedia Commons.
+The source station description has only one location description: FAIRLIGHT at Tawes Point, circa 1900. Dawes Point is located at the entrance of Sydney Harbor and is the node of port transportation; ferries have been the backbone of transportation in Sydney Harbor for hundreds of years. The value of this photo lies in documenting the everyday side of urban infrastructure: boats, docks, shorelines, no ceremony, just traffic. When looking at this photo, first look for the relationship between the hull and the shoreline, and then pay attention to the water surface and background buildings - the "everyday life" in the harbor image can often explain how a city operates better than rituals. The number of ferry images in Sydney's city archives is staggering, as the harbor is the city's very foundation. The location of Dawes Point is still the entrance to Sydney Harbor today. The relationship between the ship and the shoreline in the photo is first-hand material to interpret the city's changes over the past century. The positional relationship between ferries and piers determines the growth direction of the city: the ferry line at Dawes Point connects the population of the North Shore with the city center, and the harbor image is therefore also evidence of the history of urban space. Looking at this photo, you can read the three lines of ship, shore and bridge separately - their respective shapes correspond to different eras.

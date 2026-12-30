@@ -78,13 +78,42 @@ note: '一帧摄于 1864 年的贵族聚会照片：奥尔良府邸（Orléans H
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The d’Orléans Family during a Fête Champêtre at Orléans House》，作者或署名为Camille Silvy，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The d’Orléans Family during a Fête Champêtre at Orléans House by Camille Silvy (c. 1864) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The d’Orléans Family during a Fête Champêtre at Orléans House (Camille
-  Silvy, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photograph of an aristocratic gathering taken in 1864: a gathering of members of the Orleans family at
+  an outing and banquet at Orléans House. Record signed: Camille Silvy (1834–1910, French) - one of the most successful commercial
+  portrait photographers in London in the 1860s, also known for his experiments with outdoor compositions. Currently in the
+  collection of the Cleveland Museum of Art, accession number 2024.9, available under CC0.
+
+  The source site does not include a separate description of the scene; from the title, we can tell that the scene is an outdoor
+  social scene: family members'
+why_here_zh: 《The d’Orléans Family during a Fête Champêtre at Or》（Camille Silvy，1864）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy, 1864) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The d’Orléans Family during a Fête Champ，Camille Silvy
+- 年代/地区：1864，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The d’Orléans Family during a Fête Champêtre at Or — Camille Silvy'
+- 'Date/region: 1864 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.9
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1864, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The d’Orléans Family during a Fête Champêtre at Orléans House](https://photo19c.chenhua.net/photos/1860s/cle-6dbb6e2b-a560deb7.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the transregional contexts sequence, The d’Orléans Family dur
 
 ## English
 
-The d’Orléans Family during a Fête Champêtre at Orléans House by Camille Silvy (c. 1864) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, The d’Orléans Family during a Fête Champêtre at Orléans House (Camille Silvy, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of an aristocratic gathering taken in 1864: a gathering of members of the Orleans family at an outing and banquet at Orléans House. Record signed: Camille Silvy (1834–1910, French) - one of the most successful commercial portrait photographers in London in the 1860s, also known for his experiments with outdoor compositions. Currently in the collection of the Cleveland Museum of Art, accession number 2024.9, available under CC0.
+The source site does not include a separate description of the scene; from the title, we can tell that the scene is an outdoor social scene: family members gather in a mansion garden or garden, dressed luxuriously and with natural postures - this is the "high society snapshot" that Sylvie is good at. Judging from the age, this picture is mostly an albumen print. Sylvie's client list spanned the courts and celebrities of England and France, and images of such gatherings were another aspect of his business.
+In the 1860s, photographic portraits moved from studio shots to on-site recordings: cameras gradually became able to keep up with real life scenes, and family photos became a new form of identity display. CC0 means the photo can be freely downloaded and reused.
+When looking at this photo, first look for the position and line of sight of the characters: who is in the center and who is on the edge - the order of outdoor photos is often a map of family power; then look at the blur of light and background, which is the photographer's way of capturing natural light outdoors.

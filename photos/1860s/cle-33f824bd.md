@@ -74,13 +74,42 @@ note: '一张约 1860 年的照片：《特拉华与哈得孙运河公司 F 号�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Inclined Plane F, Delaware and Hudson Canal Co.》，作者或署名为Thomas H. Johnson，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Inclined Plane F, Delaware and Hudson Canal Co. by Thomas H. Johnson (c. 1860) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, 1860) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A circa 1860 photograph of Delaware & Hudson Canal Company Incline Ship Lift No. F. Attributed to American
+  photographer Thomas H. Johnson (b. circa 1821), Cleveland Museum of Art (No. 2002.42), open to CC0. There is no description
+  attached to the source site, and the picture is based on the title.
+
+  The inclined plane was an engineering device from the canal era in which coal ships were winched up and down on inclined
+  rails to cross the high watershed; the Delaware & Hudson Company was New York State''s dominant coal hauler in the 19th
+  century. This type of photo takes industrial equipment as a l'
+why_here_zh: 《Inclined Plane F, Delaware and Hudson Canal Co.》（Thomas H. Johnson，c. 1860）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, c. 1860) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Inclined Plane F, Delaware and Hudson Ca，Thomas H. Johnson
+- 年代/地区：c. 1860，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Inclined Plane F, Delaware and Hudson Canal Co. — Thomas H. Johnson'
+- 'Date/region: c. 1860 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.42
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Inclined Plane F, Delaware and Hudson Canal Co.](https://photo19c.chenhua.net/photos/1860s/cle-33f824bd-a696be6c.jpg)
@@ -94,6 +123,7 @@ why_here_en: In the North America sequence, Inclined Plane F, Delaware and Hudso
 
 ## English
 
-Inclined Plane F, Delaware and Hudson Canal Co. by Thomas H. Johnson (c. 1860) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Inclined Plane F, Delaware and Hudson Canal Co. (Thomas H. Johnson, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1860 photograph of Delaware & Hudson Canal Company Incline Ship Lift No. F. Attributed to American photographer Thomas H. Johnson (b. circa 1821), Cleveland Museum of Art (No. 2002.42), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+The inclined plane was an engineering device from the canal era in which coal ships were winched up and down on inclined rails to cross the high watershed; the Delaware & Hudson Company was New York State's dominant coal hauler in the 19th century. This type of photo takes industrial equipment as a landscape and is an early form of "engineering commemorative photography" - machines deserve to be photographed because they change the country.
+When looking at this photo, first look for the slope of the track and the position of the hull: The core of the ship lift photo is the confrontation between "height" and "weight." The winch, rails, and canal water surface in the image jointly illustrate how a section of geography is flattened by engineering.
+Supplement: The picture shows an inclined ship lift, with the machine and the canal forming the main body. When viewing, first look for the structure of the ship lift, and then look at the direction of the canal.

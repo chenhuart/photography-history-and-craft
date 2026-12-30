@@ -70,13 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 062c1818f96c870976800366aeeec7da9855a21cdcb629eadd3f959381e87dc6
 description_zh: 本页是一件收录于北美图像序列的摄影文献《褐色的研究（1895）》，作者或署名为Dallet Fuguet (United States, 1868-1933)，年代著录为1895 date QS:P571,+1895-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1895 and attributed to Dallet Fuguet (United States, 1868-1933), A Brown Study LACMA AC1992.197.58.jpg
-  uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1895 date QS:P571,+1895-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United States, 1868-1933),
-  1895) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'A photograph of the 1895 Pictorialist-style photograph A Brown Study: Attribution to Dallet Fuguet (1868–1933),
+  Los Angeles County Museum of Art (No. AC1992.197.58), from Wikimedia Commons, public domain. The picture has a sepia tone,
+  soft focus processing and traces of hand printing - Photo-Secession pursues a painting-like atmosphere. Soft focus, brown
+  tones, scratches and manual modifications are all deliberate aesthetics: if photography wants to look like a painting, it
+  must be "processed" by hand. It is in perfect contrast to the proposition of pure photography: straight photography requi'
+why_here_zh: 《褐色的研究（1895）》（Dallet Fuguet (United States，1895 date QS:P571,+1895-00-00T00:00:00Z/9）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United States, 1868-, 1895 date QS:P571,+1895-00-00T00:00:00Z/9)
+  adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：褐色的研究（1895），Dallet Fuguet (United States, '
+- 年代/地区：1895 date QS:P571,+1895-00-00T00:00:00Z/9，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A Brown Study LACMA AC1992.197.58.jpg — Dallet Fuguet (United States, 1868-'
+- 'Date/region: 1895 date QS:P571,+1895-00-00T00:00:00Z/9 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_Brown_Study_LACMA_AC1992.197.58.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1895 date QS:P571,+1895-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the North America sequence, A Brown Study LACMA AC1992.197.58.jp
 
 ## English
 
-Dated around 1895 and attributed to Dallet Fuguet (United States, 1868-1933), A Brown Study LACMA AC1992.197.58.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, A Brown Study LACMA AC1992.197.58.jpg (Dallet Fuguet (United States, 1868-1933), 1895) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the 1895 Pictorialist-style photograph A Brown Study: Attribution to Dallet Fuguet (1868–1933), Los Angeles County Museum of Art (No. AC1992.197.58), from Wikimedia Commons, public domain. The picture has a sepia tone, soft focus processing and traces of hand printing - Photo-Secession pursues a painting-like atmosphere. Soft focus, brown tones, scratches and manual modifications are all deliberate aesthetics: if photography wants to look like a painting, it must be "processed" by hand. It is in perfect contrast to the proposition of pure photography: straight photography requires no manipulation or synthesis, and respects the recording ability of the camera - soft focus and manual printing on the one hand, sharpness and directness on the other. This debate defines the two legs of modern photography. But the brownish tone of this work just proves: direct shooting does not mean objective, tone and composition are still choices - even if the lens records it truthfully, the paper and color palette have already participated in determining "what is seen."
+Let’s first look at the focus of this photo: where does the soft focus begin? The Pictorialist used blur to change the atmosphere. Then look at the brown tone. Changing the tone of the same negative is another emotion.

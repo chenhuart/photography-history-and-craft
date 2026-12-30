@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d4》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 (File URL IIIF manifest
-  Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d4
-  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A black-and-white documentary photograph circa 1900: an interior view of a turn-of-the-century home, available
+  in the public domain via the Digital Public Library (DPLA). The source station description writes: The dining room at the
+  back of the house has a large dining table and sideboard (buffet); the living room is furnished with upholstered chairs,
+  rocking chairs and small tables; the subject words are residence, living room, and dining room.
+
+  In the interiors of middle-class American homes at the turn of the century, functional divisions were already clear: the
+  dining room and the living ro'
+why_here_zh: 《1900 Home Interior (approximately 1900) - DPLA - b》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1900 Home Interior (approximately 1900) ，File URL IIIF manifest Catalog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1900 Home Interior (approximately 1900) - DPLA - b — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1900_Home_Interior_(approximately_1900)_-_DPLA_-_b411798b65120bea2d13e211ace78d43.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43](https://photo20c.chenhua.net/photos/1900s/auto-6634dbd9-66d49993.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, 1900 Home Interior (approxi
 
 ## English
 
-1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d43 (File URL IIIF manifest Catalog record, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 1900 Home Interior (approximately 1900) - DPLA - b411798b65120bea2d13e211ace78d4 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black-and-white documentary photograph circa 1900: an interior view of a turn-of-the-century home, available in the public domain via the Digital Public Library (DPLA). The source station description writes: The dining room at the back of the house has a large dining table and sideboard (buffet); the living room is furnished with upholstered chairs, rocking chairs and small tables; the subject words are residence, living room, and dining room.
+In the interiors of middle-class American homes at the turn of the century, functional divisions were already clear: the dining room and the living room were separated, and sideboards and rocking chairs were standard furnishings; indoor photography became a common type for real estate agents, furniture dealers, and family records around 1900—rooms were used as merchandise displays and as evidence of lifestyles. The value of this photo lies in its type: it is a "sample room" of a standard residence - the furniture and furnishings are templates for decent living in that era, and the position of the rocking chair is the definition of leisure. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the sideboard and the rocking chair: the dignity of American homes at the turn of the century lies in the placement of these two pieces of furniture.

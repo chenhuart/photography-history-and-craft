@@ -80,12 +80,40 @@ note: 一张 1918 年拍摄的官方档案照片：华盛顿特区红十字会�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的官方档案文献《红十字救护站的一次演示》，作者或署名为National Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by National Photo Company Collection, 红十字救护站的一次演示 belongs to the visual tradition of
-  North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件官方档案样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 红十字救护站的一次演示 (National Photo Company Collection, 1918) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An official archival photograph taken in 1918 of a first aid demonstration at the Red Cross Ambulance Station
+  in Washington, D.C., glass dry plate negative, 4×5 inches or smaller. Author: National Photo Company, Source: Library of
+  Congress, LCCN2016844533, Public Domain via Wikimedia Commons. During the 1918 influenza pandemic, the Red Cross first aid
+  station was not only a place for treatment, but also a center for training and drills—rescuing actions, equipment placement,
+  and personnel formation were all practiced repeatedly so that they could be deployed quickly when an epidemic broke out.'
+why_here_zh: 《红十字救护站的一次演示》（National Photo Company Colle，1918）为北美序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 红十字救护站的一次演示 (National Photo Company Collection, 1918) adds a 官方档案 sample to the 北美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：红十字救护站的一次演示，National Photo Company Collect
+- 年代/地区：1918，北美
+- 媒介/来源：官方档案，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 红十字救护站的一次演示 — National Photo Company Collection'
+- 'Date/region: 1918 — 北美'
+- 'Medium/source: 官方档案 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington,_D.C.,_during_the_influenza_pandemic_of_1918_LCCN2016844533.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![红十字救护站的一次演示](https://photo20c.chenhua.net/photos/1910s/1918-redcross-station-3fc4d08d.jpg)
@@ -94,6 +122,4 @@ why_here_en: In the North America sequence, 红十字救护站的一次演示 (N
 
 ## English
 
-Created around 1918 by National Photo Company Collection, 红十字救护站的一次演示 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, 红十字救护站的一次演示 (National Photo Company Collection, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An official archival photograph taken in 1918 of a first aid demonstration at the Red Cross Ambulance Station in Washington, D.C., glass dry plate negative, 4×5 inches or smaller. Author: National Photo Company, Source: Library of Congress, LCCN2016844533, Public Domain via Wikimedia Commons. During the 1918 influenza pandemic, the Red Cross first aid station was not only a place for treatment, but also a center for training and drills—rescuing actions, equipment placement, and personnel formation were all practiced repeatedly so that they could be deployed quickly when an epidemic broke out. The National Photographic Company was the dominant commercial photography agency in Washington at the time, and their glass negatives later became an important part of the Library of Congress's photography collection. When looking at this photo, first pay attention to the orderliness of the queue and the placement of equipment - it is not a chaotic scene, but an organized demonstration; then look at the station facilities in the background, which is the location of the ambulance station in the city's epidemic prevention system.

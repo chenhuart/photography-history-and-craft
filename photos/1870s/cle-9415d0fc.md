@@ -75,12 +75,42 @@ note: '一张约 1870 年的照片：「Pottergate, Lincoln, England」——英
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pottergate, Lincoln, England》，作者或署名为James Valentine，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by James Valentine, Pottergate, Lincoln, England belongs to the visual tradition of Europe
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Pottergate, Lincoln, England (James Valentine, 1870) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1870: "Pottergate, Lincoln, England" - Pottergate Street, Lincoln, England. Recorded signed
+  as James Valentine (British, 1815–1880), from Cleveland Museum of Art, collection number 2022.358, open CC0 1.0. The source
+  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  James Valentine was a pioneer of early professional photography in Scotland. He ran a number of studios in Edinburgh in
+  the 1850s and marketed his images of urban landscapes and architecture. Most of his studio photos'
+why_here_zh: 《Pottergate, Lincoln, England》（James Valentine，c. 1870）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pottergate, Lincoln, England (James Valentine, c. 1870) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pottergate, Lincoln, England，James Valentine
+- 年代/地区：c. 1870，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Pottergate, Lincoln, England — James Valentine'
+- 'Date/region: c. 1870 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.358
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pottergate, Lincoln, England](https://photo19c.chenhua.net/photos/1870s/cle-9415d0fc-5a9e8212.jpg)
@@ -93,6 +123,6 @@ James Valentine 是苏格兰早期职业摄影的先驱，1850 年代起在爱�
 
 ## English
 
-Created around 1870 by James Valentine, Pottergate, Lincoln, England belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Pottergate, Lincoln, England (James Valentine, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1870: "Pottergate, Lincoln, England" - Pottergate Street, Lincoln, England. Recorded signed as James Valentine (British, 1815–1880), from Cleveland Museum of Art, collection number 2022.358, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+James Valentine was a pioneer of early professional photography in Scotland. He ran a number of studios in Edinburgh in the 1850s and marketed his images of urban landscapes and architecture. Most of his studio photos were printed and circulated, and he was one of the representatives of "urban image publishing" in the 19th century. Lincoln is a historical city in England. The Portgate Street area is close to the castle and the cathedral. The shooting of the city streets belongs to the traditional category of Valentine: the building facades, shops and pedestrians on the street constitute the image archive of "everyday British cities". Most of the photos at that time were albumen prints: in silver-brown tones, the texture of the stone walls and the depth of the streets were layered to convey the tone.
+When looking at this photo, first read the space of the street: the height of the buildings on both sides and the direction of the road - the highlight of the urban street scene is the "perspective of the narrow street"; then look at the pedestrians and carriages, which is direct evidence to judge the age and vitality of the picture; pay attention to the handwriting on the signboard, if it is legible, it is a footnote to the location.

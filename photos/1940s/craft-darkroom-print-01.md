@@ -68,14 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 767e983bd76d9233aed9e0ad0cc9d6b4b87a0c4777b1443054ca603f9082166e
 description_zh: 本页是一件收录于北美图像序列的摄影文献《艾达·怀曼在暗房》，作者或署名为ACME Newspictures，年代著录为1943-06-25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, c. 1943) is a photography work
-  from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1943-06-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures,
-  1943) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'A photo of Ida Wyman working in the darkroom, taken by ACME News Photo Agency on June 25, 1943: Record Source
+  Wikimedia Commons, Public Domain. The picture shows Wyman operating in the darkroom - she later became the legendary photographer
+  of "Vogue". She bought her first camera from the World''s Fair in her early years, and worked from an assistant to a member
+  of the photography team. The darkroom was the birthplace of photography in that era: every newspaper and magazine photo
+  went through the process of developing, stopping, fixing, and washing. The temperature and time determine the tone. T'
+why_here_zh: 《艾达·怀曼在暗房》（ACME Newspictures，1943-06-25）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, 1943-06-25) adds a 摄影 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：艾达·怀曼在暗房，ACME Newspictures
+- 年代/地区：1943-06-25，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ida Wyman in the ACME Darkroom (1943 ACME press ph — ACME Newspictures'
+- 'Date/region: 1943-06-25 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ida_Wyman_in_the_ACME_Darkroom_(1943_ACME_press_photo).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1943-06-25, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +111,5 @@ why_here_en: In the North America sequence, Ida Wyman in the ACME Darkroom (1943
 
 ## English
 
-Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, c. 1943) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Ida Wyman in the ACME Darkroom (1943 ACME press photo).jpg (ACME Newspictures, 1943) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of Ida Wyman working in the darkroom, taken by ACME News Photo Agency on June 25, 1943: Record Source Wikimedia Commons, Public Domain. The picture shows Wyman operating in the darkroom - she later became the legendary photographer of "Vogue". She bought her first camera from the World's Fair in her early years, and worked from an assistant to a member of the photography team. The darkroom was the birthplace of photography in that era: every newspaper and magazine photo went through the process of developing, stopping, fixing, and washing. The temperature and time determine the tone. The darkroom is the other half of photography: developing, stopping development, fixing, and washing. The temperature and time of each step determine the tone; from newspaper photos to personal darkrooms, the darkroom is both a technique and a ritual—the process of photos slowly emerging from the potion is a rare "waiting" in the digital age.
+This photo first looks at the equipment in the darkroom: the enlarger, developing tray and safe light - the standard configuration of the darkroom; then looks at Wyman's hand and the potion tray - the moment when the photo slowly emerges in her hand.

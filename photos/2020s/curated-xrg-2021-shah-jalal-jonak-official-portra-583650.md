@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Shehab Sultan
+  date_original: '2021-07-21 08:54:29'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Shah Jalal Jonak Official Portrait 2021
+  description: 'Official portrait of Shah Jalal Jonak (শাহ জালাল জোনাক), Bangladesh''s first and only official Astronaut Candidate
+    connected to the Russian Space Program. Author of 7 Bengali books including the first Bengali book to reach the International '
 ---
 
 ## 中文

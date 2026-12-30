@@ -48,6 +48,9 @@ chapters:
     caption: 格兰特公园音乐节 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 格兰特公园音乐节（英语：Grant Park Music）原名为格兰特公园音乐会（Grant Park Concerts），是美国伊利诺伊州芝加哥自1935年开始每年都会举办的古典音乐系列音乐会活动，而每次表演都为期10周左右。其中在1931年开始，芝加哥市市长安东·瑟马克便建议透过举办免费音乐会的方式以舒缓经济大恐慌下的芝加哥市民压力。格兰特公园音乐节除了每年都会邀请格兰特公园交响乐团和格兰特公园合唱团表演外，同时也会特别邀请嘉宾参与表演或者是指挥。今日格兰特公园音乐节已经注册成为非营利组织，并且号称是美国唯一一场免费的户外古典音乐音乐节活动。 Knox, Janice A. and Heather Olivia Belcher. Then & Now: Chicago's Loop. Arcadia Publishing. 2002. ISBN 0-7385-1968-5.

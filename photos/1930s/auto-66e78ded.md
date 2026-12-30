@@ -86,13 +86,42 @@ note: '一张 1932 年的纪实照片：旧金山「白衣天使」施粥队列�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 3》，作者或署名为Dorothea Lange，年代著录为1932。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1932 and attributed to Dorothea Lange, White Angel Breadline, San Francisco, 1932, by Dorothea
-  Lange, 3 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1932，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 3 (Dorothea Lange,
-  1932) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1932 documentary photo of the White Angel Breadline soup kitchen in San Francisco. Photography by Dorothea
+  Lange; Source website description: Lois Jordan, a wealthy widow living in San Francisco, known as the "Angel in White",
+  set up soup kitchens to relieve the hungry; with almost no external funding, she fed more than one million hungry men in
+  three years. The images are collected and circulated through the Princeton University Art Museum and other institutions.
+  Open domain via Wikimedia Commons.
+
+  The main subject of the picture is the hungry people waiting in line: the queue, the faces and'
+why_here_zh: 《White Angel Breadline, San Francisco, 1932, by Dor》（Dorothea Lange，1932）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 3 (Dorothea Lange, 1932) adds a 纪实照片 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：White Angel Breadline, San Francisco, 19，Dorothea Lange
+- 年代/地区：1932，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: White Angel Breadline, San Francisco, 1932, by Dor — Dorothea Lange'
+- 'Date/region: 1932 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:White_Angel_Breadline,_San_Francisco,_1932,_by_Dorothea_Lange,_3.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1932, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1932，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 3](https://photo20c.chenhua.net/photos/1930s/auto-66e78ded-dd474cf5.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the North America sequence, White Angel Breadline, San Francisco
 
 ## English
 
-Dated around 1932 and attributed to Dorothea Lange, White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 3 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, White Angel Breadline, San Francisco, 1932, by Dorothea Lange, 3 (Dorothea Lange, 1932) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1932 documentary photo of the White Angel Breadline soup kitchen in San Francisco. Photography by Dorothea Lange; Source website description: Lois Jordan, a wealthy widow living in San Francisco, known as the "Angel in White", set up soup kitchens to relieve the hungry; with almost no external funding, she fed more than one million hungry men in three years. The images are collected and circulated through the Princeton University Art Museum and other institutions. Open domain via Wikimedia Commons.
+The main subject of the picture is the hungry people waiting in line: the queue, the faces and the soup kitchen environment constitute the scene; Lang's photo records the urban poverty of the Great Depression with the sense of extension of the queue - waiting itself is a face.
+The soup kitchen station in San Francisco in 1932 is a symbol of urban poverty during the Great Depression; Lois Jordan's "Angel in White" story and this photo together form an archive of the history of relief; Lang had not yet photographed "Immigration Mother" (1936) at this time, but her photo of the soup kitchen queue already shows her concern for the marginalized people in society.
+When looking at this photo, first look for the length and faces of the queue - the bodies lining up are the queue history of the Great Depression; the waiting in a photo is heavier than the numbers.

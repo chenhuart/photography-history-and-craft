@@ -71,13 +71,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dd30c14796a45fc7e9fefcb2d8ba7ed090da47c6868070fe5de1c8b1d9512c27
 description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《伦敦七岔街旧衣店》，作者或署名为John Thomson (Scottish, 1837–1921)，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1877 and attributed to John Thomson (Scottish, 1837–1921), An Old Clothes Shop, Seven Dials uses
-  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件印刷品样本，年代著录为1877，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, An Old Clothes Shop, Seven Dials (John Thomson (Scottish, 1837–1921), 1877) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1877 woodburytype photograph of a used clothing store in Seven Dials, London: attributed to Scottish photographer
+  John Thomson (1837–1921), Cleveland Museum of Art (No. 2019.51), CC0. The picture shows the facade of a second-hand clothing
+  store and the street scene - Qicha Street is one of the most crowded slum neighborhoods in London. Thomson''s 1877 "London
+  Street Scene" series focused the camera on the back streets, flower girls and washerwomen. It was the forerunner of documentary
+  photography in Victorian society; he allowed the lower-class workers to enter the album as "protagonists" fo'
+why_here_zh: 《伦敦七岔街旧衣店》（John Thomson (Scottish, 1837，1877）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: An Old Clothes Shop, Seven Dials (John Thomson (Scottish, 1837–1921), 1877) adds a 印刷品 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：伦敦七岔街旧衣店，John Thomson (Scottish, 1837–1
+- 年代/地区：1877，欧洲
+- 媒介/来源：印刷品，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: An Old Clothes Shop, Seven Dials — John Thomson (Scottish, 1837–1921)'
+- 'Date/region: 1877 — 欧洲'
+- 'Medium/source: 印刷品 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/2019.51
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +114,5 @@ why_here_en: In the Europe sequence, An Old Clothes Shop, Seven Dials (John Thom
 
 ## English
 
-Dated around 1877 and attributed to John Thomson (Scottish, 1837–1921), An Old Clothes Shop, Seven Dials uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, An Old Clothes Shop, Seven Dials (John Thomson (Scottish, 1837–1921), 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1877 woodburytype photograph of a used clothing store in Seven Dials, London: attributed to Scottish photographer John Thomson (1837–1921), Cleveland Museum of Art (No. 2019.51), CC0. The picture shows the facade of a second-hand clothing store and the street scene - Qicha Street is one of the most crowded slum neighborhoods in London. Thomson's 1877 "London Street Scene" series focused the camera on the back streets, flower girls and washerwomen. It was the forerunner of documentary photography in Victorian society; he allowed the lower-class workers to enter the album as "protagonists" for the first time, and photography became a witness to sociology. Woodburytype is a photographic mechanical platemaking process from the 1860s to the 1890s: gelatin relief transfer ink is used to produce continuous tones without dots, which is most suitable for replicating photos with rich tones; Thomson's Qicha Street used clothes shop and the Covent Garden flower girl are representatives of woodburytype's recording of daily life on the street.
+In this photo, we first look at the light and dark of the doorway: the hidden door opening and the bright street surface retain details at the same time - thanks to the continuous tone; then look at the relationship between the characters and the shop - the whole weight of documentary photography lies in the word "presence". This is the significance of street documentation.

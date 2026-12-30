@@ -85,14 +85,42 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：瑞典马尔默 Villa
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《062 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1917 by Sven Gustaf Hellström, 062 glass plate photograph by Sven Gustaf Hellström belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 062 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
-  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A glass negative of May 28, 1917: a party in the gardens of Villa Viking in Malmö, Sweden, including Märta
+  Bergvall (fiancée of photographer Hellström), Gustaf Lindahl (fiancé of Doris Pettersson), an unidentified man above the
+  stairs and Gösta Pettersson (later renamed Hedander). Attribution to Sven Gustaf Hellström, 9×12 cm glass negative, available
+  via Wikimedia Commons, public domain.
+
+  The source station description gives a complete list of characters from the left to the right of the picture. It is the
+  frame with the most complete character information in this batch of family photos - a Pe'
+why_here_zh: 《062 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 062 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：062 glass plate photograph by Sven Gusta，Sven Gustaf Hellström
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 062 glass plate photograph by Sven Gustaf Hellströ — Sven Gustaf Hellström'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:062_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![062 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-f8a0f432-3e4c4059.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, 062 glass plate photograph 
 
 ## English
 
-Created around 1917 by Sven Gustaf Hellström, 062 glass plate photograph by Sven Gustaf Hellström belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 062 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass negative of May 28, 1917: a party in the gardens of Villa Viking in Malmö, Sweden, including Märta Bergvall (fiancée of photographer Hellström), Gustaf Lindahl (fiancé of Doris Pettersson), an unidentified man above the stairs and Gösta Pettersson (later renamed Hedander). Attribution to Sven Gustaf Hellström, 9×12 cm glass negative, available via Wikimedia Commons, public domain.
+The source station description gives a complete list of characters from the left to the right of the picture. It is the frame with the most complete character information in this batch of family photos - a Pentecostal gathering in 1917. The garden, stairs and people constitute a social scene of a Nordic middle-class family. The small format of the glass negative is suitable for this kind of close-up group portrait. Archival records give the nameless people new names, which is the value of photos and documents as mutual proof.
+Source is Wikimedia Commons, public domain. When looking at this photo, first find the location in the order of the recorded characters: each name corresponds to a body, and viewing the photo is most reliable from here - the archival description gives the gathering of the unknown people a new name; pay attention to the location of the unidentified man above the stairs, which is an unsolved mystery left by the description.

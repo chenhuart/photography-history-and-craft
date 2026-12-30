@@ -83,13 +83,42 @@ note: '一张 1900 年的纪实照片：耶路撒冷亚美尼亚牧首（Armenia
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Armenian Patriarch of Jerusalem 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Armenian Patriarch of Jerusalem 1900 belongs to the visual tradition
-  of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Armenian Patriarch of Jerusalem 1900 (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from 1900: Armenian Patriarch of Jerusalem. Record author unknown, source Wikimedia Commons,
+  public domain, held by the Library of Congress (no. ppmsca.13193). The source site records completely record the scene:
+  Patriarch Harootiun Vehabedian is sitting in front, wearing a hooded vestment, with a cross and other medals on his chest,
+  and holding a rosary in his hand.
+
+  The Armenian Apostolic Church is one of the oldest traditions of Christianity, and the Patriarch of Jerusalem is its leader
+  in the Holy Land. In the Near East in 1900, the Armenian community was experiencing an'
+why_here_zh: 《Armenian Patriarch of Jerusalem 1900》（作者不详（源站未著录），1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Armenian Patriarch of Jerusalem 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Armenian Patriarch of Jerusalem 1900，作者不详（源站未著录）
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Armenian Patriarch of Jerusalem 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Armenian_Patriarch_of_Jerusalem_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Armenian Patriarch of Jerusalem 1900](https://photo20c.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the West Asia and North Africa sequence, Armenian Patriarch of J
 
 ## English
 
-Created around 1900 by the attributed maker, Armenian Patriarch of Jerusalem 1900 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Armenian Patriarch of Jerusalem 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Armenian Patriarch of Jerusalem. Record author unknown, source Wikimedia Commons, public domain, held by the Library of Congress (no. ppmsca.13193). The source site records completely record the scene: Patriarch Harootiun Vehabedian is sitting in front, wearing a hooded vestment, with a cross and other medals on his chest, and holding a rosary in his hand.
+The Armenian Apostolic Church is one of the oldest traditions of Christianity, and the Patriarch of Jerusalem is its leader in the Holy Land. In the Near East in 1900, the Armenian community was experiencing an era of reform and turmoil in the Ottoman Empire; a portrait of the patriarch sitting upright was not only a record of the church's authority, but also an image of the minority's presence in the Holy Land. Looking at this photo, first look at the details of the chasuble: hood, cross and medal - every decoration is a symbol of office; then look at the rosary: ​​prayer is a part of the Patriarch's daily life.
+A Library of Congress number and digital scan put the photo into the public archives; public domain means it can be used freely. When looking at this photo, first look for the crosses and medals on the chest: their number and style mark the position of the patriarch; then look at the line of sight and posture - sitting upright is the solemn grammar of the portrait.

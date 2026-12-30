@@ -76,13 +76,42 @@ note: '一张约 1855 至 1862 年的照片：题名「卡利洞穴：第 1 帧�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Caves of Karlie: No. 1, The Approach》，作者或署名为William Johnson，年代著录为1855–62。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Dated around 1855 and attributed to William Johnson, Caves of Karlie: No. 1, The Approach uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1855–62，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the transregional contexts sequence, Caves of Karlie: No. 1, The Approach (William Johnson, 1855) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.'
+description_en: 'A photograph from about 1855 to 1862: titled "Caves of Karlie: No. 1, The Approach", the main subject of
+  the picture is the entrance view of the Buddhist caves of Karli, India. Record signed William Johnson (English photographer,
+  active in India 1852–1868), now in the collection of the Cleveland Museum of Art, no. 2024.77, open to CC0.
+
+  The Karla Caves, also known as the Karla Caves, are the remains of early Buddhist monasteries and pagodas in Maharashtra
+  and are famous for their chaitya hall. In the mid-19th century, the "historic archeology" trend emerged in India under British
+  rule: caves, t'
+why_here_zh: '《Caves of Karlie: No. 1, The Approach》（William Johnson，1855–62）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
+why_here_en: 'Caves of Karlie: No. 1, The Approach (William Johnson, 1855–62) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.'
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Caves of Karlie: No. 1, The Approach，William Johnson'
+- 年代/地区：1855–62，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Caves of Karlie: No. 1, The Approach — William Johnson'
+- 'Date/region: 1855–62 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.77
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1855–62, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1855–62，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Caves of Karlie: No. 1, The Approach](https://photo19c.chenhua.net/photos/1850s/cle-ecbf28b9-9b5a6d50.jpg)
@@ -95,6 +124,6 @@ why_here_en: 'In the transregional contexts sequence, Caves of Karlie: No. 1, Th
 
 ## English
 
-Dated around 1855 and attributed to William Johnson, Caves of Karlie: No. 1, The Approach uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Caves of Karlie: No. 1, The Approach (William Johnson, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from about 1855 to 1862: titled "Caves of Karlie: No. 1, The Approach", the main subject of the picture is the entrance view of the Buddhist caves of Karli, India. Record signed William Johnson (English photographer, active in India 1852–1868), now in the collection of the Cleveland Museum of Art, no. 2024.77, open to CC0.
+The Karla Caves, also known as the Karla Caves, are the remains of early Buddhist monasteries and pagodas in Maharashtra and are famous for their chaitya hall. In the mid-19th century, the "historic archeology" trend emerged in India under British rule: caves, temples, and sculptures were systematically surveyed and photographed, and the images served both academic purposes and curiosity. William Johnson was a professional photographer based in India, and his Indian pictures were circulated in a numbered series - the title of "Frame 1" indicates that it is the beginning of a set of records, and the viewing method was designed accordingly: first look at the entrance, and then enter the cave.
+Looking at this photo, first look for the height difference between the chiseled marks on the rock wall and the entrance: the interior space of the cave building is almost invisible in the photo, and the entrance is the entire narrative - the process of "approaching" is preserved by the camera as a ritual.

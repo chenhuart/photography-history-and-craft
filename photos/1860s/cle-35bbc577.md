@@ -75,12 +75,42 @@ note: '一张约 1860 年代的照片：《阿布辛贝：拉美西斯二世神�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Temple of Ramesses II, Abu Simbel》，作者或署名为Antonio Beato，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Temple of Ramesses II, Abu Simbel (Antonio Beato, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1860s: Abu Simbel: Temple of Ramses II. Attributed to British photographer Antonio Beato (c.
+  1825–1903), Cleveland Museum of Art (No. 1992.307), open CC0. There is no description attached to the source site, and the
+  picture is based on the title.
+
+  The Abu Simbel Temple is located in Nubia, southern Egypt today. It was re-discovered by Europe in 1813 and entered the
+  traveler''s bucket list in the 1830s. The four colossi and rock-cut temples of Ramses II are a core stop on the upper reaches
+  of the Nile. The Beato brothers (Felice and Antonio) were known for their images of the Middle'
+why_here_zh: 《Temple of Ramesses II, Abu Simbel》（Antonio Beato，c. 1860s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Temple of Ramesses II, Abu Simbel，Antonio Beato
+- 年代/地区：c. 1860s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Temple of Ramesses II, Abu Simbel — Antonio Beato'
+- 'Date/region: c. 1860s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.307
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Temple of Ramesses II, Abu Simbel](https://photo19c.chenhua.net/photos/1860s/cle-35bbc577-bd6bdc9c.jpg)
@@ -94,6 +124,7 @@ why_here_en: In the transregional contexts sequence, Temple of Ramesses II, Abu 
 
 ## English
 
-Temple of Ramesses II, Abu Simbel (Antonio Beato, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Temple of Ramesses II, Abu Simbel (Antonio Beato, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1860s: Abu Simbel: Temple of Ramses II. Attributed to British photographer Antonio Beato (c. 1825–1903), Cleveland Museum of Art (No. 1992.307), open CC0. There is no description attached to the source site, and the picture is based on the title.
+The Abu Simbel Temple is located in Nubia, southern Egypt today. It was re-discovered by Europe in 1813 and entered the traveler's bucket list in the 1830s. The four colossi and rock-cut temples of Ramses II are a core stop on the upper reaches of the Nile. The Beato brothers (Felice and Antonio) were known for their images of the Middle East and Egypt, and this temple photo is part of a collection of Egyptian travel photography from the 1860s.
+When looking at this photo, first read about the frontality of the colossus and the sense of enveloping the rock wall: the temple is a "mountain-as-wall" building, and the composition of the photo focuses on the colossus and the rock mass as a whole - the Egyptian images of the 1860s captured "the divinity carved out of the stone mountain."
+Supplement: The picture is of the Temple of Messis II at Abu Simbel, with the colossus and the rock wall forming the main body; when viewing, first look for the size of the colossus, and then look at the carvings on the rock wall.

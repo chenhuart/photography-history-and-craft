@@ -90,14 +90,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Recor》，作者或署名为Hine,
   Lewis Wickes，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1913 and attributed to Hine, Lewis Wickes, Charlie Lott a thirteen year old doffer in cotton
-  mill at West. His Family Record says bor uses photographic print to address selected themes imagery in the visual culture
-  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Charlie Lott a thirteen year old doffer in cotton mill at West. His Family
-  Recor (Hine, Lewis Wickes, 1913) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1913, of thirteen-year-old doffer Charlie Lott at a cotton mill in Laurel, Mississippi.
+  Record signed Lewis Hine, National Committee on Child Labor Collection, Library of Congress (cph.3b21320), public domain.
+
+  In the 1910s, Heine went to southern textile mills for the National Child Labor Committee to photograph the working scenes
+  of child workers; yarn changer was one of the most common positions for child labor - the short ones could run and wire
+  between textile machines. The source station recorded Lott''s family record: born on March 12, 1900, had been working for'
+why_here_zh: 《Charlie Lott a thirteen year old doffer in cotton 》（Hine, Lewis Wickes，1913）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Charlie Lott a thirteen year old doffer in cotton mill at West. His Fa (Hine, Lewis Wickes, 1913) adds a 纪实照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Charlie Lott a thirteen year old doffer ，Hine, Lewis Wickes
+- 年代/地区：1913，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Charlie Lott a thirteen year old doffer in cotton  — Hine, Lewis Wickes'
+- 'Date/region: 1913 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Charlie_Lott_a_thirteen_year_old_doffer_in_cotton_mill_at_West._His_Family_Record_says_born_March_12,_1900._Has_been_working_for_a_year_in_the_mill_at_Laurel,_Miss._Came_here_recently_and_LOC_cph.3b21320.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1913, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Charlie Lott a thirteen year old doffe](https://photo20c.chenhua.net/photos/1910s/auto-972eb46c-fa87de2d.jpg)
@@ -110,6 +137,6 @@ why_here_en: In the transregional contexts sequence, Charlie Lott a thirteen yea
 
 ## English
 
-Dated around 1913 and attributed to Hine, Lewis Wickes, Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Record says bor uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Charlie Lott a thirteen year old doffer in cotton mill at West. His Family Recor (Hine, Lewis Wickes, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1913, of thirteen-year-old doffer Charlie Lott at a cotton mill in Laurel, Mississippi. Record signed Lewis Hine, National Committee on Child Labor Collection, Library of Congress (cph.3b21320), public domain.
+In the 1910s, Heine went to southern textile mills for the National Child Labor Committee to photograph the working scenes of child workers; yarn changer was one of the most common positions for child labor - the short ones could run and wire between textile machines. The source station recorded Lott's family record: born on March 12, 1900, had been working for a year, and had just been transferred from a factory near Laurel. These images, along with accurate records, serve as direct evidence of child labor legislation.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first pay attention to the ratio of the human body to the textile machine: the machine is much taller than the human, and the movements of the hands between the machines indicate that this is not a staged photo - in Hein's photos, each child laborer has a name, age and type of work. This kind of description itself is the weapon of the photo; the anger of the photo is not in the expression, but in the accuracy of the data.

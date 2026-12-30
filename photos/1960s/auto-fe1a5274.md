@@ -81,13 +81,42 @@ note: '一张 1960 年 3 月的纪实照片：南斯拉夫（今斯洛文尼亚�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Odprtje otroškega vrtca v Ulici heroja》，作者或署名为Dragiša Modrinjak，年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Odprtje otroškega vrtca v Ulici heroja by Dragiša Modrinjak (c. 1960) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Odprtje otroškega vrtca v Ulici heroja (Dragiša Modrinjak, 1960) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from March 1960: the opening ceremony of a kindergarten on Hero Nandet Street in the
+  village of Tezne, Yugoslavia (now Slovenia). The scene should be a community rally. Record signed Dragiša Modrinjak, photo
+  archived by local newspaper Večer under number 230425, public domain via Wikimedia Commons.
+
+  The source site also reminds: This file tag does not represent the copyright status of the work, and normal use still requires
+  verification of authorization. In the social construction of post-war Yugoslavia, community facilities such as kindergartens
+  and nurseries were the basic'
+why_here_zh: 《Odprtje otroškega vrtca v Ulici heroja》（Dragiša Modrinjak，1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Odprtje otroškega vrtca v Ulici heroja (Dragiša Modrinjak, 1960) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Odprtje otroškega vrtca v Ulici heroja，Dragiša Modrinjak
+- 年代/地区：1960，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Odprtje otroškega vrtca v Ulici heroja — Dragiša Modrinjak'
+- 'Date/region: 1960 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Odprtje_otro%C5%A1kega_vrtca_v_Ulici_heroja_Nandeta_na_Teznem_1960_(2).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Odprtje otroškega vrtca v Ulici heroja](https://photo20c.chenhua.net/photos/1960s/auto-fe1a5274-b4660349.jpg)
@@ -101,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Odprtje otroškega vrtca v 
 
 ## English
 
-Odprtje otroškega vrtca v Ulici heroja by Dragiša Modrinjak (c. 1960) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Odprtje otroškega vrtca v Ulici heroja (Dragiša Modrinjak, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from March 1960: the opening ceremony of a kindergarten on Hero Nandet Street in the village of Tezne, Yugoslavia (now Slovenia). The scene should be a community rally. Record signed Dragiša Modrinjak, photo archived by local newspaper Večer under number 230425, public domain via Wikimedia Commons.
+The source site also reminds: This file tag does not represent the copyright status of the work, and normal use still requires verification of authorization. In the social construction of post-war Yugoslavia, community facilities such as kindergartens and nurseries were the basic components of the "new life" - the opening ceremony was one of the few public moments in rural life that was photographed, and such photos formed the background of grassroots social history.
+When looking at this photo, first look for the position of the banner and the crowd: who decided the visual center of a township ceremony - the composition of the photo itself is the order of the times.
+Supplement: In the picture, banners and crowds surround the kindergarten building, and a community rally scene is visible; frame number 230425, from the archived image of a local newspaper.

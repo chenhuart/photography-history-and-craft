@@ -72,12 +72,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5f65deba114bdbbbf00cbc8a31ed449d7afe41e596af72693fdf8b4e94f9793a
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《风暴岸边的叠石》，作者或署名为Derk29，年代著录为Taken on 6 June 2025, 11:22:55 (accordin。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2025 and attributed to Derk29, Balancing Stones by the Stormy Shore.jpg uses photographic print
-  to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 6 June 2025, 11:22:55 (accordin，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Balancing Stones by the Stormy Shore.jpg (Derk29, 2025) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on the morning of June 6, 2025 (recorded according to EXIF ​​data): Hands stacking stones on
+  the shore of a storm, taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "Balanced Stones on
+  the Shore of a Storm".
+
+  The reading of the original note is "three depths": low camera position, near foreground, distant sea and sky - three depths
+  arranged in one stone. The key points of scenery and foreground exercises are here: the nearby rocks are the entrance, and
+  the distant ridges are the destination; the foreground determines the depth of the picture, and the sc'
+why_here_zh: 《风暴岸边的叠石》（Derk29，Taken on 6 June 2025, 11:22:55 (according to Exif data)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Balancing Stones by the Stormy Shore.jpg (Derk29, Taken on 6 June 2025, 11:22:55 (according to Exif data)) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：风暴岸边的叠石，Derk29
+- 年代/地区：Taken on 6 June 2025, 11:22:55 (according to Exif data)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Balancing Stones by the Stormy Shore.jpg — Derk29'
+- 'Date/region: Taken on 6 June 2025, 11:22:55 (according to Exif data) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Balancing_Stones_by_the_Stormy_Shore.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 6 June 2025, 11:22:55 (according to Exif data), for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +122,7 @@ why_here_en: In the transregional contexts sequence, Balancing Stones by the Sto
 
 ## English
 
-Dated around 2025 and attributed to Derk29, Balancing Stones by the Stormy Shore.jpg uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Balancing Stones by the Stormy Shore.jpg (Derk29, 2025) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the morning of June 6, 2025 (recorded according to EXIF ​​data): Hands stacking stones on the shore of a storm, taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "Balanced Stones on the Shore of a Storm".
+The reading of the original note is "three depths": low camera position, near foreground, distant sea and sky - three depths arranged in one stone. The key points of scenery and foreground exercises are here: the nearby rocks are the entrance, and the distant ridges are the destination; the foreground determines the depth of the picture, and the scenery without the foreground is only half. The stacked rocks are the protagonist in the foreground, the stormy shore is the environment, and the sea and sky are the distant views—the three layers are all within the frame, and only the depth can stand.
+The stacked rocks are the protagonist in the foreground, the shore of the storm is the environment, and the sea and sky are the distant views - all three layers are in the frame, so the depth can stand; the foreground determines the depth of the picture, and the scenery without the foreground is only half.
+When looking at this photo, first count the depth: the close-up rocks, the mid-ground coastline, and the distant sea and sky. The three layers are all in the frame - if the foreground collapses, the depth will be gone; a low camera position is the prerequisite for arranging these three layers.

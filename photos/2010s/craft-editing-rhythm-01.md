@@ -68,12 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 80ad297a9cb447386f469154ff02b988876a35bb7f848f694f816d44238838ee
 description_zh: 本页是一件收录于北美图像序列的摄影文献《剧社演出接触印相》，作者或署名为Nancy Wong，年代著录为2019-11-13 01:21:31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2019 and attributed to Nancy Wong, Contact sheet Honeybucket play.jpg uses photography to address
-  selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为2019-11-13 01:21:31，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Contact sheet Honeybucket play.jpg (Nancy Wong, 2019) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A contact print photo of a theater performance taken by Nancy Wong on November 13, 2019: Record source Wikimedia
+  Commons, licensed under CC BY-SA 4.0. The picture shows a contact print of a performance performed by the San Francisco
+  Asian Theater Company in the 1970s: Box 12A is the protagonist - the arrangement and rhythm are preformed on the print web,
+  and numbering is the language of sequence; in the contact print of performance photography, each frame corresponds to a
+  stage moment, and the editor selects and numbers the frames in narrative order. The print page is the "storyboard" of the
+  p'
+why_here_zh: 《剧社演出接触印相》（Nancy Wong，2019-11-13 01:21:31）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Contact sheet Honeybucket play.jpg (Nancy Wong, 2019-11-13 01:21:31) adds a 摄影 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：剧社演出接触印相，Nancy Wong
+- 年代/地区：2019-11-13 01:21:31，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Contact sheet Honeybucket play.jpg — Nancy Wong'
+- 'Date/region: 2019-11-13 01:21:31 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Contact_sheet_Honeybucket_play.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 2019-11-13 01:21:31, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +112,5 @@ why_here_en: In the North America sequence, Contact sheet Honeybucket play.jpg (
 
 ## English
 
-Dated around 2019 and attributed to Nancy Wong, Contact sheet Honeybucket play.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Contact sheet Honeybucket play.jpg (Nancy Wong, 2019) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A contact print photo of a theater performance taken by Nancy Wong on November 13, 2019: Record source Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows a contact print of a performance performed by the San Francisco Asian Theater Company in the 1970s: Box 12A is the protagonist - the arrangement and rhythm are preformed on the print web, and numbering is the language of sequence; in the contact print of performance photography, each frame corresponds to a stage moment, and the editor selects and numbers the frames in narrative order. The print page is the "storyboard" of the performance, and the beginning and end of a play are arranged in a grid. Editing rhythm: Film selection is not a one-time decision, but multiple rounds of convergence - first rough screening to eliminate waste films, then careful comparison, and finally sorting into sequences; contact the printed grid to help you see the overall situation, and the photo agency's editing desk to help you see the process: good photos are selected, not taken.
+On this page of printing, first look for frame 12A: the freeze frame of the protagonist - the number is the language of sequence; then look at the grid of the entire page - the rhythm of the performance is arranged in sequence in the grid. Another feature of contact printing in performance photography is that multiple continuous frames at the same moment are compared side by side, and editing starts with "selecting the best frame from the continuous shooting."

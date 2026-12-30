@@ -84,14 +84,42 @@ note: '一张约 1900 年的黑白纪实照片：法属东京（Tonkin，今越�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Uncredited, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 belongs to
-  the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 (Uncredited, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A black and white documentary photograph circa 1900: A social image of French Tonkin (now northern Vietnam),
+  unknown author, public domain. The source site records a series of information: It comes from a collection of images about
+  Bắc Kỳ published in France in 1900, including "unique images" such as the French bar in Habane (Hanoi), the first brewery
+  in Habana, and the portrait of an official; this publication has been published in France for more than a century.
+
+  Hanoi was the political and commercial center of French Indochina at the turn of the century: the Governor''s Palace, banks,
+  merchan'
+why_here_zh: 《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi》（Uncredited，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 (Uncredited, 1900) adds a 纪实照片 sample to the 东南亚
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Le Tonkin vers 1900 - Kiến Trúc Việt-Vie，Uncredited
+- 年代/地区：1900，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi — Uncredited'
+- 'Date/region: 1900 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_03.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-5818ebb3-b35daca2.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc 
 
 ## English
 
-Created around 1900 by Uncredited, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 03 (Uncredited, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph circa 1900: A social image of French Tonkin (now northern Vietnam), unknown author, public domain. The source site records a series of information: It comes from a collection of images about Bắc Kỳ published in France in 1900, including "unique images" such as the French bar in Habane (Hanoi), the first brewery in Habana, and the portrait of an official; this publication has been published in France for more than a century.
+Hanoi was the political and commercial center of French Indochina at the turn of the century: the Governor's Palace, banks, merchant houses and local markets coexisted, French-style boulevards intertwined with Chinese-style shops, and churches and temples shared the same skyline. This type of image collection is not only aimed at local French readers, but also serves the archival needs of colonial governance - cities are classified, recorded, and displayed. Each frame is a visual demonstration of the "civilization mission" and is also a first-hand material for urban history. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the shops and signs on both sides of the street: a street in a colonial city is a reconciliation of two commercial civilizations.

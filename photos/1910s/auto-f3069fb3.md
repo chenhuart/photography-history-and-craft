@@ -79,13 +79,42 @@ note: '一张约 1910 年 9 月的纪实照片：中国铁路的特别客车。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《A special coach of Taiwan, China Railway 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'A special coach of Taiwan, China Railway 1910 by the attributed maker (c. 1910) is a photographic print work
-  in the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, A special coach of Taiwan, China Railway 1910 (the attributed maker, 1910) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo, circa September 1910: China Railway''s special coaches. Record without authorship, from
+  the second volume of "History of Railways in China", Ministry of Railways, Bureau of Transportation, Governor-General, Taiwan
+  (Tokyo: Kondo Shoten Letterpress Department, 1910), open to the public domain via Wikimedia Commons.
+
+  Around 1910, the railways in Taiwan, China, continued to expand under the management of the Railway Ministry of the Governor-General.
+  Special coaches were temporary or special trains, often used for VIP travel and special transportation. This photo is from
+  an offic'
+why_here_zh: 《A special coach of Taiwan, China Railway 1910》（作者不详（源站未著录），1910）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A special coach of Taiwan, China Railway 1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A special coach of Taiwan, China Railway，作者不详（源站未著录）
+- 年代/地区：1910，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A special coach of Taiwan, China Railway 1910 — 作者不详（源站未著录）'
+- 'Date/region: 1910 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_special_coach_of_Taiwan_Railway_1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -102,6 +131,6 @@ why_here_en: In the China sequence, A special coach of Taiwan, China Railway 191
 
 ## English
 
-A special coach of Taiwan, China Railway 1910 by the attributed maker (c. 1910) is a photographic print work in the regional visual tradition tradition of China. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the China sequence, A special coach of Taiwan, China Railway 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa September 1910: China Railway's special coaches. Record without authorship, from the second volume of "History of Railways in China", Ministry of Railways, Bureau of Transportation, Governor-General, Taiwan (Tokyo: Kondo Shoten Letterpress Department, 1910), open to the public domain via Wikimedia Commons.
+Around 1910, the railways in Taiwan, China, continued to expand under the management of the Railway Ministry of the Governor-General. Special coaches were temporary or special trains, often used for VIP travel and special transportation. This photo is from an official railway history publication and is one of the image archives of railway construction in the early days of Japanese occupation: the illustration function of official publications is to preserve evidence of engineering achievements.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the shape of the passenger car and the station environment: the details of the windows, boxes and platform facilities can reflect the standard configuration of railway passenger transportation in the 1910s - the photo captures a car, which is also the early appearance of the railway as a modern infrastructure; pay attention to the decoration level of the car, which is the identity of a special passenger car.

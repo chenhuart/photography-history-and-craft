@@ -85,13 +85,42 @@ note: '一帧 2000 年的航天影像：国际空间站第 1 期长期考察乘�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The International Space Station's Expedition 1 crew》，作者或署名为NASA，年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The International Space Station''s Expedition 1 crew by NASA (c. 2000) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2000，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The International Space Station's Expedition 1 crew (NASA, 2000) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image from 2000: The International Space Station''s first long-term expedition crew took a group
+  photo during a training break at the Johnson Space Center''s System Integration Facility. The source station record states
+  that the three people are, from left to right, astronaut Sergey Krikalev, commander William Shepard and astronaut Yuri Ditchenko.
+  The record is signed NASA, public domain.
+
+  The first phase of the expedition crew was the "Genesis" lineup of the space station era: astronauts from Russia, the United
+  States, and Europe (crew background) took a group photo in the same training'
+why_here_zh: 《The International Space Station's Expedition 1 cre》（NASA，2000）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The International Space Station's Expedition 1 crew (NASA, 2000) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The International Space Station's Expedi，NASA
+- 年代/地区：2000，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The International Space Station''s Expedition 1 cre — NASA'
+- 'Date/region: 2000 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_International_Space_Station%27s_Expedition_1_crew.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The International Space Station's Expe](https://photo21c.chenhua.net/photos/2000s/auto-eac1c1e1-f1c952c7.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the transregional contexts sequence, The International Space Sta
 
 ## English
 
-The International Space Station's Expedition 1 crew by NASA (c. 2000) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, The International Space Station's Expedition 1 crew (NASA, 2000) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 2000: The International Space Station's first long-term expedition crew took a group photo during a training break at the Johnson Space Center's System Integration Facility. The source station record states that the three people are, from left to right, astronaut Sergey Krikalev, commander William Shepard and astronaut Yuri Ditchenko. The record is signed NASA, public domain.
+The first phase of the expedition crew was the "Genesis" lineup of the space station era: astronauts from Russia, the United States, and Europe (crew background) took a group photo in the same training facility, and the cabin simulator behind them was their "classroom." In November 2000, they stationed at the space station, and the timing of humankind's "continuous presence" in space began with this group photo. The expression in the photo is not relaxed - the intensity of training and the pressure of the task are all written on his face.
+The three members of the first long-term expedition crew are from Russia and the United States respectively. The training facility behind the photo is the Johnson Space Center's System Integration Laboratory - the bridge between ground training and on-orbit missions, as shown in this photo.
+When looking at this group photo, first look for the simulator behind you: three people are standing next to the "space station that has not yet been built" - the group photo shows the planned shape.

@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edward Weston
+  date_original: '1936'
+  source_year: 1936
+  license: Public domain
+  object_name: Nude (Charis, Santa Monica), by Edward Weston
+  description: 'Nude (Charis, Santa Monica). Image: 9⅜ h × 7½ w in (24 × 19 cm). Printed by Cole Weston.'
 ---
 
 ## 中文

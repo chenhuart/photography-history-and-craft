@@ -74,13 +74,42 @@ note: '一张 1860 年 10 月的照片：《北京鞑靼城的街市与商铺》
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Streets and Shops in the Tartar city of Pekin》，作者或署名为Felice A. Beato，年代著录为October 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1860 and attributed to Felice A. Beato, Streets and Shops in the Tartar city of Pekin uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为October 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Streets and Shops in the Tartar city of Pekin (Felice A. Beato, 1860)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph from October 1860: Markets and Shops in the Tatar City of Peking. Recorded as Felice A. Beato
+  (1832–1909), Cleveland Museum of Art (No. 2026.60), open to CC0. There is no description attached to the source site, and
+  the picture is based on the title.
+
+  "Tatar City" is the inner city (Mancheng) of Beijing in the Yuan, Ming and Qing Dynasties, opposite the outer city where
+  the Han people lived. In October 1860, the British and French forces approached Beijing. As a photographer with the army,
+  Beato recorded the military march from Tianjin to the suburbs of Beijing. His Beijing images'
+why_here_zh: 《Streets and Shops in the Tartar city of Pekin》（Felice A. Beato，October 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Streets and Shops in the Tartar city of Pekin (Felice A. Beato, October 1860) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Streets and Shops in the Tartar city of ，Felice A. Beato
+- 年代/地区：October 1860，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Streets and Shops in the Tartar city of Pekin — Felice A. Beato'
+- 'Date/region: October 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.60
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated October 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为October 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Streets and Shops in the Tartar city of Pekin](https://photo19c.chenhua.net/photos/1860s/cle-2fc7fb34-7f4e7664.jpg)
@@ -94,6 +123,7 @@ why_here_en: In the transregional contexts sequence, Streets and Shops in the Ta
 
 ## English
 
-Dated around 1860 and attributed to Felice A. Beato, Streets and Shops in the Tartar city of Pekin uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Streets and Shops in the Tartar city of Pekin (Felice A. Beato, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from October 1860: Markets and Shops in the Tatar City of Peking. Recorded as Felice A. Beato (1832–1909), Cleveland Museum of Art (No. 2026.60), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+"Tatar City" is the inner city (Mancheng) of Beijing in the Yuan, Ming and Qing Dynasties, opposite the outer city where the Han people lived. In October 1860, the British and French forces approached Beijing. As a photographer with the army, Beato recorded the military march from Tianjin to the suburbs of Beijing. His Beijing images are one of the earliest urban street scene archives. The market and shops are in the same frame, indicating that the camera focuses on daily life in the city, rather than simply documenting the battlefield.
+When looking at this photo, first look for the density of signboards, fronts, and stalls: Street market photos read the economic fabric of the city—how Beijing’s shops spread out on both sides of the narrow streets in 1860, which is more intuitive than any text.
+Supplement: The picture shows the shops in the Tatar City market in Beijing, with streets and shops forming the main body. When viewing, first look for the direction of the streets, and then the arrangement of the shops.

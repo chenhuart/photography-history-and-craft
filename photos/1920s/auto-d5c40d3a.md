@@ -86,14 +86,42 @@ note: '一张 1920 年的湖滨纪实照片：泳装、戏水、码头、躺椅�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summ》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by the attributed maker, Bathing suit, bathing, river, pier, deck chair, shore, lake,
-  water surface, summer Fortepa belongs to the visual tradition of transregional contexts and is rendered in photographic
-  print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface,
-  summ (the attributed maker, 1920) serves as a photographic print example of landscape imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo of the lakeside in 1920: swimsuits, water play, pier, deck chairs, lake shore and water,
+  summer theme. The image comes from the Hungarian Fortepong Open Image Library (No. 18212). The source site records the elements
+  with tags - bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer. The unnamed author is recorded.
+  It is open to the public domain through Wikimedia Commons.
+
+  The label is the picture: swimsuits and water players are the main subjects, while piers, deck chairs, lake shores and water
+  surface constitute the environment; the photo and a'
+why_here_zh: 《Bathing suit, bathing, river, pier, deck chair, sh》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bathing suit, bathing, river, pier, deck chair, shore, lake, water sur (作者不详（源站未著录）, 1920) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bathing suit, bathing, river, pier, deck，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bathing suit, bathing, river, pier, deck chair, sh — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bathing_suit,_bathing,_river,_pier,_deck_chair,_shore,_lake,_water_surface,_summer_Fortepan_18212.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bathing suit, bathing, river, pier, de](https://photo20c.chenhua.net/photos/1920s/auto-d5c40d3a-1eeada89.jpg)
@@ -108,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Bathing suit, bathing, rive
 
 ## English
 
-Created around 1920 by the attributed maker, Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer Fortepa belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summ (the attributed maker, 1920) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the lakeside in 1920: swimsuits, water play, pier, deck chairs, lake shore and water, summer theme. The image comes from the Hungarian Fortepong Open Image Library (No. 18212). The source site records the elements with tags - bathing suit, bathing, river, pier, deck chair, shore, lake, water surface, summer. The unnamed author is recorded. It is open to the public domain through Wikimedia Commons.
+The label is the picture: swimsuits and water players are the main subjects, while piers, deck chairs, lake shores and water surface constitute the environment; the photo and another beach photo (4652) in the same library belong to the summer daily archives and corroborate each other.
+Lakeside vacations in the 1920s featured swimsuits, piers, and deck chairs as standard equipment. Most of the photos were amateur or studio records, not intended for publication. The value of Fortepong lies in these nameless leisure images—they are not famous, but they make "how summers used to be spent" documented, and they are common materials in social history.
+When looking at this photo, first look for the location of the pier and deck chairs - the use of water determines the shape of the shore and the rhythm of vacation; the summer of unknown people is closer to the times than the travel of celebrities.

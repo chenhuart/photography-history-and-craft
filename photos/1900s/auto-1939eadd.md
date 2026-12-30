@@ -81,13 +81,42 @@ note: '一张约 1900 年的纪实照片：清晨的福尔里弗码头车站（F
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Boat Train at Fall River Wharf station》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Boat Train at Fall River Wharf station (the attributed maker, c. 1900) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Boat Train at Fall River Wharf station (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo circa 1900: Fall River Wharf station in the early morning, as the northbound Boat Train
+  is about to depart for Boston. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public
+  domain.
+
+  The source station records explain its origin: This photo is included in a set of about fifty Fall River Line steamship
+  albums, with accompanying text published in 1900. The entire set of images records the route''s voyage and terminus on the
+  East River, Long Island Sound, and Negbarnet Sound. "Ship train" is a connection design between railways and night f'
+why_here_zh: 《Boat Train at Fall River Wharf station》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Boat Train at Fall River Wharf station (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Boat Train at Fall River Wharf station，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Boat Train at Fall River Wharf station — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Boat_Train_at_Fall_River_Wharf_station,_circa_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Boat Train at Fall River Wharf station](https://photo20c.chenhua.net/photos/1900s/auto-1939eadd-940c69b9.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Boat Train at Fall River Wh
 
 ## English
 
-Boat Train at Fall River Wharf station (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Boat Train at Fall River Wharf station (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: Fall River Wharf station in the early morning, as the northbound Boat Train is about to depart for Boston. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public domain.
+The source station records explain its origin: This photo is included in a set of about fifty Fall River Line steamship albums, with accompanying text published in 1900. The entire set of images records the route's voyage and terminus on the East River, Long Island Sound, and Negbarnet Sound. "Ship train" is a connection design between railways and night ferries: the trains are pushed to the pier in a row, and the carriages are directly boarded on the ferry. Passengers and luggage can be transferred across the water without getting off the train. The night-time route between New York and Boston relies on this rail-water intermodal transport. The photo captures the moment of connection: the train is waiting to be ferried at the pier, and the city has not yet woken up in the early morning light.
+When looking at this photo, first look for the details of the railway tracks extending into the pier, and then look at the positional relationship between the station building and the steamboat - a vanished way of commuting is frozen in this frame.

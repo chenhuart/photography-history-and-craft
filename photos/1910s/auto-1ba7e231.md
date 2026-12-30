@@ -75,12 +75,40 @@ note: 一张约 1910 年的照片，记录巴黎的洪水场景，作者为阿�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Flood in Paris Albert Marquet - circa》，作者或署名为Albert Marquet，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Flood in Paris Albert Marquet - circa by Albert Marquet (c. 1910) is a photographic print work in the regional
-  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Flood in Paris Albert Marquet - circa (Albert Marquet, 1910) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: A photograph circa 1910 documenting a flood scene in Paris, by Albert Marchet. Marché was a French painter,
+  an important figure between Fauvism and Post-Impressionism, famous for his Paris street scenes and river themes; this photo
+  is one of the image records he left. The source is Wikimedia Commons and is in the public domain. In January 1910, the Seine
+  River flooded many neighborhoods in Paris, one of the most famous floods in the city's history. The flooding lasted for
+  weeks, and the area around Notre Dame Cathedral and bridges was once surrounded by water. Marche's record incorporated the
+why_here_zh: 《Flood in Paris Albert Marquet - circa》（Albert Marquet，1910）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flood in Paris Albert Marquet - circa (Albert Marquet, 1910) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Flood in Paris Albert Marquet - circa，Albert Marquet
+- 年代/地区：1910，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flood in Paris Albert Marquet - circa — Albert Marquet'
+- 'Date/region: 1910 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Flood_in_Paris_Albert_Marquet_-_circa_1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Flood in Paris Albert Marquet - circa](https://photo20c.chenhua.net/photos/1910s/auto-1ba7e231-35efda54.jpg)
@@ -89,6 +117,4 @@ why_here_en: In the Europe sequence, Flood in Paris Albert Marquet - circa (Albe
 
 ## English
 
-Flood in Paris Albert Marquet - circa by Albert Marquet (c. 1910) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Flood in Paris Albert Marquet - circa (Albert Marquet, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1910 documenting a flood scene in Paris, by Albert Marchet. Marché was a French painter, an important figure between Fauvism and Post-Impressionism, famous for his Paris street scenes and river themes; this photo is one of the image records he left. The source is Wikimedia Commons and is in the public domain. In January 1910, the Seine River flooded many neighborhoods in Paris, one of the most famous floods in the city's history. The flooding lasted for weeks, and the area around Notre Dame Cathedral and bridges was once surrounded by water. Marche's record incorporated the disaster into the image and made the photo a part of the city's memory. The floods lasted for several weeks starting in mid-to-late January. Low-lying neighborhoods were soaked with water and ferries became a temporary mode of transportation. For the first time, Parisians were noticed by the outside world as a "water city." When looking at this photo, first look for the boundary between the water surface and the building - which floors the flood reaches and which streets are flooded; then look at whether there are people or boats moving in the water in the picture. This is the daily response to floods and the way this flood is recorded.

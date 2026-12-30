@@ -87,14 +87,41 @@ note: '一帧 2022 年 6 月的影像：科学家在空间望远镜科学研究�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - We》，作者或署名为NASA，年代著录为2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2022 and attributed to NASA, The James Webb Space Telescope First Image Review Meetings B-Roll
-  (SVS14182 - Webb First I uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182
-  - We (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A frame of images in June 2022: an on-site record (B-roll) of scientists seeing Webb''s first batch of images
+  for the first time at the Space Telescope Science Institute. The source site record is dated June 4, 2022, and the upload
+  date is July 19. The record is signed by NASA Scientific Visualization Studio and other teams, and it is in the public domain.
+
+  The on-site record of "first sighting" is a hidden link in scientific communication: before the official press conference,
+  scientists first see the image in private - their expressions, reactions and discussions are the first-hand emotions of'
+why_here_zh: 《The James Webb Space Telescope First Image Review 》（NASA，2022）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The James Webb Space Telescope First Image Review Meetings B-Roll (SVS (NASA, 2022) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The James Webb Space Telescope First Ima，NASA
+- 年代/地区：2022，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The James Webb Space Telescope First Image Review  — NASA'
+- 'Date/region: 2022 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_James_Webb_Space_Telescope_First_Image_Review_Meetings_B-Roll_(SVS14182_-_Webb_First_Images_Review_6_4_2022_SS).png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2022, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The James Webb Space Telescope First I](https://photo21c.chenhua.net/photos/2020s/auto-3c4adb33-9c796849.png)
@@ -108,6 +135,7 @@ why_here_en: In the transregional contexts sequence, The James Webb Space Telesc
 
 ## English
 
-Dated around 2022 and attributed to NASA, The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - Webb First I uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, The James Webb Space Telescope First Image Review Meetings B-Roll (SVS14182 - We (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of images in June 2022: an on-site record (B-roll) of scientists seeing Webb's first batch of images for the first time at the Space Telescope Science Institute. The source site record is dated June 4, 2022, and the upload date is July 19. The record is signed by NASA Scientific Visualization Studio and other teams, and it is in the public domain.
+The on-site record of "first sighting" is a hidden link in scientific communication: before the official press conference, scientists first see the image in private - their expressions, reactions and discussions are the first-hand emotions of the "scientific community". The existence of B-roll (backup footage) shows that these scenes were not designed for release, but were archived as "historical material": the shock of science first occurred in the small room in front of the screen.
+When looking at this image, look for the "first sight" expression: the most honest reaction is before the image is contaminated by commentary.
+Supplement: The picture is a live record of the first time a scientist saw Webb's image; when watching, first find the screen position, and then look at the characters' reactions - decisive moments in the history of science are often taken in live photos like this.

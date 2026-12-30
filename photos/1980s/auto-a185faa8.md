@@ -89,14 +89,42 @@ note: '一帧 1988 年 9 月的影像：哈勃空间望远镜由「发现号」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment》，作者或署名为NASA，年代著录为1988-09-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1988 and attributed to NASA, Artist concept of the Hubble Space Telescope (HST) after STS-31
-  deployment uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1988-09-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment
-  (NASA, 1988) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'An image from September 1988: Artist''s concept of the Hubble Space Telescope after it was deployed into
+  orbit by Discovery on the STS-31 mission. The source station record indicates that the image contains the Tracking and Data
+  Relay Satellite (TDRS) and ground station, serial number S88-47723, record signed NASA, public domain. Hubble is the first
+  operational telescope of the Large Observatory Program.
+
+  The division of labor between conceptual drawings and photos is clear here: the real images after the telescope is in orbit
+  are taken by cameras, while the conceptual drawings are used for publ'
+why_here_zh: 《Artist concept of the Hubble Space Telescope (HST)》（NASA，1988-09-21）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Artist concept of the Hubble Space Telescope (HST) after STS-31 deploy (NASA, 1988-09-21) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Artist concept of the Hubble Space Teles，NASA
+- 年代/地区：1988-09-21，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Artist concept of the Hubble Space Telescope (HST) — NASA'
+- 'Date/region: 1988-09-21 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Artist_concept_of_the_Hubble_Space_Telescope_%28HST%29_after_STS-31_deployment.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1988-09-21, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1988-09-21，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment](https://photo20c.chenhua.net/photos/1980s/auto-a185faa8-16ad3feb.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, Artist concept of the Hubbl
 
 ## English
 
-Dated around 1988 and attributed to NASA, Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Artist concept of the Hubble Space Telescope (HST) after STS-31 deployment (NASA, 1988) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from September 1988: Artist's concept of the Hubble Space Telescope after it was deployed into orbit by Discovery on the STS-31 mission. The source station record indicates that the image contains the Tracking and Data Relay Satellite (TDRS) and ground station, serial number S88-47723, record signed NASA, public domain. Hubble is the first operational telescope of the Large Observatory Program.
+The division of labor between conceptual drawings and photos is clear here: the real images after the telescope is in orbit are taken by cameras, while the conceptual drawings are used for public communication - to draw the fact that "the telescope works above the atmosphere." Hubble later underwent a famous repair due to the main mirror aberration, and the first "official image" of its deployment was drawn as early as 1988.
+Looking at this conceptual diagram, first look for the boundary between the Earth's atmosphere: the layer of "jitter" between the telescope and the ground is the reason for Hubble's existence.
+Supplement: The telescope in the picture is located above the Earth, and the boundaries of the atmosphere are represented by color bands; frame number S88-47723, from NASA archive images.

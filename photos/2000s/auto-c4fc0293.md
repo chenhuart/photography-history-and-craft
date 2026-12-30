@@ -82,12 +82,42 @@ note: '一帧 2006 年的航天影像：从国际空间站拍摄的苏伊士运�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的航天影像文献《Suez Canal, Port Said - ISS 2》，作者或署名为NASA，年代著录为2006。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2006 by NASA, Suez Canal, Port Said - ISS 2 belongs to the visual tradition of West Asia and
-  North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件航天影像样本，年代著录为2006，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Suez Canal, Port Said - ISS 2 (NASA, 2006) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from 2006: Suez Canal and Port Said taken from the International Space Station, with the same
+  title as another frame from the same mission. The source station record shows a cargo ship fleet heading north into the
+  Mediterranean. The record is signed by a NASA astronaut. Public domain.
+
+  The same route is photographed repeatedly, which is how space station photography works: Earth observation has a set goal,
+  and the same goal is recorded multiple times in different orbits to compare changes - the position of the fleet, cloud cover,
+  and channel congestion are all variables. This imag'
+why_here_zh: 《Suez Canal, Port Said - ISS 2》（NASA，2006）为西亚·北非序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Suez Canal, Port Said - ISS 2 (NASA, 2006) adds a 航天影像 sample to the 西亚·北非 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Suez Canal, Port Said - ISS 2，NASA
+- 年代/地区：2006，西亚·北非
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Suez Canal, Port Said - ISS 2 — NASA'
+- 'Date/region: 2006 — 西亚·北非'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Suez_Canal,_Port_Said_-_ISS_2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 航天影像 sample to the 西亚·北非 sequence, dated 2006, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件航天影像样本，年代著录为2006，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Suez Canal, Port Said - ISS 2](https://photo21c.chenhua.net/photos/2000s/auto-c4fc0293-29b8fec0.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the West Asia and North Africa sequence, Suez Canal, Port Said -
 
 ## English
 
-Created around 2006 by NASA, Suez Canal, Port Said - ISS 2 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Suez Canal, Port Said - ISS 2 (NASA, 2006) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 2006: Suez Canal and Port Said taken from the International Space Station, with the same title as another frame from the same mission. The source station record shows a cargo ship fleet heading north into the Mediterranean. The record is signed by a NASA astronaut. Public domain.
+The same route is photographed repeatedly, which is how space station photography works: Earth observation has a set goal, and the same goal is recorded multiple times in different orbits to compare changes - the position of the fleet, cloud cover, and channel congestion are all variables. This image coexists with another frame of the same title, which shows that observation is not about "taking a picture" but "continuously looking at it". This is how the flow of global trade is counted frame by frame.
+The Suez Canal is a choke point for global trade. Observing fleet density from orbit can indirectly reflect the prosperity of global shipping. This observation perspective of "space economics" is the added value of earth observation from the space station.
+When looking at this image, first look for the distance between the fleets: the distance between ships is a measure of how busy the canal is.

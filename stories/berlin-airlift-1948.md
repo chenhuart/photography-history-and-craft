@@ -38,6 +38,9 @@ chapters:
   items:
   - id: auto-74b9ddf4
     caption: 1948 年，柏林空运中的 Sunderland 水上飞机飞越哈弗尔河。
+quality_grade: C
+quality_score: 61
+quality_reviewed: '2026-12-30'
 ---
 
 1948 年 6 月 24 日，苏联封锁西柏林。西方盟国用飞机运入食物、煤炭和药品，维持城市运转。1949 年 5 月，苏联解除封锁；空运又持续到 9 月，以确保西柏林有足够的储备。

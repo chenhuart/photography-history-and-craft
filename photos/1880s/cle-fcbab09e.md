@@ -76,12 +76,42 @@ note: '一张约 1885 至 95 年的照片：题名「从圣彼得大教堂穹顶
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Panorama dalla Cupola di S. Pietro, Rome》，作者或署名为作者不详（源站未著录），年代著录为1885–95。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Panorama dalla Cupola di S. Pietro, Rome by the attributed maker (c. 1885) is a photographic print work in
-  the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1885–95，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Panorama dalla Cupola di S. Pietro, Rome (the attributed maker, 1885) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1885-95: Panorama dalla Cupola di S. Pietro, Rome, titled Panorama dalla Cupola di S.
+  Pietro, Rome, panoramic image of the cupola in Rome, Italy. Record author unknown (original site not documented), now in
+  the collection of the Cleveland Museum of Art, no. 2016.542, open under CC0.
+
+  The dome of St. Peter''s Basilica was designed by Michelangelo and completed in 1590. Climbing to the top to overlook Rome
+  has been a repertoire of the "Grand Tour" since the 17th century. Visitors can identify the recognizable outline of the
+  city on the dome cloister. During the Papal States, the'
+why_here_zh: 《Panorama dalla Cupola di S. Pietro, Rome》（作者不详（源站未著录），1885–95）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Panorama dalla Cupola di S. Pietro, Rome (作者不详（源站未著录）, 1885–95) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Panorama dalla Cupola di S. Pietro, Rome，作者不详（源站未著录）
+- 年代/地区：1885–95，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Panorama dalla Cupola di S. Pietro, Rome — 作者不详（源站未著录）'
+- 'Date/region: 1885–95 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2016.542
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1885–95, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1885–95，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Panorama dalla Cupola di S. Pietro, Rome](https://photo19c.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the Europe sequence, Panorama dalla Cupola di S. Pietro, Rome (t
 
 ## English
 
-Panorama dalla Cupola di S. Pietro, Rome by the attributed maker (c. 1885) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Panorama dalla Cupola di S. Pietro, Rome (the attributed maker, 1885) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1885-95: Panorama dalla Cupola di S. Pietro, Rome, titled Panorama dalla Cupola di S. Pietro, Rome, panoramic image of the cupola in Rome, Italy. Record author unknown (original site not documented), now in the collection of the Cleveland Museum of Art, no. 2016.542, open under CC0.
+The dome of St. Peter's Basilica was designed by Michelangelo and completed in 1590. Climbing to the top to overlook Rome has been a repertoire of the "Grand Tour" since the 17th century. Visitors can identify the recognizable outline of the city on the dome cloister. During the Papal States, the dome was the city-state's commanding height. In the second half of the 19th century, this type of panorama was taken over by photography: the panoramic view of Rome taken from the dome is not only a landscape photo, but also a display of "the power of perspective" - ​​the higher you stand, the more the city looks like a model. The date of this frame is 1885–95, which was during the transition period from wet plates to dry plates and the popularity of portable cameras, making panoramic stitching or wide-angle splicing possible.
+When looking at this photo, first look for the landmarks on the horizon: the arrangement of Castel Sant'Angelo, ancient Roman ruins and the dome of the square, which are landmarks to identify the direction of the panorama; then look at the edges of the picture to see if there are any seams or distortions - that will reveal whether it is a joint or a single wide angle.

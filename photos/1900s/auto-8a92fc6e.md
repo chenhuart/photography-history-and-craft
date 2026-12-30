@@ -90,14 +90,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Contributions du Jardin botanique de Rio de Janeiro (1901)》，作者或署名为Jardim Botânico do
   Rio de Janeiro，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1901 and attributed to Jardim Botânico do Rio de Janeiro, Contributions du Jardin botanique de
-  Rio de Janeiro (1901) uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1901，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico
-  do Rio de Janeiro, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'An image from the Contributions du Jardin botanique de Rio de Janeiro (Contributions du Jardin botanique
+  de Rio de Janeiro) published in 1901 by Jardim Botânico do Rio de Janeiro and J. Barbosa Rodrigues (1842-1909), a researcher
+  at the Botanical Garden of Rio de Janeiro, published by L’Étoile du Sud (Star of the South), digitized with contributions
+  from Harvard Library, available via Wikimedia Commons.
+
+  The Botanical Garden of Rio de Janeiro, founded in 1808, is one of the most important botanical gardens in the southern
+  hemisphere, and Rodriguez is its long-time director and a founding figure'
+why_here_zh: 《Contributions du Jardin botanique de Rio de Janeir》（Jardim Botânico do Rio de Ja，1901）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico do Rio de Janeiro, 1901) adds a 纪实照片
+  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Contributions du Jardin botanique de Rio，Jardim Botânico do Rio de Jane
+- 年代/地区：1901，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Contributions du Jardin botanique de Rio de Janeir — Jardim Botânico do Rio de Janeiro'
+- 'Date/region: 1901 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Contributions_du_Jardin_botanique_de_Rio_de_Janeiro_(1901)_(20686134675).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1901, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Contributions du Jardin botanique de R](https://photo20c.chenhua.net/photos/1900s/auto-8a92fc6e-14859714.jpg)
@@ -112,6 +140,7 @@ why_here_en: In the transregional contexts sequence, Contributions du Jardin bot
 
 ## English
 
-Dated around 1901 and attributed to Jardim Botânico do Rio de Janeiro, Contributions du Jardin botanique de Rio de Janeiro (1901) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Contributions du Jardin botanique de Rio de Janeiro (1901) (Jardim Botânico do Rio de Janeiro, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from the Contributions du Jardin botanique de Rio de Janeiro (Contributions du Jardin botanique de Rio de Janeiro) published in 1901 by Jardim Botânico do Rio de Janeiro and J. Barbosa Rodrigues (1842-1909), a researcher at the Botanical Garden of Rio de Janeiro, published by L’Étoile du Sud (Star of the South), digitized with contributions from Harvard Library, available via Wikimedia Commons.
+The Botanical Garden of Rio de Janeiro, founded in 1808, is one of the most important botanical gardens in the southern hemisphere, and Rodriguez is its long-time director and a founding figure in Brazilian botany. Published in French, this series reflects the connection between the Brazilian scientific community and European academic networks at the turn of the century—publishing in French and targeting an international audience was a common practice in South American scientific circles at the time. The source site topic is marked as Botany, and the image content is a research publication of a botanical garden, not a street view photo.
+Digitization of the Harvard Library makes it a globally searchable document on the history of science. Note: This is a photographic reproduction record of the publication. Its value lies in the history of botanical publication rather than the image itself. Public domain means freely available.
+When looking at this record, first look for the publication information and the title of the botanical garden, and then think about the Brazilian botanical network behind a French series - a tropical laboratory, using European languages.

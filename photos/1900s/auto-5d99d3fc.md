@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《View of E Street, S.W., North side, looking East from Delaware Avenue, showing a》，作者或署名为Library
   of Congress，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1901 and attributed to Library of Congress, View of E Street, S.W., North side, looking East
-  from Delaware Avenue, showing a grocery s uses photographic print to address selected themes imagery in the visual culture
-  of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1901，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, View of E Street, S.W., North side, looking East from Delaware Avenue, showing
-  a (Library of Congress, 1901) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1901 glass plate photograph of a corner grocery store looking east from Delaware Avenue to the north side
+  of E Street S.W., LCCN2016647106, Library of Congress, glass plate 13 × 18 cm (5 × 7 inch format), public domain. The source
+  site description gives the link and title of the collection.
+
+  The source site record does not name the city, but the block pattern where E Street Southwest intersects with Delaware Avenue
+  points to Washington, D.C.—The Southwest District was a mixed area of ​​African-American communities and businesses at the
+  turn of the century; the corner grocery store was the dai'
+why_here_zh: 《View of E Street, S.W., North side, looking East f》（Library of Congress，1901）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of E Street, S.W., North side, looking East from Delaware Avenue, (Library of Congress, 1901) adds a 纪实照片
+  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of E Street, S.W., North side, look，Library of Congress
+- 年代/地区：1901，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: View of E Street, S.W., North side, looking East f — Library of Congress'
+- 'Date/region: 1901 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:View_of_E_Street,_S.W.,_North_side,_looking_East_from_Delaware_Avenue,_showing_a_grocery_store_on_the_corner_LCCN2016647106.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1901, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of E Street, S.W., North side, lo](https://photo20c.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg)
@@ -109,6 +137,6 @@ why_here_en: In the North America sequence, View of E Street, S.W., North side, 
 
 ## English
 
-Dated around 1901 and attributed to Library of Congress, View of E Street, S.W., North side, looking East from Delaware Avenue, showing a grocery s uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, View of E Street, S.W., North side, looking East from Delaware Avenue, showing a (Library of Congress, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1901 glass plate photograph of a corner grocery store looking east from Delaware Avenue to the north side of E Street S.W., LCCN2016647106, Library of Congress, glass plate 13 × 18 cm (5 × 7 inch format), public domain. The source site description gives the link and title of the collection.
+The source site record does not name the city, but the block pattern where E Street Southwest intersects with Delaware Avenue points to Washington, D.C.—The Southwest District was a mixed area of ​​African-American communities and businesses at the turn of the century; the corner grocery store was the daily economic unit of the neighborhood and the social node of the neighborhood. Glass negatives were the standard carrier for commercial and archival photography in that era, and 5×7-inch negatives were mostly used for city records, insurance surveys, and real estate files. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the facade of the corner store and the boxes on the sidewalk: the corner economy of American cities at the turn of the century is written on the sign of a grocery store - the street corner is the smallest economic unit of the neighborhood and also its social center.

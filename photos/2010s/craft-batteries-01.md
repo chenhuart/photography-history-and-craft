@@ -67,14 +67,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f5afda857a02b370e6b92f8e27a2ad370b3873b4597e2efed892487871781ea6
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 NP-FZ100 电池与充电器》，作者或署名为Tinh tế Photo，年代著录为2017-05-07 19:09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2017 by Tinh tế Photo, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-05-07 19:09，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg
-  (Tinh tế Photo, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photo of the Sony NP-FZ100 battery and BC-QZ1 charger taken by Tinh tế Photo on May 7, 2017: Record source
+  Wikimedia Commons, CC0. The picture shows the NP-FZ100 battery and BC-QZ1 charger - mirrorless cameras consume a lot of
+  power, and the amount of backup power and charging schedule are basic skills for outdoor shooting; the mirrorless optical
+  viewfinder and continuous shooting motor are both power hungry, and the capacity of a battery determines how long you can
+  shoot in a day. Power management starts "before you go out". The battery is a consumable part of the photography system:
+  it los'
+why_here_zh: 《索尼 NP-FZ100 电池与充电器》（Tinh tế Photo，2017-05-07 19:09）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (3451400 (Tinh tế Photo, 2017-05-07 19:09) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：索尼 NP-FZ100 电池与充电器，Tinh tế Photo
+- 年代/地区：2017-05-07 19:09，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sony NP-FZ100 camera battery pack with BC-QZ1 batt — Tinh tế Photo'
+- 'Date/region: 2017-05-07 19:09 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_(34514009901).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-07 19:09, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +111,5 @@ why_here_en: In the transregional contexts sequence, Sony NP-FZ100 camera batter
 
 ## English
 
-Created around 2017 by Tinh tế Photo, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Sony NP-FZ100 camera battery pack with BC-QZ1 battery charger (34514009901).jpg (Tinh tế Photo, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Sony NP-FZ100 battery and BC-QZ1 charger taken by Tinh tế Photo on May 7, 2017: Record source Wikimedia Commons, CC0. The picture shows the NP-FZ100 battery and BC-QZ1 charger - mirrorless cameras consume a lot of power, and the amount of backup power and charging schedule are basic skills for outdoor shooting; the mirrorless optical viewfinder and continuous shooting motor are both power hungry, and the capacity of a battery determines how long you can shoot in a day. Power management starts "before you go out". The battery is a consumable part of the photography system: it loses power quickly at low temperatures, and long-term full or empty power will damage the lifespan; the meaning of the handle is not only to install an extra battery - the vertical shutter, focus dial and counterweight are all designed according to professional habits; before going out, fully charge the battery for backup and clean the contacts, which is the cheapest maintenance - the health of the battery is "used", not "saved".
+For this set of batteries and chargers, first think about the backup schedule: one is in use, one is charging, and one is in standby. The power management for outdoor shooting is the schedule; then look at the contacts—clean contacts are the cheapest maintenance. The indicator light and scheduling logic on the charger may seem like trivial matters, but they are the starting point of outdoor shooting discipline: power management starts “before going out”, not “when the battery is out”.

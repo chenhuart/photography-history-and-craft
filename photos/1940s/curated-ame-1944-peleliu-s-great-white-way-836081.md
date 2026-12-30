@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: SSgt William G. Wilson
+  date_original: '1944'
+  source_year: 1944
+  license: Public domain
+  object_name: Peleliu's Great White Way
+  description: Peleliu's Great White Way, time exposure photo of Japanese attack on U.S. Marine positions, 1944 . This dramatic
+    time exposure made in the Fall of 1944 records a fierce night assault by Japanese forces against U.S. Marines on Peleliu
+    in the
 ---
 
 ## 中文

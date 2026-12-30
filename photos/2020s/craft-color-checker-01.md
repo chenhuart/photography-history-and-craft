@@ -71,13 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60a3bd2ac215f7a71352c836005650a2d28f15010205ae74b6ce1e2b9ab74ff9
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorChecker Passport 2 色卡》，作者或署名为Jacek Halicki，年代著录为2024-11-08 17:08:25。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '2024 X-Rite ColorChecker Passport Photo 2 (1).jpg by Jacek Halicki (c. 2024) is a photographic print work
-  in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-11-08 17:08:25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A color card photo taken on the evening of November 8, 2024: 2024 X-Rite ColorChecker Passport Photo 2, photographed
+  by Jacek Halicki, licensed under CC BY-SA 4.0; the title of the source site is "2024 X-Rite ColorChecker Passport Photo
+  2".
+
+  The reading of the original note is "the physical basis for color reproduction": 24 standard color patches plus grayscale,
+  the physical basis for color correction and white balance correction. The ColorChecker color card is the physical benchmark
+  for color reproduction: twenty-four standard color blocks cover common skin colors and materials. Take a picture'
+why_here_zh: 《ColorChecker Passport 2 色卡》（Jacek Halicki，2024-11-08 17:08:25）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024-11-08 17:08:25) adds a 彩色照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ColorChecker Passport 2 色卡，Jacek Halicki
+- 年代/地区：2024-11-08 17:08:25，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg — Jacek Halicki'
+- 'Date/region: 2024-11-08 17:08:25 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:2024_X-Rite_ColorChecker_Passport_Photo_2_(1).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-11-08 17:08:25, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +120,7 @@ Passport 2 的便携折页设计让摄影师可以把它带进每一个现场，
 
 ## English
 
-2024 X-Rite ColorChecker Passport Photo 2 (1).jpg by Jacek Halicki (c. 2024) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, 2024 X-Rite ColorChecker Passport Photo 2 (1).jpg (Jacek Halicki, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color card photo taken on the evening of November 8, 2024: 2024 X-Rite ColorChecker Passport Photo 2, photographed by Jacek Halicki, licensed under CC BY-SA 4.0; the title of the source site is "2024 X-Rite ColorChecker Passport Photo 2".
+The reading of the original note is "the physical basis for color reproduction": 24 standard color patches plus grayscale, the physical basis for color correction and white balance correction. The ColorChecker color card is the physical benchmark for color reproduction: twenty-four standard color blocks cover common skin colors and materials. Take a picture and sample it in the software, and the white balance and color curve will have anchor points. "Accuracy" without a benchmark is just a feeling. With a benchmark, deviations can be quantified and corrected.
+The portable folding design of Passport 2 allows photographers to bring it into every scene, take a reference photo under natural light or artificial light, and accurately restore the scene colors in the later stage.
+When looking at this color card, first look for the grayscale: the neutral transition from white to black is the benchmark in the benchmark - the standard color block determines the skin color, and the grayscale determines the neutrality. The combination of the two is a complete calibration reference; the portable folding design of Passport 2 is precisely for photographers to bring it into every scene.

@@ -68,12 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c1d9aeb7e8eec286bb4965ca03ce126f9bbf9de8c5527057771e2e537e0d4cdf
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《分镜草图》，作者或署名为DanaJill Photography，年代著录为2009-03-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2009 by DanaJill Photography, Storyboard draft rs.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2009-03-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Storyboard draft rs.jpg (DanaJill Photography, 2009) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A hand-drawn storyboard sketch photo taken by DanaJill Photography on March 28, 2009: Record source Wikimedia
+  Commons, Public Domain. The screen shows a hand-drawn storyboard sketch - a preview before shooting: The storyboard sketch
+  is a preview of the scene, and the survey team is a preview of the scene. In the early stage, "what to shoot" is drawn out
+  in advance. Each frame corresponds to a shot. The scene, camera position and content are all arranged on paper. The cost
+  of trial and error on paper is zero, while the cost of trial and error on site is a whole day''s travel. The CRATER team
+  hik'
+why_here_zh: 《分镜草图》（DanaJill Photography，2009-03-28）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Storyboard draft rs.jpg (DanaJill Photography, 2009-03-28) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：分镜草图，DanaJill Photography
+- 年代/地区：2009-03-28，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Storyboard draft rs.jpg — DanaJill Photography'
+- 'Date/region: 2009-03-28 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Storyboard_draft_rs.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-03-28, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Storyboard draft rs.jpg (Da
 
 ## English
 
-Created around 2009 by DanaJill Photography, Storyboard draft rs.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Storyboard draft rs.jpg (DanaJill Photography, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A hand-drawn storyboard sketch photo taken by DanaJill Photography on March 28, 2009: Record source Wikimedia Commons, Public Domain. The screen shows a hand-drawn storyboard sketch - a preview before shooting: The storyboard sketch is a preview of the scene, and the survey team is a preview of the scene. In the early stage, "what to shoot" is drawn out in advance. Each frame corresponds to a shot. The scene, camera position and content are all arranged on paper. The cost of trial and error on paper is zero, while the cost of trial and error on site is a whole day's travel. The CRATER team hiked to survey the crater for the shooting plan of the planetary simulation site - half of the good photos were decided before the shutter was pressed; storyboards do not limit creativity, but sequence creativity.
+Prioritize the storyboard first: which frame must be shot and which frame can be discarded - the list is not a restriction, it is to arrange the creativity in advance so that there is room for surprises on the scene; then look at the composition of each frame - the "painting" of the storyboard does not have to be elaborate, but the "relationship" must be clear: what is the foreground, where is the subject, and what is left in the background. The value of storyboard sketches is not in "drawing well" but in "thinking clearly": each frame answers a question - what the audience wants to see, where to see it, and what they will get after watching it.

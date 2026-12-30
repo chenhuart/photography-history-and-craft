@@ -81,12 +81,43 @@ note: '一张 1930 年的中国纪实照片：上海外滩全景。影像出自�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《1930 Shanghai》，作者或署名为US Signal Corps，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 1930 Shanghai (US Signal Corps, c. 1930) is a photographic print work from China, placed within regional visual
-  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
-  materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, 1930 Shanghai (US Signal Corps, 1930) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of China in 1930: Panoramic view of Shanghai''s Bund. The image comes from the US Army
+  Signal Corps system and was recorded in Shanghai. Open domain via Wikimedia Commons.
+
+  The main body of the picture is a panoramic view of the Bund: buildings along the river, ships and possible defense facilities
+  constitute the scene; the recording system of the U.S. Army Signal Corps gives this photo the nature of a military observation
+  - the Bund was an area where international cities and military presences coexisted in the 1930s.
+
+  In 1930, Shanghai was the largest city in the Far East. Ba'
+why_here_zh: 《1930 Shanghai》（US Signal Corps，1930）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1930 Shanghai (US Signal Corps, 1930) adds a 纪实照片 sample to the 中国 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1930 Shanghai，US Signal Corps
+- 年代/地区：1930，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1930 Shanghai — US Signal Corps'
+- 'Date/region: 1930 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1930_Shanghai.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1930 Shanghai](https://photo20c.chenhua.net/photos/1930s/auto-6ff1dde2-cd7a3412.jpg)
@@ -101,6 +132,7 @@ why_here_en: In the China sequence, 1930 Shanghai (US Signal Corps, 1930) serves
 
 ## English
 
-1930 Shanghai (US Signal Corps, c. 1930) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, 1930 Shanghai (US Signal Corps, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of China in 1930: Panoramic view of Shanghai's Bund. The image comes from the US Army Signal Corps system and was recorded in Shanghai. Open domain via Wikimedia Commons.
+The main body of the picture is a panoramic view of the Bund: buildings along the river, ships and possible defense facilities constitute the scene; the recording system of the U.S. Army Signal Corps gives this photo the nature of a military observation - the Bund was an area where international cities and military presences coexisted in the 1930s.
+In 1930, Shanghai was the largest city in the Far East. Banks and foreign companies from all over the world were concentrated on the Bund. The U.S. Navy and Army Signal Corps had a tradition of permanent records in Shanghai. Therefore, these photos are a cross-archive of the history of the concession and the history of the port, recording the skyline of the Bund from a panoramic perspective.
+When looking at this photo, first look for the outline of the building complex and the boats on the river - the panoramic view of the Bund is an image summary of the history of Shanghai's opening of the port; the skyline in a photo is the complex face of a semi-colonial city.

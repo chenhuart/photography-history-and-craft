@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Diego Delso
+  date_original: '2021-12-13 14:34:42'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Iglesia del Arcángel Miguel, Pedoulas, Chipre, 2021-12-13, DD 08-10 HDR
+  description: Church of Archangel Michael, Pedhoulas, Cyprus. Pedoulas , a small village with about 100 inhabitants, is known
+    for its 12 churches, varying from a 15th-century chapel to a 1930s cathedral. The most important is the Archangelos Michael
+    ( Ar
 ---
 
 ## 中文

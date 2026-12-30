@@ -85,14 +85,42 @@ note: '一张 1945 年的柏林纪实照片：德国国会大厦废墟内部，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Graffiti inside the ruins of the German Reichstag building》，作者或署名为作者不详（源站未著录），年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Graffiti inside the ruins of the German Reichstag building (the attributed maker, c. 1945) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Graffiti inside the ruins of the German Reichstag building (the attributed maker, 1945)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of Berlin in 1945: Inside the ruins of the Reichstag, graffiti left by Soviet soldiers
+  covers the columns; a British soldier stands in the ruins, looking up at the writing on the columns. Sources record that
+  in Berlin on July 3, 1945 (some say it was taken on June 4), the interior of the Reichstag building was covered with Soviet
+  graffiti. Record signed by Sergeant Hewitt, 5th Army Film and Photography Unit, British Army. Image is from the collection
+  of the Imperial War Museum (No. BU 8582) and is in the public domain via Wikimedia Commons.
+
+  The Reichstag was captured by the'
+why_here_zh: 《Graffiti inside the ruins of the German Reichstag 》（作者不详（源站未著录），1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Graffiti inside the ruins of the German Reichstag building (作者不详（源站未著录）, 1945) adds a 纪实照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Graffiti inside the ruins of the German ，作者不详（源站未著录）
+- 年代/地区：1945，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Graffiti inside the ruins of the German Reichstag  — 作者不详（源站未著录）'
+- 'Date/region: 1945 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Graffiti_inside_the_ruins_of_the_German_Reichstag_building.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Graffiti inside the ruins of the Germa](https://photo20c.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Europe sequence, Graffiti inside the ruins of the German Rei
 
 ## English
 
-Graffiti inside the ruins of the German Reichstag building (the attributed maker, c. 1945) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Graffiti inside the ruins of the German Reichstag building (the attributed maker, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Berlin in 1945: Inside the ruins of the Reichstag, graffiti left by Soviet soldiers covers the columns; a British soldier stands in the ruins, looking up at the writing on the columns. Sources record that in Berlin on July 3, 1945 (some say it was taken on June 4), the interior of the Reichstag building was covered with Soviet graffiti. Record signed by Sergeant Hewitt, 5th Army Film and Photography Unit, British Army. Image is from the collection of the Imperial War Museum (No. BU 8582) and is in the public domain via Wikimedia Commons.
+The Reichstag was captured by the Soviet army during the Battle of Berlin, and the interior of the building became a "check-in" for the victors: Soviet soldiers left messages and signatures on the broken columns. The British Army Photography Team recorded this scene - a British soldier looked at the Soviet graffiti. The picture showed the posture of the winner, and also the two armies looking at each other in front of the same ruins.
+When looking at this photo, first look at the graffiti and characters: the writing on the pillars, the looking-up gestures of the British soldiers - in the ruins of an empire, messages in two languages ​​coexist.

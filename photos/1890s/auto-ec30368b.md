@@ -81,13 +81,42 @@ note: '一张约 1896 年的纪实照片：「Seattle Daily Times newspaper offi
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Seattle Daily Times newspaper office, ca. 1896》，作者或署名为作者不详（源站未著录），年代著录为1896。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Seattle Daily Times newspaper office, ca. 1896 by the attributed maker (c. 1896) is a photographic print
-  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1896，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Seattle Daily Times newspaper office, ca. 1896 (the attributed maker, 1896) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo circa 1896: "Seattle Daily Times newspaper office" - Seattle Daily Times newspaper office.
+  Undocumented, from the Seattle Photo Archive (SEATTLE 3113), public domain via Wikimedia Commons.
+
+  The Daily Times is one of the most influential newspapers in Seattle; at the end of the century, cities in the western United
+  States were experiencing rapid expansion. The newspaper was not only the city''s commercial institution, but also the center
+  of public life - news, advertising, and municipal debates all took shape in the newspaper office. This type of newspaper
+  photos are urban rec'
+why_here_zh: 《Seattle Daily Times newspaper office, ca. 1896》（作者不详（源站未著录），1896）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Seattle Daily Times newspaper office, ca. 1896 (作者不详（源站未著录）, 1896) adds a 纪实照片 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Seattle Daily Times newspaper office, ca，作者不详（源站未著录）
+- 年代/地区：1896，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Seattle Daily Times newspaper office, ca. 1896 — 作者不详（源站未著录）'
+- 'Date/region: 1896 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Seattle_Daily_Times_newspaper_office,_ca_1896_(SEATTLE_3113).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1896, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1896，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Seattle Daily Times newspaper office, ca. 1896](https://photo19c.chenhua.net/photos/1890s/auto-ec30368b-6fe341ae.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the North America sequence, Seattle Daily Times newspaper office
 
 ## English
 
-Seattle Daily Times newspaper office, ca. 1896 by the attributed maker (c. 1896) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Seattle Daily Times newspaper office, ca. 1896 (the attributed maker, 1896) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1896: "Seattle Daily Times newspaper office" - Seattle Daily Times newspaper office. Undocumented, from the Seattle Photo Archive (SEATTLE 3113), public domain via Wikimedia Commons.
+The Daily Times is one of the most influential newspapers in Seattle; at the end of the century, cities in the western United States were experiencing rapid expansion. The newspaper was not only the city's commercial institution, but also the center of public life - news, advertising, and municipal debates all took shape in the newspaper office. This type of newspaper photos are urban recording images: office space, typesetting room and business counter constitute the scene where a city speaks. Most of the newspaper photos at the end of the 19th century were printed from dry plate negatives, with clear images and flat layers, suitable for archival preservation. The tables, chairs, counters, and typesetting equipment in the photos are the entities of the journalism industry.
+When looking at this photo, first look for traces of business counters, office desks, chairs, and typesetting equipment—the public opinion machine of a city. There are specific rooms and equipment in the photo.

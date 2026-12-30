@@ -43,6 +43,9 @@ chapters:
   items:
   - id: auto-2ab7349e
     caption: 巴拿马运河大西洋端的科隆街景，约 1910–1920 年。
+quality_grade: C
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 1914 年 8 月 15 日，巴拿马运河正式通航。船只从大西洋进入船闸，被抬升到加通湖，再降入太平洋，不再需要绕行合恩角。

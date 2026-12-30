@@ -80,13 +80,42 @@ note: '一张 1875 年的肖像照片：法国档案学家与地理学家 Avezac
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Avezac de Castera Macaya, Marie-Armand》，作者或署名为Charles Reutlinger，年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1875 by Charles Reutlinger, Avezac de Castera Macaya, Marie-Armand belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Avezac de Castera Macaya, Marie-Armand (Charles Reutlinger, 1875) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1875 portrait of French archivist and geographer Avezac de Castera Macaya (Marie-Armand, 1798–1875). Attribution
+  to Charles Reutlinger Studio, public domain via Wikimedia Commons.
+
+  The source site record states: This is a portrait of Avezac de Castera Macaya, taken by the Reutlinger studio and belongs
+  to the image library of the French National Library. Reutlinger was one of the most successful photographic families in
+  Paris in the 19th century: the studio was famous for its high-quality portraits, and its clients included academics, politicians
+  and artists. The portraits were therefore the'
+why_here_zh: 《Avezac de Castera Macaya, Marie-Armand》（Charles Reutlinger，1875）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Avezac de Castera Macaya, Marie-Armand (Charles Reutlinger, 1875) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Avezac de Castera Macaya, Marie-Armand，Charles Reutlinger
+- 年代/地区：1875，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Avezac de Castera Macaya, Marie-Armand — Charles Reutlinger'
+- 'Date/region: 1875 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Avezac_de_Castera_Macaya,_Marie-Armand-Pascal_d%27,_par_Ch.Reutlinger,_BNF_Gallica.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1875, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Avezac de Castera Macaya, Marie-Armand](https://photo19c.chenhua.net/photos/1870s/auto-2fd0a80e-3057308c.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Avezac de Castera Macaya, M
 
 ## English
 
-Created around 1875 by Charles Reutlinger, Avezac de Castera Macaya, Marie-Armand belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Avezac de Castera Macaya, Marie-Armand (Charles Reutlinger, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1875 portrait of French archivist and geographer Avezac de Castera Macaya (Marie-Armand, 1798–1875). Attribution to Charles Reutlinger Studio, public domain via Wikimedia Commons.
+The source site record states: This is a portrait of Avezac de Castera Macaya, taken by the Reutlinger studio and belongs to the image library of the French National Library. Reutlinger was one of the most successful photographic families in Paris in the 19th century: the studio was famous for its high-quality portraits, and its clients included academics, politicians and artists. The portraits were therefore the "standard portraits" of the intellectual world of that era. In 1875, the year of the archivist's death, this photo may have been taken from his later years - hence the photo's commemorative significance; portrait photos had become standard in the intellectual world in the 1870s, and the scholar's face entered the public archives through the lighting and posture of the studio, becoming part of the national memory.
+When looking at this photo, first look at the posture and lighting: Reutlinger's portrait is the "standard portrait" grammar of that era; then look at the background - the common bookshelf or curtain in the portrait of a scholar is part of the identity arrangement.

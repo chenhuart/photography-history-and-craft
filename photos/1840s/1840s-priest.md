@@ -78,12 +78,42 @@ note: '一张约 1840 至 1850 年代法国的银版肖像：画面是一位神�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的银版文献《一位神父的银版肖像》，作者或署名为作者不详（源站未著录），年代著录为1840s–50s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '一位神父的银版肖像 by the attributed maker (c. 1845) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件银版样本，年代著录为1840s–50s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 一位神父的银版肖像 (the attributed maker, 1845) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A daguerreotype portrait from France, circa 1840s and 1850s: The scene is a bust of a priest. The source
+  is only listed as "Daguerreotype Portrait of a Priest". The author is unknown. It is now in the collection of the Cleveland
+  Museum of Art, open under CC0.
+
+  The daguerreotype was the first commercial photography process after it was announced in 1839: each picture is a unique
+  positive image on a silver-plated copper plate. Without a negative, a second picture cannot be developed, and the picture
+  will reverse between positive and negative images depending on the viewing angle. Exposures in the'
+why_here_zh: 《一位神父的银版肖像》（作者不详（源站未著录），1840s–50s）为欧洲序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 一位神父的银版肖像 (作者不详（源站未著录）, 1840s–50s) adds a 银版 sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- daguerreotype
+key_facts_zh:
+- 题名/署名：一位神父的银版肖像，作者不详（源站未著录）
+- 年代/地区：1840s–50s，欧洲
+- 媒介/来源：银版，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: 一位神父的银版肖像 — 作者不详（源站未著录）'
+- 'Date/region: 1840s–50s — 欧洲'
+- 'Medium/source: 银版 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.76
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 银版 sample to the 欧洲 sequence, dated 1840s–50s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件银版样本，年代著录为1840s–50s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一位神父的银版肖像](https://photo19c.chenhua.net/photos/1840s/1840s-priest-061ea286.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the Europe sequence, 一位神父的银版肖像 (the attributed
 
 ## English
 
-一位神父的银版肖像 by the attributed maker (c. 1845) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 一位神父的银版肖像 (the attributed maker, 1845) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A daguerreotype portrait from France, circa 1840s and 1850s: The scene is a bust of a priest. The source is only listed as "Daguerreotype Portrait of a Priest". The author is unknown. It is now in the collection of the Cleveland Museum of Art, open under CC0.
+The daguerreotype was the first commercial photography process after it was announced in 1839: each picture is a unique positive image on a silver-plated copper plate. Without a negative, a second picture cannot be developed, and the picture will reverse between positive and negative images depending on the viewing angle. Exposures in the mid-1840s required tens of seconds, and the subject had to breathe softly and fix his eyes on a point that did not exist. Portraits of this era generally showed traces of holding one's breath, and this portrait of a priest was no exception. There was no battle or treaty, only one person decided to spend money to stay; the thickest layer of history has always been this unnamed moment.
+When looking at this photo, first turn sideways to find the angle at which the picture is "developed" - that was a daily ritual of looking at daguerreotypes in the 19th century: if the angle is right, the facial features will emerge, if the angle is wrong, it will be a gray mirror surface.

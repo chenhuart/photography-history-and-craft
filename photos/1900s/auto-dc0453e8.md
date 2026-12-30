@@ -88,13 +88,42 @@ note: '一张 1908 年的纪实照片：新加坡港的中国帆船（tongkan，
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Chinese schepen (tongkans) in haven van Singapore》，作者或署名为Rijksmuseum，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1908 by Rijksmuseum, Chinese schepen (tongkans) in haven van Singapore belongs to the visual
-  tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Chinese schepen (tongkans) in haven van Singapore (Rijksmuseum, 1908) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1908 documentary photo of tongkan (sampan/Chinese sailing ship) in Singapore Harbour. The record is signed
+  by the Rijksmuseum, sourced from Wikimedia Commons, CC0 1.0 open; the source website description indicates that this is
+  a photo album leaf photo (foto albumblad), from a travel photo album recording the scenery of Sumatra and Java and the voyage
+  to and from the Dutch East Indies. The photo was taken by an anonymous photographer.
+
+  Chinese-style sailing ships are traditional ship types in Southeast Asian waters: girder sails and pointed-bottomed hulls,
+  which carry cargo and passengers betw'
+why_here_zh: 《Chinese schepen (tongkans) in haven van Singapore》（Rijksmuseum，1908）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Chinese schepen (tongkans) in haven van Singapore (Rijksmuseum, 1908) adds a 纪实照片 sample to the 东南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Chinese schepen (tongkans) in haven van ，Rijksmuseum
+- 年代/地区：1908，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Chinese schepen (tongkans) in haven van Singapore — Rijksmuseum'
+- 'Date/region: 1908 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Chinese_schepen_(tongkans)_in_haven_van_Singapore,_RP-F-F01149-FY.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Chinese schepen (tongkans) in haven va](https://photo20c.chenhua.net/photos/1900s/auto-dc0453e8-59e58265.jpg)
@@ -109,6 +138,7 @@ why_here_en: In the Southeast Asia sequence, Chinese schepen (tongkans) in haven
 
 ## English
 
-Created around 1908 by Rijksmuseum, Chinese schepen (tongkans) in haven van Singapore belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, Chinese schepen (tongkans) in haven van Singapore (Rijksmuseum, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1908 documentary photo of tongkan (sampan/Chinese sailing ship) in Singapore Harbour. The record is signed by the Rijksmuseum, sourced from Wikimedia Commons, CC0 1.0 open; the source website description indicates that this is a photo album leaf photo (foto albumblad), from a travel photo album recording the scenery of Sumatra and Java and the voyage to and from the Dutch East Indies. The photo was taken by an anonymous photographer.
+Chinese-style sailing ships are traditional ship types in Southeast Asian waters: girder sails and pointed-bottomed hulls, which carry cargo and passengers between ports and islands. In 1908, Singapore was the core port of the Straits Settlements, with frequent exchanges of Chinese merchant ships; this travel album uses photos to record the commerce and landscape of Sumatra and Java, of which the Chinese sailing ships in Singapore Harbor are a part. When looking at this photo, first look for the sails and hull: the shape of Chinese sails is different from Western-style sails; then look at the density of the port - multiple sailboats and dock facilities are in the same frame.
+Album page photo means this photo originally belonged to a hand-pasted travel album and was digitized by the museum; CC0 open.
+When looking at this photo, first count the ships: the density of sailboats is the busyness of the port; then look at the relationship between ships and docks - how Chinese sailboats dock, load and unload.

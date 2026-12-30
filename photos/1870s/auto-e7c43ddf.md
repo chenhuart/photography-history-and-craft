@@ -80,12 +80,42 @@ note: '一张 1871 年的欧洲纪实照片：巴黎公社期间旺多姆广场�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Commune de Paris barricade de la place》，作者或署名为作者不详（源站未著录），年代著录为1871。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1871 by the attributed maker, Commune de Paris barricade de la place belongs to the visual
-  tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Commune de Paris barricade de la place (the attributed maker, 1871) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of Europe from 1871: barricade on place Vendôme, exit of rue de la Paix, during
+  the Paris Commune. Author unknown (origin undocumented), public domain via Wikimedia Commons; used in the 2011 "Paris Commune"
+  exhibition at the Hôtel de Ville in Paris.
+
+  The original station record states: The barricade is located at Place Vendôme, entering from the direction of Rue de la
+  Paix; the photo is from the Paris Historical Library. The Place Vendôme was one of the most expensive squares in Paris,
+  and the Rue de la Paix was one of the most important streets at the time. The barrica'
+why_here_zh: 《Commune de Paris barricade de la place》（作者不详（源站未著录），1871）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Commune de Paris barricade de la place (作者不详（源站未著录）, 1871) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Commune de Paris barricade de la place，作者不详（源站未著录）
+- 年代/地区：1871，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Commune de Paris barricade de la place — 作者不详（源站未著录）'
+- 'Date/region: 1871 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Commune_de_Paris_barricade_de_la_place_Vend%C3%B4me.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1871, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1871，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Commune de Paris barricade de la place](https://photo19c.chenhua.net/photos/1870s/auto-e7c43ddf-879d53ab.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the Europe sequence, Commune de Paris barricade de la place (the
 
 ## English
 
-Created around 1871 by the attributed maker, Commune de Paris barricade de la place belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Commune de Paris barricade de la place (the attributed maker, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Europe from 1871: barricade on place Vendôme, exit of rue de la Paix, during the Paris Commune. Author unknown (origin undocumented), public domain via Wikimedia Commons; used in the 2011 "Paris Commune" exhibition at the Hôtel de Ville in Paris.
+The original station record states: The barricade is located at Place Vendôme, entering from the direction of Rue de la Paix; the photo is from the Paris Historical Library. The Place Vendôme was one of the most expensive squares in Paris, and the Rue de la Paix was one of the most important streets at the time. The barricades were built here as a sign that the commune’s control reached the city center. This picture and another frame at the same location constitute mutual evidence: the same barricade, taken from different directions, reads different spatial information.
+When looking at this photo, first look for the blocking position of the barricade: which entrance it blocks; then look at the unity of the facade of the square - the continuous facade of Place Vendôme and the temporary nature of the barricade are the most classic contrast in Paris barricade photos.

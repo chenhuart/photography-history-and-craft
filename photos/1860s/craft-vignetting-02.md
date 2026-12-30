@@ -70,14 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 632a7c1ec68c39c06c205f9e9f06901be26989e1ba48c1884b09c3dc703a9cd8
 description_zh: 本页是一件收录于北美图像序列的摄影文献《Lincoln CDV 肖像（1864）》，作者或署名为Anthony Berger in Washington, D.C.，年代著录为1864-02-09。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., c. 1864) is a photography work
-  from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1864-02-09，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C.,
-  1864) serves as a photography example of selected themes imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'A carte-de-visite portrait of Lincoln taken by Anthony Berger''s studio in Washington on February 9, 1864:
+  Record source Wikimedia Commons, Public Domain. CDV was the most popular portrait format in the 1860s - a small card of
+  about six by ten centimeters, with the image filling the front, cheap enough to be exchanged and collected in large quantities;
+  Lincoln''s portrait was mass-produced during the Civil War and was one of the earliest political image dissemination events:
+  soldiers on the front lines exchanged the same face with citizens at the rear, and the portrait became the glue of the pol'
+why_here_zh: 《Lincoln CDV 肖像（1864）》（Anthony Berger in Washington，1864-02-09）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., 1864-02-09) adds a 摄影 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Lincoln CDV 肖像（1864），Anthony Berger in Washington, '
+- 年代/地区：1864-02-09，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Abraham Lincoln O-90 by Berger, 1864.jpg — Anthony Berger in Washington, D.C.'
+- 'Date/region: 1864-02-09 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-90_by_Berger,_1864.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1864-02-09, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +113,5 @@ why_here_en: In the North America sequence, Abraham Lincoln O-90 by Berger, 1864
 
 ## English
 
-Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., c. 1864) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Abraham Lincoln O-90 by Berger, 1864.jpg (Anthony Berger in Washington, D.C., 1864) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A carte-de-visite portrait of Lincoln taken by Anthony Berger's studio in Washington on February 9, 1864: Record source Wikimedia Commons, Public Domain. CDV was the most popular portrait format in the 1860s - a small card of about six by ten centimeters, with the image filling the front, cheap enough to be exchanged and collected in large quantities; Lincoln's portrait was mass-produced during the Civil War and was one of the earliest political image dissemination events: soldiers on the front lines exchanged the same face with citizens at the rear, and the portrait became the glue of the political community. CDV of this period generally used soft-edge vignette to process edges: Vignetting is the natural darkening of the edges of the picture. It is not only a characteristic of the lens and technology at that time, but also an aesthetic choice - directing the line of sight to the center, making the face the only clear presence in the picture; the leader's face is "enshrined" in the soft edge.
+This portrait first looks at the edges: how the soft transition from the face to the edges dissolves the background - vignetting is not a flaw, it is the portrait grammar of that era; then look at Lincoln's expression - the 1864 shot freezes a tired and calm wartime leader.

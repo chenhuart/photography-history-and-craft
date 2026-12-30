@@ -70,14 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 726aac24f6c0af1abfc869e379bd8a9e291c745b890e462ae6e4cf46c97c140c
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Dührkoop 工作室双女孩 CDV》，作者或署名为pellethepoet from Sydney, Australia，年代著录为1890-01-01 00:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait of two young girls by Rudolf Dührkoop (c.1890s) (6934902469).jpg by pellethepoet from Sydney, Australia
-  (c. 1890) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1890-01-01 00:00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Portrait of two young girls by Rudolf Dührkoop (c.1890s) (6934902469).jpg (pellethepoet
-  from Sydney, Australia, 1890) serves as a photography example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A CDV portrait of two girls taken in the studio of portrait photographer Rudolf Dührkoop in Hamburg, circa
+  1890s: Recorded attribution uploaded by pellethepoet, Sydney, Australia, from Wikimedia Commons, licensed under CC BY 2.0.
+  In the picture, two girls are side by side and dressed neatly. Studio portraits were the standard image consumption of middle-class
+  families at that time: landline studio, background cloth and soft front light were the standard configuration of "a formal
+  photo"; CDV business card-style portraits allowed small cards to be circulated among relatives and friends, and por'
+why_here_zh: 《Dührkoop 工作室双女孩 CDV》（pellethepoet from Sydney, Au，1890-01-01 00:00）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of two young girls by Rudolf Dührkoop (c.1890s) (6934902469). (pellethepoet from Sydney, Australia,
+  1890-01-01 00:00) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Dührkoop 工作室双女孩 CDV，pellethepoet from Sydney, Aust
+- 年代/地区：1890-01-01 00:00，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait of two young girls by Rudolf Dührkoop (c. — pellethepoet from Sydney, Australia'
+- 'Date/region: 1890-01-01 00:00 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_(c.1890s)_(6934902469).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1890-01-01 00:00, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Dührkoop 工作室双女孩 CDV](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg/1920px-Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -88,6 +112,5 @@ why_here_en: In the Europe sequence, Portrait of two young girls by Rudolf Dühr
 
 ## English
 
-Portrait of two young girls by Rudolf Dührkoop (c.1890s) (6934902469).jpg by pellethepoet from Sydney, Australia (c. 1890) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Portrait of two young girls by Rudolf Dührkoop (c.1890s) (6934902469).jpg (pellethepoet from Sydney, Australia, 1890) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A CDV portrait of two girls taken in the studio of portrait photographer Rudolf Dührkoop in Hamburg, circa 1890s: Recorded attribution uploaded by pellethepoet, Sydney, Australia, from Wikimedia Commons, licensed under CC BY 2.0. In the picture, two girls are side by side and dressed neatly. Studio portraits were the standard image consumption of middle-class families at that time: landline studio, background cloth and soft front light were the standard configuration of "a formal photo"; CDV business card-style portraits allowed small cards to be circulated among relatives and friends, and portraits of children were the type on which families were most willing to spend money. Using a landline camera that relied on a leather cavity and frosted glass for focusing, and a dry glass plate for photosensitivity - Dirkop later became a representative figure in German pictorial photography, and his early studio works were where he practiced his skills; from realism to pictorialism, his path epitomized the "artistic" nature of photography at the end of the 19th century.
+In this portrait, we first look at the background and light and shadow: how the single-lamp frontal lighting shapes the face; then look at the girl's posture - the portrait of children at the end of the 19th century is "arranged silence."

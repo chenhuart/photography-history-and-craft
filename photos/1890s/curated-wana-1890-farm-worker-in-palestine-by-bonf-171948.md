@@ -143,6 +143,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: BONFILS
+  date_original: '1890-01-01'
+  source_year: 1890
+  license: Public domain
+  object_name: Farm worker in Palestine, by Bonfils
+  description: ARAB WOMAN USING DONKEYS TO PLOW HER FIELD. COLOR PHOTO TAKEN IN LATE 19TH CENTURY BY FRENCH PHOTOGRAPHER,
+    BONFILS. צילום צבעוני מסוף המאה ה19 של הצלם הצרפתי בונפיס אשר תעד במצלמתו את נופי ארץ ישראל ותושביה. בצילום, חקלאית ערבייה,
+    חורשת אדמ
 ---
 
 ## 中文

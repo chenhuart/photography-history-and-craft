@@ -83,12 +83,42 @@ note: '一张 1931–1932 年的东京街景照片：神田神保町的铃兰通
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Lily Bell Street in Kanda Jinbocho 1931》，作者或署名为作者不详（源站未著录），年代著录为1931。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Lily Bell Street in Kanda Jinbocho 1931 by the attributed maker (c. 1931) is a photographic print work in
-  the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1931，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Lily Bell Street in Kanda Jinbocho 1931 (the attributed maker, 1931) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a Tokyo street scene from 1931–1932: Suzuran-dōri in Kanda Jimbocho. Source site description:
+  This is Suzuran Street in Jimbocho, Kanda after the Great Kanto Earthquake. The image is from page 149 of "Meiji, Taisho,
+  Showa Tokyo Photo Collection". Unattributed record, released via Wikimedia Commons, public domain.
+
+  The picture is a streetscape: shops, signboards and pedestrians form the main body; Suzuran-dori is part of the Jimbocho
+  Book Street, and the post-earthquake revival streetscape therefore bears the mark of the reconstruction era - the photos
+  record not only the street, but'
+why_here_zh: 《Lily Bell Street in Kanda Jinbocho 1931》（作者不详（源站未著录），1931）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lily Bell Street in Kanda Jinbocho 1931 (作者不详（源站未著录）, 1931) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lily Bell Street in Kanda Jinbocho 1931，作者不详（源站未著录）
+- 年代/地区：1931，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lily Bell Street in Kanda Jinbocho 1931 — 作者不详（源站未著录）'
+- 'Date/region: 1931 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lily_Bell_Street_in_Kanda_Jinbocho_1931.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1931, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1931，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lily Bell Street in Kanda Jinbocho 1931](https://photo20c.chenhua.net/photos/1930s/auto-08ff7fa1-27867bb2.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the East Asia sequence, Lily Bell Street in Kanda Jinbocho 1931 
 
 ## English
 
-Lily Bell Street in Kanda Jinbocho 1931 by the attributed maker (c. 1931) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Lily Bell Street in Kanda Jinbocho 1931 (the attributed maker, 1931) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a Tokyo street scene from 1931–1932: Suzuran-dōri in Kanda Jimbocho. Source site description: This is Suzuran Street in Jimbocho, Kanda after the Great Kanto Earthquake. The image is from page 149 of "Meiji, Taisho, Showa Tokyo Photo Collection". Unattributed record, released via Wikimedia Commons, public domain.
+The picture is a streetscape: shops, signboards and pedestrians form the main body; Suzuran-dori is part of the Jimbocho Book Street, and the post-earthquake revival streetscape therefore bears the mark of the reconstruction era - the photos record not only the street, but also the memory restoration of the city.
+After the Great Kanto Earthquake in 1923, the Kanda Jimbocho area experienced a systematic revival; Suzuran-dori served as a gathering place for book streets and cafes, and was a space for intellectual consumption. This photo comes from a Tokyo photo collection publication, and the image and publishing history together form the city’s archives.
+When looking at this photo, first look at the signboards and architectural style - the street scene in the Renaissance era was more regular than before the war; the city in a street photo is a city that was reorganized after a disaster.

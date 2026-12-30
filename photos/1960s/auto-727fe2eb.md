@@ -86,14 +86,42 @@ note: '一张 1961 年 7 月 21 日的航天档案影像：水星-红石 4 号�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission 》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1961 and attributed to NASA, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone
-  (MR)-4 Mission (S61-02820 uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4
-  Mission  (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An aerospace archive image from July 21, 1961: The recovery of the Mercury-Redstone 4 (MR-4) mission at the
+  end of the mission - the Marine Corps helicopter was pulled almost to the water by the weight of the water-filled cockpit,
+  and finally had to abandon the recovery; the recovery ship can be seen in the rear of the screen. Image number S61-02820,
+  recorded attribution NASA Johnson Space Center, available via Wikimedia Commons, in the public domain.
+
+  The MR-4 number and the date of July 21 indicate that this frame records the recovery operation of the Mercury-Redstone
+  4 mission - the cockpit'
+why_here_zh: 《Attempted Recovery - Mercury Spacecraft - End - Me》（NASA，1961）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)- (NASA, 1961) adds a 纪实照片 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Attempted Recovery - Mercury Spacecraft ，NASA
+- 年代/地区：1961，太空
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Attempted Recovery - Mercury Spacecraft - End - Me — NASA'
+- 'Date/region: 1961 — 太空'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Attempted_Recovery_-_Mercury_Spacecraft_-_End_-_Mercury-Redstone_(MR)-4_Mission_(S61-02820).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Attempted Recovery - Mercury Spacecraf](https://photo20c.chenhua.net/photos/1960s/auto-727fe2eb-7eeb7274.jpg)
@@ -106,6 +134,6 @@ MR-4 编号与 7 月 21 日的日期说明，这帧画面记录的是水星-红�
 
 ## English
 
-Dated around 1961 and attributed to NASA, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission (S61-02820 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Attempted Recovery - Mercury Spacecraft - End - Mercury-Redstone (MR)-4 Mission  (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An aerospace archive image from July 21, 1961: The recovery of the Mercury-Redstone 4 (MR-4) mission at the end of the mission - the Marine Corps helicopter was pulled almost to the water by the weight of the water-filled cockpit, and finally had to abandon the recovery; the recovery ship can be seen in the rear of the screen. Image number S61-02820, recorded attribution NASA Johnson Space Center, available via Wikimedia Commons, in the public domain.
+The MR-4 number and the date of July 21 indicate that this frame records the recovery operation of the Mercury-Redstone 4 mission - the cockpit was flooded and sank, the helicopter failed to hoist, and had to be abandoned in the end. Images of failed recycling are also archives: the history of the space program, made up of both successes and failures.
+When looking at this image, first look at the helicopter and the cockpit: the depth of the cockpit entering the water, and the position at which the helicopter was pulled down - a failed recovery, taken in the last few seconds before sinking; the cockpit became heavier and heavier after being filled with water, and the helicopter almost touched the water, and finally had to give up the recovery - the file also contains failed frames, and failed recovery is also part of the mission history.

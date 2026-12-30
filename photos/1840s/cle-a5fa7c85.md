@@ -76,13 +76,42 @@ note: '一张 1846 年的照片：源站题名「St. Andrews Castle, from the So
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《St. Andrews Castle, from the Southeast》，作者或署名为David Octavius Hill，年代著录为1846。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'St. Andrews Castle, from the Southeast by David Octavius Hill (c. 1846) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1846，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1846 photo: Source title "St. Andrews Castle, from the Southeast" - St. Andrews Castle viewed from the
+  southeast. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art
+  (no. 1997.145), open to CC0.
+
+  St. Andrews Castle is located on the east coast of Scotland. It was an archbishop''s palace in the Middle Ages and gradually
+  fell into ruins after the Reformation. The 1840s were the years when it was visited by painters and photographers as a "romantic
+  ruin" - Romanticism turned the ruins into aesthetic objects, and the camera followed up and'
+why_here_zh: 《St. Andrews Castle, from the Southeast》（David Octavius Hill，1846）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：St. Andrews Castle, from the Southeast，David Octavius Hill
+- 年代/地区：1846，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: St. Andrews Castle, from the Southeast — David Octavius Hill'
+- 'Date/region: 1846 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1997.145
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1846, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1846，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![St. Andrews Castle, from the Southeast](https://photo19c.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the transregional contexts sequence, St. Andrews Castle, from th
 
 ## English
 
-St. Andrews Castle, from the Southeast by David Octavius Hill (c. 1846) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, St. Andrews Castle, from the Southeast (David Octavius Hill, 1846) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1846 photo: Source title "St. Andrews Castle, from the Southeast" - St. Andrews Castle viewed from the southeast. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.145), open to CC0.
+St. Andrews Castle is located on the east coast of Scotland. It was an archbishop's palace in the Middle Ages and gradually fell into ruins after the Reformation. The 1840s were the years when it was visited by painters and photographers as a "romantic ruin" - Romanticism turned the ruins into aesthetic objects, and the camera followed up and fixed this vision into an image. Hill and Baggett have been shooting around Edinburgh all year round. This castle image belongs to the same line as their landscape series: in the seventh year of the birth of photography, ruins have become an independent shooting subject, as equal to portraits.
+When looking at this photo, first look for the relationship between the ruined tower and the coastline: the outline of the broken wall outlines a shape in the sky - the ruins are photographed as a "landscape" rather than an "accident scene". This view itself is a product of the 19th century - the ruins are not objects to be destroyed, but objects to be viewed. This is the first time a photo has "corrected its name" for it.

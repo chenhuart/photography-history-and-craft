@@ -72,12 +72,42 @@ note: '一张约 1882 至 1887 年间的纪实照片：占西专员公署（Comm
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Commissioner's house, Jhansi (recto)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Commissioner''s house, Jhansi (recto) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional
-  visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Commissioner's house, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1882-1887: the exterior of the Commissioner’s house in Jhansi, front. Record
+  signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.10.1), open to
+  CC0.
+
+  The Commissioner was the administrator of the British Indian subdivision, and his official residence was the landmark of
+  power in the district. Deen Dayal photographed a large number of resident buildings—official residences, churches, and barracks—which,
+  together with photos of people, constituted the "urban archives" of Jhansi in the 1880s. However, the survival'
+why_here_zh: 《Commissioner's house, Jhansi (recto)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Commissioner's house, Jhansi (recto) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Commissioner's house, Jhansi (recto)，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Commissioner''s house, Jhansi (recto) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.10.1
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Commissioner's house, Jhansi (recto)](https://photo19c.chenhua.net/photos/1880s/cle-4a53bbf0-1ef04ee9.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the South Asia sequence, Commissioner's house, Jhansi (recto) (R
 
 ## English
 
-Commissioner's house, Jhansi (recto) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Commissioner's house, Jhansi (recto) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1882-1887: the exterior of the Commissioner’s house in Jhansi, front. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.10.1), open to CC0.
+The Commissioner was the administrator of the British Indian subdivision, and his official residence was the landmark of power in the district. Deen Dayal photographed a large number of resident buildings—official residences, churches, and barracks—which, together with photos of people, constituted the "urban archives" of Jhansi in the 1880s. However, the survival of such architectural images was extremely limited at the time, and they were one of the few materials used to reconstruct the appearance of the resident town. When looking at this photo, first look for the details of the building: the forms of verandas, windows and roofs were the common vocabulary of public buildings in the colonial period; then look at whether there are pedestrians in front of the camera - half of the value of the image of the official residence lies in the architecture, and half in the traces of life around it; on the same page there is also a priest's residence and an untitled frame, and one page spells out a history of the residence. A history of the residence is spelled out on one page: the official residence, the priest's residence and the untitled frame are on the same page, and administration and religion are footnotes to each other.

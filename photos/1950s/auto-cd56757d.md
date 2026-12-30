@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s》，作者或署名为SAS Scandinavian
   Airlines，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (SAS Scandinavian Airlines, c. 1950) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (SAS Scandinavian Airlines,
-  1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo from around the 1950s and 1960s of the in-flight catering kitchen at Kastrup Airport
+  (CPH) in Copenhagen, Denmark - SAS Scandinavian airlines crew preparing flight meals in the kitchen, part of a series of
+  photos from the same series. Recorded attribution SAS Scandinavian Airlines, image available via Wikimedia Commons, public
+  domain.
+
+  The 1950s were the period when the civil aviation industry took off: transnational routes expanded, in-flight meals became
+  part of aviation services, and catering kitchens prepared meals according to flight quantities. SAS is the Nordic United'
+why_here_zh: 《Kastrup Airport CPH, Copenhagen. Flight kitchen 19》（SAS Scandinavian Airlines，1950）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (SAS Scandinavian Airlines, 1950) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kastrup Airport CPH, Copenhagen. Flight ，SAS Scandinavian Airlines
+- 年代/地区：1950，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Kastrup Airport CPH, Copenhagen. Flight kitchen 19 — SAS Scandinavian Airlines'
+- 'Date/region: 1950 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kastrup_Airport_CPH,_Copenhagen._Flight_kitchen_1950s,_1960s_(1).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1950, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kastrup Airport CPH, Copenhagen. Fligh](https://photo20c.chenhua.net/photos/1950s/auto-cd56757d-aaf2551b.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the Europe sequence, Kastrup Airport CPH, Copenhagen. Flight kit
 
 ## English
 
-Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (SAS Scandinavian Airlines, c. 1950) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Kastrup Airport CPH, Copenhagen. Flight kitchen 1950s, 1960s (SAS Scandinavian Airlines, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from around the 1950s and 1960s of the in-flight catering kitchen at Kastrup Airport (CPH) in Copenhagen, Denmark - SAS Scandinavian airlines crew preparing flight meals in the kitchen, part of a series of photos from the same series. Recorded attribution SAS Scandinavian Airlines, image available via Wikimedia Commons, public domain.
+The 1950s were the period when the civil aviation industry took off: transnational routes expanded, in-flight meals became part of aviation services, and catering kitchens prepared meals according to flight quantities. SAS is the Nordic United Airlines. This set of kitchen photos is the first frame in the series, recording the starting point of the catering operation - the number (1) indicates that the photographer filed in order.
+When looking at this photo, first look at the dining car and the food preparation table: the initial state in the kitchen - the first frame of the meal preparation process is the starting point of the onboard service. Everything starts from the empty table. The first frame of the series records this starting point. The empty table means the beginning of the day's meal preparation. The first frame is the starting point of the process and the beginning of the entire meal preparation chain.

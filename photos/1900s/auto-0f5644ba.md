@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 》，作者或署名为Aimé
   Dupont，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Aimé Dupont, Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of
-  Rome), ca. 1900 (CH 1 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as
-  a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca.  (Aimé
-  Dupont, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo circa 1900: "Sarah Bernhardt as the Duke of Reichstadt" - Sarah Bernhardt as the Duke of Reichstadt.
+  The record is signed by Aimé Dupont and is in the public domain via Wikimedia Commons; the source record states that it
+  is a full-length vertical portrait: the actress is turned to the left, wearing a military uniform and holding a whip behind
+  her back.
+
+  Bernhardt was the most famous actress in France at the end of the 19th century. Her Sarah Bernhardt-style stage image and
+  portrait photography complement each other; this photo shows one of her stage appearances - the Duke of Lechstadt ('
+why_here_zh: 《Photograph, Sarah Bernhardt as the Duke of Reichst》（Aimé Dupont，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of R (Aimé Dupont, 1900) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph, Sarah Bernhardt as the Duke ，Aimé Dupont
+- 年代/地区：1900，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph, Sarah Bernhardt as the Duke of Reichst — Aimé Dupont'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph,_Sarah_Bernhardt_as_the_Duke_of_Reichstadt_(later_King_of_Rome),_ca._1900_(CH_18397285)_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph, Sarah Bernhardt as the Duk](https://photo20c.chenhua.net/photos/1900s/auto-0f5644ba-5283dd04.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Europe sequence, Photograph, Sarah Bernhardt as the Duke of 
 
 ## English
 
-Created around 1900 by Aimé Dupont, Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca. 1900 (CH 1 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Photograph, Sarah Bernhardt as the Duke of Reichstadt (later King of Rome), ca.  (Aimé Dupont, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1900: "Sarah Bernhardt as the Duke of Reichstadt" - Sarah Bernhardt as the Duke of Reichstadt. The record is signed by Aimé Dupont and is in the public domain via Wikimedia Commons; the source record states that it is a full-length vertical portrait: the actress is turned to the left, wearing a military uniform and holding a whip behind her back.
+Bernhardt was the most famous actress in France at the end of the 19th century. Her Sarah Bernhardt-style stage image and portrait photography complement each other; this photo shows one of her stage appearances - the Duke of Lechstadt (later the King of Rome). Military uniform and whip are the character's outfit. Actor portraits at the end of the century are an extension of theater culture: photos immortalize the stage moment, become a souvenir for the audience, and are also a way for actors to build their personal brands.
+When looking at this photo, first pay attention to the details of the military uniform and the posture of holding the whip: the full-body standing posture is the standard posture for stage photos - the character and the actor overlap in the photo; the value of this photo is that it instantly turns a stage into a spreadable image.

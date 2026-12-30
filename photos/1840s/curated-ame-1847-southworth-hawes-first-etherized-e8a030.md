@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Southworth & Hawes
+  date_original: Taken on 3 July 1847
+  source_year: 1847
+  license: Public domain
+  object_name: Southworth & Hawes - First etherized operation (re-enactment)
+  description: Image of an early ether operation, misidentified in the Congressional Library catalog as a "re-enactment" of
+    the historic Abbott surgery that took place on October 16, 1846. According to Rowley (2022), the view captures an exploratory
+    and i
 ---
 
 ## 中文

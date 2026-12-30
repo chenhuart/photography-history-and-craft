@@ -44,6 +44,9 @@ chapters:
     caption: 平转桥 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 平转桥，又称旋转桥，是活动桥的一种，多建筑于水道之上，可以作90度旋转，关闭时桥面可行人或行车，开启后可供桥下的船只通过。 世界最长的平转桥为埃尔费尔丹铁路桥，桥梁跨度为340米（1,120英尺），横跨埃及苏伊士运河。

@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Donatas Dabravolskas
+  date_original: '2016-04-05 06:12:51'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Sweet Bread Mountain
+  description: Sunset in Rio de Janeiro , Brazil. Sugarloaf Mountain is visible in the left background.
 ---
 
 ## 中文

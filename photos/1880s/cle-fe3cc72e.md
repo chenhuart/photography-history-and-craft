@@ -76,13 +76,41 @@ note: '一张约 1882 至 87 年拍于南亚的照片：「贝沃德上尉的骆
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Captain Bailward's camel (verso, left)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1882 and attributed to Raja Deen Dayal, Captain Bailward's camel (verso, left) uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Captain Bailward's camel (verso, left) (Raja Deen Dayal, 1882) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph taken in South Asia around 1882-87: “Captain Bailward’s camel”, one of the Dayal albums, archived
+  as verso, left number 2023.121.13.2. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland
+  Museum of Art, open under CC0; the source site is not attached, and the content of the picture is based on the title.
+
+  In the military and civil service system of British India in the 19th century, camels were the main force of transportation
+  in the arid areas of northwestern India and Rajasthan: camel teams carried food, artillery, and postal parcels, and officers'
+why_here_zh: 《Captain Bailward's camel (verso, left)》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Captain Bailward's camel (verso, left) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Captain Bailward's camel (verso, left)，Raja Deen Dayal
+- 年代/地区：c. 1882–87，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Captain Bailward''s camel (verso, left) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.13.2
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Captain Bailward's camel (verso, left)](https://photo19c.chenhua.net/photos/1880s/cle-fe3cc72e-8a3a55a7.jpg)
@@ -95,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Captain Bailward's camel (v
 
 ## English
 
-Dated around 1882 and attributed to Raja Deen Dayal, Captain Bailward's camel (verso, left) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Captain Bailward's camel (verso, left) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph taken in South Asia around 1882-87: “Captain Bailward’s camel”, one of the Dayal albums, archived as verso, left number 2023.121.13.2. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of the picture is based on the title.
+In the military and civil service system of British India in the 19th century, camels were the main force of transportation in the arid areas of northwestern India and Rajasthan: camel teams carried food, artillery, and postal parcels, and officers also traveled by camels. Captain Bayward's camel was included in the album by Dayal, juxtaposed with the elephant team and bullock carts of Jhansi - the three main forces of British and Indian logistics were gathered in the same volume, which was equivalent to a graphical munitions list. The number mark "back left" indicates that it comes from the left side of the album verso. There may be other images elsewhere on the same page, so the front and back can only be read in full.
+When looking at this photo, first look at the camel's gear: the shape of the saddle, bridle and pack frame can determine whether it is for military or private use; then look at the landscape and vegetation in the background - the environment in which the camels appear is often the geographical footnote of this image.

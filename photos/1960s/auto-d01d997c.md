@@ -78,12 +78,42 @@ note: '一张 1969 年 7 月 20 日的航天影像：阿波罗 11 号月面行�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Apollo 11 video after moonwalk》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1969 and attributed to NASA, Apollo 11 video after moonwalk uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Apollo 11 video after moonwalk (NASA, 1969) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from July 20, 1969: a still frame from the video of Apollo 11 after the moonwalk - the source
+  station records indicate that this is a still frame from the "Apollo 11 video after moonwalk". Record attribution NASA,
+  image available via Wikimedia Commons, public domain.
+
+  On July 20, 1969, Armstrong and Aldrin were active on the moon for about two hours; a live television broadcast during the
+  mission transmitted images of the moon back to Earth, watched by hundreds of millions of people. This still frame belongs
+  to the record of television transmission - the moonwalk was not only capt'
+why_here_zh: 《Apollo 11 video after moonwalk》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Apollo 11 video after moonwalk (NASA, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Apollo 11 video after moonwalk，NASA
+- 年代/地区：1969，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Apollo 11 video after moonwalk — NASA'
+- 'Date/region: 1969 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Apollo_11_video_after_moonwalk.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Apollo 11 video after moonwalk](https://photo20c.chenhua.net/photos/1960s/auto-d01d997c-57d08a91.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the transregional contexts sequence, Apollo 11 video after moonw
 
 ## English
 
-Dated around 1969 and attributed to NASA, Apollo 11 video after moonwalk uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Apollo 11 video after moonwalk (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from July 20, 1969: a still frame from the video of Apollo 11 after the moonwalk - the source station records indicate that this is a still frame from the "Apollo 11 video after moonwalk". Record attribution NASA, image available via Wikimedia Commons, public domain.
+On July 20, 1969, Armstrong and Aldrin were active on the moon for about two hours; a live television broadcast during the mission transmitted images of the moon back to Earth, watched by hundreds of millions of people. This still frame belongs to the record of television transmission - the moonwalk was not only captured on film, but also recorded by video signals and archived on two tracks; television turned the moon landing from news into a live event.
+When looking at this image, first look at the quality of the picture: the grain of the video signal, the composition of the lunar scene - the middle frame of a global live broadcast, is another chain of evidence for the lunar landing mission; dual-track recordings of film and video spell out a complete lunar surface walk; TV turned the moon landing into a live broadcast event, and the still frames are the evidence of the live broadcast. The video files are juxtaposed with the film files, and both chains of evidence are included in the mission files.

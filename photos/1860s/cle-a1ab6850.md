@@ -78,12 +78,42 @@ note: '一帧约 1860 年的英国风土照片：北威尔士科尔文的 Rhagat
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Servants at Rhagatt, Corwen, North Wales》，作者或署名为John Lloyd，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Servants at Rhagatt, Corwen, North Wales by John Lloyd (c. 1860) is a photographic print work in the regional
-  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Servants at Rhagatt, Corwen, North Wales (John Lloyd, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A British landscape photograph circa 1860: Servants at Rhagatt, Corwen, North Wales. The record is signed
+  by John Lloyd (1811–1865, English) - Welsh photographer known for documenting country houses, servants and social customs.
+  Currently in the collection of the Cleveland Museum of Art, accession number 1987.22, available under CC0.
+
+  The source site does not include a separate description of the scene; from the title, we can tell that the scene is a group
+  of portraits of servants: the servants in a country house were photographed one by one or grouped together, and their clothing
+  and posture s'
+why_here_zh: 《Servants at Rhagatt, Corwen, North Wales》（John Lloyd，c. 1860）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Servants at Rhagatt, Corwen, North Wales (John Lloyd, c. 1860) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Servants at Rhagatt, Corwen, North Wales，John Lloyd
+- 年代/地区：c. 1860，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Servants at Rhagatt, Corwen, North Wales — John Lloyd'
+- 'Date/region: c. 1860 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1987.22
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Servants at Rhagatt, Corwen, North Wales](https://photo19c.chenhua.net/photos/1860s/cle-a1ab6850-8838b5fc.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the Europe sequence, Servants at Rhagatt, Corwen, North Wales (J
 
 ## English
 
-Servants at Rhagatt, Corwen, North Wales by John Lloyd (c. 1860) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Servants at Rhagatt, Corwen, North Wales (John Lloyd, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A British landscape photograph circa 1860: Servants at Rhagatt, Corwen, North Wales. The record is signed by John Lloyd (1811–1865, English) - Welsh photographer known for documenting country houses, servants and social customs. Currently in the collection of the Cleveland Museum of Art, accession number 1987.22, available under CC0.
+The source site does not include a separate description of the scene; from the title, we can tell that the scene is a group of portraits of servants: the servants in a country house were photographed one by one or grouped together, and their clothing and posture showed traces of class. Lloyd's work is a rare example of social images from the Victorian era - he focused his lens on the interior of rural life. Judging from the age, this picture is mostly an albumen print.
+In 1860s Britain, photography began to enter rural society: photographs of mansions served as both family archives and visual records of class structure. Servant subjects are particularly valuable today - they are rarely photographed in their own right. This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the differences in the characters' clothing: how do the servants' uniforms differ from those of the mansion owner? Then look at the position and posture - the order of the group photo hides the hierarchy of Victorian society.

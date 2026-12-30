@@ -140,6 +140,16 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: KCBalletMedia
+  date_original: 2014-12-06 12:35
+  source_year: 2014
+  license: CC BY 2.0
+  object_name: KC Ballet SugarPlum DSC 0078 (19314915258)
+  description: Courtney (mom) and Caroline Goddard, Angela (mom) and Vivian Britton, Ginger (mom) and Catherine Carr Photography
+    by Brian Rice
 ---
 
 ## 中文

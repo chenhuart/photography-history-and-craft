@@ -45,6 +45,9 @@ chapters:
     caption: 远征1 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 70
+quality_reviewed: '2026-12-30'
 ---
 
 威廉·薛佛（William Shepherd，NASA，曾执行4次飞行），指令长 谢尔盖·克里卡列夫（Sergei K. Krikalev，RSA，曾执行5次飞行），飞行工程师

@@ -82,13 +82,42 @@ note: '一张约 1920 年代（1920–1930 年间）的昆士兰婚礼合影：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 80359 Queensland wedding》，作者或署名为State Library of Queensland，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 80359 Queensland wedding uses
-  photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, StateLibQld 1 80359 Queensland wedding (State Library of Queensland, 1920) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A Queensland wedding photo circa 1920s (1920–1930): a wedding procession in Queensland, Australia. Image
+  held in the John Oxley Library, State Library of Queensland (No. StateLibQld 1 80359), unattributed, open to the public
+  domain via Wikimedia Commons.
+
+  The picture is a standard photo format of a wedding procession: the newlyweds are in the center, relatives and guests are
+  arranged on both sides, and the number of people and costumes have been arranged; the library''s collection number indicates
+  that it has been systematically cataloged and belongs to the regular archive cell of local social h'
+why_here_zh: 《StateLibQld 1 80359 Queensland wedding》（State Library of Queensland，1920）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 80359 Queensland wedding (State Library of Queensland, 1920) adds a 纪实照片 sample to the 大洋洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 80359 Queensland wedding，State Library of Queensland
+- 年代/地区：1920，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 80359 Queensland wedding — State Library of Queensland'
+- 'Date/region: 1920 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_80359_Queensland_wedding_party,_ca._1920s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 80359 Queensland wedding](https://photo20c.chenhua.net/photos/1920s/auto-a998d9f7-09f28879.jpg)
@@ -103,6 +132,7 @@ why_here_en: In the Oceania sequence, StateLibQld 1 80359 Queensland wedding (St
 
 ## English
 
-Dated around 1920 and attributed to State Library of Queensland, StateLibQld 1 80359 Queensland wedding uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Oceania sequence, StateLibQld 1 80359 Queensland wedding (State Library of Queensland, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Queensland wedding photo circa 1920s (1920–1930): a wedding procession in Queensland, Australia. Image held in the John Oxley Library, State Library of Queensland (No. StateLibQld 1 80359), unattributed, open to the public domain via Wikimedia Commons.
+The picture is a standard photo format of a wedding procession: the newlyweds are in the center, relatives and guests are arranged on both sides, and the number of people and costumes have been arranged; the library's collection number indicates that it has been systematically cataloged and belongs to the regular archive cell of local social history.
+In the 1920s, wedding photography in Queensland was mostly done by professional studios, and group photos were a common format: the size and structure of the wedding procession itself was a visualization of the community's interpersonal network; the systematic collection of public libraries made such photos a routine material for local history research.
+When looking at this photo, first count the number of people and their clothing - the size, clothing and positions of the wedding procession are slices of the relationship between class and community; the information that can be read in a group photo is more specific than the couple's vows.

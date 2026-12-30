@@ -75,13 +75,42 @@ note: '一张 1854 年的照片：题名「耶路撒冷阿拉伯街区街道」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Street in the Arab Quarter, Jerusalem》，作者或署名为Auguste Salzmann，年代著录为1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Street in the Arab Quarter, Jerusalem by Auguste Salzmann (c. 1854) is a photographic print work in the regional
-  visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1854 photo titled "Street in the Arab Quarter, Jerusalem" shows a street in the Arab Quarter of Jerusalem.
+  Attribution to Auguste Salzmann (1824–1872), French photographer. Cleveland Museum of Art, no. 1990.120, open to CC0.
+
+  Around 1854, Saltzman systematically photographed in the Holy Land as a member of an official French expedition and was
+  one of the founders of the history of photography in Jerusalem. His lens focuses not only on stones and ruins, but also
+  on daily life: the streets, markets and residents of the Arab Quarter constitute a "living ancient city" - complementing
+  the grim ru'
+why_here_zh: 《Street in the Arab Quarter, Jerusalem》（Auguste Salzmann，1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Street in the Arab Quarter, Jerusalem，Auguste Salzmann
+- 年代/地区：1854，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Street in the Arab Quarter, Jerusalem — Auguste Salzmann'
+- 'Date/region: 1854 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1990.120
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1854, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Street in the Arab Quarter, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-e95e47a1-639686cd.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the West Asia and North Africa sequence, Street in the Arab Quar
 
 ## English
 
-Street in the Arab Quarter, Jerusalem by Auguste Salzmann (c. 1854) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, Street in the Arab Quarter, Jerusalem (Auguste Salzmann, 1854) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1854 photo titled "Street in the Arab Quarter, Jerusalem" shows a street in the Arab Quarter of Jerusalem. Attribution to Auguste Salzmann (1824–1872), French photographer. Cleveland Museum of Art, no. 1990.120, open to CC0.
+Around 1854, Saltzman systematically photographed in the Holy Land as a member of an official French expedition and was one of the founders of the history of photography in Jerusalem. His lens focuses not only on stones and ruins, but also on daily life: the streets, markets and residents of the Arab Quarter constitute a "living ancient city" - complementing the grim ruins. In the mid-19th century, Jerusalem was an Ottoman city, where religious holy sites and urban life coexisted. European observers used an "Orientalist" filter to view the scene, but they also left irreplaceable records of the urban life. In the wet plate era, outdoor exposures were measured in seconds, and pedestrians became a "stationary flow." Therefore, this street scene is an early urban documentary specimen.
+When looking at this photo, first look at the depth of the street and the buildings on both sides: the texture of the stone wall and the distribution of shadows - Saltzman photographed life as well as stone, two Jerusalems in the same frame.

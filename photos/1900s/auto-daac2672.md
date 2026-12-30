@@ -87,13 +87,42 @@ note: '一张约 1900 年的纪实照片：巴黎马德莱娜教堂（Church of 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maison Braun & Cie, Church of the Madeleine, ca. 1900》，作者或署名为Maison Ad Braun & Cie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Maison Braun & Cie, Church of the Madeleine, ca. 1900 by Maison Ad Braun & Cie (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun
-  & Cie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo of the Church of the Madeleine in Paris, circa 1900. Record signature Maison Ad Braun
+  & Cie - French company Braun & Sons, a famous publishing photography agency at the time, source Wikimedia Commons, public
+  domain; the source site record completely records the scene: a neoclassical style church facade, a colonnade supporting
+  a pediment, a pediment carving (tympanum) showing the biblical scene of Mary Magdalene and Christ, and the inscription D.O.M.
+  SVB. INVOC. S.M. MAGDALENAE is engraved below the carving.
+
+  The Brown Company was a representative agency of French publication'
+why_here_zh: 《Maison Braun & Cie, Church of the Madeleine, ca. 1》（Maison Ad Braun & Cie，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun & Cie, 1900) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maison Braun & Cie, Church of the Madele，Maison Ad Braun & Cie
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Maison Braun & Cie, Church of the Madeleine, ca. 1 — Maison Ad Braun & Cie'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Maison_Braun_%26_Cie,_Church_of_the_Madeleine,_ca._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maison Braun & Cie, Church of the Made](https://photo20c.chenhua.net/photos/1900s/auto-daac2672-4fe629dd.jpg)
@@ -108,6 +137,7 @@ why_here_en: In the transregional contexts sequence, Maison Braun & Cie, Church 
 
 ## English
 
-Maison Braun & Cie, Church of the Madeleine, ca. 1900 by Maison Ad Braun & Cie (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Maison Braun & Cie, Church of the Madeleine, ca. 1900 (Maison Ad Braun & Cie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the Church of the Madeleine in Paris, circa 1900. Record signature Maison Ad Braun & Cie - French company Braun & Sons, a famous publishing photography agency at the time, source Wikimedia Commons, public domain; the source site record completely records the scene: a neoclassical style church facade, a colonnade supporting a pediment, a pediment carving (tympanum) showing the biblical scene of Mary Magdalene and Christ, and the inscription D.O.M. SVB. INVOC. S.M. MAGDALENAE is engraved below the carving.
+The Brown Company was a representative agency of French publication-grade photographs and postcards at the turn of the century, famous for its fine photographic plates; this church photo is among its image products for public release. The Madeleine Church is one of the most famous large-scale neoclassical churches in Paris. Its facade imitates a Greek temple: colonnades, pediments and pediment carvings form a complete architectural narrative. When looking at this photo, first look for the pediment carving: the scene of Mary Magdalene and Christ is the dedication theme of the church; then read the inscription - the Latin abbreviation marks the dedication object of the church.
+Brown's images are in the public domain via Wikimedia Commons and can be freely downloaded and reused.
+Looking at this photo, first count the columns: the order of the neoclassical facade comes from the rhythm of the colonnades; then look at the carvings on the pediments - they are biblical stories on the stones; and finally look for the inscription line: D.O.M. is the abbreviation of "Devotion to God".

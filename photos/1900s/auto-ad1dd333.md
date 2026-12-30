@@ -82,14 +82,42 @@ note: '一张 1900 年的纪实照片：田纳西州纳什维尔 Fisk 大学的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788
-  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 (the
-  attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A 1900 documentary photo of the interior of the library at Fisk University in Nashville, Tennessee. Record
+  from "Photographs of African Americans compiled for the Paris Exposition of 1900" Library of Congress, LCCN2001705788, public
+  domain.
+
+  The source website description explains the purpose: These photos "reportedly were exhibited as part of the American Negro
+  exhibit at the 1900 Paris Exposition" - Fisk University was one of the most important African-American institutions of higher
+  education during the post-war Reconstruction period, and the library images were an exhibit that showcased Afr'
+why_here_zh: 《Fisk University, Nashville, Tenn., 1900 - library 》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fisk University, Nashville, Tenn., 1900 ，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fisk University, Nashville, Tenn., 1900 - library  — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fisk_University,_Nashville,_Tenn.,_1900_-_library_interior_LCCN2001705788.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788](https://photo20c.chenhua.net/photos/1900s/auto-ad1dd333-5d885449.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the North America sequence, Fisk University, Nashville, Tenn., 1
 
 ## English
 
-Created around 1900 by the attributed maker, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Fisk University, Nashville, Tenn., 1900 - library interior LCCN2001705788 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 documentary photo of the interior of the library at Fisk University in Nashville, Tennessee. Record from "Photographs of African Americans compiled for the Paris Exposition of 1900" Library of Congress, LCCN2001705788, public domain.
+The source website description explains the purpose: These photos "reportedly were exhibited as part of the American Negro exhibit at the 1900 Paris Exposition" - Fisk University was one of the most important African-American institutions of higher education during the post-war Reconstruction period, and the library images were an exhibit that showcased African-American educational achievements to an international audience. When looking at this photo, first look for the arrangement of bookshelves, reading tables and readers - the library space is a condensed image of the institution; then think about the exhibition context of these photos, which was part of the politics of cross-cultural display in 1900. Fisk University was founded by a Northern church institution after the Civil War, and its library and printing house were symbols of African American educational achievement during the Reconstruction era. This batch of photos was selected for exhibition at the Paris Exposition, which itself is a historical document about showing and being shown.

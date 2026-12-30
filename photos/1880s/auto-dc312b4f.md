@@ -87,14 +87,42 @@ note: '一幅 1883 年的石版画：《Brooklyn Museum - Birds-Eye View of the 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的石版画文献《Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and 》，作者或署名为佚名，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1883 and attributed to Anonymous, Brooklyn Museum - Bird's-Eye View of the Great New York and
-  Brooklyn Bridge and Grand Disp uses photographic print to address selected themes imagery in the visual culture of North
-  America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为北美序列补充一件石版画样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and  (Anonymous,
-  1883) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An 1883 lithograph: Brooklyn Museum - Birds-Eye View of the Great New York and Brooklyn Bridge and Grand
+  Display of Fire Works on Opening Night, by anonymous author, New York; source Wikimedia Commons, public domain.
+
+  The source site does not provide a description of the scene, and the confirmable information comes from the title and image
+  category: This is a birds-eye view - a common commemorative image form in the United States in the 19th century, which draws
+  a panoramic view of the city and events from a high perspective; the title explains the content: a panoramic view of the
+  bridge and fi'
+why_here_zh: 《Brooklyn Museum - Bird's-Eye View of the Great New》（佚名，1883）为北美序列提供一件石版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn B (Anonymous, 1883) adds a 石版画 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Brooklyn Museum - Bird's-Eye View of the，佚名
+- 年代/地区：1883，北美
+- 媒介/来源：石版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Brooklyn Museum - Bird''s-Eye View of the Great New — Anonymous'
+- 'Date/region: 1883 — 北美'
+- 'Medium/source: 石版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge_and_Grand_Display_of_Fire_Works_on_Opening_Night.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 石版画 sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件石版画样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night](https://photo19c.chenhua.net/photos/1880s/auto-dc312b4f-a72a43d6.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the North America sequence, Brooklyn Museum - Bird's-Eye View of
 
 ## English
 
-Dated around 1883 and attributed to Anonymous, Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Disp uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and  (Anonymous, 1883) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1883 lithograph: Brooklyn Museum - Birds-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night, by anonymous author, New York; source Wikimedia Commons, public domain.
+The source site does not provide a description of the scene, and the confirmable information comes from the title and image category: This is a birds-eye view - a common commemorative image form in the United States in the 19th century, which draws a panoramic view of the city and events from a high perspective; the title explains the content: a panoramic view of the bridge and fireworks show on the opening night of the bridge (May 1883). Lithographs were the printing and reproduction method at that time. These "opening commemorative pictures" were mostly drawn by draftsmen based on photos and on-site sketches for hanging in homes and shops.
+The bridge's opening night celebration was a scene from New York's urban history, and the image freezes it into a reproducible version.
+When looking at this picture, first look for the aerial view of the bridge and the urban areas on both sides, and then look for the fireworks in the night sky - the point of the aerial view is to turn the "whole picture" of the celebration into one picture. The point of the bird's-eye view is to turn the entire celebration into a picture that can be hung.

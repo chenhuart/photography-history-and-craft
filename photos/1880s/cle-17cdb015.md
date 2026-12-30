@@ -76,14 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: '本页是一件收录于跨地域图像序列的纪实照片文献《Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Wo》，作者或署名为Raja
   Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on hor (Raja Deen Dayal,
-  c. 1882) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the transregional contexts sequence, Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top);
-  Untitled: Wo (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.'
+description_en: 'A multi-frame photograph circa 1882-1887: a group photo of the management staff of Messrs. Glover & Co. on
+  the top front, and an untitled image of a woman on horseback on the right side of the back. Record signed as Raja Deen Dayal
+  (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.16), open to CC0.
+
+  The Sindh Bridge Company participated in the construction of the Indus River Bridge and Railway Project in the 19th century,
+  and took photos of all employees of the engineering company. This is a standard category for corporate photographers. The
+  group photo is both a c'
+why_here_zh: 《Managing staff of Meprs. Glover & Co. at Sindh Bri》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Managing staff of Meprs. Glover & Co. at，Raja Deen Dayal
+- 年代/地区：c. 1882–87，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Managing staff of Meprs. Glover & Co. at Sindh Bri — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.16
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Un](https://photo19c.chenhua.net/photos/1880s/cle-17cdb015-8975e71a.jpg)
@@ -94,6 +122,5 @@ why_here_en: 'In the transregional contexts sequence, Managing staff of Meprs. G
 
 ## English
 
-Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Woman on hor (Raja Deen Dayal, c. 1882) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Managing staff of Meprs. Glover & Co. at Sindh Bridge (recto, top); Untitled: Wo (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photograph circa 1882-1887: a group photo of the management staff of Messrs. Glover & Co. on the top front, and an untitled image of a woman on horseback on the right side of the back. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.16), open to CC0.
+The Sindh Bridge Company participated in the construction of the Indus River Bridge and Railway Project in the 19th century, and took photos of all employees of the engineering company. This is a standard category for corporate photographers. The group photo is both a company archive and a sample of the studio. The front and back contain different themes, indicating that this album is used as a mobile sample, with two product lines, organizational and personal, juxtaposed on one page. To look at this photo, first compare two frames: a group photo of employees and a single portrait of a woman on horseback. One is an organization, the other is an individual. This juxtaposition itself is the epitome of the resident image market in the 1880s - whatever the customer wants, it is on the page. Organizations and individuals, engineering and horsemanship are juxtaposed on the same page - a mosaic of pages, a panoramic view of the resident imaging market.

@@ -85,13 +85,41 @@ note: '一张约 1890 年的玻璃幻灯正片：地球与月球的尺寸对比�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Comparative dimensions of the Earth and Moon》，作者或署名为Clement Lindley Wragge，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Comparative dimensions of the Earth and Moon by Clement Lindley Wragge (c. 1890) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Comparative dimensions of the Earth and Moon (Clement Lindley Wragge,
-  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A glass slide print, circa 1890: size comparison of the Earth and Moon. Record from the collection of New
+  Zealand meteorologist Clement Lindley Wragge, Auckland War Memorial Museum, public domain via Wikimedia Commons. Description
+  of the source station description: The left is the size comparison of the Earth and the right is the Moon; there is tape
+  around the picture, with a handwritten note on the diameter comparison of the Earth and the Moon and the "relative water
+  density" of the Sun, the Earth and the Moon; the tape covers the original title "Comparative dimensions of the Earth and
+  Moon"'
+why_here_zh: 《Comparative dimensions of the Earth and Moon》（Clement Lindley Wragge，1890）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) adds a 纪实照片 sample to the 太空 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Comparative dimensions of the Earth and ，Clement Lindley Wragge
+- 年代/地区：1890，太空
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Comparative dimensions of the Earth and Moon — Clement Lindley Wragge'
+- 'Date/region: 1890 — 太空'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Comparative_dimensions_of_the_Earth_and_Moon.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Comparative dimensions of the Earth an](https://photo19c.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Comparative dimensions of t
 
 ## English
 
-Comparative dimensions of the Earth and Moon by Clement Lindley Wragge (c. 1890) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Comparative dimensions of the Earth and Moon (Clement Lindley Wragge, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass slide print, circa 1890: size comparison of the Earth and Moon. Record from the collection of New Zealand meteorologist Clement Lindley Wragge, Auckland War Memorial Museum, public domain via Wikimedia Commons. Description of the source station description: The left is the size comparison of the Earth and the right is the Moon; there is tape around the picture, with a handwritten note on the diameter comparison of the Earth and the Moon and the "relative water density" of the Sun, the Earth and the Moon; the tape covers the original title "Comparative dimensions of the Earth and Moon" on the glass plate.
+Large was a pioneer of meteorology in New Zealand in the late 19th century and was also famous for his slide lectures on astronomy and meteorology - he turned scientific data into glass slides and showed the public the scale relationships of the Earth, Moon and Sun in his lectures. This frame is exactly this kind of popular science slide show: a hand-drawn or printed celestial circle with data annotations is equivalent to giving the audience a visual lesson on the "cosmic scale"; the handwritten numbers (diameter, density) on the tape were added by the speaker later, indicating that this slide has been used repeatedly.
+When looking at this slide, first look for the circles and proportions of the two celestial bodies: how the actual ratio of the diameter of the Earth and the Moon appears on the picture; then look at the handwriting and content of the handwritten annotations - that is the "data layer" of popular science; and finally look for the original title covered by the tape. The covered part is exactly the "ID card" of this slide.

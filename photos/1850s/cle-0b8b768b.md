@@ -75,13 +75,42 @@ note: '一张 1852 年的照片，源站题名「Amiens, Northern Façade of the
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Amiens, Northern Façade of the Transept》，作者或署名为Henri Le Secq，年代著录为1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1852 by Henri Le Secq, Amiens, Northern Façade of the Transept belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from 1852, titled "Amiens, Northern Façade of the Transept" - the transept of the north facade of
+  Amiens Cathedral. Record signed Henri Le Secq (French, 1818–1882), one of the "mission photographers" commissioned to photograph
+  French monuments in 1851–52, now in the collection of the Cleveland Museum of Art (no. 1996.253), open CC0.
+
+  In 1851, the French government commissioned Marville, Le Sec, Baldus, Du Camp and others to use a camera system to record
+  "important monuments in France" - this was the first time that the country used photography to document cultural heritage.
+  The photos l'
+why_here_zh: 《Amiens, Northern Façade of the Transept》（Henri Le Secq，1852）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Amiens, Northern Façade of the Transept，Henri Le Secq
+- 年代/地区：1852，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Amiens, Northern Façade of the Transept — Henri Le Secq'
+- 'Date/region: 1852 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.253
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1852, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1852，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Amiens, Northern Façade of the Transept](https://photo19c.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Amiens, Northern Façade of
 
 ## English
 
-Created around 1852 by Henri Le Secq, Amiens, Northern Façade of the Transept belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Amiens, Northern Façade of the Transept (Henri Le Secq, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1852, titled "Amiens, Northern Façade of the Transept" - the transept of the north facade of Amiens Cathedral. Record signed Henri Le Secq (French, 1818–1882), one of the "mission photographers" commissioned to photograph French monuments in 1851–52, now in the collection of the Cleveland Museum of Art (no. 1996.253), open CC0.
+In 1851, the French government commissioned Marville, Le Sec, Baldus, Du Camp and others to use a camera system to record "important monuments in France" - this was the first time that the country used photography to document cultural heritage. The photos later became the basis for restoration and research. The Gothic facade of Amiens Cathedral is an important stop; Le Sec's photographs of historic sites are known for their rigorous composition, and this transept facade is an early example of "architectural archival photography". The photos are documentary photos, and the specific printing process is not documented on the source site.
+When looking at this photo, first look for the vertical lines and carvings on the facade: a photo transforms the "height" of Gothic architecture into the tension of the composition - architectural photography in 1852 is already the ancestor of all subsequent heritage photos - the idea of ​​the state hiring photographers to take pictures of monuments is more advanced than the photo itself.

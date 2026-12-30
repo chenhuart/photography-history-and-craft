@@ -41,6 +41,9 @@ chapters:
     caption: 圣母大学 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 71
+quality_reviewed: '2026-12-30'
 ---
 
 湖畔圣母大学（英语：University of Notre Dame du Lac），通称圣母大学（英语：University of Notre Dame），简称圣母（英语：Notre Dame），是一所位于美国印地安纳州南本德东北市郊圣母镇的私立天主教研究型大学，创建于1842年，是美国大学协会、大西洋沿岸联盟和大学研究协会成员。 圣母大学在1842年由法国神父爱德华·索林的圣十字会所创立，是一所不受于教廷管辖的天主教大学。乃为一所文理兼顾的著名私立大学。“Notre Dame”是圣母之意。顾名思义，是一所罗马天主教学校，其中大约七成的学生信奉天主教。爱德华索林于1842年创立了这所学校。

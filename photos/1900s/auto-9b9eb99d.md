@@ -85,14 +85,42 @@ note: '一张约 1900 年的纪实照片：从布鲁克林方向望去的威廉�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Williamsburg Bridge from Brooklyn》，作者或署名为Detroit Publishing Company Photograph Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Detroit Publishing Company Photograph Collection, Williamsburg Bridge from Brooklyn
-  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photograph Co, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photograph circa 1900: Williamsburg Bridge seen from Brooklyn, from the Detroit Publishing
+  Company Photograph Collection, Library of Congress, accession number det.4a09796, in the public domain via Wikimedia Commons.
+  The source station description explains: This is the New East River bridge on the East River.
+
+  The Williamsburg Bridge opened in 1903 as a suspension bridge connecting Lower Manhattan to the Williamsburg neighborhood
+  of Brooklyn. When it opened, it was one of the largest suspension bridges in the world. The photo was taken around 1900,
+  either during the construction o'
+why_here_zh: 《Williamsburg Bridge from Brooklyn》（Detroit Publishing Company P，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photogra, 1900) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Williamsburg Bridge from Brooklyn，Detroit Publishing Company Pho
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Williamsburg Bridge from Brooklyn — Detroit Publishing Company Photogra'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Williamsburg_Bridge_from_Brooklyn.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Williamsburg Bridge from Brooklyn](https://photo20c.chenhua.net/photos/1900s/auto-9b9eb99d-8832a082.png)
@@ -107,6 +135,7 @@ why_here_en: In the North America sequence, Williamsburg Bridge from Brooklyn (D
 
 ## English
 
-Created around 1900 by Detroit Publishing Company Photograph Collection, Williamsburg Bridge from Brooklyn belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Williamsburg Bridge from Brooklyn (Detroit Publishing Company Photograph Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: Williamsburg Bridge seen from Brooklyn, from the Detroit Publishing Company Photograph Collection, Library of Congress, accession number det.4a09796, in the public domain via Wikimedia Commons. The source station description explains: This is the New East River bridge on the East River.
+The Williamsburg Bridge opened in 1903 as a suspension bridge connecting Lower Manhattan to the Williamsburg neighborhood of Brooklyn. When it opened, it was one of the largest suspension bridges in the world. The photo was taken around 1900, either during the construction of the bridge or around its opening to traffic - the description of the "New Bridge" indicates that the bridge became an image subject immediately after its completion: engineering achievements and changes in urban transportation were the most popular photographic subjects at the turn of the century. Detroit Publishing Company is known for publishing pictures of landscapes and cities around the world, and its New York Bridges series is an image archive of New York's urban history.
+Such photographs have been digitized by the Library of Congress and made globally searchable. Public domain means free to copy.
+When looking at this photo, first look for the towers and cable strand structures of the bridge, and then think about the word "new bridge" - the completion of a bridge changes the daily commuting routes of people on both sides of the Taiwan Strait.

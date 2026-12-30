@@ -88,12 +88,42 @@ note: '一张 1940 年的伦敦纪实照片：荷兰宫（Holland House）在空
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Holland House library after an air raid》，作者或署名为作者不详（源站未著录），年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Holland House library after an air raid (the attributed maker, c. 1940) is a photographic print work from
-  Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Holland House library after an air raid (the attributed maker, 1940) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of London in 1940: Holland House, the historic 17th-century residence of Lord Ilchester,
+  was badly burned after an air raid: an incendiary bomb caught fire in the tower, Molotoff breadbasket and incendiary bombs
+  rained down on the building, but firefighters saved the east wing from being completely destroyed, and the library was also
+  affected. The record was created by Harrison of Fox Photos. The negatives were later acquired by the Hulton Archive and
+  purchased by Getty Images. The images are in the public domain via Wikimedia Commons.
+
+  Holland Palace is a historical buildin'
+why_here_zh: 《Holland House library after an air raid》（作者不详（源站未著录），1940）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Holland House library after an air raid (作者不详（源站未著录）, 1940) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Holland House library after an air raid，作者不详（源站未著录）
+- 年代/地区：1940，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Holland House library after an air raid — 作者不详（源站未著录）'
+- 'Date/region: 1940 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Holland_House_library_after_an_air_raid.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Holland House library after an air rai](https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)
@@ -106,6 +136,6 @@ why_here_en: In the Europe sequence, Holland House library after an air raid (th
 
 ## English
 
-Holland House library after an air raid (the attributed maker, c. 1940) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Holland House library after an air raid (the attributed maker, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of London in 1940: Holland House, the historic 17th-century residence of Lord Ilchester, was badly burned after an air raid: an incendiary bomb caught fire in the tower, Molotoff breadbasket and incendiary bombs rained down on the building, but firefighters saved the east wing from being completely destroyed, and the library was also affected. The record was created by Harrison of Fox Photos. The negatives were later acquired by the Hulton Archive and purchased by Getty Images. The images are in the public domain via Wikimedia Commons.
+Holland Palace is a historical building in Kensington. It was used as a library and cultural venue around 1900. During the British bombing in the 1940s, many aristocratic residences and public buildings were burned down. Such losses included both material and cultural memories. The photos were recorded and circulated by commercial photo agencies, indicating that wartime damage reporting had formed a professional news photography industry.
+Looking at this photo, we first look at the building after the fire: the damage to the tower, the state of preservation of the east wing and the library - the scene of the fire in a seventeenth-century mansion is a live record of the war on cultural property.

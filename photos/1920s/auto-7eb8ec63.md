@@ -87,14 +87,42 @@ note: '一张约 1920 年的荷兰航空史纪实照片：一次降落伞实验�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA00200》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by the attributed maker, Geschiedenis Luchtvaart Nederland, proef met een pop aan een
-  parachute, SFA002001022 belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute,
-  SFA00200 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photograph of Dutch aviation history circa 1920: an on-site record of a parachute experiment.
+  The Dutch Spaarnestad Image File (No. SFA002001022) records: The experimental subject was a dummy named "Mr. Sablesac".
+  After the dummy landed successfully, it was picked up by ground personnel and then transported back by a KLM ground vehicle.
+  Record of unattributed author, circa 1920, available via Wikimedia Commons, in the public domain.
+
+  The content of the screen can be completely restored from the description: an operator-style dummy "Mr." served as the test
+  subject. After landing, h'
+why_here_zh: 《Geschiedenis Luchtvaart Nederland, proef met een p》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute (作者不详（源站未著录）, 1920) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Geschiedenis Luchtvaart Nederland, proef，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Geschiedenis Luchtvaart Nederland, proef met een p — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Geschiedenis_Luchtvaart_Nederland,_proef_met_een_pop_aan_een_parachute,_SFA002001022.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Geschiedenis Luchtvaart Nederland, pro](https://photo20c.chenhua.net/photos/1920s/auto-7eb8ec63-cc2ebd9a.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the transregional contexts sequence, Geschiedenis Luchtvaart Ned
 
 ## English
 
-Created around 1920 by the attributed maker, Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA002001022 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Geschiedenis Luchtvaart Nederland, proef met een pop aan een parachute, SFA00200 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Dutch aviation history circa 1920: an on-site record of a parachute experiment. The Dutch Spaarnestad Image File (No. SFA002001022) records: The experimental subject was a dummy named "Mr. Sablesac". After the dummy landed successfully, it was picked up by ground personnel and then transported back by a KLM ground vehicle. Record of unattributed author, circa 1920, available via Wikimedia Commons, in the public domain.
+The content of the screen can be completely restored from the description: an operator-style dummy "Mr." served as the test subject. After landing, he lay on the ground with the parachute stretched out in front of him. The KLM ground vehicle was performing recovery - this was a complete closed-loop test record, from take-off, landing to recovery. The file saved us the nodes of the entire process.
+After the First World War, parachutes shifted from military equipment to civilian use and research on life-saving devices. Using dummies and heavy objects to test jump to obtain data was the standard verification process at the time. Such images are archival evidence of the technical chain. The photos do not pursue composition, but only record. Instead, they retain the original texture of the experimental site, and also allow us to see the early demonstration method of aviation safety.
+Looking at this photo, first look for the recycled dolls and ground vehicles - a "successful" experiment is just an ordinary ending in the camera, and this is the true nature of technological history: success is recorded, failure is forgotten, and all that is left are photos.

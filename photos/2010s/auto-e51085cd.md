@@ -84,12 +84,42 @@ note: '一帧 2014 年的影像：哈勃空间望远镜以宽视野相机 3 号�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Pillars of creation 2014 HST WFC3-UVIS》，作者或署名为NASA，年代著录为2014。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Pillars of creation 2014 HST WFC3-UVIS (NASA, c. 2014) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2014，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Pillars of creation 2014 HST WFC3-UVIS (NASA, 2014) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from 2014: The Hubble Space Telescope revisited the "Pillars of Creation" with the Wide Field Camera
+  3 Ultraviolet-Visible Channel (WFC3-UVIS). The source station record stated that compared with the original shooting in
+  1995, the visible light image this time was sharper and the field of view was wider. It was synthesized from multiple frame
+  exposures. The column is about 5 light-years high, and the dark finger-like structures are intercolumn airflow. The record
+  is signed NASA, ESA With the Hubble Heritage Team (STScI/AURA), public domain.
+
+  The "Pillars of Creation" in 1995 is one of'
+why_here_zh: 《Pillars of creation 2014 HST WFC3-UVIS》（NASA，2014）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pillars of creation 2014 HST WFC3-UVIS (NASA, 2014) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pillars of creation 2014 HST WFC3-UVIS，NASA
+- 年代/地区：2014，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Pillars of creation 2014 HST WFC3-UVIS — NASA'
+- 'Date/region: 2014 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2014, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2014，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pillars of creation 2014 HST WFC3-UVIS](https://photo21c.chenhua.net/photos/2010s/auto-e51085cd-e41ddb45.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Pillars of creation 2014 HS
 
 ## English
 
-Pillars of creation 2014 HST WFC3-UVIS (NASA, c. 2014) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Pillars of creation 2014 HST WFC3-UVIS (NASA, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 2014: The Hubble Space Telescope revisited the "Pillars of Creation" with the Wide Field Camera 3 Ultraviolet-Visible Channel (WFC3-UVIS). The source station record stated that compared with the original shooting in 1995, the visible light image this time was sharper and the field of view was wider. It was synthesized from multiple frame exposures. The column is about 5 light-years high, and the dark finger-like structures are intercolumn airflow. The record is signed NASA, ESA With the Hubble Heritage Team (STScI/AURA), public domain.
+The "Pillars of Creation" in 1995 is one of Hubble's most famous images; the revisit in 2014 took place 19 years later, with the camera changed and the resolution doubled. These three pillars in the Eagle Nebula are sites of star formation—the gas pillars at the top of the pillars are being eroded by radiation from young stars and will eventually disperse. The universe didn't change between the two takes, only the ability to see it changed.
+The pillars of Creation are made of molecular gas and dust and are about five light-years high - the gas pillars at the top are being eroded by ultraviolet radiation from nearby young stars, and this erosion will completely destroy the pillars on a scale of millions of years.
+When looking at this image, first look for the "filaments" on the top of the pillar: those filaments are gas blown away by the stellar wind - creation and destruction, in the same photo.

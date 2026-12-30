@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by File URL IIIF manifest Catalog record, Miami and Erie Canal, Defiance, Ohio (approximately
-  1900) - DPLA - 0deb840b88941ed4f532bc0 belongs to the visual tradition of North America and is rendered in photographic
-  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941
-  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A circa 1900 colorized documentary photograph of a canal boat passing through Lock 13 of the Miami and Erie
+  Canal in Dayton, Ohio, public domain via Digital Public Library (DPLA). The keywords given in the source station description
+  are: lock, canal boat, Miami-Erie Canal (Dayton).
+
+  The Miami-Erie Canal was the most important transportation artery in the early days of Ohio, connecting the Ohio River and
+  Lake Erie. The locks were its engineering language to overcome the terrain height difference. At the turn of the century,
+  the canal''s passenger and freight transportation gradually gave way to r'
+why_here_zh: 《Miami and Erie Canal, Defiance, Ohio (approximatel》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0de (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Miami and Erie Canal, Defiance, Ohio (ap，File URL IIIF manifest Catalog
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Miami and Erie Canal, Defiance, Ohio (approximatel — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Miami_and_Erie_Canal,_Defiance,_Ohio_(approximately_1900)_-_DPLA_-_0deb840b88941ed4f532bc0170b2b6a3.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0170b2b6a3](https://photo20c.chenhua.net/photos/1900s/auto-4fe8c7c7-7ba5949f.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the North America sequence, Miami and Erie Canal, Defiance, Ohio
 
 ## English
 
-Created around 1900 by File URL IIIF manifest Catalog record, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941ed4f532bc0 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Miami and Erie Canal, Defiance, Ohio (approximately 1900) - DPLA - 0deb840b88941 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1900 colorized documentary photograph of a canal boat passing through Lock 13 of the Miami and Erie Canal in Dayton, Ohio, public domain via Digital Public Library (DPLA). The keywords given in the source station description are: lock, canal boat, Miami-Erie Canal (Dayton).
+The Miami-Erie Canal was the most important transportation artery in the early days of Ohio, connecting the Ohio River and Lake Erie. The locks were its engineering language to overcome the terrain height difference. At the turn of the century, the canal's passenger and freight transportation gradually gave way to railways, but the canal was still the water supply and sewage channel for industrial towns. The colorization of this photo indicates that it was hand-colored at a later stage—a common practice in that era when photographs found their way into family albums and commercial displays. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the difference between the lock gate and the water level: canal boats pass through the locks relying on the gravity of the water - this is the most intuitive lesson in engineering in the pre-railway era.

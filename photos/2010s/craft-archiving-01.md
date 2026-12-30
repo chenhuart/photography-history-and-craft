@@ -67,13 +67,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 019627519a08cc9f07841c36fce7c11be8eebefea818dbc89acc4d6d66b9c4a4
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《伦敦博物馆库房》，作者或署名为Maggie Jones，年代著录为2011-03-05 11:55:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2011 by Maggie Jones, General view of the box storage area, London Museum Stores.jpg belongs
-  to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为2011-03-05 11:55:32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011) serves
-  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A photograph of the London Museum Stores box collection area by Maggie Jones on 5 March 2011: Record source
+  Wikimedia Commons, public domain. The picture shows rows of archive boxes stored in a controlled environment - the collection
+  warehouse of the Museum of London: the long-term preservation of paper carriers and photos relies on this kind of space
+  and system; the archive boxes are arranged according to shelves, each box has a number and label, and the retrieval relies
+  on a retrieval system rather than memory. The warehouse is the "behind the scenes" of the museum. The core of archive prese'
+why_here_zh: 《伦敦博物馆库房》（Maggie Jones，2011-03-05 11:55:32）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011-03-05 11:55:32) adds a 摄影
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：伦敦博物馆库房，Maggie Jones
+- 年代/地区：2011-03-05 11:55:32，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: General view of the box storage area, London Museu — Maggie Jones'
+- 'Date/region: 2011-03-05 11:55:32 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:General_view_of_the_box_storage_area,_London_Museum_Stores.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2011-03-05 11:55:32, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +110,5 @@ why_here_en: In the Europe sequence, General view of the box storage area, Londo
 
 ## English
 
-Created around 2011 by Maggie Jones, General view of the box storage area, London Museum Stores.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, General view of the box storage area, London Museum Stores.jpg (Maggie Jones, 2011) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the London Museum Stores box collection area by Maggie Jones on 5 March 2011: Record source Wikimedia Commons, public domain. The picture shows rows of archive boxes stored in a controlled environment - the collection warehouse of the Museum of London: the long-term preservation of paper carriers and photos relies on this kind of space and system; the archive boxes are arranged according to shelves, each box has a number and label, and the retrieval relies on a retrieval system rather than memory. The warehouse is the "behind the scenes" of the museum. The core of archive preservation is the environment and system: a warehouse with controlled temperature and humidity, light-proof and dust-proof cabinets, and a searchable numbering system. If any of the three is missing, the carrier will slowly deteriorate; silver salt carriers such as photos are also afraid of acid and residual sulfur. Modern archives mostly use acid-free boxes and polyester sleeves - the warehouse is not a warehouse, but a pause button of time.
+In the warehouse photos, first look for the rows of boxes and labels - order itself is part of preservation; then look at the shelves and passages - the circulation design of the warehouse is efficiency design.

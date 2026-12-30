@@ -83,12 +83,42 @@ note: '一张 1940 年的伦敦纪实照片：塞西尔·比顿（Cecil Beaton�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《The London Blitz, 1940 MH26395 2》，作者或署名为Cecil Beaton，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The London Blitz, 1940 MH26395 2 (Cecil Beaton, c. 1940) is a photographic print work from Europe, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of London, 1940: by Cecil Beaton - Eileen Dunne, a three-year-old girl, sits with her
+  baby doll by her bedside at the Great Ormond Street Hospital for Sick Children; she was injured during an air raid on London
+  in September 1940. Recorded as an exhibition print from the collection of the Imperial War Museum (no. MH 26395_2), public
+  domain via Wikimedia Commons.
+
+  Since September 1940, London has been bombed continuously, and injured civilian children have been sent to hospitals. Great
+  Ormond Street Hospital is the pediatric center and has treated a large number of air raid ca'
+why_here_zh: 《The London Blitz, 1940 MH26395 2》（Cecil Beaton，1940）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The London Blitz, 1940 MH26395 2，Cecil Beaton
+- 年代/地区：1940，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The London Blitz, 1940 MH26395 2 — Cecil Beaton'
+- 'Date/region: 1940 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_London_Blitz,_1940_MH26395_2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The London Blitz, 1940 MH26395 2](https://photo20c.chenhua.net/photos/1940s/auto-7f45ffe9-3c5ad11c.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the Europe sequence, The London Blitz, 1940 MH26395 2 (Cecil Bea
 
 ## English
 
-The London Blitz, 1940 MH26395 2 (Cecil Beaton, c. 1940) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, The London Blitz, 1940 MH26395 2 (Cecil Beaton, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of London, 1940: by Cecil Beaton - Eileen Dunne, a three-year-old girl, sits with her baby doll by her bedside at the Great Ormond Street Hospital for Sick Children; she was injured during an air raid on London in September 1940. Recorded as an exhibition print from the collection of the Imperial War Museum (no. MH 26395_2), public domain via Wikimedia Commons.
+Since September 1940, London has been bombed continuously, and injured civilian children have been sent to hospitals. Great Ormond Street Hospital is the pediatric center and has treated a large number of air raid casualties. Beaton was officially commissioned to photograph children during the war, which gave the bombing a concrete face - hospital beds, dolls and bandages, which are the most heartbreaking evidence of the bombing. Such photos were widely published during wartime to arouse consensus on the protection of civilians.
+When looking at this photo, first look at the hospital bed and the doll: the child's expression and the doll in his arms - a children's hospital bed is the most direct indictment of the bombing. The doll next to the hospital bed is sharper than the war report - the doll next to the hospital bed is sharper than the war report.

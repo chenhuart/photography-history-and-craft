@@ -84,13 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851》，作者或署名为William Henry Fox
   Talbot，年代著录为1851。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 by William Henry Fox Talbot (c. 1851) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1851，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 (William Henry
-  Fox Talbot, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1851 carotype photo (Carolofa), the source site is titled "Great Exhibition, Vacuum Sugar Apparatus, HF
+  Talbot, 1851": the picture records the vacuum sugar making equipment at the 1851 World Industrial Exhibition in London.
+  The record is signed by William Henry Fox Talbot, and the source notes that the photo is from Talbot''s report, bound by
+  Spicer Brothers and printed by W. Clowes & Sons, 1852; image is in the public domain via Wikimedia Commons.
+
+  The 1851 Universal Exhibition was held in the Crystal Palace and was the first global exhibition in the industrial era.
+  As one of the inventors o'
+why_here_zh: 《Great Exhibition, Vacuum Sugar Apparatus, HF Talbo》（William Henry Fox Talbot，1851）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 (William Henry Fox Talbot, 1851) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Great Exhibition, Vacuum Sugar Apparatus，William Henry Fox Talbot
+- 年代/地区：1851，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Great Exhibition, Vacuum Sugar Apparatus, HF Talbo — William Henry Fox Talbot'
+- 'Date/region: 1851 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Great_Exhibition,_Vacuum_Sugar_Apparatus,_HF_Talbot,_1851.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1851, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1851，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Great Exhibition, Vacuum Sugar Apparat](https://photo19c.chenhua.net/photos/1850s/auto-4eb1f6bf-1421dca4.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Great Exhibition, Vacuum Su
 
 ## English
 
-Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 by William Henry Fox Talbot (c. 1851) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851 (William Henry Fox Talbot, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1851 carotype photo (Carolofa), the source site is titled "Great Exhibition, Vacuum Sugar Apparatus, HF Talbot, 1851": the picture records the vacuum sugar making equipment at the 1851 World Industrial Exhibition in London. The record is signed by William Henry Fox Talbot, and the source notes that the photo is from Talbot's report, bound by Spicer Brothers and printed by W. Clowes & Sons, 1852; image is in the public domain via Wikimedia Commons.
+The 1851 Universal Exhibition was held in the Crystal Palace and was the first global exhibition in the industrial era. As one of the inventors of photography, Talbot used a camera to document the exhibits at the Exposition. The photos and reports together became one of the earliest image records of the exhibition. The Carrot method is a paper negative process, and images can be printed repeatedly, which makes the "Photographic Documentation Exhibition" technically feasible for the first time: daguerreotypes cannot be used in batches, but paper bases can.
+When looking at this photo, first look for the relationship between the equipment and the crowd of onlookers: the machine is the protagonist, and the people are the scale of the background - the "industrial aesthetics" of 1851 was frozen by a piece of paper negative, which is more intuitive than any instruction manual; the vacuum sugar making equipment was an exhibit of "Science Enters the Factory" at that time, and this photo is one of its earliest image files.

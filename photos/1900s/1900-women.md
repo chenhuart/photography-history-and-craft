@@ -78,12 +78,42 @@ note: '一张约 1900 年的橱柜卡片照：两位没有留下姓名的女子�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纸品实物文献《两位没有留下姓名的女子》，作者或署名为作者不详（源站未著录），年代著录为约 1900。它来自史密森尼 非裔美国人历史文化馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 两位没有留下姓名的女子 (the attributed maker, c. 1900) is a photographic print work from North America, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纸品实物样本，年代著录为约 1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 两位没有留下姓名的女子 (the attributed maker, 1900) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A cabinet card photograph from about 1900: two unnamed women. Records from the Smithsonian Institute of African
+  American History and Culture, available through Smithsonian Open Access, CC0 1.0, author unknown. In the picture, the two
+  people are fully dressed and sitting side by side, obviously prepared for this day; but the title of the collection only
+  reads "Two Unidentified Women."
+
+  The carte de visite (carte de visite) was a popular portrait format from the 1860s to the 1990s. Although it was gradually
+  replaced by larger photos at the end of the century, it is still found in folk photo album'
+why_here_zh: 《两位没有留下姓名的女子》（作者不详（源站未著录），约 1900）为北美序列提供一件纸品实物样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 两位没有留下姓名的女子 (作者不详（源站未著录）, 约 1900) adds a 纸品实物 sample to the 北美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：两位没有留下姓名的女子，作者不详（源站未著录）
+- 年代/地区：约 1900，北美
+- 媒介/来源：纸品实物，National Museum of Africa
+key_facts_en:
+- 'Title/creator: 两位没有留下姓名的女子 — 作者不详（源站未著录）'
+- 'Date/region: 约 1900 — 北美'
+- 'Medium/source: 纸品实物 — National Museum of Africa'
+sources_extra:
+- title: National Museum of African American History and Culture source page
+  url: https://www.si.edu/openaccess
+- title: License / rights reference
+  url: https://n2t.net/ark:/65665/fd50dc9fa04-a0a5-4d9a-b338-e48762bda7f5
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纸品实物 sample to the 北美 sequence, dated 约 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纸品实物样本，年代著录为约 1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![两位没有留下姓名的女子](https://photo20c.chenhua.net/photos/1900s/1900-women-91e3cdf6.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the North America sequence, 两位没有留下姓名的女子 (t
 
 ## English
 
-两位没有留下姓名的女子 (the attributed maker, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, 两位没有留下姓名的女子 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A cabinet card photograph from about 1900: two unnamed women. Records from the Smithsonian Institute of African American History and Culture, available through Smithsonian Open Access, CC0 1.0, author unknown. In the picture, the two people are fully dressed and sitting side by side, obviously prepared for this day; but the title of the collection only reads "Two Unidentified Women."
+The carte de visite (carte de visite) was a popular portrait format from the 1860s to the 1990s. Although it was gradually replaced by larger photos at the end of the century, it is still found in folk photo albums. This photo is in the collection of the National Museum of African American History and Culture, making the images of the two women part of the history of African American images. It is impossible to know who they are, but "being seen" itself is a record, not to mention a record that has been solemnly prepared.
+"Unrecognized" is not a defect, it is the way most people remain in history: seen but not remembered. When looking at this photo, first look at the clothes and sitting postures of the two people - that kind of solemnity is for the camera and for future generations; there are no names in the photo, but it has the atmosphere of an entire era.

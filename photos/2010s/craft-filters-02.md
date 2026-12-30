@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 670c7333d32c45feb4b011b4fe321366f149e5d1fe0aacf07e4d791a3dfb64c8
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Tiffen 55mm 偏振镜》，作者或署名为teresatrimm from Olympia, USA，年代著录为2012-04-29 10:49。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '55mm Tiffen Polarizing filter (6979503930).jpg by teresatrimm from Olympia, USA (c. 2012) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2012-04-29 10:49，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia,
-  USA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'An equipment photo taken on April 29, 2012: Tiffen 55mm circular polarizer, taken by teresatrimm from Olympia,
+  USA, licensed under CC BY-SA 2.0; the title of the source site directly records the caliber and brand.
+
+  The original note reads it as a demonstration of the standard usage of filters: suppressing reflections, increasing saturation,
+  penetrating the atmosphere, and rotating around to see changes are its standard usage. Polarizing filters are one of the
+  few filters whose effects can only be known by turning them by hand: rotating the front frame changes the polarization direction,
+  suppres'
+why_here_zh: 《Tiffen 55mm 偏振镜》（teresatrimm from Olympia, US，2012-04-29 10:49）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA, 2012-04-29 10:49) adds a 彩色照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Tiffen 55mm 偏振镜，teresatrimm from Olympia, USA
+- 年代/地区：2012-04-29 10:49，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 55mm Tiffen Polarizing filter (6979503930).jpg — teresatrimm from Olympia, USA'
+- 'Date/region: 2012-04-29 10:49 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:55mm_Tiffen_Polarizing_filter_(6979503930).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-04-29 10:49, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, 55mm Tiffen Polarizing filt
 
 ## English
 
-55mm Tiffen Polarizing filter (6979503930).jpg by teresatrimm from Olympia, USA (c. 2012) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, 55mm Tiffen Polarizing filter (6979503930).jpg (teresatrimm from Olympia, USA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An equipment photo taken on April 29, 2012: Tiffen 55mm circular polarizer, taken by teresatrimm from Olympia, USA, licensed under CC BY-SA 2.0; the title of the source site directly records the caliber and brand.
+The original note reads it as a demonstration of the standard usage of filters: suppressing reflections, increasing saturation, penetrating the atmosphere, and rotating around to see changes are its standard usage. Polarizing filters are one of the few filters whose effects can only be known by turning them by hand: rotating the front frame changes the polarization direction, suppressing the reflection, making the sky bluer, and increasing the saturation - but one or two stops of light will be lost, and the effect on the sky and water surface will be uneven.
+55mm is a common diameter for old lenses, and some people still use these old polarizers today.
+Rotate the front frame to change the polarization direction, the reflection is suppressed, the sky turns blue, and the saturation increases - the polarizer is one of the few filters whose "effect must be known by turning it by hand", and the entire saturation level is determined between turning it and not turning it.
+When looking at this equipment photo, first pay attention to the caliber and brand logo, and then think about the usage scenario: the same polarizer, with the entire saturation between rotating and non-rotating - rotating it in a circle to see the change is all the uses of the polarizing filter.

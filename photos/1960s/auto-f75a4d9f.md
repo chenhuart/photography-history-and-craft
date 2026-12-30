@@ -81,12 +81,42 @@ note: '一帧 1965 年 6 月的航天影像：从双子座 4 号飞船上望出�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Florida from Gemini 4 spacecraft》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Florida from Gemini 4 spacecraft (NASA, c. 1965) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Florida from Gemini 4 spacecraft (NASA, 1965) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A June 1965 spaceflight image of the Florida coastline and Cape Kennedy seen from the Gemini 4 spacecraft
+  during the mission''s flyover of the United States, S65-33249, NASA work, public domain. The spacecraft was captured with
+  a manual Hasselblad camera and signed by NASA.
+
+  Gemini 4 was a four-day, 62-circle mission crewed by Commander McDivitt and pilot White, who later became the first American
+  astronaut to conduct extravehicular activities. This image was taken of the spacecraft passing through the window over the
+  homeland - looking back at the launch site from orbit, the homeland shows the'
+why_here_zh: 《Florida from Gemini 4 spacecraft》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Florida from Gemini 4 spacecraft (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Florida from Gemini 4 spacecraft，NASA
+- 年代/地区：1965-06-03，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Florida from Gemini 4 spacecraft — NASA'
+- 'Date/region: 1965-06-03 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Florida_from_Gemini_4_spacecraft.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Florida from Gemini 4 spacecraft](https://photo20c.chenhua.net/photos/1960s/auto-f75a4d9f-c3fa25e2.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Florida from Gemini 4 space
 
 ## English
 
-Florida from Gemini 4 spacecraft (NASA, c. 1965) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Florida from Gemini 4 spacecraft (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A June 1965 spaceflight image of the Florida coastline and Cape Kennedy seen from the Gemini 4 spacecraft during the mission's flyover of the United States, S65-33249, NASA work, public domain. The spacecraft was captured with a manual Hasselblad camera and signed by NASA.
+Gemini 4 was a four-day, 62-circle mission crewed by Commander McDivitt and pilot White, who later became the first American astronaut to conduct extravehicular activities. This image was taken of the spacecraft passing through the window over the homeland - looking back at the launch site from orbit, the homeland shows the shape of a "coastline" for the first time: there is only one line between land and ocean in the lens.
+Looking at this image, look for the line first: the coastline is more abstract in the photo than on the map - the map is a line, the photo is light. What aerospace photography changes is the way of perceiving the "ground".
+Supplement: The Florida coastline and the launch site are visible in the picture, and the boundary between land and sea is clear; frame number S65-33249, from NASA archive images.

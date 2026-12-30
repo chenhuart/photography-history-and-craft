@@ -44,6 +44,9 @@ chapters:
     caption: 希妮德·奥康娜 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 77
+quality_reviewed: '2026-12-30'
 ---
 
 舒哈达·萨达卡特（阿拉伯语：شهداء صداقة，英语：Shuhada' Sadaqat），旧名西妮德·玛丽·伯纳黛特·奥康纳（英语：Sinéad Marie Bernadette O'Connor，1966年12月8日—2023年7月26日），是一名爱尔兰创作女歌手。代表作为翻唱王子的《Nothing Compares 2 U》。除了音乐以外，她还以反传统的行为和有争议性的观点而闻名。 西妮德·奥康纳出生于爱尔兰都柏林，在五兄弟姐妹中排行第三。她最初的名字是根据爱尔兰总统埃蒙·德·瓦莱拉的妻子西妮德·德·瓦莱拉取的。

@@ -67,14 +67,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a493d6344be155f3b08e21f878f879750b9e440b13f8986d6f52d80132b2685b
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Giottos 火箭气吹》，作者或署名为Tony Webster from Minneapolis, Minnesota，年代著录为2018-12-16 21:10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2018 and attributed to Tony Webster from Minneapolis, Minnesota, United S, Giottos Rocket Blower
-  Sensor Cleaning Tool (45541985575).jpg uses photographic print to address selected themes imagery in the visual culture
-  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2018-12-16 21:10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg (Tony Webster
-  from Minneapolis, Minnesota, 2018) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo of a Giottos rocket blown by Tony Webster from Minneapolis on December 16, 2018: Record source Wikimedia
+  Commons, licensed under CC BY-SA 2.0. The picture shows the Giottos rocket air blower - the first tool for sensor cleaning:
+  non-contact blowing does not remove dust and coating, and is better than any wet cleaning. The rocket-shaped air storage
+  chamber of the rocket air blower can squeeze out the air and then spray it out. It is more stable than the traditional air
+  blower. It is the main force for blowing away particles on the sensor and lens. "Blow first" is always the gentlest fir'
+why_here_zh: 《Giottos 火箭气吹》（Tony Webster from Minneapoli，2018-12-16 21:10）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg (Tony Webster from Minneapolis, Minn, 2018-12-16
+  21:10) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Giottos 火箭气吹，Tony Webster from Minneapolis,
+- 年代/地区：2018-12-16 21:10，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Giottos Rocket Blower Sensor Cleaning Tool (455419 — Tony Webster from Minneapolis, Minn'
+- 'Date/region: 2018-12-16 21:10 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Giottos_Rocket_Blower_Sensor_Cleaning_Tool_(45541985575).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-12-16 21:10, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +110,5 @@ why_here_en: In the transregional contexts sequence, Giottos Rocket Blower Senso
 
 ## English
 
-Dated around 2018 and attributed to Tony Webster from Minneapolis, Minnesota, United S, Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Giottos Rocket Blower Sensor Cleaning Tool (45541985575).jpg (Tony Webster from Minneapolis, Minnesota, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a Giottos rocket blown by Tony Webster from Minneapolis on December 16, 2018: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Giottos rocket air blower - the first tool for sensor cleaning: non-contact blowing does not remove dust and coating, and is better than any wet cleaning. The rocket-shaped air storage chamber of the rocket air blower can squeeze out the air and then spray it out. It is more stable than the traditional air blower. It is the main force for blowing away particles on the sensor and lens. "Blow first" is always the gentlest first step for equipment. The iron rule of lens cleaning is to blow first and then wipe: the air blows away the particles, and a small amount of cleaning fluid is added to the lens paper to deal with fingerprint oil; dry wiping is equivalent to using particles to polish the coating - the coating is softer than glass, and one careless step will cause a fine line; the same goes for sensor cleaning, and rocket air blowing is the first thing to get started. When buying a cleaning kit, first check how complete it is: air blower, cleaning fluid, lens tissue, and cotton swabs are all indispensable. If any missing piece is missing, you will be forced to make do with your hands or the corners of your clothes - that is the coating killer.
+For this air blower, consider the cleaning sequence first: blow first and then wipe. Any wet cleaning should be done after dust blowing. Then look at the gas storage design of the rocket cavity - the stability of the wind is the safety of cleaning.

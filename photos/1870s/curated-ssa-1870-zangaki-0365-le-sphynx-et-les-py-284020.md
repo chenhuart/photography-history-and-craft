@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ismeretlen magyar fényképész
+  date_original: (1870s - 1890s)
+  source_year: 1870
+  license: Public domain
+  object_name: Zangaki. 0365. Le Sphynx et les Pyramides
+  description: 'Photo on paper. Size 27,8 cm x 22 cm. Egypt. Zangaki Greek photographer. No 269. Back side: Lapló, ex - libris.
+    The photo was published under Creative Commons in the METAPOLISZ DVD line. (From METAPOLISZ ISBN 963-229-987-6 to METAPOLISZ
+    260'
 ---
 
 ## 中文

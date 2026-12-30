@@ -91,14 +91,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Exposition universelle de 1900. La fête de l'horticulture, PH24638》，作者或署名为Société Industrielle
   de Photographie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographie,
-  c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société
-  Industrielle de Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1900 stereogram of a scene from the Garden Festival during the Exposition Universelle in Paris. Record
+  signature: Société Industrielle de Photographie (S.I.P.), sourced from Wikimedia Commons, CC0 open; the source website notes
+  that this is a vue stéréoscopique, silver salt (gélatino-bromure) process print, and the handwritten number on the picture
+  is "98. EXPON 1900".
+
+  This is stereoscopic view No. 98 of the S.I.P. Gardening Festival series - like Nos. 96, 97, and 99 of the same series,
+  it is an image product shot by a photography agency in groups at the expo site. The Paris Universal Exposi'
+why_here_zh: 《Exposition universelle de 1900. La fête de l'horti》（Société Industrielle de Phot，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographi, 1900)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Exposition universelle de 1900. La fête ，Société Industrielle de Photog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Exposition universelle de 1900. La fête de l''horti — Société Industrielle de Photographi'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Exposition_universelle_de_1900._La_f%C3%AAte_de_l%27horticulture,_PH24638.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Exposition universelle de 1900. La fêt](https://photo20c.chenhua.net/photos/1900s/auto-e9fa9529-03999115.jpg)
@@ -113,6 +141,7 @@ S.I.P. 的这批立体照片经博物馆与档案馆保存，以 CC0 开放，�
 
 ## English
 
-Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographie, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Exposition universelle de 1900. La fête de l'horticulture, PH24638 (Société Industrielle de Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 stereogram of a scene from the Garden Festival during the Exposition Universelle in Paris. Record signature: Société Industrielle de Photographie (S.I.P.), sourced from Wikimedia Commons, CC0 open; the source website notes that this is a vue stéréoscopique, silver salt (gélatino-bromure) process print, and the handwritten number on the picture is "98. EXPON 1900".
+This is stereoscopic view No. 98 of the S.I.P. Gardening Festival series - like Nos. 96, 97, and 99 of the same series, it is an image product shot by a photography agency in groups at the expo site. The Paris Universal Exposition in 1900 attracted approximately 50 million visitors. The Garden Festival showcased garden art and flower cultivation and was one of the most interesting parts of the Exposition. When looking at this photo, first look for the number 98: it returns this photo to the series of the group; then look at the double shadow structure - the left and right double shadows of the stereoscopic photo are fused by the stereoscope to create depth.
+These stereoscopic photographs of S.I.P. are preserved by museums and archives and are available under CC0 for free use.
+When looking at this photo, first focus on the two images: the two slightly different images are the source of the three-dimensional effect; then look at the layout of the gardening festival - flower beds, plants and visitors. The display logic of the expo's horticulture is in the picture.

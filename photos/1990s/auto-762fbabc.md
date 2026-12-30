@@ -85,14 +85,42 @@ note: '一帧 1992 年的航天影像：哈勃空间望远镜拍摄的木星极�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62)》，作者或署名为NASA，年代著录为1992。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1992 by NASA, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1992，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA,
-  1992) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A space image from 1992: Jupiter''s aurora captured by the Hubble Space Telescope. The source station record
+  states that this is an observation obtained by the European Space Agency''s Faint Object Camera (FOC) on Hubble on February
+  8, 1992. It is the first aurora image directly captured in the ultraviolet band (1600 Angstroms), No. 1992-13-62, NASA work,
+  public domain. Record attribution John Caldwell et al. and NASA/ESA.
+
+  Jupiter''s aurora is the result of the interaction between the solar wind and Jupiter''s strong magnetic field. It is much
+  stronger than the Earth''s aurora. It is invisible to t'
+why_here_zh: 《NASA Hubble Space Telescope Photographs Jupiter Au》（NASA，1992）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA, 1992) adds a 航天影像 sample to the 太空
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：NASA Hubble Space Telescope Photographs ，NASA
+- 年代/地区：1992，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: NASA Hubble Space Telescope Photographs Jupiter Au — NASA'
+- 'Date/region: 1992 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:NASA_Hubble_Space_Telescope_Photographs_Jupiter_Aurora_(1992-13-62).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1992, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1992，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![NASA Hubble Space Telescope Photograph](https://photo20c.chenhua.net/photos/1990s/auto-762fbabc-be75700a.jpg)
@@ -106,6 +134,7 @@ why_here_en: In the transregional contexts sequence, NASA Hubble Space Telescope
 
 ## English
 
-Created around 1992 by NASA, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62) (NASA, 1992) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1992: Jupiter's aurora captured by the Hubble Space Telescope. The source station record states that this is an observation obtained by the European Space Agency's Faint Object Camera (FOC) on Hubble on February 8, 1992. It is the first aurora image directly captured in the ultraviolet band (1600 Angstroms), No. 1992-13-62, NASA work, public domain. Record attribution John Caldwell et al. and NASA/ESA.
+Jupiter's aurora is the result of the interaction between the solar wind and Jupiter's strong magnetic field. It is much stronger than the Earth's aurora. It is invisible to the human eye in the ultraviolet band, but cameras and filters "see" it for humans. This image is representative of Hubble's early scientific output: soon after the telescope was in orbit, it began to take pictures of things that no one on Earth had ever seen.
+When looking at this image, first look for the ring-like structure of the aurora: the invisible bands are translated into images - photography here is a translation, not a reproduction.
+Supplement: The aurora in the picture has a ring-like structure, with a purple hue and uneven brightness distribution; frame number 1992-13-62, from NASA archives, taken on February 8, 1992, is an ultraviolet band image.

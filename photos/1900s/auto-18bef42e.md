@@ -84,13 +84,42 @@ note: '一张约 1900 年的纪实照片：冯·兰克图书馆（von Ranke Libr
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Von Ranke Library Interiors circa 1900》，作者或署名为Syracuse University，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Syracuse University, Von Ranke Library Interiors circa 1900 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo circa 1900: interior of the von Ranke Library. Record from Syracuse University Photograph
+  Collection, open via Wikimedia Commons, public domain.
+
+  Source records add to the history of the library: it spent about a year in the basement of the Hall of Languages, before
+  moving into a purpose-built new building in March-April 1889, in what is today the Tolley Humanities Building. In other
+  words, the von Ranke Library around 1900 was in the early stages of a new building: bookshelves, reading spaces and book
+  collections were beginning to take shape, and the photos recorded it was'
+why_here_zh: 《Von Ranke Library Interiors circa 1900》（Syracuse University，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Von Ranke Library Interiors circa 1900，Syracuse University
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Von Ranke Library Interiors circa 1900 — Syracuse University'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Von_Ranke_Library_Interiors_circa_1900.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Von Ranke Library Interiors circa 1900](https://photo20c.chenhua.net/photos/1900s/auto-18bef42e-76991c48.png)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Von Ranke Library Interiors
 
 ## English
 
-Dated around 1900 and attributed to Syracuse University, Von Ranke Library Interiors circa 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Von Ranke Library Interiors circa 1900 (Syracuse University, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: interior of the von Ranke Library. Record from Syracuse University Photograph Collection, open via Wikimedia Commons, public domain.
+Source records add to the history of the library: it spent about a year in the basement of the Hall of Languages, before moving into a purpose-built new building in March-April 1889, in what is today the Tolley Humanities Building. In other words, the von Ranke Library around 1900 was in the early stages of a new building: bookshelves, reading spaces and book collections were beginning to take shape, and the photos recorded it was this newly completed knowledge space. Interior images of university libraries were rare at the turn of the century—they were both self-documents of the institution and implicit displays of the collection and reading order.
+Looking at this photo, first look for the layout of the bookshelves and reading seats, and then pay attention to the height and lighting of the space: how a newly built university library at the end of the 19th century turned a "book collection" into a "readable space", the answer is in the picture.

@@ -88,13 +88,42 @@ note: '一张 1900 年的纪实照片：北京天坛的印度军队。记录作�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Indian troops at Temple of Heaven Peking 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Indian troops at Temple of Heaven Peking 1900 belongs to the
-  visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Indian troops at Temple of Heaven Peking 1900 (the attributed maker, 1900) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1900: Indian troops at the Temple of Heaven in Beijing. The author of the record
+  is unknown, sourced from Wikimedia Commons, public domain; the source site description states: From an album of 104 photos
+  compiled by Sir G. Richardson between 1897 and 1901; During the Third China War (Boxer Rebellion), the 16th Bengal Lancers
+  went to Beijing as part of the coalition forces to relieve the besieged embassies of various countries. The regiment was
+  the first to arrive at the American embassy and paid tribute with gifts.
+
+  In 1900, Beijing coincided with the Boxer Rebellion an'
+why_here_zh: 《Indian troops at Temple of Heaven Peking 1900》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Indian troops at Temple of Heaven Peking 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Indian troops at Temple of Heaven Peking，作者不详（源站未著录）
+- 年代/地区：1900，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Indian troops at Temple of Heaven Peking 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Indian_troops_at_Temple_of_Heaven_Peking_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Indian troops at Temple of Heaven Peki](https://photo20c.chenhua.net/photos/1900s/auto-f36a0c79-566a0c3d.jpg)
@@ -109,6 +138,7 @@ Richardson 爵士的相册是记录这场战争的第一手影像；这张照片
 
 ## English
 
-Created around 1900 by the attributed maker, Indian troops at Temple of Heaven Peking 1900 belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Indian troops at Temple of Heaven Peking 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Indian troops at the Temple of Heaven in Beijing. The author of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description states: From an album of 104 photos compiled by Sir G. Richardson between 1897 and 1901; During the Third China War (Boxer Rebellion), the 16th Bengal Lancers went to Beijing as part of the coalition forces to relieve the besieged embassies of various countries. The regiment was the first to arrive at the American embassy and paid tribute with gifts.
+In 1900, Beijing coincided with the Boxer Rebellion and the Eight-Power Allied Forces War: the Temple of Heaven, as a royal worship building complex, was used as a camp and garrison by the coalition forces; this photo records the scene of Indian soldiers at the Temple of Heaven, which is one of the visual witnesses of this war. When looking at this photo, first look for the architecture of the Temple of Heaven: the outline of the Hall of Prayer for Good Harvest or the Circular Mound in the photo; then look at the formation and equipment of the soldiers - the shape of the colonial army.
+Sir Richardson's photo album is the first-hand image of the war; this photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the landmark building of the Temple of Heaven: the blue glazed tiles and white railings are highly recognizable; then look at the ratio of soldiers to the building - the historical moment when the royal altar and foreign troops are in the same frame.

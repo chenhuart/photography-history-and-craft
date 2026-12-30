@@ -79,12 +79,42 @@ note: '一张 1910 年的纪实照片：东京日本赤十字病院。记录署�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Red cross hospital, Tokyo, Japan 1910》，作者或署名为望月小太郎，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Red cross hospital, Tokyo, Japan 1910 (the attributed maker, c. 1910) is a photographic print work from East
-  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Red cross hospital, Tokyo, Japan 1910 (the attributed maker, 1910) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1910 documentary photo of the Japanese Red Cross Hospital in Tokyo. Record signed by Kotaro Mochizuki,
+  published in the commemorative album of the 1910 Anglo-Japanese Exposition in London, "Japan to-day", published by "The
+  Liberal news agency" in Tokyo, open to the public domain via Wikimedia Commons.
+
+  The 1910 Anglo-Japanese Exposition in London was an exhibition organized by the United Kingdom to showcase the modern achievements
+  of the Japanese Empire. The commemorative album presented "Today''s Japan" to the British public with pictures and texts;
+  this photo of the Red Cross Hospital was on'
+why_here_zh: 《Red cross hospital, Tokyo, Japan 1910》（望月小太郎，1910）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Red cross hospital, Tokyo, Japan 1910 (望月小太郎, 1910) adds a 纪实照片 sample to the 东亚 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Red cross hospital, Tokyo, Japan 1910，望月小太郎
+- 年代/地区：1910，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Red cross hospital, Tokyo, Japan 1910 — 望月小太郎'
+- 'Date/region: 1910 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Red_cross_hospital,_Tokyo,_Japan_1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Red cross hospital, Tokyo, Japan 1910](https://photo20c.chenhua.net/photos/1910s/auto-ba9b0fb6-daf7798f.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the East Asia sequence, Red cross hospital, Tokyo, Japan 1910 (t
 
 ## English
 
-Red cross hospital, Tokyo, Japan 1910 (the attributed maker, c. 1910) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Red cross hospital, Tokyo, Japan 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1910 documentary photo of the Japanese Red Cross Hospital in Tokyo. Record signed by Kotaro Mochizuki, published in the commemorative album of the 1910 Anglo-Japanese Exposition in London, "Japan to-day", published by "The Liberal news agency" in Tokyo, open to the public domain via Wikimedia Commons.
+The 1910 Anglo-Japanese Exposition in London was an exhibition organized by the United Kingdom to showcase the modern achievements of the Japanese Empire. The commemorative album presented "Today's Japan" to the British public with pictures and texts; this photo of the Red Cross Hospital was one of the pages - the images of the hospital were selected into the exhibition publications, which itself was a national image project: modern medical institutions were the core exhibits of the modernization narrative, demonstrating the progress of "civilization" to colonial audiences.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the shape of the building and the layout of the courtyard: the combination of Western-style hospital architecture and Japanese-style courtyard environment is the embodiment of Meiji Japan's "Japanese spirit" in medical facilities - a photo captures a country's self-renewal, and also captures how it wants to be seen.

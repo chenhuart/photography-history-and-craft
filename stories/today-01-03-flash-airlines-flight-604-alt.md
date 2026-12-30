@@ -71,6 +71,9 @@ chapters:
 today_rank: 2
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: C
+quality_score: 61
+quality_reviewed: '2026-12-30'
 ---
 
 Flash Airlines Flight 604。

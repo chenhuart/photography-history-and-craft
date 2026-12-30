@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908》，作者或署名为Lewis
   W. Hine , American, 1874–1940，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1908 by Lewis W. Hine , American, 1874–1940, Hine, Lewis, Adolescent Girl, a Spinner, in a
-  Carolina Cotton Mill, 1908 belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908
-  (Lewis W. Hine , American, 1874–1940, 1908) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A 1908 black and white documentary photograph of a teenage spinner in a Carolina cotton mill, signed Lewis
+  W. Hine (American, 1874–1940), gelatin silver print, frame 19.2 × 24.2 cm, page 20.3 × 25.3 cm, donated anonymously to the
+  Princeton University Art Museum (x1973-29), public domain.
+
+  In 1908, Hein went deep into southern textile factories for the National Committee on Child Labor. The core issue of these
+  images was child labor: teenage spinners were the most common child labor position in cotton spinning mills - they tended
+  spindles and spliced ​​broken ends in the spinning machines. The w'
+why_here_zh: 《Hine, Lewis, Adolescent Girl, a Spinner, in a Caro》（Lewis W. Hine , American, 18，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 19 (Lewis W. Hine , American, 1874–1940,
+  1908) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hine, Lewis, Adolescent Girl, a Spinner,，Lewis W. Hine , American, 1874
+- 年代/地区：1908，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hine, Lewis, Adolescent Girl, a Spinner, in a Caro — Lewis W. Hine , American, 1874–1940'
+- 'Date/region: 1908 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hine,_Lewis,_Adolescent_Girl,_a_Spinner,_in_a_Carolina_Cotton_Mill,_1908.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hine, Lewis, Adolescent Girl, a Spinne](https://photo20c.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Hine, Lewis, Adolescent Gir
 
 ## English
 
-Created around 1908 by Lewis W. Hine , American, 1874–1940, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Hine, Lewis, Adolescent Girl, a Spinner, in a Carolina Cotton Mill, 1908 (Lewis W. Hine , American, 1874–1940, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1908 black and white documentary photograph of a teenage spinner in a Carolina cotton mill, signed Lewis W. Hine (American, 1874–1940), gelatin silver print, frame 19.2 × 24.2 cm, page 20.3 × 25.3 cm, donated anonymously to the Princeton University Art Museum (x1973-29), public domain.
+In 1908, Hein went deep into southern textile factories for the National Committee on Child Labor. The core issue of these images was child labor: teenage spinners were the most common child labor position in cotton spinning mills - they tended spindles and spliced ​​broken ends in the spinning machines. The working hours and labor intensity far exceeded the common sense of "children's work" at the time. The wage system of textile mills allowed entire families to work in the factory, and child labor was only one part of it. This Princeton print is a museum version of Hein's original negative, and the print size and page information are its archival identity. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the relative position of the spinning machine and the girl: child laborers are not the background, they are the parts of the machine - all of Hein's images say this.

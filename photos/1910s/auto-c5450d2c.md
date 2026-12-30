@@ -82,13 +82,42 @@ note: '一张 1910 年 7 月的摄影棚肖像：站在椅子上的婴儿。记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait photograph of baby standing on chair 1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait photograph of baby standing on chair 1910 by the attributed maker (c. 1910) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait photograph of baby standing on chair 1910 (the attributed maker,
-  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A studio portrait from July 1910: baby standing on chair. Record from the University of Miami Library Digital
+  Collection (Snyder Collection), photo ordered by Mrs. Sam Brandenberg, open via Wikimedia Commons, public domain; subject
+  headings: Baby, Child, Chair, and Portrait Photography.
+
+  At the turn of the century, most of the baby photos were taken in local studios, with parents or relatives ordering them
+  as souvenirs. "Standing on a chair" was a common pose in that era - using a chair to fix the child''s body, and obtaining
+  an angle slightly above the eye level in the composition. The order re'
+why_here_zh: 《Portrait photograph of baby standing on chair 1910》（作者不详（源站未著录），1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait photograph of baby standing on chair 1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait photograph of baby standing on ，作者不详（源站未著录）
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait photograph of baby standing on chair 1910 — 作者不详（源站未著录）'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portrait_photograph_of_baby_standing_on_chair_1910_(3191530124).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait photograph of baby standing o](https://photo20c.chenhua.net/photos/1910s/auto-c5450d2c-a3a24944.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Portrait photograph of baby
 
 ## English
 
-Portrait photograph of baby standing on chair 1910 by the attributed maker (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Portrait photograph of baby standing on chair 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A studio portrait from July 1910: baby standing on chair. Record from the University of Miami Library Digital Collection (Snyder Collection), photo ordered by Mrs. Sam Brandenberg, open via Wikimedia Commons, public domain; subject headings: Baby, Child, Chair, and Portrait Photography.
+At the turn of the century, most of the baby photos were taken in local studios, with parents or relatives ordering them as souvenirs. "Standing on a chair" was a common pose in that era - using a chair to fix the child's body, and obtaining an angle slightly above the eye level in the composition. The order record for this photo is retained in the source website description, indicating a clear ownership relationship between the photo and the family.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the placement of the studio backdrop and chairs: the background is simple and the props are single, which are standard configurations for studio photography. The value of this photo is not in its originality, but in that it records the routine ritual of an ordinary family taking photos of their baby in 1910.

@@ -92,14 +92,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the》，作者或署名为Arnold
   Genthe，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to Arnold Genthe, John Francis McCormack by Arnold Genthe, c. 1920, gelatin
-  silver print, from the National  uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print,
-  from the (Arnold Genthe, 1920) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A circa 1920 silver portrait of baritone John Francis McCormack. Photography by Arnold Genthe, a photographer
+  known for his images of San Francisco’s Chinese community and modernist portraits; the image is in the collection of the
+  National Portrait Gallery (No. NPG-NPG 77 339), which released the digital image under CC0 and is open to the public through
+  Wikimedia Commons.
+
+  The picture is the shape of the artist''s portrait: the half-length figure, clear light and shadow, and restrained background
+  processing; Genthe''s portrait is shot in the language of pictorial photography, with the soft light'
+why_here_zh: 《John Francis McCormack by Arnold Genthe, c. 1920, 》（Arnold Genthe，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print (Arnold Genthe, 1920) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：John Francis McCormack by Arnold Genthe,，Arnold Genthe
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: John Francis McCormack by Arnold Genthe, c. 1920,  — Arnold Genthe'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:John_Francis_McCormack_by_Arnold_Genthe,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_77_339.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![John Francis McCormack by Arnold Genth](https://photo20c.chenhua.net/photos/1920s/auto-c47cb437-450c0640.jpg)
@@ -114,6 +142,7 @@ McCormack 是二十世纪前期最卖座的圣乐与歌剧男中音之一，其�
 
 ## English
 
-Dated around 1920 and attributed to Arnold Genthe, John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the National  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, John Francis McCormack by Arnold Genthe, c. 1920, gelatin silver print, from the (Arnold Genthe, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1920 silver portrait of baritone John Francis McCormack. Photography by Arnold Genthe, a photographer known for his images of San Francisco’s Chinese community and modernist portraits; the image is in the collection of the National Portrait Gallery (No. NPG-NPG 77 339), which released the digital image under CC0 and is open to the public through Wikimedia Commons.
+The picture is the shape of the artist's portrait: the half-length figure, clear light and shadow, and restrained background processing; Genthe's portrait is shot in the language of pictorial photography, with the soft light on the face and the blur of the background forming a unified tone.
+McCormack was one of the best-selling sacred and operatic baritones of the early 20th century, and his recordings and concerts spanned Europe and the United States; Genthe's portraits were mostly photos of the artist, with lighting and composition that have the aftertaste of pictorial photography, and the function of the photos is to establish the artist's public image.
+When looking at this photo, first look at the processing of light and background on the face - that is a sample of the proposition of "photography as art": portraits of celebrities do not rely on titles to set the scene, but rely on light and shadow to create a portrait; a good portrait allows people to see the person first and then the profession.

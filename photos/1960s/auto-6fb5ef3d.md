@@ -83,12 +83,42 @@ note: '一张 1969 年的航天影像：阿波罗 11 号登月舱「鹰」旁，
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Aldrin Apollo 11 original》，作者或署名为Neil Armstrong，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1969 by Neil Armstrong, Aldrin Apollo 11 original belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Aldrin Apollo 11 original (Neil Armstrong, 1969) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from 1969: Next to the Apollo 11 lunar module "Eagle", astronaut Buzz Aldrin stood on the moon
+  - near the legs of the lunar module, the lunar soil was gray and white. Record signed Neil Armstrong: The mission commander
+  took this photo with a 70mm lunar surface camera, showing Aldrin, the lunar module co-pilot. Image is in the public domain
+  via Wikimedia Commons.
+
+  On July 20, 1969, Armstrong and Aldrin landed at Tranquility Base in the Eagle. Armstrong first set foot on the lunar surface,
+  and then Aldrin descended. The two spent about two and a half hours on the lunar surface, coll'
+why_here_zh: 《Aldrin Apollo 11 original》（Neil Armstrong，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Aldrin Apollo 11 original (Neil Armstrong, 1969) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Aldrin Apollo 11 original，Neil Armstrong
+- 年代/地区：1969，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Aldrin Apollo 11 original — Neil Armstrong'
+- 'Date/region: 1969 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Aldrin Apollo 11 original](https://photo20c.chenhua.net/photos/1960s/auto-6fb5ef3d-7ea66a1e.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Aldrin Apollo 11 original (
 
 ## English
 
-Created around 1969 by Neil Armstrong, Aldrin Apollo 11 original belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Aldrin Apollo 11 original (Neil Armstrong, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1969: Next to the Apollo 11 lunar module "Eagle", astronaut Buzz Aldrin stood on the moon - near the legs of the lunar module, the lunar soil was gray and white. Record signed Neil Armstrong: The mission commander took this photo with a 70mm lunar surface camera, showing Aldrin, the lunar module co-pilot. Image is in the public domain via Wikimedia Commons.
+On July 20, 1969, Armstrong and Aldrin landed at Tranquility Base in the Eagle. Armstrong first set foot on the lunar surface, and then Aldrin descended. The two spent about two and a half hours on the lunar surface, collecting samples and taking photos. This photo was taken by the commander. It is one of the most classic images next to the lunar module: the legs of the module, the moon surface and the astronauts’ white extravehicular suits are in the same frame.
+When looking at this photo, first look for the ratio between the lunar module and the people: the height of the module legs and the position of the astronauts - the scene of the first lunar landing was standing next to this module leg - the white of the extravehicular suit and the gray of the lunar soil are the standard colors of the moon landing images.

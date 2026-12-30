@@ -84,14 +84,42 @@ note: '一张 1891 年的照片：法国圣布里亚克（Saint-Briac）的坚�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Émile Bernard - Confirmand's Procession (1891) Google Art Project》，作者或署名为Émile Bernard，年代著录为1891。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1891 and attributed to Émile Bernard, Émile Bernard - Confirmand's Procession (1891) Google Art
-  Project uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1891，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile
-  Bernard, 1891) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An 1891 photo: Procession à Saint-Briac / Confirmand’s Procession in Saint-Briac, France. Record signed by
+  Émile Bernard, digitized by Google Arts & Culture (no. cQEswkefpRCJww), now in the public domain via Wikimedia Commons;
+  the source site only bears the year and French title.
+
+  Emile Bernard was a French painter, a pioneer of Cloisonnism, a close friend of Gauguin and a correspondent of Cezanne -
+  but the record category of this frame is a photographic image, most likely a historical photo based on the composition or
+  subject of the painting: the Catholic procession in Brittany - Saint-Brillac'
+why_here_zh: 《Émile Bernard - Confirmand's Procession (1891) Goo》（Émile Bernard，1891）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile Bernard, 1891) adds a 纪实照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Émile Bernard - Confirmand's Procession ，Émile Bernard
+- 年代/地区：1891，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Émile Bernard - Confirmand''s Procession (1891) Goo — Émile Bernard'
+- 'Date/region: 1891 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:%C3%89mile_Bernard_-_Confirmand%27s_Procession_(1891)_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1891, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1891，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Émile Bernard - Confirmand's Processio](https://photo19c.chenhua.net/photos/1890s/auto-9dceed6b-01cf9835.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Émile Bernard - Confirmand
 
 ## English
 
-Dated around 1891 and attributed to Émile Bernard, Émile Bernard - Confirmand's Procession (1891) Google Art Project uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Émile Bernard - Confirmand's Procession (1891) Google Art Project (Émile Bernard, 1891) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1891 photo: Procession à Saint-Briac / Confirmand’s Procession in Saint-Briac, France. Record signed by Émile Bernard, digitized by Google Arts & Culture (no. cQEswkefpRCJww), now in the public domain via Wikimedia Commons; the source site only bears the year and French title.
+Emile Bernard was a French painter, a pioneer of Cloisonnism, a close friend of Gauguin and a correspondent of Cezanne - but the record category of this frame is a photographic image, most likely a historical photo based on the composition or subject of the painting: the Catholic procession in Brittany - Saint-Brillac on the Bay of Saint-Malo in the 19th century Documented by photography at the end of the century, the Confirmation procession is one of the most important religious community events in rural France: white clothes, candles, flags and crowds form a complete scene of the ceremony. Bernard's name appears here either as a source of collection or as a connection between the image and his paintings (he was famous for his Breton landscapes and religious subjects).
+When looking at this photo, first look for the procession queue: the order of clergy, flags and believers is the grammar of the ceremony; then look at the clothing - the contrast between the white confirmation garments and the daily country clothes; and finally look for the architectural background: the church of Saint-Brillac and the stone wall are the standard settings of Brittany.

@@ -71,13 +71,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4801a6951e876ac7c434148d51beed3d678e2c3eef42dc2593a2aeaf7056b8a1
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《玻璃碗里的草莓》，作者或署名为W.carter，年代著录为2021-06-15 18:13:04。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2021 by W.carter, Still life with strawberries in a crystal bowl.jpg belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-06-15 18:13:04，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Still life with strawberries in a crystal bowl.jpg (W.carter, 2021) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A still life photo taken on the evening of June 15, 2021: a still life of strawberries in a glass bowl, photographed
+  by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "Still Life of Strawberries in a Crystal Bowl".
+
+  The reading of the original note is "The crystal bowl is the most difficult test of lighting": a single light on the side,
+  a reflector to fill in the darkness - the transparency and reflection of the crystal bowl are the most difficult questions
+  in the still life lighting practice. A single lamp on the side and a reflector to fill in the darkness are the mini'
+why_here_zh: 《玻璃碗里的草莓》（W.carter，2021-06-15 18:13:04）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Still life with strawberries in a crystal bowl.jpg (W.carter, 2021-06-15 18:13:04) adds a 彩色照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：玻璃碗里的草莓，W.carter
+- 年代/地区：2021-06-15 18:13:04，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Still life with strawberries in a crystal bowl.jpg — W.carter'
+- 'Date/region: 2021-06-15 18:13:04 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Still_life_with_strawberries_in_a_crystal_bowl.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-06-15 18:13:04, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Still life with strawberrie
 
 ## English
 
-Created around 2021 by W.carter, Still life with strawberries in a crystal bowl.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Still life with strawberries in a crystal bowl.jpg (W.carter, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A still life photo taken on the evening of June 15, 2021: a still life of strawberries in a glass bowl, photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "Still Life of Strawberries in a Crystal Bowl".
+The reading of the original note is "The crystal bowl is the most difficult test of lighting": a single light on the side, a reflector to fill in the darkness - the transparency and reflection of the crystal bowl are the most difficult questions in the still life lighting practice. A single lamp on the side and a reflector to fill in the darkness are the minimum lighting arrangements for a still life; the transparency and reflection of the crystal bowl and the priority relationship between the clutter on the table are all questions that need to be answered in the lighting arrangement. One main piece, several foils, and one blank space - the strawberry is the main piece, and the bowl is the transparent supporting role. The light should convey the texture of both at the same time.
+The transparency and reflection of the crystal bowl, as well as the primary and secondary relationship between the clutter on the table, are all questions that need to be answered in the lighting arrangement - a single light on the side and a reflector to fill in the darkness are the minimum lighting arrangement for a still life.
+When looking at this still life, first look for the highlight and light transmission of the bowl: how the light from the side of the single lamp leaves a highlight on the transparent bowl, and how it penetrates the wall of the bowl - the lighting of the crystal bowl is all in these details.

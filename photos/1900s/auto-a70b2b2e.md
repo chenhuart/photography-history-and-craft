@@ -77,14 +77,42 @@ note: '一张 1900 年的纪实照片：阿根廷的香烟广告。源站著录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《El telegrafo fabrica tabaco argentina 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: El telegrafo fabrica tabaco argentina 1900 (the attributed maker, c. 1900) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, El telegrafo fabrica tabaco argentina 1900 (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from 1900: Cigarette advertising in Argentina. The description on the source website
+  is very short: "Cigarette Advertisement in Argentina", and the picture is related to the tobacco business. Record attribution
+  unknown, source Wikimedia Commons, public domain.
+
+  At the turn of the century, Argentina''s tobacco industry was expanding, and advertising was an early form of commercial
+  imagery—print advertising and store displays were the main channels. This photo may record a store sign or product display.
+  Commercial advertising images are the entrance to the history of urban cons'
+why_here_zh: 《El telegrafo fabrica tabaco argentina 1900》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: El telegrafo fabrica tabaco argentina 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：El telegrafo fabrica tabaco argentina 19，作者不详（源站未著录）
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: El telegrafo fabrica tabaco argentina 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:El_telegrafo_fabrica_tabaco_argentina_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![El telegrafo fabrica tabaco argentina 1900](https://photo20c.chenhua.net/photos/1900s/auto-a70b2b2e-df04a633.jpg)
@@ -95,6 +123,5 @@ why_here_en: In the transregional contexts sequence, El telegrafo fabrica tabaco
 
 ## English
 
-El telegrafo fabrica tabaco argentina 1900 (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, El telegrafo fabrica tabaco argentina 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Cigarette advertising in Argentina. The description on the source website is very short: "Cigarette Advertisement in Argentina", and the picture is related to the tobacco business. Record attribution unknown, source Wikimedia Commons, public domain.
+At the turn of the century, Argentina's tobacco industry was expanding, and advertising was an early form of commercial imagery—print advertising and store displays were the main channels. This photo may record a store sign or product display. Commercial advertising images are the entrance to the history of urban consumption: they tell you what people were buying at that time and how merchants shouted. When looking at this photo, first look for the words and logos in the picture - the core message of the advertisement is often found in those few lines; then think about the relationship between the store's facade and the street, which is the complete context of the consumption scene. At the turn of the century, Argentina experienced the popularization of coffee and tobacco consumption, and cigarette advertising moved from posters to shops and streets. Such photos may record store signs or product displays, and are basic materials for studying the history of Latin American consumption and advertising. The value of advertising images is that they record the way businesses understand mass psychology.

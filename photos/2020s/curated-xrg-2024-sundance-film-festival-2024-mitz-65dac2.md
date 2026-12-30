@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frank Schulenburg
+  date_original: '2024-01-22 18:58:06'
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Sundance Film Festival 2024 - Mitzi Akaha-104A3329
+  description: Actress Mitzi Akaha for the 2024 movie Chaperone at the 40th Sundance Film Festival in Park City, Utah, on
+    January 22, 2024
 ---
 
 ## 中文

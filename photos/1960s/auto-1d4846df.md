@@ -87,14 +87,42 @@ note: '一张 1961 年的纪实照片：黑猩猩汉姆（Ham）在安全溅落�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely insi》，作者或署名为作者不详（源站未著录），年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercu (the attributed
-  maker, c. 1961) is a photographic print work from transregional contexts, placed within regional visual tradition and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photograph of Ham the Chimpanzee Reaching for an Apple after Landing
-  Safely insi (the attributed maker, 1961) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1961: Ham the chimpanzee reaches for an apple from his seat in the Mercury spacecraft
+  after splashing safely down - his first food after a 430-mile flight aboard a Redstone rocket from Cape Canaveral on January
+  31, 1961. The apple is handed to him by the crew of the USS Donner recovery ship. Record from the archives of the U.S. Senate
+  Committee on Aeronautics and Astronautics (DPLA No. 2cf63f2c), public domain via Wikimedia Commons.
+
+  In the early days of the Mercury Project, the United States had not yet mastered orbital flight, so it first sent chimpanzees
+  into suborbi'
+why_here_zh: 《Photograph of Ham the Chimpanzee Reaching for an A》（作者不详（源站未著录），1961）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of Ham the Chimpanzee Reaching for an Apple after Landing S (作者不详（源站未著录）, 1961) adds a 纪实照片 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of Ham the Chimpanzee Reachin，作者不详（源站未著录）
+- 年代/地区：1961，太空
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of Ham the Chimpanzee Reaching for an A — 作者不详（源站未著录）'
+- 'Date/region: 1961 — 太空'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_Ham_the_Chimpanzee_Reaching_for_an_Apple_after_Landing_Safely_inside_a_Mercury_Capsule_-_DPLA_-_2cf63f2c1265b620e70073f454aaac24.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of Ham the Chimpanzee Reach](https://photo20c.chenhua.net/photos/1960s/auto-1d4846df-20097905.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the transregional contexts sequence, Photograph of Ham the Chimp
 
 ## English
 
-Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely inside a Mercu (the attributed maker, c. 1961) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Photograph of Ham the Chimpanzee Reaching for an Apple after Landing Safely insi (the attributed maker, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1961: Ham the chimpanzee reaches for an apple from his seat in the Mercury spacecraft after splashing safely down - his first food after a 430-mile flight aboard a Redstone rocket from Cape Canaveral on January 31, 1961. The apple is handed to him by the crew of the USS Donner recovery ship. Record from the archives of the U.S. Senate Committee on Aeronautics and Astronautics (DPLA No. 2cf63f2c), public domain via Wikimedia Commons.
+In the early days of the Mercury Project, the United States had not yet mastered orbital flight, so it first sent chimpanzees into suborbital space to verify the life support system: Ham flew at almost the same time as Alan Shepard of Freedom 7, and was the outpost of American manned spaceflight; Ham completed the mission operation during the flight, proving that primates can work in weightlessness. The image of the crew handing over an apple during recovery at sea gave the mission a sense of victory.
+When looking at this photo, let’s first look at the orangutan and the apple: the position of Ham’s hand, the seat and the state of the cabin – a piece of apple is a celebration of the first journey of manned spaceflight; the hand holding out the apple belongs to the crew of the recovery ship.

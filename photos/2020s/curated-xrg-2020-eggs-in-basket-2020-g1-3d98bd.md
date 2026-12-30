@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: George Chernilevsky
+  date_original: '2020-08-01 15:12:56'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Eggs in basket 2020 G1
+  description: Chicken eggs and quail eggs in a wicker basket, Ukraine
 ---
 
 ## 中文

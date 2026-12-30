@@ -153,6 +153,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Russell Lee
+  date_original: 29 June 1946 date QS:P571,+1946-06-29T00:00:00Z/11
+  source_year: 1946
+  license: Public domain
+  object_name: View of slag heap and tipple of the mine. Gordon Coal Company, Gordon Mine, Huerfano County, Colorado, Alamo
+    Store Route 1.
+  description: ''
 ---
 
 ## 中文

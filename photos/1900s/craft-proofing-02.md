@@ -67,14 +67,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ff69436f5100df25e00cddea7d6621fd162866213cd694ebcb57282cd8197f83
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《博纳尔肖像艺术版》，作者或署名为Odilon Redon，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, c. 1902) is a
-  photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon
-  Redon, 1902) serves as a photography example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'The picture shows Bonnard''s portrait sketch or print portrait, marked as an artist''s proof (artist proof)
+  - Redon is a French Symbolist painter, and Bonnard is a contemporary painter and friend of his. In the printmaking workshop,
+  the artist''s proof is used to check the quality of the version: trial printing and proofs are verification steps before
+  official printing. It is common practice in the workshop to retain a small number of proofs in addition to the official
+  version for the artist to compare and sign. Proofing is verification before official output: the printed proof checks the
+  color a'
+why_here_zh: 《博纳尔肖像艺术版》（Odilon Redon，1902 date QS:P571,+1902-00-00T00:00:00Z/9）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Proje (Odilon Redon, 1902 date QS:P571,+1902-00-00T00:00:00Z/9)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：博纳尔肖像艺术版，Odilon Redon
+- 年代/地区：1902 date QS:P571,+1902-00-00T00:00:00Z/9，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Odilon Redon - Portrait of Bonnard (Artist''s Proof — Odilon Redon'
+- 'Date/region: 1902 date QS:P571,+1902-00-00T00:00:00Z/9 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Portrait_of_Bonnard_(Artist%27s_Proof)_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1902 date QS:P571,+1902-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the Europe sequence, Odilon Redon - Portrait of Bonnard (Artist'
 
 ## English
 
-Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, c. 1902) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Odilon Redon - Portrait of Bonnard (Artist's Proof) - Google Art Project.jpg (Odilon Redon, 1902) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+The picture shows Bonnard's portrait sketch or print portrait, marked as an artist's proof (artist proof) - Redon is a French Symbolist painter, and Bonnard is a contemporary painter and friend of his. In the printmaking workshop, the artist's proof is used to check the quality of the version: trial printing and proofs are verification steps before official printing. It is common practice in the workshop to retain a small number of proofs in addition to the official version for the artist to compare and sign. Proofing is verification before official output: the printed proof checks the color and format, and the artist's own proofs check the quality of the version; trial printing is the soft proofing before leaving the factory - before official printing, let the colors fall on the paper for a look.
+In this print proof, we first look at the lines: the knife skills and layers of the print portrait - how Lei Dong's charcoal and stone language are transformed into prints; and then look at the proof marks - the version kept by the artist is often the anchor of quality and emotion. Lei Dong's prints are mainly lithographs and lithographs. His private proofs are often only in single digits and are the most treasured part of his print collection.

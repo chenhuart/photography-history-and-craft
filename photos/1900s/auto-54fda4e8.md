@@ -80,13 +80,42 @@ note: '一张 1900 年的明信片：古巴哈瓦那的政府宫（Palacio de Go
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的明信片文献《Havana - Palacio de Gobierno》，作者或署名为Detroit Photographic Company，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Detroit Photographic Company, Havana - Palacio de Gobierno belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1900 postcard: Palacio de Gobierno, Havana, Cuba, No. 5388, mechanical engraving by the Detroit Photographic
+  Company, uncolumn verso, public domain. The source site directory indicates that it is a digital scan of the postcard.
+
+  The Havana Government Palace is located next to the Plaza de Armas and was the center of administrative power in Havana
+  during the Spanish colonial period. At the turn of the century, after the Spanish-American War (1898), Cuba entered the
+  U.S. military occupation and the preparatory period for the republic. The symbolic significance of government buildings
+  was amplif'
+why_here_zh: 《Havana - Palacio de Gobierno》（Detroit Photographic Company，1900）为中南美序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) adds a 明信片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Havana - Palacio de Gobierno，Detroit Photographic Company
+- 年代/地区：1900，中南美
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Havana - Palacio de Gobierno — Detroit Photographic Company'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Havana_-_Palacio_de_Gobierno.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Havana - Palacio de Gobierno](https://photo20c.chenhua.net/photos/1900s/auto-54fda4e8-9cf12837.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Havana - Palacio de Gobiern
 
 ## English
 
-Created around 1900 by Detroit Photographic Company, Havana - Palacio de Gobierno belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Havana - Palacio de Gobierno (Detroit Photographic Company, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 postcard: Palacio de Gobierno, Havana, Cuba, No. 5388, mechanical engraving by the Detroit Photographic Company, uncolumn verso, public domain. The source site directory indicates that it is a digital scan of the postcard.
+The Havana Government Palace is located next to the Plaza de Armas and was the center of administrative power in Havana during the Spanish colonial period. At the turn of the century, after the Spanish-American War (1898), Cuba entered the U.S. military occupation and the preparatory period for the republic. The symbolic significance of government buildings was amplified. In the era of power change, the images of the palace and the square were illustrations of political geography. The Detroit Photographic Company was one of the largest publishers of landscape postcards in the United States at the time, printing Latin American landscapes in chromolithographs and photographic etchings. Havana was a popular subject because of its proximity and exoticism. Photo is in the public domain via Wikimedia Commons.
+When looking at this postcard, first look for the square and the facade: the posture of a government palace is determined by its relationship with the square - the depth of the steps, colonnades and square are the spatial grammar of power.

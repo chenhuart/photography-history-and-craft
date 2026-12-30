@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Joel's Goa Pics from Goa, India
+  date_original: 2013-06-07 11:57
+  source_year: 2013
+  license: CC BY-SA 2.0
+  object_name: GOA, INDIA- Old B&W Photo (8975937188)
+  description: Old friends in an old photo clicked at Old Goa almost a decade before the first colour photography made its
+    advent in Goa. Colour photography has outpaced B&W in Goa and the statue too is missing now.
 ---
 
 ## 中文

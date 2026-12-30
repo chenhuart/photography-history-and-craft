@@ -70,13 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 70f7c21a4031b0b36f5ab11993dad823b853e5593902f65710e01cdee49c5c8f
 description_zh: 本页是一件收录于北美图像序列的摄影文献《菲茨杰拉德肖像（修复版）》，作者或署名为Alfred Cheney Johnston，年代著录为1923-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, c. 1923) is a photography work from
-  North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1923-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, 1923)
-  serves as a photography example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A restored photograph of a May 1923 portrait of Zelda Fitzgerald: Photographed by Alfred Chaney Johnston,
+  Record Source Wikimedia Commons, Public Domain. The picture shows a portrait of Zelda: a restored version of an old photo
+  - the restorer removed mold spots, creases and chemical discoloration, making the image readable again. Zelda is an iconic
+  figure of the "Jazz Age", and her portrait has been restored and disseminated, which itself is part of the life of the image.
+  Whether the restoration of old photos is restoration or rewriting, the boundary is determined by the purpose and informatio'
+why_here_zh: 《菲茨杰拉德肖像（修复版）》（Alfred Cheney Johnston，1923-05）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, 1923-05) adds a 摄影 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：菲茨杰拉德肖像（修复版），Alfred Cheney Johnston
+- 年代/地区：1923-05，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zelda Fitzgerald (1923 Portrait) Retouched.jpg — Alfred Cheney Johnston'
+- 'Date/region: 1923-05 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zelda_Fitzgerald_(1923_Portrait)_Retouched.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1923-05, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +113,5 @@ why_here_en: In the North America sequence, Zelda Fitzgerald (1923 Portrait) Ret
 
 ## English
 
-Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, c. 1923) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Zelda Fitzgerald (1923 Portrait) Retouched.jpg (Alfred Cheney Johnston, 1923) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A restored photograph of a May 1923 portrait of Zelda Fitzgerald: Photographed by Alfred Chaney Johnston, Record Source Wikimedia Commons, Public Domain. The picture shows a portrait of Zelda: a restored version of an old photo - the restorer removed mold spots, creases and chemical discoloration, making the image readable again. Zelda is an iconic figure of the "Jazz Age", and her portrait has been restored and disseminated, which itself is part of the life of the image. Whether the restoration of old photos is restoration or rewriting, the boundary is determined by the purpose and information: removing mold spots is restoration, reshaping faces is rewriting - the same technology with different intentions can lead to two ethical ends; the key is not whether it is technically possible, but whether the audience knows it. Revision and alteration have been indistinguishable from each other since classical times: C2RMF’s restored version of the Mona Lisa and the restored version of Fitzgerald’s portrait are all asking the same question—where is the boundary between restoration and tampering? Ethical discussions have existed since ancient times, and technology has only made the boundary more blurred.
+This restored version is first compared with the original picture: what has been changed by the restorer and what has been left behind - informing the scope of the restoration is the first rule of restoration ethics.

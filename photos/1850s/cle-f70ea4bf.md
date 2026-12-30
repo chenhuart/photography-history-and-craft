@@ -75,12 +75,42 @@ note: '一张约 1855 至 1860 年的照片：题名「年轻女子像」（Port
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Woman》，作者或署名为作者不详（源站未著录），年代著录为c. 1855–60。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait of a Young Woman by the attributed maker (c. 1855) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855–60，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of a Young Woman (the attributed maker, 1855) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from about 1855 to 1860: titled "Portrait of a Young Woman", the subject of the picture is a
+  young woman. Recorded without authorship, now in the collection of the Cleveland Museum of Art, numbered 2022.12, open to
+  CC0; the source site is not attached.
+
+  A large number of female portraits in the 1850s were produced in the studio: hairstyles, collars, shawls and gloves were
+  standard settings, and postures were disciplined by exposure time into "static elegance." There are a huge number of images
+  of unknown women in the archives - they are named "Mrs. So" and "Ms. So", and their real'
+why_here_zh: 《Portrait of a Young Woman》（作者不详（源站未著录），c. 1855–60）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Young Woman (作者不详（源站未著录）, c. 1855–60) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of a Young Woman，作者不详（源站未著录）
+- 年代/地区：c. 1855–60，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of a Young Woman — 作者不详（源站未著录）'
+- 'Date/region: c. 1855–60 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.12
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855–60, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855–60，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of a Young Woman](https://photo19c.chenhua.net/photos/1850s/cle-f70ea4bf-2d195168.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Portrait of a Young Woman (
 
 ## English
 
-Portrait of a Young Woman by the attributed maker (c. 1855) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Portrait of a Young Woman (the attributed maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from about 1855 to 1860: titled "Portrait of a Young Woman", the subject of the picture is a young woman. Recorded without authorship, now in the collection of the Cleveland Museum of Art, numbered 2022.12, open to CC0; the source site is not attached.
+A large number of female portraits in the 1850s were produced in the studio: hairstyles, collars, shawls and gloves were standard settings, and postures were disciplined by exposure time into "static elegance." There are a huge number of images of unknown women in the archives - they are named "Mrs. So" and "Ms. So", and their real names are forgotten; the value of such images lies in their collective nature: a single image is an individual, and tens of millions of them together are the face of the times. Albumen prints, which have become mainstream since the 1850s, offer delicate, warm tones and are best suited for representing skin and fabrics.
+When looking at this photo, first look for the background and light: the value of the nameless portrait is not in "who it looks like", but in "how it was taken" - the hairstyle, collar and soft light of the cloth are the grammar shared by all female portraits in the 1850s. The photographer is anonymous and his name has not been preserved, so this portrait of an unknown woman has become a representative of "countless unknowns" - the largest group in the archives.

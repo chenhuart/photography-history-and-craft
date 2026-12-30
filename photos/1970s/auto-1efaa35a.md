@@ -82,14 +82,42 @@ note: '一帧 1973 年 6 月的航天影像：天空实验室 2 号乘组拍摄�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)》，作者或署名为NASA，年代著录为1973。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, c. 1973) is a photographic print
-  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1973，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA,
-  1973) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A spaceflight image from June 1973: a solar flare captured by the Skylab 2 crew, recorded at the sun source
+  station on June 10, 1973, number ARC-1973-AC79-7110, cataloged by Ames Research Center, NASA work, public domain.
+
+  A flare is a sudden release of the sun''s magnetic field energy, which can eject radiation and high-energy particles into
+  interplanetary space. For astronauts in low-Earth orbit, flares are not a scenery but a risk - the protective shielding
+  in orbit is limited, and they need to return to the cabin to avoid when the solar activity is intense. Photographing flares
+  in orbit is n'
+why_here_zh: 《Photograph by Skylab 2 Solar eruption (flare) (ARC》（NASA，1973）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) adds a 航天影像 sample to the 太空
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph by Skylab 2 Solar eruption (f，NASA
+- 年代/地区：1973，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph by Skylab 2 Solar eruption (flare) (ARC — NASA'
+- 'Date/region: 1973 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_by_Skylab_2_Solar_eruption_(flare)_(ARC-1973-AC79-7110).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1973, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1973，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110)](https://photo20c.chenhua.net/photos/1970s/auto-1efaa35a-408a2103.jpg)
@@ -103,6 +131,7 @@ why_here_en: In the transregional contexts sequence, Photograph by Skylab 2 Sola
 
 ## English
 
-Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, c. 1973) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Photograph by Skylab 2 Solar eruption (flare) (ARC-1973-AC79-7110) (NASA, 1973) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from June 1973: a solar flare captured by the Skylab 2 crew, recorded at the sun source station on June 10, 1973, number ARC-1973-AC79-7110, cataloged by Ames Research Center, NASA work, public domain.
+A flare is a sudden release of the sun's magnetic field energy, which can eject radiation and high-energy particles into interplanetary space. For astronauts in low-Earth orbit, flares are not a scenery but a risk - the protective shielding in orbit is limited, and they need to return to the cabin to avoid when the solar activity is intense. Photographing flares in orbit is not only a scientific record, but also a daily life of "living in space": the weather is not on the ground, but in the sky.
+When looking at this image, first look for the bright core and extended structure: major solar events are the distribution of light and dark in the photo, and understanding it is equivalent to understanding space weather.
+Supplement: The bright core on the surface of the sun is eye-catching in the picture, and the extended structure unfolds outward in a filamentous shape; the frame is from the image cataloged by the Ames Research Center, and the number is shown in the record field, which is the crew's on-orbit record.

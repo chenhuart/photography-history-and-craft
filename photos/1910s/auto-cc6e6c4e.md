@@ -80,14 +80,42 @@ note: '一张约 1910 年的新闻照片：Astra Torres 飞艇。记录署名 Ba
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Astra Torres, Airship LCCN2014698570》，作者或署名为Bain News Service, publisher，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Astra Torres, Airship LCCN2014698570 (Bain News Service, publisher, c. 1910) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Astra Torres, Airship LCCN2014698570 (Bain News Service, publisher, 1910)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A press photo circa 1910: Astra Torres airship. Attribution to Bain News Service, Library of Congress, glass
+  negative 5×7 inches, public domain.
+
+  Around 1910, airships and early aircraft were both "aviation novelties", and BeIN Photo Agency provided a large number of
+  flight-related photos to American newspapers; the images of the Astra Torres airship belonged to this news image stream
+  - regardless of its specific origin and ownership, it recorded the public''s curiosity about light aircraft and the media''s
+  pursuit of flight news: every novel aircraft of that era was worthy of being photographed.'
+why_here_zh: 《Astra Torres, Airship LCCN2014698570》（Bain News Service, publisher，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Astra Torres, Airship LCCN2014698570 (Bain News Service, publisher, 1910) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Astra Torres, Airship LCCN2014698570，Bain News Service, publisher
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Astra Torres, Airship LCCN2014698570 — Bain News Service, publisher'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Astra_Torres,_Airship_LCCN2014698570.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Astra Torres, Airship LCCN2014698570](https://photo20c.chenhua.net/photos/1910s/auto-cc6e6c4e-65db7d0c.jpg)
@@ -100,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Astra Torres, Airship LCCN2
 
 ## English
 
-Astra Torres, Airship LCCN2014698570 (Bain News Service, publisher, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Astra Torres, Airship LCCN2014698570 (Bain News Service, publisher, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo circa 1910: Astra Torres airship. Attribution to Bain News Service, Library of Congress, glass negative 5×7 inches, public domain.
+Around 1910, airships and early aircraft were both "aviation novelties", and BeIN Photo Agency provided a large number of flight-related photos to American newspapers; the images of the Astra Torres airship belonged to this news image stream - regardless of its specific origin and ownership, it recorded the public's curiosity about light aircraft and the media's pursuit of flight news: every novel aircraft of that era was worthy of being photographed.
+Source: Library of Congress BeIN Press Collection, public domain. When looking at this photo, first pay attention to the relationship between the shape of the airship and the crowd on the ground: the length of the airship contrasts with the density of onlookers - in the 1910 airship photos, the audience always steals the spotlight more than the machine, because "watching airships" itself was an urban entertainment of that era; pay attention to the angle of the crowd's head, which is a spectacle viewing posture.

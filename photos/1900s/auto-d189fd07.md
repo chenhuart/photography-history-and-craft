@@ -88,14 +88,42 @@ note: '一张约 1900 年的纪实照片：法属保护国东京（Tonkin，今�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 22》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 22 (Uncredited, c. 1900) is a photographic print
-  work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 22 (Uncredited, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photograph circa 1900: a social scene in the French Protectorate of Tonkin (now northern Vietnam),
+  Uncredited, source: Wikimedia Commons, public domain. Source Station records place it in a group of images of Hanoi in 1900
+  - a group that also includes French pubs, Hanoi''s first brewery and a portrait of an official - from the album Bắc Kỳ năm
+  1900, published in France more than a century ago.
+
+  This type of photos is a visual record in the colonial context: the photographers are mostly French officials, businessmen,
+  and travelers. The shots focus on the streets, buildings, and peop'
+why_here_zh: 《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi》（Uncredited，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 22 (Uncredited, 1900) adds a 纪实照片 sample to the 东南亚
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Le Tonkin vers 1900 - Kiến Trúc Việt-Vie，Uncredited
+- 年代/地区：1900，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi — Uncredited'
+- 'Date/region: 1900 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_22.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-d189fd07-7256a96f.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc 
 
 ## English
 
-Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 22 (Uncredited, c. 1900) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 22 (Uncredited, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: a social scene in the French Protectorate of Tonkin (now northern Vietnam), Uncredited, source: Wikimedia Commons, public domain. Source Station records place it in a group of images of Hanoi in 1900 - a group that also includes French pubs, Hanoi's first brewery and a portrait of an official - from the album Bắc Kỳ năm 1900, published in France more than a century ago.
+This type of photos is a visual record in the colonial context: the photographers are mostly French officials, businessmen, and travelers. The shots focus on the streets, buildings, and people in the protected area. After being published by French publications, they become a window for the outside world to understand Tokyo. When looking at this kind of photos, you need to look at two levels at the same time: the buildings and people recorded in the picture, and the viewing position behind the shooting and publication-that is how the colonists organized the colony.
+Hanoi in 1900 was one of the most important cities in Tokyo, with city walls, shops and French-style neighborhoods coexisting; this photo, together with the same group of images, preserves the social aspect of the city at that time. Public domain means free to download and reuse.
+When looking at this photo, first identify the architectural styles: which ones are local and which ones bear traces of the French colonial period; then look for signs with French or Chinese characters in the picture - that is evidence of the multilingual environment of the city.

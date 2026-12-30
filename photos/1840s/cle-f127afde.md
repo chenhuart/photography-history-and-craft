@@ -76,13 +76,42 @@ note: '一张 1845 年的照片：源站题名「Newhaven Fishwives, Jeanie Wils
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Newhaven Fishwives, Jeanie Wilson and Annie Linton》，作者或署名为David Octavius Hill，年代著录为1845。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Newhaven Fishwives, Jeanie Wilson and Annie Linton by David Octavius Hill (c. 1845) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1845，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill,
-  1845) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo from 1845: The source site is titled "Newhaven Fishwives, Jeanie Wilson and Annie Linton" - two fisherwomen
+  in New Haven, Jeanie Wilson and Annie Linton. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection
+  of the Cleveland Museum of Art (no. 1987.18), open to CC0.
+
+  Newhaven is a fishing port in Fife, Scotland. Hill and Baggett not only photographed priests, but also fishermen, boatmen,
+  and street people. This portrait of the two fisherwomen is one of the representative images of "working women" in 19th-century
+  documentary photography: their names are recorded,'
+why_here_zh: 《Newhaven Fishwives, Jeanie Wilson and Annie Linton》（David Octavius Hill，1845）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Newhaven Fishwives, Jeanie Wilson and An，David Octavius Hill
+- 年代/地区：1845，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Newhaven Fishwives, Jeanie Wilson and Annie Linton — David Octavius Hill'
+- 'Date/region: 1845 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1987.18
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1845, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1845，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://photo19c.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)
@@ -95,6 +124,6 @@ Newhaven 是苏格兰费夫的渔港。Hill 与巴盖特不仅拍牧师，也拍
 
 ## English
 
-Newhaven Fishwives, Jeanie Wilson and Annie Linton by David Octavius Hill (c. 1845) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Newhaven Fishwives, Jeanie Wilson and Annie Linton (David Octavius Hill, 1845) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1845: The source site is titled "Newhaven Fishwives, Jeanie Wilson and Annie Linton" - two fisherwomen in New Haven, Jeanie Wilson and Annie Linton. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1987.18), open to CC0.
+Newhaven is a fishing port in Fife, Scotland. Hill and Baggett not only photographed priests, but also fishermen, boatmen, and street people. This portrait of the two fisherwomen is one of the representative images of "working women" in 19th-century documentary photography: their names are recorded, indicating that they are not nameless masses, but individuals who are taken seriously as subjects. The photos are in the documentary category. In this issue, Hill mostly used daguerreotype and early collodion wet plate techniques. Exposure for tens of seconds, the two fisherwomen's ability to maintain this posture in the wind is a sign of patience beyond labor discipline.
+When looking at this photo, we first look at the clothes and background of the two fisherwomen: coarse cloth coats and daily life in the sea breeze - when viewed side by side with the Edinburgh Salon portrait, the same photographer's lens captures two kinds of Scotland at the same time. This is the width of a batch of good photos.

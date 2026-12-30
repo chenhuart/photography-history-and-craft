@@ -75,13 +75,40 @@ note: 一张 1910 年拍摄的纪实照片：日本赤十字社总部，东京�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《The headquater of Red cross society of Japan, Tokyo 1910》，作者或署名为望月小太郎，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by the attributed maker, The headquater of Red cross society of Japan, Tokyo 1910 belongs
-  to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, The headquater of Red cross society of Japan, Tokyo 1910 (the attributed maker, 1910)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo taken in 1910: Japan Red Cross Society Headquarters, Tokyo, by Kotaro Mochizuki. Photo
+  from Japan Today: A Commemorative Book of the 1910 Anglo-Japanese Exposition in London, published by the Free Press of Tokyo,
+  from Wikimedia Commons, in the public domain. The 1910 Anglo-Japanese Exposition in London exhibited Japanese goods, crafts
+  and culture. The commemorative booklet is a graphic introduction to British readers; the headquarters of the Japanese Red
+  Cross Society is the office of this organization in Tokyo. The Western architectural styles at the end of the Middle Ages'
+why_here_zh: 《The headquater of Red cross society of Japan, Toky》（望月小太郎，1910）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The headquater of Red cross society of Japan, Tokyo 1910 (望月小太郎, 1910) adds a 纪实照片 sample to the 东亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The headquater of Red cross society of J，望月小太郎
+- 年代/地区：1910，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The headquater of Red cross society of Japan, Toky — 望月小太郎'
+- 'Date/region: 1910 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_headquater_of_Red_cross_society_of_Japan,_Tokyo_1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The headquater of Red cross society of Japan, Tokyo 1910](https://photo20c.chenhua.net/photos/1910s/auto-56cf4db1-51598e29.jpg)
@@ -90,6 +117,4 @@ why_here_en: In the East Asia sequence, The headquater of Red cross society of J
 
 ## English
 
-Created around 1910 by the attributed maker, The headquater of Red cross society of Japan, Tokyo 1910 belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, The headquater of Red cross society of Japan, Tokyo 1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken in 1910: Japan Red Cross Society Headquarters, Tokyo, by Kotaro Mochizuki. Photo from Japan Today: A Commemorative Book of the 1910 Anglo-Japanese Exposition in London, published by the Free Press of Tokyo, from Wikimedia Commons, in the public domain. The 1910 Anglo-Japanese Exposition in London exhibited Japanese goods, crafts and culture. The commemorative booklet is a graphic introduction to British readers; the headquarters of the Japanese Red Cross Society is the office of this organization in Tokyo. The Western architectural styles at the end of the Middle Ages in the photo reflect the architectural trend of Japan's "Western-Western eclecticism" in the Meiji era - public institutions mostly use Western-style masonry or wooden structures in a Western style. Mochizuki Kotaro was an active Tokyo photographer at the time. Most of these commemorative album photos are silver salt prints, which are a common form of institutional image archives. When looking at this photo, first look for the facade style of the building - the configuration of windows, gables and entrances hints at the Western architectural language; then look at the people and vehicles in front of the door, which is the daily record of the institution and one of the media through which Meiji Japan showed itself to the West.

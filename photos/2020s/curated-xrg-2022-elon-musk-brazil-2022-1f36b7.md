@@ -140,6 +140,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ministério Das Comunicações
+  date_original: Taken on 21 May 2022
+  source_year: 2022
+  license: CC BY 2.0
+  object_name: Elon Musk Brazil 2022
+  description: 'Iniciativa contribuirá com meta do MCom de conectar 100% das escolas da região até o fim do ano. Foto: ZACK/MCOM'
 ---
 
 ## 中文

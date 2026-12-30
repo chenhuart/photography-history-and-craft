@@ -75,12 +75,42 @@ note: '一张 1876 年的纪实照片：「囚犯的栖身之所」（英文原�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A Convict's Home》，作者或署名为John Thomson，年代著录为1876。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1876 and attributed to John Thomson, A Convict's Home uses photographic print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1876，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, A Convict's Home (John Thomson, 1876) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1876: "The Prisoner''s Place" (the original English title contains a possessive
+  apostrophe and is omitted from the record) - the prisoner''s shelter. Recorded signed as John Thomson (Scotland, 1837–1921),
+  from Cleveland Museum of Art, Collection No. 1974.48, open CC0 1.0. The source station is recorded in a simplified form,
+  and the pictures are described in accordance with the title and the conventions of this batch of photos.
+
+  Thomson was a pioneering Scottish photographer who traveled throughout East Asia in the 1870s and also photographed the
+  lower classes of the stree'
+why_here_zh: 《A Convict's Home》（John Thomson，1876）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A Convict's Home (John Thomson, 1876) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A Convict's Home，John Thomson
+- 年代/地区：1876，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: A Convict''s Home — John Thomson'
+- 'Date/region: 1876 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1974.48
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1876, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![A Convict's Home](https://photo19c.chenhua.net/photos/1870s/cle-21ac3fd3-1f9a369c.jpg)
@@ -93,6 +123,6 @@ Thomson 是苏格兰摄影先驱，1870 年代曾周游东亚，也在伦敦拍�
 
 ## English
 
-Dated around 1876 and attributed to John Thomson, A Convict's Home uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, A Convict's Home (John Thomson, 1876) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1876: "The Prisoner's Place" (the original English title contains a possessive apostrophe and is omitted from the record) - the prisoner's shelter. Recorded signed as John Thomson (Scotland, 1837–1921), from Cleveland Museum of Art, Collection No. 1974.48, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Thomson was a pioneering Scottish photographer who traveled throughout East Asia in the 1870s and also photographed the lower classes of the streets in London - porters, flower girls, laborers and vagabonds. The title "Convict's Home" focuses the lens on the other end of the justice system: prison cells, exiles' shelters or the daily lives of prisoners are all part of the narrative of urban poverty in the Victorian era; the value of the photos is not to hunt for novelties, but to record "people under the system" into verifiable files. Most of the photos at that time were albumen prints: silvery-brown tones and dim indoor light. This type of subject matter was particularly dependent on the gradation of tones.
+When looking at this photo, first look at the space: how the character's habitat is explained - the relationship between the bed, clutter and the wall; then look at where the light comes from - the honesty of documentary images often lies in this beam of light.

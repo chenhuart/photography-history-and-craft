@@ -141,6 +141,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Leonhard Lenz
+  date_original: '2020-05-30 17:11:39'
+  source_year: 2020
+  license: CC0
+  object_name: BlackLivesMatter protest Berlin 2020-05-30 27
+  description: Protest against racism and police violence at the US embassy in Berlin after the murder of George Floyd by
+    a police officer in the United Stats on 30 May 2020.
 ---
 
 ## 中文

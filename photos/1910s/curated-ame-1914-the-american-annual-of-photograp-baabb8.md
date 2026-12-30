@@ -150,6 +150,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Charles E. Wanless of Scarborough (1875-1938) (( Internet Archive Book Images ))
+  date_original: '1914'
+  source_year: 1914
+  license: Public domain
+  object_name: The American annual of photography (1914) (14757766176)
+  description: 'Identifier : americanannualof28newy ( find matches ) Title : The American annual of photography Year : 1914
+    ( 1910s ) Authors : Subjects : Photography Publisher : New York : Tennant and Ward Contributing Library : Harold B. Lee
+    Library Digi'
 ---
 
 ## 中文

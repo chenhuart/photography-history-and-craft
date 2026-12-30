@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Golden Gate Bridge under construction 3c00678u》，作者或署名为Associated Oil Company / Chas.
   M. Hiller，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. Hiller, c. 1936) is a photographic
-  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas.
-  M. Hiller, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1936 documentary photo of the construction of the Golden Gate Bridge. Photography by Chas. M. Hiller, Associated
+  Oil Company; recorded in San Francisco. Open domain via Wikimedia Commons.
+
+  The picture records the construction of the bridge: the steel structure of the bridge, construction facilities and the bay
+  environment constitute the scene; in 1936, when the bridge was approaching the completion stage, the steel lattice structure
+  and suspension work of the bridge tower were the main part of the picture. The photos recorded the final stage of the engineering
+  form of the world''s longest susp'
+why_here_zh: 《Golden Gate Bridge under construction 3c00678u》（Associated Oil Company / Cha，1936）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. H, 1936) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Golden Gate Bridge under construction 3c，Associated Oil Company / Chas.
+- 年代/地区：1936，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Golden Gate Bridge under construction 3c00678u — Associated Oil Company / Chas. M. H'
+- 'Date/region: 1936 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_under_construction_3c00678u.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Golden Gate Bridge under construction 3c00678u](https://photo20c.chenhua.net/photos/1930s/auto-48d4bc0c-79350aee.jpg)
@@ -104,6 +132,7 @@ why_here_en: In the North America sequence, Golden Gate Bridge under constructio
 
 ## English
 
-Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. Hiller, c. 1936) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Golden Gate Bridge under construction 3c00678u (Associated Oil Company / Chas. M. Hiller, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1936 documentary photo of the construction of the Golden Gate Bridge. Photography by Chas. M. Hiller, Associated Oil Company; recorded in San Francisco. Open domain via Wikimedia Commons.
+The picture records the construction of the bridge: the steel structure of the bridge, construction facilities and the bay environment constitute the scene; in 1936, when the bridge was approaching the completion stage, the steel lattice structure and suspension work of the bridge tower were the main part of the picture. The photos recorded the final stage of the engineering form of the world's longest suspension bridge.
+The Associated Oil Company preserves this batch of construction photos, illustrating the archival tradition of engineering images in industrial companies; Hiller's series of photos, arranged in order of construction stages, is one of the standard visual records of the construction history of the Golden Gate Bridge.
+In 1936, the steel structure of the bridge was close to completion. The cable work between the bridge towers and the preparation of the bridge deck were the main subjects of the picture. The systematic nature of the corporate photography archives made these photos one of the standard visual records of the construction history of the Golden Gate Bridge, and a timeline can be arranged according to the construction stages. Looking at this photo, first look for the location of the steel truss and suspension cable work - the structural state of the bridge before closing; the steel frame in this photo is the most famous curve in the history of engineering.

@@ -150,6 +150,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Albert Sands Southworth and Josiah Johnson Hawes (1811 and 1808 - 1894 and 1901) Details on Google Art Project
+  date_original: circa 1850 date QS:P571,+1850-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1850
+  license: Public domain
+  object_name: The Letter title QS:P1476,en:"The Letter" label QS:Len,"The Letter"
+  description: ''
 ---
 
 ## 中文

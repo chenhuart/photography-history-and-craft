@@ -79,12 +79,42 @@ note: '一张约 1920 至 40 年代的照片：上海外滩怡和洋行大楼（
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Jardine Matheson Building The Bund Old》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to the attributed maker, Jardine Matheson Building The Bund Old uses photographic
-  print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Jardine Matheson Building The Bund Old (the attributed maker, 1920) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of the Jardine Matheson Building on the Bund in Shanghai, circa 1920s-1940s. Record without author,
+  from the archives of the Shanghai historical image website virtualshanghai.net, open through Wikimedia Commons, public domain;
+  source site records: Jardine Matheson Building on the Bund during the Republic of China.
+
+  Jardine Matheson & Co. is one of the oldest British-owned trading companies in China, and its building is an early addition
+  to the Shanghai Bund skyline; in the 1920s and 1930s, Shanghai was the largest city in the Far East, and the images of the
+  Bund buildings record the urb'
+why_here_zh: 《Jardine Matheson Building The Bund Old》（作者不详（源站未著录），1920）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jardine Matheson Building The Bund Old (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jardine Matheson Building The Bund Old，作者不详（源站未著录）
+- 年代/地区：1920，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jardine Matheson Building The Bund Old — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jardine_Matheson_Building_The_Bund_Old_Pic.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jardine Matheson Building The Bund Old](https://photo20c.chenhua.net/photos/1920s/auto-7c8c9aae-642231db.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the China sequence, Jardine Matheson Building The Bund Old (the 
 
 ## English
 
-Dated around 1920 and attributed to the attributed maker, Jardine Matheson Building The Bund Old uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Jardine Matheson Building The Bund Old (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Jardine Matheson Building on the Bund in Shanghai, circa 1920s-1940s. Record without author, from the archives of the Shanghai historical image website virtualshanghai.net, open through Wikimedia Commons, public domain; source site records: Jardine Matheson Building on the Bund during the Republic of China.
+Jardine Matheson & Co. is one of the oldest British-owned trading companies in China, and its building is an early addition to the Shanghai Bund skyline; in the 1920s and 1930s, Shanghai was the largest city in the Far East, and the images of the Bund buildings record the urban space of colonial commercial capital. This photo belongs to the public archive of images of Shanghai during the Republic of China - the history of one building is the economic history of half the city.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the relationship between the building facade and the street scale: the juxtaposition of Western classical facades and Asian city streets illustrates the particularity of the Bund as a concession space - the photo captures a building, which is also the historical stratum of a semi-colonial city; pay attention to the transportation and pedestrians on the street, that was daily life in Shanghai in the 1920s.

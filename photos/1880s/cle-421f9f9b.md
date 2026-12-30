@@ -72,12 +72,42 @@ note: '一张 1886 年的纪实照片「Maharaja of Rewa and Classmates」：雷
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maharaja of Rewa and Classmates》，作者或署名为Raja Deen Dayal，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1886 by Raja Deen Dayal, Maharaja of Rewa and Classmates belongs to the visual tradition of
-  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo "Maharaja of Rewa and Classmates" from 1886: a photo of the prince of Rewa with his classmates
+  (classmates). Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.19),
+  open to CC0.
+
+  At the end of the 19th century, it was popular for the Indian princes to receive Western education, and the Rewa princes
+  also had experience studying abroad and attending Western schools. The photo of "the prince and his classmates" is therefore
+  a visual record of the modernization of the princes of that era - the photo with the traditional co'
+why_here_zh: 《Maharaja of Rewa and Classmates》（Raja Deen Dayal，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maharaja of Rewa and Classmates，Raja Deen Dayal
+- 年代/地区：1886，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Maharaja of Rewa and Classmates — Raja Deen Dayal'
+- 'Date/region: 1886 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2016.266.19
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maharaja of Rewa and Classmates](https://photo19c.chenhua.net/photos/1880s/cle-421f9f9b-3955aa69.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the transregional contexts sequence, Maharaja of Rewa and Classm
 
 ## English
 
-Created around 1886 by Raja Deen Dayal, Maharaja of Rewa and Classmates belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Maharaja of Rewa and Classmates (Raja Deen Dayal, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo "Maharaja of Rewa and Classmates" from 1886: a photo of the prince of Rewa with his classmates (classmates). Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2016.266.19), open to CC0.
+At the end of the 19th century, it was popular for the Indian princes to receive Western education, and the Rewa princes also had experience studying abroad and attending Western schools. The photo of "the prince and his classmates" is therefore a visual record of the modernization of the princes of that era - the photo with the traditional courtiers constitutes two sides, one facing the past and the other facing the future. In Deen Dayal's 1886 group photoshoot for the Rewa court, this frame appears in the same album as a group photo of classmates. When looking at this photo, first compare the clothes of the prince and his classmates: Western education and local royal status are in the same frame, and the difference in clothes is the juxtaposition of the two timelines; then look at whose position in the queue has been given up - equality among classmates coexists with the hierarchy of royal power. The difference in clothing is the juxtaposition of two timelines—the hierarchy of royal power and the equality among classmates coexisting in the same frame.

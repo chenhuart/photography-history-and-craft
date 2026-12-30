@@ -80,12 +80,42 @@ note: '一帧约 1869 年的纪实影像：《第一条横贯大陆铁路》。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First Transcontinental Rail》，作者或署名为作者不详（源站未著录），年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: First Transcontinental Rail (the attributed maker, c. 1869) is a photographic print work from North America,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, First Transcontinental Rail (the attributed maker, 1869) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary image circa 1869: "The First Transcontinental Railroad." Author unknown, released via Wikimedia
+  Commons, public domain. The source recording clearly states the content of the scene: The train in the picture is the Jupiter,
+  carrying Leland Stanford, one of the "Big Four" of the Central Pacific Railroad, and other railroad officials to the Golden
+  Spike Ceremony; there are Indians on the hill overlooking the train.
+
+  On May 10, 1869, the Union Pacific and Central Pacific companies met in Promontory, Utah, and the first transcontinental
+  railroad was completed - the "Jupiter" was the lo'
+why_here_zh: 《First Transcontinental Rail》（作者不详（源站未著录），1869）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: First Transcontinental Rail (作者不详（源站未著录）, 1869) adds a 纪实照片 sample to the 北美 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：First Transcontinental Rail，作者不详（源站未著录）
+- 年代/地区：1869，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: First Transcontinental Rail — 作者不详（源站未著录）'
+- 'Date/region: 1869 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:First_Transcontinental_Rail.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1869, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![First Transcontinental Rail](https://photo19c.chenhua.net/photos/1860s/auto-d1c6b22e-34e60b28.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the North America sequence, First Transcontinental Rail (the att
 
 ## English
 
-First Transcontinental Rail (the attributed maker, c. 1869) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, First Transcontinental Rail (the attributed maker, 1869) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary image circa 1869: "The First Transcontinental Railroad." Author unknown, released via Wikimedia Commons, public domain. The source recording clearly states the content of the scene: The train in the picture is the Jupiter, carrying Leland Stanford, one of the "Big Four" of the Central Pacific Railroad, and other railroad officials to the Golden Spike Ceremony; there are Indians on the hill overlooking the train.
+On May 10, 1869, the Union Pacific and Central Pacific companies met in Promontory, Utah, and the first transcontinental railroad was completed - the "Jupiter" was the locomotive of the Central Pacific side. This photo thus frames the protagonists of the ceremony and the bystanders at the same time: the passengers are the owners of the project, and the indigenous residents on the hills are the people whose situation has been changed by the project.
+When looking at this photo, first look for the location of the two trains and the meeting point, and then notice the onlookers on the hillside: the "completed" shot of a railway is always a celebration and a testimony at the same time.
+Supplement: The picture shows the Jupiter train carrying dignitaries to the Golden Spike Ceremony; when watching, first find the location of the train, and then look at the crowd on the hill.

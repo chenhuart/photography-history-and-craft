@@ -82,13 +82,42 @@ note: '一帧 1990 年 4 月 29 日的航天影像：STS-31 乘组在爱德华�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 crew poses on EAFB concrete runway after egressing Discovery》，作者或署名为NASA，年代著录为1990-04-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'STS-31 crew poses on EAFB concrete runway after egressing Discovery by NASA (c. 1990) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-31 crew poses on EAFB concrete runway after egressing Discovery (NASA,
-  1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A space image from April 29, 1990: The STS-31 crew poses for a group photo in front of the Discovery orbiter
+  next to the concrete runway at Edwards Air Force Base, serial number STS031-S-130. The original station records indicate
+  that the five people, from left to right, were Hawley, Bolden Jr., Sullivan, Shriver and McCandless. The mission successfully
+  completed the five-day flight. Record attribution NASA, public domain.
+
+  The group photo after the mission is the traditional ending of aerospace: people, machines, and completed missions are in
+  the same frame. STS-31 launched Hubble into orbit,'
+why_here_zh: 《STS-31 crew poses on EAFB concrete runway after eg》（NASA，1990-04-29）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-31 crew poses on EAFB concrete runway after egressing Discovery (NASA, 1990-04-29) adds a 航天影像 sample to
+  the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-31 crew poses on EAFB concrete runwa，NASA
+- 年代/地区：1990-04-29，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-31 crew poses on EAFB concrete runway after eg — NASA'
+- 'Date/region: 1990-04-29 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-31_crew_poses_on_EAFB_concrete_runway_after_egressing_Discovery.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-29, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-29，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-31 crew poses on EAFB concrete runway after egressing Discovery](https://photo20c.chenhua.net/photos/1990s/auto-3c907fc2-4e0f5174.jpg)
@@ -102,6 +131,7 @@ why_here_en: In the transregional contexts sequence, STS-31 crew poses on EAFB c
 
 ## English
 
-STS-31 crew poses on EAFB concrete runway after egressing Discovery by NASA (c. 1990) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, STS-31 crew poses on EAFB concrete runway after egressing Discovery (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from April 29, 1990: The STS-31 crew poses for a group photo in front of the Discovery orbiter next to the concrete runway at Edwards Air Force Base, serial number STS031-S-130. The original station records indicate that the five people, from left to right, were Hawley, Bolden Jr., Sullivan, Shriver and McCandless. The mission successfully completed the five-day flight. Record attribution NASA, public domain.
+The group photo after the mission is the traditional ending of aerospace: people, machines, and completed missions are in the same frame. STS-31 launched Hubble into orbit, and two of the five astronauts would perform extravehicular activities, and one would later become NASA administrator - but this image is just an ordinary group photo after a safe landing: runway, orbiter, five smiling faces.
+When looking at this group photo, first look for the Discovery behind it: the thermal glazed tiles and tires of the fuselage - a machine that has flown by must become "flyable" again after landing.
+Supplement: In the picture, five people stand side by side, and the Discovery tires and fuselage thermal glazing tiles behind them are clear; frame number STS031-S-130, from NASA archive images.

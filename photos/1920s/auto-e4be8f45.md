@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d28》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by File URL IIIF manifest Catalog record, Children on stairway portrait, Toledo, Ohio
-  (approximately 1920) - DPLA - 046d2889890dcec7 belongs to the visual tradition of North America and is rendered in photographic
-  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d28
-  (File URL IIIF manifest Catalog record, 1920) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A group photo circa 1920: a group portrait of children on the stairs in Toledo, Ohio, USA. The source website
+  records it as "Children on stairway portrait". The keywords include "clothing", "stairway" and "group portrait", and indicates
+  that the period is 1900-1920s. Image circulated through the Digital Public Library (DPLA) catalogue, recorded as unattributed,
+  released through Wikimedia Commons, and in the public domain.
+
+  The picture uses the stairs as the composition skeleton: the children are in their respective places due to the height difference,
+  with neat clothes and postures; the stairs'
+why_here_zh: 《Children on stairway portrait, Toledo, Ohio (appro》（File URL IIIF manifest Catal，1920）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPL (File URL IIIF manifest Catalog reco,
+  1920) adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Children on stairway portrait, Toledo, O，File URL IIIF manifest Catalog
+- 年代/地区：1920，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Children on stairway portrait, Toledo, Ohio (appro — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1920 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Children_on_stairway_portrait,_Toledo,_Ohio_(approximately_1920)_-_DPLA_-_046d2889890dcec74d5e811ba59ee305.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec74d5e811ba59ee305](https://photo20c.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the North America sequence, Children on stairway portrait, Toled
 
 ## English
 
-Created around 1920 by File URL IIIF manifest Catalog record, Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec7 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d28 (File URL IIIF manifest Catalog record, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A group photo circa 1920: a group portrait of children on the stairs in Toledo, Ohio, USA. The source website records it as "Children on stairway portrait". The keywords include "clothing", "stairway" and "group portrait", and indicates that the period is 1900-1920s. Image circulated through the Digital Public Library (DPLA) catalogue, recorded as unattributed, released through Wikimedia Commons, and in the public domain.
+The picture uses the stairs as the composition skeleton: the children are in their respective places due to the height difference, with neat clothes and postures; the stairs are a common prop for group photography, because the height difference allows each child to have a face, so the arrangement is naturally established.
+In the 1920s, most photos of children in small and medium-sized cities in the United States were taken in studios or schools, with stairs being a commonly used composition prop. DPLA collects and searches digital collections from various places. Such photos are the regular cells of local images—no events, just daily organization.
+When looking at this photo, first count the children and the steps - the order of the group portrait is hidden in the position arrangement of who is higher and who is lower; the neatness of clothing and the unity of posture were the standard language of children's photography in that era.

@@ -84,12 +84,42 @@ note: '一帧 2012 年 10 月的影像：好奇号火星车以火星手持透镜
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《PIA16239 High-Resolution Self-Portrait》，作者或署名为NASA，年代著录为2012。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'PIA16239 High-Resolution Self-Portrait by NASA (c. 2012) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2012，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, PIA16239 High-Resolution Self-Portrait (NASA, 2012) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from October 2012: a high-resolution self-portrait taken by the Curiosity rover with the Mars Handheld
+  Lens Imager (MAHLI). The source station recorded Mars Sol Day 84 (October 31, 2012). A color self-portrait composed of 55
+  frames of high-resolution images. The location is the "Rocknest" of Gale Crater - the mission''s first scoop sampling site.
+  The record is signed. NASA/JPL-Caltech/Malvern Space Science System (with derivative processing for color correction and
+  distortion correction), public domain.
+
+  55 frames are combined into a selfie, which is a "level of detail" record: MAHLI is'
+why_here_zh: 《PIA16239 High-Resolution Self-Portrait》（NASA，2012）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: PIA16239 High-Resolution Self-Portrait (NASA, 2012) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：PIA16239 High-Resolution Self-Portrait，NASA
+- 年代/地区：2012，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: PIA16239 High-Resolution Self-Portrait — NASA'
+- 'Date/region: 2012 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2012, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2012，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![PIA16239 High-Resolution Self-Portrait](https://photo21c.chenhua.net/photos/2010s/auto-e237a73d-b9fc1eab.jpg)
@@ -104,6 +134,7 @@ Rocknest 采样是好奇号任务的首次土壤取样，自拍中的机械臂�
 
 ## English
 
-PIA16239 High-Resolution Self-Portrait by NASA (c. 2012) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, PIA16239 High-Resolution Self-Portrait (NASA, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from October 2012: a high-resolution self-portrait taken by the Curiosity rover with the Mars Handheld Lens Imager (MAHLI). The source station recorded Mars Sol Day 84 (October 31, 2012). A color self-portrait composed of 55 frames of high-resolution images. The location is the "Rocknest" of Gale Crater - the mission's first scoop sampling site. The record is signed. NASA/JPL-Caltech/Malvern Space Science System (with derivative processing for color correction and distortion correction), public domain.
+55 frames are combined into a selfie, which is a "level of detail" record: MAHLI is a microscope-level camera, and even the scratches on the car body are clear in the selfie. Rocknest is Curiosity's first "large-scale sampling site" - the robotic arm scooped up Martian soil and sent it to the laboratory. This selfie is therefore a commemorative photo of the "first sampling".
+Rocknest sampling is the first soil sampling of the Curiosity mission. The robotic arm bucket and brush in the selfie are the sampling tools - this photo records not only "where you went", but also "what tools you brought."
+When looking at this selfie, first look for the positions of the robotic arm and brush: a brush, a shovel, and a camera—Curiosity’s “hands” are its toolbox.

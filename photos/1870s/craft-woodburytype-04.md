@@ -70,14 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 61a913a79a23d83431075af84c5699566d6466b22ceaf223646d12a3e838fdf0
 description_zh: 本页是一件收录于欧洲图像序列的印刷品文献《Henry Irving woodburytype 肖像》，作者或署名为Unidentified photographer，年代著录为1879 date QS:P571,+1879-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1879 by Unidentified photographer, Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg
-  belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为欧洲序列补充一件印刷品样本，年代著录为1879 date QS:P571,+1879-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg (Unidentified photographer,
-  1879) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An 1879 woodburytype portrait of the actor Sir Henry Irving: recorded attribution Lock & Whitfield studio,
+  photographer unknown, Wellcome Collection (No. Wellcome V0027563), from Wikimedia Commons, licensed CC BY 4.0. The picture
+  shows Irving in costume or formal attire, with a calm expression. He was the most popular stage actor in Victorian England,
+  and his portraits were widely circulated in the Celebrity Gallery series at that time. The mass distribution of celebrity
+  portraits made "stars" a mass consumer product for the first time. The actor''s face and the writer''s face were side by
+  side'
+why_here_zh: 《Henry Irving woodburytype 肖像》（Unidentified photographer，1879 date QS:P571,+1879-00-00T00:00:00Z/9）为欧洲序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg (Unidentified photographer, 1879 date QS:P571,+1879-00-00T00:00:00Z/9)
+  adds a 印刷品 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Henry Irving woodburytype 肖像，Unidentified photographer
+- 年代/地区：1879 date QS:P571,+1879-00-00T00:00:00Z/9，欧洲
+- 媒介/来源：印刷品，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sir Henry Irving. Woodburytype, 1879. Wellcome V00 — Unidentified photographer'
+- 'Date/region: 1879 date QS:P571,+1879-00-00T00:00:00Z/9 — 欧洲'
+- 'Medium/source: 印刷品 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sir_Henry_Irving._Woodburytype,_1879._Wellcome_V0027563.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1879 date QS:P571,+1879-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Henry Irving woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg/1920px-Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -88,6 +114,5 @@ why_here_en: In the Europe sequence, Sir Henry Irving. Woodburytype, 1879. Wellc
 
 ## English
 
-Created around 1879 by Unidentified photographer, Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Sir Henry Irving. Woodburytype, 1879. Wellcome V0027563.jpg (Unidentified photographer, 1879) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1879 woodburytype portrait of the actor Sir Henry Irving: recorded attribution Lock & Whitfield studio, photographer unknown, Wellcome Collection (No. Wellcome V0027563), from Wikimedia Commons, licensed CC BY 4.0. The picture shows Irving in costume or formal attire, with a calm expression. He was the most popular stage actor in Victorian England, and his portraits were widely circulated in the Celebrity Gallery series at that time. The mass distribution of celebrity portraits made "stars" a mass consumer product for the first time. The actor's face and the writer's face were side by side on the shelves of the same series. Lock & Whitfield is the largest woodburytype studio in the UK, specializing in the plate making and distribution of celebrity portraits: turning photos of actors, writers, and scientists into prints in batches, which is equivalent to the "celebrity poster industry" in the 19th century; woodburytype uses gelatin relief transfer ink, with continuous tones and no dots, which is most suitable for replicating large portraits with rich tones.
+In this portrait, we first look at the facial tones: the transition from bright forehead to dark side face is grainless - continuous tone is the signature of woodburytype; then look at the posture - the stage actor's camera awareness.

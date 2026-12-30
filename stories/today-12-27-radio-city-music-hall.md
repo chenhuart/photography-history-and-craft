@@ -44,6 +44,9 @@ chapters:
     caption: 无线电城音乐厅 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 无线电城音乐厅（英语：Radio City Music Hall）位于美国纽约州纽约市的第六大道上。 1932年12月27日启用，是托尼奖颁奖礼的举行地点，在1997年开始成为托尼奖的永久举行地。

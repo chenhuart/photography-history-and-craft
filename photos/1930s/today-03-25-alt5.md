@@ -48,12 +48,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: d765ede536ed4928e058917df75a1a9e2b96fcb8fcb6a757b8b9049045e00a14
 description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 5》，作者或署名为作者不详（源站未著录），年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1934 and attributed to the attributed maker, 纽约三角内衣工厂火灾 · 影像 5 uses photography to address selected
-  themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1934-03-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像 5 (the attributed maker, 1934) serves as a photography example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
+  theme: Another historical clue from the same day.
+
+  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
+  the file name, it is an image record of the Triangle Shirtwaist Factory fire on March 25 - 1911 (Image of Triangle Shirtwaist
+  Factory fire on March 25 - 1911); the author of the record is unknown, source is Wikimedia Commons, public domain.
+
+  The image is directly related to the subject and has the same date: the file name'
+why_here_zh: 《纽约三角内衣工厂火灾 · 影像 5》（作者不详（源站未著录），1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 纽约三角内衣工厂火灾 · 影像 5 (作者不详（源站未著录）, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：纽约三角内衣工厂火灾 · 影像 5，作者不详（源站未著录）
+- 年代/地区：1934-03-25，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 纽约三角内衣工厂火灾 · 影像 5 — 作者不详（源站未著录）'
+- 'Date/region: 1934-03-25 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -78,6 +107,14 @@ why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像
 
 ## English
 
-Dated around 1934 and attributed to the attributed maker, 纽约三角内衣工厂火灾 · 影像 5 uses photography to address selected themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is an image record of the Triangle Shirtwaist Factory fire on March 25 - 1911 (Image of Triangle Shirtwaist Factory fire on March 25 - 1911); the author of the record is unknown, source is Wikimedia Commons, public domain.
+The image is directly related to the subject and has the same date: the file name directly marks the date and location of the fire - this photo records the scene or aftermath of the Triangle Fire on March 25, 1911; it is the same date as the subject anchor and is a core image record of the fire event.
+When looking at the photos, first look for the building and the scene: the fire scene of the Asch Building - what the eight-story factory building looked like in 1911; this photo, together with the fire truck and body photos of the same theme, constitute multiple links of the fire archive - the scene, rescue, and aftermath; juxtaposing the three photos, there is a complete visual narrative of March 25, 1911. The value of the fire archives lies in these multiple perspectives: no single file is complete, and together they provide a complete testimony of the disaster.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is an image record of the Triangle Shirtwaist Factory fire on March 25 - 1911 (Image of Triangle Shirtwaist Factory fire on March 25 - 1911); the author of the record is unknown, source is Wikimedia Commons, public domain.
+The image is directly related to the subject and has the same date: the file name directly marks the date and location of the fire - this photo records the scene or aftermath of the Triangle Fire on March 25, 1911; it is the same date as the subject anchor and is a core image record of the fire event.
 
-In the the world sequence, 纽约三角内衣工厂火灾 · 影像 5 (the attributed maker, 1934) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+When looking at the photos, first look for the building and the scene: the fire scene of the Asch Building - what the eight-story factory building looked like in 1911; this photo, together with the fire truck and body photos of the same theme, constitute multiple links of the fire archive - the scene, rescue, and aftermath; juxtaposing the three photos, there is a complete visual narrative of March 25, 1911. The value of the fire archives lies in these multiple perspectives: no single file is complete, and together they provide a complete testimony of the disaster.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is an image record of the Triangle Shirtwaist Factory fire on March 25 - 1911 (Image of Triangle Shirtwaist Factory fire on March 25 - 1911); the author of the record is unknown, source is Wikimedia Commons, public domain.
+The image is directly related to the subject and has the same date: the file name directly marks the date and location of the fire - this photo records the scene or aftermath of the Triangle Fire on March 25, 1911; it is the same date as the subject anchor and is a core image record of the fire event.
+When looking at the photos, first look for the building and the scene: the fire scene of the Asch Building - what the eight-story factory building looked like in 1911; this photo, together with the fire truck and body photos of the same theme, constitute multiple links of the fire archive - the scene, rescue, and aftermath; juxtaposing the three photos, there is a complete visual narrative of March 25, 1911. The value of the fire archives lies in this multi-angle view: no one picture alone is complete, and together they are a complete testimony of the disaster - the images of March 25, 1911, thus becoming an early model of disaster photojournalism in the United States.

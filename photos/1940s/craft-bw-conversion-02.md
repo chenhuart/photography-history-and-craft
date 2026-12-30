@@ -68,13 +68,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 45a1ad2ab80b519b79d84d7154535938c1198cd8fd38c43c5b5ca6491012a2ec
 description_zh: 本页是一件收录于北美图像序列的摄影文献《亚当斯：农工与威廉姆森山》，作者或署名为Ansel Adams，年代著录为1943 date QS:P571,+1943-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, c. 1943) is a photography work from North
-  America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of
-  the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1943 date QS:P571,+1943-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, 1943) serves as
-  a photography example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'An Ansel Adams 1943 black and white photograph of farmworkers and Mount Williamson: Record source Wikimedia
+  Commons, public domain. The picture shows agricultural and industrial scenes at the foot of Mount Williamson in the Sierra
+  Nevada Mountains - Adams shot a large number of agricultural and labor images for the Farm Security Administration (FSA''s
+  visual archive extension) and personal projects in the 1940s; the conversion from color scenes to black and white tones
+  is essentially a weighted reorganization of red, green and blue channels: green vegetation darkens in black and white, red
+  and'
+why_here_zh: 《亚当斯：农工与威廉姆森山》（Ansel Adams，1943 date QS:P571,+1943-00-00T00:00:00Z/9）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, 1943 date QS:P571,+1943-00-00T00:00:00Z/9) adds
+  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：亚当斯：农工与威廉姆森山，Ansel Adams
+- 年代/地区：1943 date QS:P571,+1943-00-00T00:00:00Z/9，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ansel Adams - Farm workers and Mt. Williamson.jpg — Ansel Adams'
+- 'Date/region: 1943 date QS:P571,+1943-00-00T00:00:00Z/9 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1943 date QS:P571,+1943-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +113,5 @@ why_here_en: In the North America sequence, Ansel Adams - Farm workers and Mt. W
 
 ## English
 
-Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, c. 1943) is a photography work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Ansel Adams - Farm workers and Mt. Williamson.jpg (Ansel Adams, 1943) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An Ansel Adams 1943 black and white photograph of farmworkers and Mount Williamson: Record source Wikimedia Commons, public domain. The picture shows agricultural and industrial scenes at the foot of Mount Williamson in the Sierra Nevada Mountains - Adams shot a large number of agricultural and labor images for the Farm Security Administration (FSA's visual archive extension) and personal projects in the 1940s; the conversion from color scenes to black and white tones is essentially a weighted reorganization of red, green and blue channels: green vegetation darkens in black and white, red and yellow warm colors become brighter, and the filter and channel weights determine "what becomes brighter and what becomes darker." Black and white does not remove color, but redistributes tones: when a color scene is converted to black and white, the red mirror darkens the sky, the yellow mirror brightens the skin, and the green mirror spreads the vegetation - the filter determines which color becomes brighter and which darkens. Adams' zone exposure method pushed black and white tonal grading to the extreme: it was divided into ten zones from pure black to pure white, and each zone had an independent exposure and development strategy.
+In this photo, first look at the proportion of the figure and the mountain - the sense of scale of labor; then look at the tone of the sky - direct evidence of the choice of filter.

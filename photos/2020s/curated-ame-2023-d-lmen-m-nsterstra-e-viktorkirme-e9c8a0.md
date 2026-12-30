@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 6 October 2023, 19:24
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Dülmen, Münsterstraße, Viktorkirmes, Riesenrad -- 2023 -- 9053 (kreativ)
+  description: Photo art based on a photo of the Viktorkirmes ( Ferris wheel “Columbia Rad” on Münsterstraße, corner Coesfelder
+    Straße) in Dülmen , North Rhine-Westphalia , Germany The original shot used the creative technique of intentional camera
+    moveme
 ---
 
 ## 中文

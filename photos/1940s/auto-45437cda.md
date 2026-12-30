@@ -81,12 +81,42 @@ note: '一张 1945 年 11 月 21 日的东京纪实照片：战后的东京街�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Tokyo street stal 1945 SLNSW FL9537650》，作者或署名为Ray Olson，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1945 and attributed to Ray Olson, Tokyo street stal 1945 SLNSW FL9537650 uses photographic print
-  to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Tokyo on November 21, 1945: On the streets of post-war Tokyo, a street stall opened
+  next to the ruins. The record is signed by Ray Olson and is a silver halide film negative (vintage film negative). It belongs
+  to the collection of the State Library of New South Wales and is open to the public domain through Wikimedia Commons.
+
+  The formal supply system has not yet been restored, and street businesses maintain the daily operations of the city. In
+  Tokyo at the end of 1945, black markets and roadside stalls were the true form of the urban economy in the early days of
+  the war.'
+why_here_zh: 《Tokyo street stal 1945 SLNSW FL9537650》（Ray Olson，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Tokyo street stal 1945 SLNSW FL9537650，Ray Olson
+- 年代/地区：1945，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Tokyo street stal 1945 SLNSW FL9537650 — Ray Olson'
+- 'Date/region: 1945 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tokyo_street_stal_1945_SLNSW_FL9537650.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Tokyo street stal 1945 SLNSW FL9537650](https://photo20c.chenhua.net/photos/1940s/auto-45437cda-872193bf.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the East Asia sequence, Tokyo street stal 1945 SLNSW FL9537650 (
 
 ## English
 
-Dated around 1945 and attributed to Ray Olson, Tokyo street stal 1945 SLNSW FL9537650 uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the East Asia sequence, Tokyo street stal 1945 SLNSW FL9537650 (Ray Olson, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Tokyo on November 21, 1945: On the streets of post-war Tokyo, a street stall opened next to the ruins. The record is signed by Ray Olson and is a silver halide film negative (vintage film negative). It belongs to the collection of the State Library of New South Wales and is open to the public domain through Wikimedia Commons.
+The formal supply system has not yet been restored, and street businesses maintain the daily operations of the city. In Tokyo at the end of 1945, black markets and roadside stalls were the true form of the urban economy in the early days of the war. Olson's photos of Tokyo are included in the Australian library system and are among the video records of the Allied occupation period after the war. Olson archived them as negatives: the camera focuses not only on the ruins, but also on the life that has reopened around the ruins - recovery begins on the streets, and the smoke of fireworks is the first thing to come back.
+When looking at this photo, first look at the stalls and the background: how the simplicity of the stalls and the dilapidation of the street scene are in the same frame - a city that was flattened by bombs first resurrected from roadside stalls - livelihoods are restored faster than the ruins - livelihoods are restored before the ruins.

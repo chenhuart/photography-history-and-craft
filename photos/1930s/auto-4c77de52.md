@@ -85,14 +85,44 @@ note: '一张约 1930 年的昆士兰纪实照片：装满甘蔗的蒸汽火车�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1930 by the attributed maker, Steam train loaded with sugar cane at a station in Queensland,
-  ca. 1930 (nla.obj-162139726 belongs to the visual tradition of Oceania and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj (the
-  attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A Queensland documentary photo circa 1930: A steam train loaded with sugar cane at a station. Image from
+  the collection of the National Library of Australia (nla.obj-162139726-1, catalog number 6296446). Unattributed record,
+  circa 1930, public domain via Wikimedia Commons.
+
+  The main part of the picture is a steam locomotive and a sugar cane wagon: wagons loaded with sugar cane, station facilities
+  and possible loading and unloading scenes; sugar cane transportation is a seasonal event in Queensland''s sugar industry,
+  and trains are therefore the blood vessels of the agricultural economy.
+
+  About 19'
+why_here_zh: 《Steam train loaded with sugar cane at a station in》（作者不详（源站未著录），1930）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Steam train loaded with sugar cane at a station in Queensland, ca. 193 (作者不详（源站未著录）, 1930) adds a 纪实照片 sample
+  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Steam train loaded with sugar cane at a ，作者不详（源站未著录）
+- 年代/地区：1930，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Steam train loaded with sugar cane at a station in — 作者不详（源站未著录）'
+- 'Date/region: 1930 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Steam_train_loaded_with_sugar_cane_at_a_station_in_Queensland,_ca._1930_(nla.obj-162139726-1).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726-1)](https://photo20c.chenhua.net/photos/1930s/auto-4c77de52-0511115f.jpg)
@@ -107,6 +137,7 @@ why_here_en: In the Oceania sequence, Steam train loaded with sugar cane at a st
 
 ## English
 
-Created around 1930 by the attributed maker, Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj-162139726 belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Oceania sequence, Steam train loaded with sugar cane at a station in Queensland, ca. 1930 (nla.obj (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Queensland documentary photo circa 1930: A steam train loaded with sugar cane at a station. Image from the collection of the National Library of Australia (nla.obj-162139726-1, catalog number 6296446). Unattributed record, circa 1930, public domain via Wikimedia Commons.
+The main part of the picture is a steam locomotive and a sugar cane wagon: wagons loaded with sugar cane, station facilities and possible loading and unloading scenes; sugar cane transportation is a seasonal event in Queensland's sugar industry, and trains are therefore the blood vessels of the agricultural economy.
+About 1930 Queensland's sugar cane cultivation and sugar industry relied on seasonal railway transportation, and sugar trains during harvest season were a regular subject of local news; the collection of the National Library makes this photo an archive of economic history - the sugar train records the coupling of agriculture and transportation.
+When looking at this photo, first look for the shape of the sugar cane piles and the type of wagons - physical evidence of seasonal transportation; the sugar cane mountain in the photo is a visualization of Queensland's sugar industry economy.

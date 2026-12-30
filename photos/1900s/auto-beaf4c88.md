@@ -79,13 +79,42 @@ note: '一张 1900 至 1910 年间的印刷影像：纽约贫民窟的院子（y
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《New York, N.Y., yard of tenement》，作者或署名为Detroit Publishing Co., publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'New York, N.Y., yard of tenement by Detroit Publishing Co., publisher (c. 1900) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A printed image from 1900 to 1910: a yard of tenement in New York. Attribution of record to Detroit Publishing
+  Co. (Publisher), Library of Congress, No. det.4a18586, Public domain.
+
+  The source account is brief: New York, slum yard. The Detroit Publishing Company was one of the largest photographic publishers
+  in the United States at the turn of the century, and its postcards and photo cards brought urban landscapes to the public;
+  images of New York''s tenements - made famous by Jacob Reese''s How the Other Half Live - were visual evidence of the social
+  reforms of the Progressive Era. When looking'
+why_here_zh: 《New York, N.Y., yard of tenement》（Detroit Publishing Co., publ，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：New York, N.Y., yard of tenement，Detroit Publishing Co., publis
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: New York, N.Y., yard of tenement — Detroit Publishing Co., publisher'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:New_York,_N.Y.,_yard_of_tenement.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![New York, N.Y., yard of tenement](https://photo20c.chenhua.net/photos/1900s/auto-beaf4c88-ad4a472a.png)
@@ -96,6 +125,5 @@ why_here_en: In the North America sequence, New York, N.Y., yard of tenement (De
 
 ## English
 
-New York, N.Y., yard of tenement by Detroit Publishing Co., publisher (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, New York, N.Y., yard of tenement (Detroit Publishing Co., publisher, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A printed image from 1900 to 1910: a yard of tenement in New York. Attribution of record to Detroit Publishing Co. (Publisher), Library of Congress, No. det.4a18586, Public domain.
+The source account is brief: New York, slum yard. The Detroit Publishing Company was one of the largest photographic publishers in the United States at the turn of the century, and its postcards and photo cards brought urban landscapes to the public; images of New York's tenements - made famous by Jacob Reese's How the Other Half Live - were visual evidence of the social reforms of the Progressive Era. When looking at this picture, first pay attention to the crowding level and the activities of the people in the courtyard, and then think about the context of publication and distribution - slum images are both records and social advocacy. Detroit Publishing's photo cards and postcards brought urban landscapes into American homes in bulk, and slum yards were a rare "social issue" subject. Such images were often used as illustrations of reform pamphlets during the Progressive Era, and the images thus took on an argumentative function. Images of slum yards were visual ammunition for social reform during the Progressive Era: the problems of crowding, lighting, and ventilation in the photos were used by reformers to argue for the need for housing legislation. The image here assumes the function of argument, its most underrated use.

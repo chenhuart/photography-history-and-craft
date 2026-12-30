@@ -48,12 +48,40 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: fc7a9ea15b7a0298939c41a9ba4bf4036902a0183fd1b70bf492da9b851c708b
 description_zh: 本页是一件收录于世界图像序列的摄影文献《2011年日本東北地方太平洋近海地震 · 影像 6》，作者或署名为Diego Grez，年代著录为2010-03-11。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 2011年日本東北地方太平洋近海地震 · 影像 6 (Diego Grez, c. 2010) is a photography work from the world, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2010-03-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 6 (Diego Grez, 2010) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons.
+  Second theme: Another historical clue from the same day.
+
+  This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the
+  image does not belong to Japan: inferred from the file name, it was taken on March 11, 2011 in the seaside town of Pichilemu
+  (Pichilemu), Chile. Fishing boats left the coastal road (costanera) for safety - the response scene to the Chilean earthquake
+  and tsunami on February 27, 2010. Credited to Diego Grez, li'
+why_here_zh: 《2011年日本東北地方太平洋近海地震 · 影像 6》（Diego Grez，2010-03-11）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 2011年日本東北地方太平洋近海地震 · 影像 6 (Diego Grez, 2010-03-11) adds a 摄影 sample to the 世界 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：2011年日本東北地方太平洋近海地震 · 影像 6，Diego Grez
+- 年代/地区：2010-03-11，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 2011年日本東北地方太平洋近海地震 · 影像 6 — Diego Grez'
+- 'Date/region: 2010-03-11 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Boats_left_nearby_the_'costanera'_for_safety_in_Pichilemu,_March_11,_2011.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -90,6 +118,21 @@ why_here_en: In the the world sequence, 2011年日本東北地方太平洋近海
 
 ## English
 
-2011年日本東北地方太平洋近海地震 · 影像 6 (Diego Grez, c. 2010) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Historical images related to the "2011 Tohoku Japan Pacific Offshore Earthquake". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the image does not belong to Japan: inferred from the file name, it was taken on March 11, 2011 in the seaside town of Pichilemu (Pichilemu), Chile. Fishing boats left the coastal road (costanera) for safety - the response scene to the Chilean earthquake and tsunami on February 27, 2010. Credited to Diego Grez, licensed under CC BY-SA 3.0.
+The relationship between the two is "two disasters on the same day": a 9.0-magnitude earthquake in Japan triggered a tsunami on March 11, 2011; on the same day, fishing boats in coastal towns in Chile were also taking refuge - but the Chilean tsunami occurred on February 27, 2010. This picture records that disaster and has nothing to do with the Japanese earthquake. The background images of the same period are honestly collected as "Tsunami Response".
+Looking at this picture, first look for the fishing boats and the coastline: fishermen drag their boats away from the coast, which is the oldest rule of thumb for tsunamis - the two major tsunamis taught the residents of both places the same sentence.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the image does not belong to Japan: inferred from the file name, it was taken on March 11, 2011 in the seaside town of Pichilemu (Pichilemu), Chile. Fishing boats left the coastal road (costanera) for safety - the response scene to the Chilean earthquake and tsunami on February 27, 2010. Credited to Diego Grez, licensed under CC BY-SA 3.0.
 
-In the the world sequence, 2011年日本東北地方太平洋近海地震 · 影像 6 (Diego Grez, 2010) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+The relationship between the two is "two disasters on the same day": a 9.0-magnitude earthquake in Japan triggered a tsunami on March 11, 2011; on the same day, fishing boats in coastal towns in Chile were also taking refuge - but the Chilean tsunami occurred on February 27, 2010. This picture records that disaster and has nothing to do with the Japanese earthquake. The background images of the same period are honestly collected as "Tsunami Response".
+Looking at this picture, first look for the fishing boats and the coastline: fishermen drag their boats away from the coast, which is the oldest rule of thumb for tsunamis - the two major tsunamis taught the residents of both places the same sentence.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the image does not belong to Japan: inferred from the file name, it was taken on March 11, 2011 in the seaside town of Pichilemu (Pichilemu), Chile. Fishing boats left the coastal road (costanera) for safety - the response scene to the Chilean earthquake and tsunami on February 27, 2010. Credited to Diego Grez, licensed under CC BY-SA 3.0.
+The relationship between the two is "two disasters on the same day": a 9.0-magnitude earthquake in Japan triggered a tsunami on March 11, 2011; on the same day, fishing boats in coastal towns in Chile were also taking refuge - but the Chilean tsunami occurred on February 27, 2010. This picture records that disaster and has nothing to do with the Japanese earthquake. The background images of the same period are honestly collected as "Tsunami Response".
+Looking at this picture, first look for the fishing boats and the coastline: fishermen drag their boats away from the coast, which is the oldest rule of thumb for tsunamis - the two major tsunamis taught the residents of both places the same sentence.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the image does not belong to Japan: inferred from the file name, it was taken on March 11, 2011 in the seaside town of Pichilemu (Pichilemu), Chile. Fishing boats left the coastal road (costanera) for safety - the response scene to the Chilean earthquake and tsunami on February 27, 2010. Credited to Diego Grez, licensed under CC BY-SA 3.0.
+
+The relationship between the two is "two disasters on the same day": a 9.0-magnitude earthquake in Japan triggered a tsunami on March 11, 2011; on the same day, fishing boats in coastal towns in Chile were also taking refuge - but the Chilean tsunami occurred on February 27, 2010. This picture records that disaster and has nothing to do with the Japanese earthquake. The background images of the same period are honestly collected as "Tsunami Response".
+Looking at this picture, first look for the fishing boats and the coastline: fishermen drag their boats away from the coast, which is the oldest rule of thumb for tsunamis - the two major tsunamis taught the residents of both places the same sentence.
+This is a historical image related to the theme anchor 2010-03-11 "2011 Tohoku Japan Pacific Offshore Earthquake", but the image does not belong to Japan: inferred from the file name, it was taken on March 11, 2011 in the seaside town of Pichilemu (Pichilemu), Chile. Fishing boats left the coastal road (costanera) for safety - the response scene to the Chilean earthquake and tsunami on February 27, 2010. Credited to Diego Grez, licensed under CC BY-SA 3.0.
+The relationship between the two is "two disasters on the same day": a 9.0-magnitude earthquake in Japan triggered a tsunami on March 11, 2011; on the same day, fishing boats in coastal towns in Chile were also taking refuge - but the Chilean tsunami occurred on February 27, 2010. This picture records that disaster and has nothing to do with the Japanese earthquake. The background images of the same period are honestly collected as "Tsunami Response".
+When looking at this picture, first look for the fishing boats and the coastline: fishermen dragging their boats away from the coast is the oldest rule of thumb for tsunamis. The two major tsunamis taught the residents of both places the same sentence: The value of danger-avoidance photos lies in the universality of "experience" they record - experience spans oceans and languages.

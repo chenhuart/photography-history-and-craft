@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fc77de81ccd3d54f64d196587667e72ef5a40ec6a2ceb5fdb94ea3389d42c2ad
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《SD 卡读卡器》，作者或署名为Dineshkumar Nallaveerappan，年代著录为2022-01-07 21:26:30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'SD card reader.jpg by Dineshkumar Nallaveerappan (c. 2022) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2022-01-07 21:26:30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, SD card reader.jpg (Dineshkumar Nallaveerappan, 2022) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on the evening of January 7, 2022: SD card reader, photographed by Dineshkumar Nallaveerappan,
+  licensed under CC BY-SA 4.0; the title of the source site is "SD Card Reader".
+
+  The original note is read as "transfer station in the import process": speed determines efficiency - RAW files are large,
+  and card readers and interface bandwidth are frequent bottlenecks. The first lesson of the RAW workflow is to import: memory
+  card, card reader, computer interface. The bandwidth of each link determines the efficiency; the frames in the card cannot
+  be deleted before the backup is completed.'
+why_here_zh: 《SD 卡读卡器》（Dineshkumar Nallaveerappan，2022-01-07 21:26:30）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: SD card reader.jpg (Dineshkumar Nallaveerappan, 2022-01-07 21:26:30) adds a 彩色照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：SD 卡读卡器，Dineshkumar Nallaveerappan
+- 年代/地区：2022-01-07 21:26:30，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: SD card reader.jpg — Dineshkumar Nallaveerappan'
+- 'Date/region: 2022-01-07 21:26:30 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:SD_card_reader.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2022-01-07 21:26:30, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the transregional contexts sequence, SD card reader.jpg (Dineshk
 
 ## English
 
-SD card reader.jpg by Dineshkumar Nallaveerappan (c. 2022) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, SD card reader.jpg (Dineshkumar Nallaveerappan, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the evening of January 7, 2022: SD card reader, photographed by Dineshkumar Nallaveerappan, licensed under CC BY-SA 4.0; the title of the source site is "SD Card Reader".
+The original note is read as "transfer station in the import process": speed determines efficiency - RAW files are large, and card readers and interface bandwidth are frequent bottlenecks. The first lesson of the RAW workflow is to import: memory card, card reader, computer interface. The bandwidth of each link determines the efficiency; the frames in the card cannot be deleted before the backup is completed. Although the card reader is small, it is the most overlooked part of the import link.
+When looking at the import, check the bandwidth first: card reader, interface, hard disk, each link determines the RAW warehousing speed - before the backup is completed, no frame in the card can be deleted. This is the iron law of the import process; the card reader is the most easily overlooked link in the chain - its bandwidth directly determines the RAW warehousing speed. If it is slower, the entire process will be delayed.
+The interface and body shape of the card reader are clearly visible in the picture - the most easily overlooked link in the import chain, and its physical form is directly recorded.

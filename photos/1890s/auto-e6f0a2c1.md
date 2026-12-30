@@ -83,14 +83,42 @@ note: '一张约 1900 年的照片：「Taj Mahal, Agra, India」——印度阿
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Taj Mahal, Agra, India, ca. 1900》，作者或署名为Detroit Publishing Co., under license fr，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by Detroit Publishing Co., under license from Photogl, Taj Mahal, Agra, India, ca. 1900
-  belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under license fr, 1890)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph from around 1900: "Taj Mahal, Agra, India" - the Taj Mahal in Agra, India. Record attributed
+  to Detroit Publishing Co., printed with permission from Photoglob, Zurich, open via Wikimedia Commons, public domain; source
+  cited and given Library of Congress number cph.3g03582.
+
+  The Taj Mahal is a mausoleum built by Mughal Emperor Shah Jahan in memory of his deceased queen. The white marble mausoleum
+  and four minarets form a symmetrical classic composition. It has been one of the most photographed buildings in British
+  India since the 19th century. The cooperation between Detroit Publish'
+why_here_zh: 《Taj Mahal, Agra, India, ca. 1900》（Detroit Publishing Co., unde，1890）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under licen, 1890) adds a 纪实照片 sample to the 南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Taj Mahal, Agra, India, ca. 1900，Detroit Publishing Co., under '
+- 年代/地区：1890，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Taj Mahal, Agra, India, ca. 1900 — Detroit Publishing Co., under licen'
+- 'Date/region: 1890 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India,_ca._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Taj Mahal, Agra, India, ca. 1900](https://photo19c.chenhua.net/photos/1890s/auto-e6f0a2c1-3ca17813.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the South Asia sequence, Taj Mahal, Agra, India, ca. 1900 (Detro
 
 ## English
 
-Created around 1890 by Detroit Publishing Co., under license from Photogl, Taj Mahal, Agra, India, ca. 1900 belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Taj Mahal, Agra, India, ca. 1900 (Detroit Publishing Co., under license fr, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from around 1900: "Taj Mahal, Agra, India" - the Taj Mahal in Agra, India. Record attributed to Detroit Publishing Co., printed with permission from Photoglob, Zurich, open via Wikimedia Commons, public domain; source cited and given Library of Congress number cph.3g03582.
+The Taj Mahal is a mausoleum built by Mughal Emperor Shah Jahan in memory of his deceased queen. The white marble mausoleum and four minarets form a symmetrical classic composition. It has been one of the most photographed buildings in British India since the 19th century. The cooperation between Detroit Publishing Company and Photoglob was the largest color photo publishing project in the United States at the end of the century: Photoglob's lithography color process was used to make postcards and pictures of world famous places for mass distribution. This Taj Mahal is the product of this project - the "early global image" of world heritage, which was largely shaped by this type of publication.
+When looking at this photo, first look for the viewing angle: the symmetrical composition of the front facade is the standard posture for photos of the Taj Mahal, and then pay attention to the proportions of the water, walking trails and mausoleum - the scenic spots in the postcard era were "staged".

@@ -81,12 +81,42 @@ note: '一张 1908 年的黑白纪实照片：西弗吉尼亚州加里（Gary, W
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Child coal miners (1908) crop》，作者或署名为Lewis Wickes Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Child coal miners (1908) crop by Lewis Wickes Hine (c. 1908) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Child coal miners (1908) crop (Lewis Wickes Hine, 1908) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1908 black-and-white documentary photograph of teenage miners in the Gary, W. Va. coal mines, attributed
+  to Lewis Wickes Hine (1874–1940), from the National Child Labor Commission (NCLC) Archives, Library of Congress, public
+  domain. The source records clearly identify themselves: These children are the "drivers and mules" of the mine - the child
+  laborers who pull the mine carts and operate the winches.
+
+  Hine is a name at the intersection of the history of documentary photography and the reform history of the Progressive Era:
+  He was a sociologist by training and took a large number of images o'
+why_here_zh: 《Child coal miners (1908) crop》（Lewis Wickes Hine，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Child coal miners (1908) crop (Lewis Wickes Hine, 1908) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Child coal miners (1908) crop，Lewis Wickes Hine
+- 年代/地区：1908，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Child coal miners (1908) crop — Lewis Wickes Hine'
+- 'Date/region: 1908 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Child_coal_miners_(1908)_crop.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Child coal miners (1908) crop](https://photo20c.chenhua.net/photos/1900s/auto-4b0d11ae-9fa7dfd3.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Child coal miners (1908) cr
 
 ## English
 
-Child coal miners (1908) crop by Lewis Wickes Hine (c. 1908) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Child coal miners (1908) crop (Lewis Wickes Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1908 black-and-white documentary photograph of teenage miners in the Gary, W. Va. coal mines, attributed to Lewis Wickes Hine (1874–1940), from the National Child Labor Commission (NCLC) Archives, Library of Congress, public domain. The source records clearly identify themselves: These children are the "drivers and mules" of the mine - the child laborers who pull the mine carts and operate the winches.
+Hine is a name at the intersection of the history of documentary photography and the reform history of the Progressive Era: He was a sociologist by training and took a large number of images of child labor for the National Committee on Child Labor - using photos to prove the existence of child labor in order to promote child labor legislation. In 1908, he went deep into the Appalachian mining area. These negatives are evidence of Congress's agenda and one of the earliest examples of photography as a social tool. Due to their small size, child laborers in the mines were able to crawl into low tunnels and operate narrow equipment. This detail is the core of institutional criticism - it is not children who need to work, but machines who need children. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the positions of the mine cart, winch and children: child laborers are not the background, they are parts of the machine - this is all Hein has to say.

@@ -55,6 +55,9 @@ chapters:
     caption: 1906 年，旧金山废墟中的士兵。
   - id: auto-f9c5c3c6
     caption: 1906 年，地震后的旧金山唐人街。
+quality_grade: C
+quality_score: 74
+quality_reviewed: '2026-12-30'
 ---
 
 1906 年 4 月 18 日清晨，旧金山发生强烈地震。水管破裂、建筑倒塌，随后的大火燃烧数日，摧毁了市中心大片街区。

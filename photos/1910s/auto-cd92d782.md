@@ -83,14 +83,42 @@ note: '一张约 1915 年的照片：第一次世界大战空战——一艘法�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door》，作者或署名为作者不详（源站未著录），年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1915 and attributed to the attributed maker, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin,
-  Frans luchtschip wordt door een Duits uses photographic print to address selected themes imagery in the visual culture of
-  transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip
-  wordt door (the attributed maker, 1915) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1915: World War I air combat - a French Zeppelin attacked by German aircraft. Recorded without
+  authorship, from the collection of Spaarnestad, Netherlands (no. SFA022802327), open to the public domain via Wikimedia
+  Commons.
+
+  In 1915, airships and aircraft belonged to the air power of both warring parties: airships were used for reconnaissance
+  and bombing, and fighter jets began to undertake interception missions; this photo records the moment when a French airship
+  was attacked by German aircraft, and is a rare type of early air combat image - aerial chase was just a legend in 1915'
+why_here_zh: 《Eerste Wereldoorlog Luchtoorlog Een Franse zeppeli》（作者不详（源站未著录），1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip  (作者不详（源站未著录）, 1915) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Eerste Wereldoorlog Luchtoorlog Een Fran，作者不详（源站未著录）
+- 年代/地区：1915，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Eerste Wereldoorlog Luchtoorlog Een Franse zeppeli — 作者不详（源站未著录）'
+- 'Date/region: 1915 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog_Luchtoorlog_Een_Franse_zeppelin,_Frans_luchtschip_wordt_door_een_Duits,_SFA022802327.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Eerste Wereldoorlog Luchtoorlog Een Fr](https://photo20c.chenhua.net/photos/1910s/auto-cd92d782-a7d03b22.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Eerste Wereldoorlog Luchtoo
 
 ## English
 
-Dated around 1915 and attributed to the attributed maker, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door een Duits uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Eerste Wereldoorlog Luchtoorlog Een Franse zeppelin, Frans luchtschip wordt door (the attributed maker, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1915: World War I air combat - a French Zeppelin attacked by German aircraft. Recorded without authorship, from the collection of Spaarnestad, Netherlands (no. SFA022802327), open to the public domain via Wikimedia Commons.
+In 1915, airships and aircraft belonged to the air power of both warring parties: airships were used for reconnaissance and bombing, and fighter jets began to undertake interception missions; this photo records the moment when a French airship was attacked by German aircraft, and is a rare type of early air combat image - aerial chase was just a legend in 1915, and the photo gave it visual evidence. The source site description is labeled in Dutch with the theme "Air Combat".
+Source: Spaarnestad Picture Collection, Netherlands, public domain. When looking at this photo, first pay attention to the height difference and posture of the two aircraft: the maneuvering position of the aircraft near the airship indicates that the shooting took place during a battle or at a very close distance after the war. The birth of this type of image itself requires luck, because the photographer may also be under attack; the smoke trails or bomb impact points in the picture are clues to determine the status of the battle.

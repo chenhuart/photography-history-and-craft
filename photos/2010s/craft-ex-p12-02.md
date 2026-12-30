@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bfcf4f4e7a1a134d5fb43dc7bf81ac3805ec358a64c15687d5bbb6bfcf85a910
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌面静物》，作者或署名为Ruth Hartnup from Vancouver, Canada，年代著录为2015-03-08 10:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2015 and attributed to Ruth Hartnup from Vancouver, Canada, Still life - various objects on table.jpg
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015-03-08 10:34，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Still life - various objects on table.jpg (Ruth Hartnup from Vancouver,
-  Canada, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A tabletop still life with various objects on the table, taken on March 8, 2015, by Ruth Hartnup from Vancouver,
+  licensed under CC BY 2.0.
+
+  The original note reads this photo as a lighting exercise: a still life of miscellaneous objects on the table - one main
+  item, a few supporting items, and a board, which is the lowest cost configuration for single-light lighting. The minimum
+  lighting arrangement for still life photography is a single lamp on the side, and a reflector to fill in the darkness; the
+  transparency and reflection of the crystal bowl, and the primary and secondary relationship betw'
+why_here_zh: 《桌面静物》（Ruth Hartnup from Vancouver,，2015-03-08 10:34）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Still life - various objects on table.jpg (Ruth Hartnup from Vancouver, Canada, 2015-03-08 10:34) adds a 彩色照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：桌面静物，Ruth Hartnup from Vancouver, C
+- 年代/地区：2015-03-08 10:34，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Still life - various objects on table.jpg — Ruth Hartnup from Vancouver, Canada'
+- 'Date/region: 2015-03-08 10:34 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Still_life_-_various_objects_on_table.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-08 10:34, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Still life - various object
 
 ## English
 
-Dated around 2015 and attributed to Ruth Hartnup from Vancouver, Canada, Still life - various objects on table.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Still life - various objects on table.jpg (Ruth Hartnup from Vancouver, Canada, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A tabletop still life with various objects on the table, taken on March 8, 2015, by Ruth Hartnup from Vancouver, licensed under CC BY 2.0.
+The original note reads this photo as a lighting exercise: a still life of miscellaneous objects on the table - one main item, a few supporting items, and a board, which is the lowest cost configuration for single-light lighting. The minimum lighting arrangement for still life photography is a single lamp on the side, and a reflector to fill in the darkness; the transparency and reflection of the crystal bowl, and the primary and secondary relationship between the clutter on the table are all questions that need to be answered in the lighting arrangement - the main object is the brightest, the foil is the second, and the white space is breathable. Only when the three levels of brightness are arranged can the picture be orderly.
+Still life is an ideal subject for practicing lighting: objects do not move, can be positioned repeatedly, and the results of every adjustment can be seen immediately in the viewfinder.
+Still life is an ideal subject for practicing lighting: objects do not move and can be positioned repeatedly, and the results of every adjustment can be seen immediately in the viewfinder - the main object is the brightest, the foil is the second, and the white space is left for breathability.
+When looking at this still life, first sort it out: find the brightest one, and then see if its brightness is significantly higher than the background - the three-level brightness arrangement is the skeleton of this type of photo.

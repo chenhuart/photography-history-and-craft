@@ -88,14 +88,42 @@ note: '一张约 1890 至 1930 年间的玻璃干版幻灯正片：「De gelaars
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by the attributed maker, Diapositief glaspositief toverlantaarnplaat – reeks 010.975
-  – De gelaarsde kat (4e verz.)  belongs to the visual tradition of transregional contexts and is rendered in photographic
-  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde
-  kat ( (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A glass dry slide slide print from about 1890 to 1930: "De gelaarsde kat" series No. 3. The source record
+  states that the size is 8.5 cm high and 10 cm wide. The original type is a slide slide (diapositief). It is a digital asset
+  collected by the MAS Museum in the Netherlands. The author is unknown. It is open to the public through Wikimedia Commons,
+  CC0.
+
+  "De gelaarsde kat" is the title of "Puss in Boots" - a widely circulated fairy tale. Slide films were the core carrier of
+  family and community entertainment before the popularization of electric lighting: photographers or slide makers photogr'
+why_here_zh: 《Diapositief glaspositief toverlantaarnplaat – reek》（作者不详（源站未著录），1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaa (作者不详（源站未著录）, 1890) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Diapositief glaspositief toverlantaarnpl，作者不详（源站未著录）
+- 年代/地区：1890，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Diapositief glaspositief toverlantaarnplaat – reek — 作者不详（源站未著录）'
+- 'Date/region: 1890 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.975_%E2%80%93_De_gelaarsde_kat_(4e_verz.)_%E2%80%93_nr._3,_asset_aNrhPJgQKhVmLXmTJ8EDx6Wu.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Diapositief glaspositief toverlantaarn](https://photo19c.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg)
@@ -108,6 +136,6 @@ why_here_en: In the transregional contexts sequence, Diapositief glaspositief to
 
 ## English
 
-Created around 1890 by the attributed maker, Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.)  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat ( (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass dry slide slide print from about 1890 to 1930: "De gelaarsde kat" series No. 3. The source record states that the size is 8.5 cm high and 10 cm wide. The original type is a slide slide (diapositief). It is a digital asset collected by the MAS Museum in the Netherlands. The author is unknown. It is open to the public through Wikimedia Commons, CC0.
+"De gelaarsde kat" is the title of "Puss in Boots" - a widely circulated fairy tale. Slide films were the core carrier of family and community entertainment before the popularization of electric lighting: photographers or slide makers photographed the subject matter on a glass dry plate, paired it with a frame, and used a Magic Lantern (slide projector) to project it on a white wall, and the story was told by the light. The fact that fairy tales are made into a complete slide series (labeled No. 3 of the fourth edition) shows that this type of images is an assembly line product, oriented to the market and family entertainment market - before the advent of movies, slides were "moving pictures."
+When looking at this feature film, first pay attention to the texture of the glass and the traces of the frame on the edge: the small piece of glass that can be pinched with your fingers contains an entire fairy tale - before the screen era, the "picture" of the story was this material.

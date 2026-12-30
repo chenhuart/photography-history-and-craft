@@ -78,12 +78,42 @@ note: '一帧约 1860 年的男性肖像照片。记录题名直白：Unknown Ma
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Unknown Male Sitter》，作者或署名为Antoine-Samuel Adam-Salomon，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Unknown Male Sitter (Antoine-Samuel Adam-Salomon, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A male portrait circa 1860. The title of the record is straightforward: Unknown Male Sitter (unidentified
+  male subject). The record is signed by Antoine-Samuel Adam-Salomon (1818–1881, French) - one of the most successful portrait
+  photographers in Paris during the Second Empire, known for his sculptural light manipulation. Currently in the collection
+  of the Cleveland Museum of Art, accession number 1996.356, available under CC0.
+
+  The source site does not include a separate description of the scene; inferring from the category, this is a studio portrait:
+  a bust or bust of the subject, with a pla'
+why_here_zh: 《Unknown Male Sitter》（Antoine-Samuel Adam-Salomon，c. 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Unknown Male Sitter，Antoine-Samuel Adam-Salomon
+- 年代/地区：c. 1860，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Unknown Male Sitter — Antoine-Samuel Adam-Salomon'
+- 'Date/region: c. 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.356
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Unknown Male Sitter](https://photo19c.chenhua.net/photos/1860s/cle-625e8efe-3f9047cf.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Unknown Male Sitter (Antoin
 
 ## English
 
-Unknown Male Sitter (Antoine-Samuel Adam-Salomon, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Unknown Male Sitter (Antoine-Samuel Adam-Salomon, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A male portrait circa 1860. The title of the record is straightforward: Unknown Male Sitter (unidentified male subject). The record is signed by Antoine-Samuel Adam-Salomon (1818–1881, French) - one of the most successful portrait photographers in Paris during the Second Empire, known for his sculptural light manipulation. Currently in the collection of the Cleveland Museum of Art, accession number 1996.356, available under CC0.
+The source site does not include a separate description of the scene; inferring from the category, this is a studio portrait: a bust or bust of the subject, with a plain background and light coming from the side to highlight the volume of the face - the approach of Solomon's school. Judging from the age, most of them are albumen prints, and cardboard mounting is common. The identity of the character is unknown, which is exactly what "Unknown Sitter" means.
+In Paris in the 1860s, photographic portraits entered citizens' life: the salon-like use of light made the photos close to the effect of sculptures and oil paintings. Solomon's works won many awards. The existence of such anonymous subjects reminds us that the value of portraits lies not only in identity, but also in light and posture. CC0 means the photo can be freely downloaded and reused.
+When looking at this portrait, first look for the position of the main light and the boundary of the shadow: which side of the face is bright and which side is in shadow - that is the source of the photographer's sculptural sense; then look at the arrangement of the collar and posture, which is the respectability of that era.

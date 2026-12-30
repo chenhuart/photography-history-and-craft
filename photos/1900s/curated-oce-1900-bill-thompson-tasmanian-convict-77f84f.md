@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: John Watt Beattie
+  date_original: circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q5727902 (187-?)
+  source_year: 1900
+  license: Public domain
+  object_name: Bill Thompson (Old William Thompson)
+  description: 'Studio photograph of old William Thompson in convict uniform and leg irons. Subjects: Thompson, William -
+    fl. 1841- Coal Mines (Convict Station : Saltwater River ) - Biography Convicts - Tasmania Convicts - Costume - Tasmania
+    - History Olde'
 ---
 
 ## 中文

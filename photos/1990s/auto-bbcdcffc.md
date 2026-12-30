@@ -82,13 +82,42 @@ note: '一帧 1998 年 12 月的航天影像：「统一号」连接舱在「奋
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Unity Module in the Payload Bay for STS-88 - GPN-2000-000825》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 by NASA (c. 1998) is a photographic print work
-  in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A space image from December 1998: the "Unity" connection module in the cargo bay of the space shuttle Endeavor,
+  STS-88 mission, number GPN-2000-000825. The source station record states: Endeavor is scheduled to carry out the first space
+  shuttle assembly mission to the International Space Station on December 3, 1998. The main payload, Unity, will dock with
+  the Russian Zarya control module that is already in orbit. Record attribution NASA, public domain.
+
+  The appearance of the Unity in the cargo bay is a "prequel to the space station": an independent module, transported separately
+  by the rocket a'
+why_here_zh: 《Unity Module in the Payload Bay for STS-88 - GPN-2》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Unity Module in the Payload Bay for STS-，NASA
+- 年代/地区：1998-12，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Unity Module in the Payload Bay for STS-88 - GPN-2 — NASA'
+- 'Date/region: 1998-12 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Unity_Module_in_the_Payload_Bay_for_STS-88_-_GPN-2000-000825.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Unity Module in the Payload Bay for STS-88 - GPN-2000-000825](https://photo20c.chenhua.net/photos/1990s/auto-bbcdcffc-fa8a4e66.jpg)
@@ -102,6 +131,7 @@ why_here_en: In the transregional contexts sequence, Unity Module in the Payload
 
 ## English
 
-Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 by NASA (c. 1998) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Unity Module in the Payload Bay for STS-88 - GPN-2000-000825 (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 1998: the "Unity" connection module in the cargo bay of the space shuttle Endeavor, STS-88 mission, number GPN-2000-000825. The source station record states: Endeavor is scheduled to carry out the first space shuttle assembly mission to the International Space Station on December 3, 1998. The main payload, Unity, will dock with the Russian Zarya control module that is already in orbit. Record attribution NASA, public domain.
+The appearance of the Unity in the cargo bay is a "prequel to the space station": an independent module, transported separately by the rocket and the orbiter, waiting to be combined in space. This image is taken before departure - the cabin section is fixed on the cargo hold bracket, and all interfaces are not used yet. Every history of the International Space Station begins with this "before departure" scene.
+Looking at this image, first look for the door and bracket of the cargo hold: the hold is "carried" into the sky - its first journey is as cargo.
+Supplement: The cabin section in the picture is fixed on the cargo bay bracket, and the doors and interfaces are not used; frame number GPN-2000-000825, from NASA archive images.

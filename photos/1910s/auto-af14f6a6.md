@@ -82,13 +82,42 @@ note: '一张约 1915 年的银盐照片：齐柏林伯爵（Ferdinand Graf von 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ferdinand Graf von Zeppelin um 1915》，作者或署名为Theodor Hilsdorf , Munich，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1915 by Theodor Hilsdorf , Munich, Ferdinand Graf von Zeppelin um 1915 belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A silver print, circa 1915, of a seated bust of Ferdinand Graf von Zeppelin (1838–1917), holding a family
+  photograph. Attributed to Munich photographer Theodor Hilsdorf, in the collection of the Saxony and Prussian State Library
+  (SLUB), Germany, 21.3 × 17.2 cm, brown-tone semi-matt silver print on cardboard, public domain.
+
+  Zeppelin was the inventor of the rigid airship and the founder of the Zeppelin Airship Company. During World War I, his
+  name was associated with German strategic air raids and became a symbol of the times. This portrait, taken around the time
+  of World War I, was produced by'
+why_here_zh: 《Ferdinand Graf von Zeppelin um 1915》（Theodor Hilsdorf , Munich，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Ferdinand Graf von Zeppelin um 1915，Theodor Hilsdorf , Munich
+- 年代/地区：1915，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ferdinand Graf von Zeppelin um 1915 — Theodor Hilsdorf , Munich'
+- 'Date/region: 1915 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ferdinand_Graf_von_Zeppelin_um_1915.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ferdinand Graf von Zeppelin um 1915](https://photo20c.chenhua.net/photos/1910s/auto-af14f6a6-247732da.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Ferdinand Graf von Zeppelin
 
 ## English
 
-Created around 1915 by Theodor Hilsdorf , Munich, Ferdinand Graf von Zeppelin um 1915 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Ferdinand Graf von Zeppelin um 1915 (Theodor Hilsdorf , Munich, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A silver print, circa 1915, of a seated bust of Ferdinand Graf von Zeppelin (1838–1917), holding a family photograph. Attributed to Munich photographer Theodor Hilsdorf, in the collection of the Saxony and Prussian State Library (SLUB), Germany, 21.3 × 17.2 cm, brown-tone semi-matt silver print on cardboard, public domain.
+Zeppelin was the inventor of the rigid airship and the founder of the Zeppelin Airship Company. During World War I, his name was associated with German strategic air raids and became a symbol of the times. This portrait, taken around the time of World War I, was produced by Munich photographer Hilsdorf. It has studio stamps and crop marks on the back, making it a typical studio propaganda portrait.
+Source: Deutschefotothek/SLUB, public domain. When looking at this photo, first pay attention to the family photo in his hand: a public exhibition portrait is sandwiched with an intimate image. This juxtaposition of public and private is a common trope in celebrity portraits at the turn of the century - characters are simultaneously shaped into public symbols and family members.

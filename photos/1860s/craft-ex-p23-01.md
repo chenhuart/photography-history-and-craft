@@ -69,14 +69,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e51a052b15aaa70e3ca8bf962de3e653e83eab57d7134c587f7e783b927c4069
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《1861年摄影相册》，作者或署名为Mats Landin，年代著录为1861。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056 by Mats Landin
-  (c. 1861) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1861，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning  (Mats
-  Landin, 1861) serves as a photography example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo of an 1861 Swedish photographic album page: Photographic Album of Prisoners at Landskrona Fortress
+  1861, attributed to Mats Landin, source Wikimedia Commons, CC0. Landskrona is a fortress city in southern Sweden. This photo
+  album systematically photographed the prisoners held there. Photos of prisoners at that time were mostly frontal busts with
+  numbered annotations for identification and file management. This page photo album is one of the earliest forms of compiling
+  photos into an album: sorting and numbering have been the language of books since then - one frame per page or several'
+why_here_zh: 《1861年摄影相册》（Mats Landin，1861）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona (Mats Landin, 1861) adds a 摄影 sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1861年摄影相册，Mats Landin
+- 年代/地区：1861，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ur Photografiskt Album för år 1861 öfver fångar fö — Mats Landin'
+- 'Date/region: 1861 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ur_Photografiskt_Album_f%C3%B6r_%C3%A5r_1861_%C3%B6fver_f%C3%A5ngar_f%C3%B6rvarade_%C3%A5_Landskrona_f%C3%A4stning_-_NMA.0056768_(1).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1861, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +112,5 @@ why_here_en: In the Europe sequence, Ur Photografiskt Album för år 1861 öfver
 
 ## English
 
-Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning - NMA.0056 by Mats Landin (c. 1861) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Ur Photografiskt Album för år 1861 öfver fångar förvarade å Landskrona fästning  (Mats Landin, 1861) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of an 1861 Swedish photographic album page: Photographic Album of Prisoners at Landskrona Fortress 1861, attributed to Mats Landin, source Wikimedia Commons, CC0. Landskrona is a fortress city in southern Sweden. This photo album systematically photographed the prisoners held there. Photos of prisoners at that time were mostly frontal busts with numbered annotations for identification and file management. This page photo album is one of the earliest forms of compiling photos into an album: sorting and numbering have been the language of books since then - one frame per page or several frames per page, arranged in a fixed order. The album pages have spines and page numbers. From the album, the photos begin to acquire a second carrier life besides the photo album. The Swedish Fortress photo album in 1861 and the book printing site in 1946 are both "photos turned into books" craft sites.
+Let’s first look at the layout of this photo album: the order and numbering of the prisoner portraits—the archival thinking of 19th-century institutions is all in the layout. The value of this kind of fortress photo album lies in the "system": continuous recording of the same group of people, the same camera position, and the same light, turning personal faces into institutional archives.

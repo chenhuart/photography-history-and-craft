@@ -81,12 +81,42 @@ note: '一帧 2021 年 2 月的影像：毅力号火星车着陆过程中的「�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Perseverance Landing Skycrane》，作者或署名为NASA，年代著录为2021。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Perseverance Landing Skycrane (NASA, c. 2021) is a photographic print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2021，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Perseverance Landing Skycrane (NASA, 2021) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from February 2021: the "Skycrane" stage during the landing of the Perseverance Mars rover. The
+  source station record stated that this is a high-resolution still image, from the landing video taken by multiple cameras.
+  The camera was installed on the descent stage. The shooting date was February 18, 2021. The record is signed NASA and is
+  in the public domain.
+
+  The aerial crane is a key design for the landing of Perseverance: the descent stage hovers, uses a cable to lower the rover
+  to the ground, and then flies away and crashes on its own - the rover does not carry a reverse thrust roc'
+why_here_zh: 《Perseverance Landing Skycrane》（NASA，2021）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Perseverance Landing Skycrane (NASA, 2021) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Perseverance Landing Skycrane，NASA
+- 年代/地区：2021，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Perseverance Landing Skycrane — NASA'
+- 'Date/region: 2021 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Perseverance_Landing_Skycrane.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2021, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2021，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Perseverance Landing Skycrane](https://photo21c.chenhua.net/photos/2020s/auto-c3073ab3-aff0c6be.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the transregional contexts sequence, Perseverance Landing Skycra
 
 ## English
 
-Perseverance Landing Skycrane (NASA, c. 2021) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Perseverance Landing Skycrane (NASA, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from February 2021: the "Skycrane" stage during the landing of the Perseverance Mars rover. The source station record stated that this is a high-resolution still image, from the landing video taken by multiple cameras. The camera was installed on the descent stage. The shooting date was February 18, 2021. The record is signed NASA and is in the public domain.
+The aerial crane is a key design for the landing of Perseverance: the descent stage hovers, uses a cable to lower the rover to the ground, and then flies away and crashes on its own - the rover does not carry a reverse thrust rocket to land. This image captured the moment of "suspending": a car was suspended by another machine and landed on another planet. The multi-camera recording of the landing video provided a complete chain of evidence for this "fall from the sky".
+The cable length of the aerial crane system is about 7.5 meters. When the descent stage is hovering, the rover is slowly lowered. When it touches the ground, the cable is cut off, and the descent stage flies away and crashes. The whole process only takes a few seconds, but requires complete autonomous control.
+Looking at this image, first look for the cable: a rope connects the two machines together - the "thinnest" wire for Mars landing, carrying the heaviest step.

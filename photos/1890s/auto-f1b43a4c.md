@@ -83,12 +83,42 @@ note: '一组约 1890 年的影像：「Impressions of London」——伦敦印�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Impressions of London (1890), by Anders Zorn》，作者或署名为Anders Zorn，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Impressions of London (1890), by Anders Zorn (Anders Zorn, c. 1890) is a photographic print work from Europe,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A set of images from around 1890: "Impressions of London" - Impressions of London, attributed to the Swedish
+  painter and printmaker Anders Zorn, open through Wikimedia Commons and in the public domain. The source site description
+  also gives the French title "Impressions de Londres".
+
+  Note: Records classify them as documentary photos, but Zorn was a painter and etching artist. This batch of works titled
+  "Impressions of London" are more likely to come from his etchings or related prints, rather than photographic negatives.
+  The term "impression" at the end of the century is also often used in grou'
+why_here_zh: 《Impressions of London (1890), by Anders Zorn》（Anders Zorn，1890）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Impressions of London (1890), by Anders ，Anders Zorn
+- 年代/地区：1890，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Impressions of London (1890), by Anders Zorn — Anders Zorn'
+- 'Date/region: 1890 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Impressions_of_London_(1890),_by_Anders_Zorn.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Impressions of London (1890), by Ander](https://photo19c.chenhua.net/photos/1890s/auto-f1b43a4c-3b14e10a.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the Europe sequence, Impressions of London (1890), by Anders Zor
 
 ## English
 
-Impressions of London (1890), by Anders Zorn (Anders Zorn, c. 1890) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Impressions of London (1890), by Anders Zorn (Anders Zorn, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A set of images from around 1890: "Impressions of London" - Impressions of London, attributed to the Swedish painter and printmaker Anders Zorn, open through Wikimedia Commons and in the public domain. The source site description also gives the French title "Impressions de Londres".
+Note: Records classify them as documentary photos, but Zorn was a painter and etching artist. This batch of works titled "Impressions of London" are more likely to come from his etchings or related prints, rather than photographic negatives. The term "impression" at the end of the century is also often used in group paintings: a set of works uses several pictures to record impressionistically the same city. London was one of the largest cities in Europe at the end of the century, and the Thames, docks, streets and fog were all frequent themes in prints.
+To look at this set of images, first distinguish between "painting" and "photography": knife lines and ink are the brushstrokes of printmaking, while the grayscale of photography is not - the same London, and the two media each left an impression. Photography and printmaking were parallel recording methods at the end of this century. ——For Zorn, London is not a landscape postcard, but a material library of light and water; the docks and rivers in the prints carry the artist's first impression of the industrial city.

@@ -83,13 +83,43 @@ note: '一张 1920 年的玻璃干版照片：降落伞跳跃（Parachute jumpin
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Parachute jumping LCCN2016827566》，作者或署名为National Photo Company Collection，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to National Photo Company Collection, Parachute jumping LCCN2016827566 uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Parachute jumping LCCN2016827566 (National Photo Company Collection,
-  1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1920 glass dry plate photograph of Parachute jumping. From the National Photographic Company Collection
+  (Library of Congress No. LCCN2016827566), dry glass plate 4 × 5 inches or smaller, public domain via Wikimedia Commons.
+
+  The picture records the moment of skydiving: the open state of the parachute and the posture of the jumper form the main
+  body; the shutter and photosensitivity limitations of the glass drying process make the capture of aerial images particularly
+  precious. This photo is a successful record under the technical conditions of that era.
+
+  Together with other parachute test phot'
+why_here_zh: 《Parachute jumping LCCN2016827566》（National Photo Company Colle，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Parachute jumping LCCN2016827566，National Photo Company Collect
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Parachute jumping LCCN2016827566 — National Photo Company Collection'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Parachute_jumping_LCCN2016827566.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Parachute jumping LCCN2016827566](https://photo20c.chenhua.net/photos/1920s/auto-f6a148f5-91cd31e5.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Parachute jumping LCCN20168
 
 ## English
 
-Dated around 1920 and attributed to National Photo Company Collection, Parachute jumping LCCN2016827566 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Parachute jumping LCCN2016827566 (National Photo Company Collection, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1920 glass dry plate photograph of Parachute jumping. From the National Photographic Company Collection (Library of Congress No. LCCN2016827566), dry glass plate 4 × 5 inches or smaller, public domain via Wikimedia Commons.
+The picture records the moment of skydiving: the open state of the parachute and the posture of the jumper form the main body; the shutter and photosensitivity limitations of the glass drying process make the capture of aerial images particularly precious. This photo is a successful record under the technical conditions of that era.
+Together with other parachute test photos in the same batch, they belong to the aviation technology archives of the 1920s: parachute jumping had both military verification and circus performances at the time, and the National Photography Company's photo gallery turned all public events into salable images, supplying newspapers and scraps - the production and circulation of photos itself is a history of media.
+When looking at this photo, first look for the moment when the umbrella canopy opens - the glass dry plate shutter is limited, and the ability to capture photos of aerial postures is the result of both luck and technology; success or failure in one second is frozen in the glass for hundreds of years.

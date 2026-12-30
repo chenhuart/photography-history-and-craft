@@ -83,12 +83,44 @@ note: '一张 1935 年的东京纪实照片：荞麦面送货员。摄影出自�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Soba-Noodles-Deliveryman-Tokyo-1935》，作者或署名为Mainichi Shimbun，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Soba-Noodles-Deliveryman-Tokyo-1935 by Mainichi Shimbun (c. 1935) is a photographic print work in the regional
-  visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1935，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Tokyo in 1935: Soba delivery boy. Photography by Mainichi Shimbun; Source: Bicycle
+  deliveryman with soba bowls piled on his shoulders. Image from Lavenberg Japanese Print Collection website circulation,
+  1935. Open domain via Wikimedia Commons.
+
+  The main subject of the picture is the deliveryman: the bicycle and the soba bowls stacked on the shoulders form the scene;
+  the details of the "bowls stacked on the shoulders" are the visual memory point of this photo - the load and skill of the
+  deliveryman are clearly visible in the photo.
+
+  In 1935, soba takeout in Tokyo was usuall'
+why_here_zh: 《Soba-Noodles-Deliveryman-Tokyo-1935》（Mainichi Shimbun，1935）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Soba-Noodles-Deliveryman-Tokyo-1935，Mainichi Shimbun
+- 年代/地区：1935，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Soba-Noodles-Deliveryman-Tokyo-1935 — Mainichi Shimbun'
+- 'Date/region: 1935 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Soba-Noodles-Deliveryman-Tokyo-1935.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1935, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1935，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Soba-Noodles-Deliveryman-Tokyo-1935](https://photo20c.chenhua.net/photos/1930s/auto-5c9dcb88-def8af4b.png)
@@ -103,6 +135,7 @@ why_here_en: In the East Asia sequence, Soba-Noodles-Deliveryman-Tokyo-1935 (Mai
 
 ## English
 
-Soba-Noodles-Deliveryman-Tokyo-1935 by Mainichi Shimbun (c. 1935) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Soba-Noodles-Deliveryman-Tokyo-1935 (Mainichi Shimbun, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Tokyo in 1935: Soba delivery boy. Photography by Mainichi Shimbun; Source: Bicycle deliveryman with soba bowls piled on his shoulders. Image from Lavenberg Japanese Print Collection website circulation, 1935. Open domain via Wikimedia Commons.
+The main subject of the picture is the deliveryman: the bicycle and the soba bowls stacked on the shoulders form the scene; the details of the "bowls stacked on the shoulders" are the visual memory point of this photo - the load and skill of the deliveryman are clearly visible in the photo.
+In 1935, soba takeout in Tokyo was usually delivered by bicycle, and carrying a stack of bowls on one's shoulders was a professional symbol of the deliveryman. This photo comes from the image archives of a major newspaper. In the 1930s, daily photography had systematically recorded urban professional group portraits, and it became a standard material in the history of urban life.
+When looking at this photo, first look for the number of bowls stacked on the shoulders - the professional skills and workload of the deliveryman; the professional posture in a photo is the early form of the urban service industry.

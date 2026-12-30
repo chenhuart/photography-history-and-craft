@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 91a33dfc78b2883e74dedad3fef75c3944cfab285ab028efe5f27e45915ce2c8
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《接触样张示例》，作者或署名为Ggia，年代著录为2010-06-20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2010 and attributed to Ggia, Example of contact sheet print.jpg uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2010-06-20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Example of contact sheet print.jpg (Ggia, 2010) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An example photo of a contact sheet on June 20, 2010, taken by Ggia, licensed under CC BY-SA 3.0; the title
+  of the source site is "Example of contact sheet printing".
+
+  The original note said that it is a "desktop form of film selection": the entire scroll is arranged in a grid, and the candidates
+  and discards are clear at a glance. Contact proofs are a traditional process in the film era—the negative is exposed close
+  to photographic paper, the entire roll is printed out in miniature, and the photographer does the first round of screening
+  on the paper. The original note also mentioned the exampl'
+why_here_zh: 《接触样张示例》（Ggia，2010-06-20）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Example of contact sheet print.jpg (Ggia, 2010-06-20) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：接触样张示例，Ggia
+- 年代/地区：2010-06-20，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Example of contact sheet print.jpg — Ggia'
+- 'Date/region: 2010-06-20 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Example_of_contact_sheet_print.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-06-20, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Example of contact sheet pr
 
 ## English
 
-Dated around 2010 and attributed to Ggia, Example of contact sheet print.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Example of contact sheet print.jpg (Ggia, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An example photo of a contact sheet on June 20, 2010, taken by Ggia, licensed under CC BY-SA 3.0; the title of the source site is "Example of contact sheet printing".
+The original note said that it is a "desktop form of film selection": the entire scroll is arranged in a grid, and the candidates and discards are clear at a glance. Contact proofs are a traditional process in the film era—the negative is exposed close to photographic paper, the entire roll is printed out in miniature, and the photographer does the first round of screening on the paper. The original note also mentioned the example of President Bush's proofs: contact printing, numbering and sorting of agency archives are cataloging disciplines.
+Although film selection in the digital era has been moved to the screen, the form of the thumbnail grid and the three-second scan time have not changed.
+Although film selection in the digital age has been moved to the screen, the form of the thumbnail grid and the three-second scan time have not changed - the entire grid is scanned at a glance, and the frame that is caught first is the candidate.
+When looking at this sample, practice scanning for three seconds: the entire grid is scanned at a glance, and the frame that is caught first is the candidate - this is the kind of intuitive speed you practice when selecting films.

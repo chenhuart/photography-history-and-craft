@@ -78,14 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The City of Benares, on the Ganges, View of the Great Mosque of A (?)》，作者或署名为Samuel
   Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1863 by Samuel Bourne, The City of Benares, on the Ganges, View of the Great Mosque of A (?)
-  belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, The City of Benares, on the Ganges, View of the Great Mosque of A (?) (Samuel Bourne,
-  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: a view of the city of Benares by the
+  Ganges, with a distant view of the Great Mosque. Attributed to British photographer Samuel Bourne (1834–1912), now in the
+  collection of the Cleveland Museum of Art (No. 2024.5.46), open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. The question mark
+  in the title also indicates that the identity of the building is doubtful. Benares is the oldest religious city on the Ganges
+  River. Photos from the 1860s were mostly taken fr'
+why_here_zh: 《The City of Benares, on the Ganges, View of the Gr》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The City of Benares, on the Ganges, View of the Great Mosque of A (?) (Samuel Bourne, 1863–70) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The City of Benares, on the Ganges, View，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The City of Benares, on the Ganges, View of the Gr — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.46
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The City of Benares, on the Ganges, View of the Great Mosque of A (?)](https://photo19c.chenhua.net/photos/1860s/cle-fabc0a16-05d0dc24.jpg)
@@ -98,6 +126,6 @@ why_here_en: In the South Asia sequence, The City of Benares, on the Ganges, Vie
 
 ## English
 
-Created around 1863 by Samuel Bourne, The City of Benares, on the Ganges, View of the Great Mosque of A (?) belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, The City of Benares, on the Ganges, View of the Great Mosque of A (?) (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of South Asia taken between 1863 and 1870: a view of the city of Benares by the Ganges, with a distant view of the Great Mosque. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.46), open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. The question mark in the title also indicates that the identity of the building is doubtful. Benares is the oldest religious city on the Ganges River. Photos from the 1860s were mostly taken from the ghat or rooftops: the city's skyline is a mixture of temples, mosques and residential buildings, and the Ganges River is the foreground or background of the picture. Bourne's images of Indian cities record the appearance of South Asian cities during the colonial period - rivers, cities, and spaces of faith all in the same frame. It was the standard composition of "oriental city" photos of that era.
+When looking at this photo, first look for the level of the building complex: the position of the dome of the mosque and the minaret in the picture; then look at the ghat and the water surface - the relationship between the city and the river is the first key to reading Benares.

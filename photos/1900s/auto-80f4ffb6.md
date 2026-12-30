@@ -85,13 +85,41 @@ note: '一张约 1900 年的纪实照片：瓜德罗普（Guadeloupe）皮特尔
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (the attributed
-  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo circa 1900: the Telegraph Station at Pointe-a-Pitre, Guadeloupe, from the "Phos Guadeloupe/Martinique
+  album ca 1900" image collection, author unknown, image open to the public domain via Wikimedia Commons.
+
+  Pointe-à-Pitre is the main port and commercial center of Guadeloupe. The Telecommunications Bureau was the hub facility
+  for colonial administrative and commercial communications at the turn of the century: telegraph lines connected the Caribbean
+  islands to mainland France and all parts of the Americas. The value of such architectural images lies in recording the implement'
+why_here_zh: 《Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Telegraph Station, Pointe-a-Pitre, Guade，作者不详（源站未著录）
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Telegraph_Station,_Pointe-a-Pitre,_Guadeloupe_3307226191.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Telegraph Station, Pointe-a-Pitre, Gua](https://photo20c.chenhua.net/photos/1900s/auto-80f4ffb6-d94033b1.jpg)
@@ -106,6 +134,7 @@ Phos 影像集是加勒比地区早期摄影的汇编，作者不详但按地点
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Telegraph Station, Pointe-a-Pitre, Guadeloupe 3307226191 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: the Telegraph Station at Pointe-a-Pitre, Guadeloupe, from the "Phos Guadeloupe/Martinique album ca 1900" image collection, author unknown, image open to the public domain via Wikimedia Commons.
+Pointe-à-Pitre is the main port and commercial center of Guadeloupe. The Telecommunications Bureau was the hub facility for colonial administrative and commercial communications at the turn of the century: telegraph lines connected the Caribbean islands to mainland France and all parts of the Americas. The value of such architectural images lies in recording the implementation of infrastructure - the "degree" of a city in 1900 depended on whether it had a telegraph office.
+The Phos Image Collection is a compilation of early photography from the Caribbean, authored by unknown authors but organized by location for easy retrieval. Guadeloupe was a French territory at the time, and the image collection also reflects the context of French archive collection in the Caribbean. Public domain means freely available.
+When looking at this photo, first look for the elements of the building facade and telecommunications facilities, and then think about how a telegraph newspaper is sent from Pointe-à-Pitre - the distance between the island and the mainland is compressed by the telegraph line into a minute of waiting.

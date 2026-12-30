@@ -145,6 +145,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author
+  date_original: '1896'
+  source_year: 1896
+  license: Public domain
+  object_name: Bonny Chiefs with Naval Commandant of the Coast Biafra and Bight of Benin 1896
+  description: Bonny Chiefs with Naval Commandant of the Coast Biafra and Bight of Benin 1896
 ---
 
 ## 中文

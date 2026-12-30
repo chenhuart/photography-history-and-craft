@@ -143,6 +143,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Margaret Callander née Geddis (1923 - 2022)
+  date_original: '1944-07-23'
+  source_year: 1944
+  license: CC BY-SA 4.0
+  object_name: WASB mobile canteen Nasik
+  description: The picture show a mobile canteen manned by volunteers who operated as part of the Women's Auxiliary Service
+    (Burma) (WAS(B)) also known as the Chinthe Women because of the mythological creature that formed their badge.
 ---
 
 ## 中文

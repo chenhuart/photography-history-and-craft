@@ -81,13 +81,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim》，作者或署名为Samuel
   Bourne，年代著录为1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim by Samuel Bourne (c. 1866) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim
-  (Samuel Bourne, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photograph of Indian architecture taken in 1866: Futtypore Sikri—Two of the Marbled Screens in the Tomb
+  of Sheik Selim. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland
+  Museum of Art, accession number 2024.79, available under CC0.
+
+  The source site does not attach a separate description of the scene; from the title, we know that the scene is two marble
+  screens inside the mausoleum: the pattern and light transmission of the hollow stone screen (jali) constitute the exquisite
+  craftsmanship of Indian architecture. The Mausoleum of Sheikh Sel'
+why_here_zh: 《Futtypore Sikri—Two of the Marbled Screens in the 》（Samuel Bourne，1866）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (Samuel Bourne, 1866) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Futtypore Sikri—Two of the Marbled Scree，Samuel Bourne
+- 年代/地区：1866，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Futtypore Sikri—Two of the Marbled Screens in the  — Samuel Bourne'
+- 'Date/region: 1866 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.79
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1866, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1866，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim](https://photo19c.chenhua.net/photos/1860s/cle-c0fafc86-26bbdd09.jpg)
@@ -102,6 +131,7 @@ why_here_en: In the transregional contexts sequence, Futtypore Sikri—Two of th
 
 ## English
 
-Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim by Samuel Bourne (c. 1866) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim (Samuel Bourne, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Indian architecture taken in 1866: Futtypore Sikri—Two of the Marbled Screens in the Tomb of Sheik Selim. The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.79, available under CC0.
+The source site does not attach a separate description of the scene; from the title, we know that the scene is two marble screens inside the mausoleum: the pattern and light transmission of the hollow stone screen (jali) constitute the exquisite craftsmanship of Indian architecture. The Mausoleum of Sheikh Selim is located in Fatpur Sikri and is famous for its marble and screens. Judging from the age, this picture is mostly an albumen print. The close-up of the screen takes the photograph from architectural record into the realm of craftsmanship research.
+The Sikri ruins in the 1860s were a museum of Mughal craftsmanship: stone screens, domes and calligraphic decorations were recorded one by one by photographers, and the photos became archives of architectural details. This photo can be used freely under a CC0 license.
+Looking at this photo, first look for the hollow pattern of the screen: how the interweaving of geometry and flowers is revealed in the light; then look at the surface of the marble - the value of the close-up photo is to make the texture of the stone and the depth of the carving visible.

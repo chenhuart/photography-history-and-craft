@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Серге́й Миха́йлович Проку́дин-Го́рский
+  date_original: '1910'
+  source_year: 1910
+  license: Public domain
+  object_name: Staritsa Prokudin-Gorsky
+  description: View of Staritsa in 1910
 ---
 
 ## 中文

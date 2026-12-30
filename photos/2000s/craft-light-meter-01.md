@@ -69,13 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ce2ec0f03fa89b177d130cff12108a4378f1c1e6b062e51cb93f299296b8d1d3
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 L-358 Flash Master》，作者或署名为Charles Lanteigne，年代著录为2008-11-16 16:48:21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2008 and attributed to Charles Lanteigne, Sekonic L-358 Flash Master.jpg uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2008-11-16 16:48:21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of a Sekonic L-358 Flash Master flash meter taken by Charles Lanteigne on November 16, 2008: Record
+  source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows the L-358 light meter - the instantaneous reading
+  of the flash. The flash exposure does not rely on estimation but measurement. The flash meter reads the accumulated light
+  amount of the flash. It converts the distance and aperture with the GN value, turning "flash by feeling" into "flash by
+  meter". The light meter is an external eye for exposure: the incident type reads the light directed towards the subject,
+  and the'
+why_here_zh: 《世光 L-358 Flash Master》（Charles Lanteigne，2008-11-16 16:48:21）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008-11-16 16:48:21) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：世光 L-358 Flash Master，Charles Lanteigne
+- 年代/地区：2008-11-16 16:48:21，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sekonic L-358 Flash Master.jpg — Charles Lanteigne'
+- 'Date/region: 2008-11-16 16:48:21 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sekonic_L-358_Flash_Master.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2008-11-16 16:48:21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +113,5 @@ why_here_en: In the transregional contexts sequence, Sekonic L-358 Flash Master.
 
 ## English
 
-Dated around 2008 and attributed to Charles Lanteigne, Sekonic L-358 Flash Master.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Sekonic L-358 Flash Master.jpg (Charles Lanteigne, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a Sekonic L-358 Flash Master flash meter taken by Charles Lanteigne on November 16, 2008: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows the L-358 light meter - the instantaneous reading of the flash. The flash exposure does not rely on estimation but measurement. The flash meter reads the accumulated light amount of the flash. It converts the distance and aperture with the GN value, turning "flash by feeling" into "flash by meter". The light meter is an external eye for exposure: the incident type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot measurement allows you to read a small area of ​​the screen - in dark scenes and backlights, a light meter is more stable than body metering. L-358 is a classic in flash metering: the conversion of flash output (GN) to distance and aperture is clear at a glance, and the mathematical problem of flash exposure is solved by a small watch.
+The light meter is first divided into incident reflection: the incident cover reads the light that shines on the subject, and the reflection window reads the light that bounces off the subject - incident for dark scenes, and spot measurement for backlighting; then look at the flash synchronization interface - the triggering method of flash exposure. The watch is the most reliable witness.

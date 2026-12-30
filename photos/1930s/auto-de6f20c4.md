@@ -81,12 +81,44 @@ note: '一张 1930 年的东京街景照片：昭和通り，望木挽町（Kish
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Showadori》，作者或署名为大東京写真帖，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1930 by the attributed maker, Showadori belongs to the visual tradition of East Asia and is
-  rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Showadori (the attributed maker, 1930) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a Tokyo street scene from 1930: Showa Street, Kishicho. The source station records: Showa Street
+  り Muman Town をwang む. Image from "Grand Tokyo Photo Post" (1930). Unattributed record, released via Wikimedia Commons, public
+  domain.
+
+  The main subject of the picture is the depth of the street: the streetscape of Showa-dori, the buildings and signboards
+  in the direction of Kibachi-cho form the scene; Showa-dori is the main road in Tokyo and is named after the era. The photo
+  is therefore an archive of Tokyo''s urban planning and street history.
+
+  In 1930, Showa Street in Tokyo was one of the'
+why_here_zh: 《Showadori》（大東京写真帖，1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Showadori (大東京写真帖, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Showadori，大東京写真帖
+- 年代/地区：1930，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Showadori — 大東京写真帖'
+- 'Date/region: 1930 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Showadori.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Showadori](https://photo20c.chenhua.net/photos/1930s/auto-de6f20c4-fbb49966.jpg)
@@ -101,6 +133,7 @@ why_here_en: In the East Asia sequence, Showadori (the attributed maker, 1930) s
 
 ## English
 
-Created around 1930 by the attributed maker, Showadori belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, Showadori (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a Tokyo street scene from 1930: Showa Street, Kishicho. The source station records: Showa Street り Muman Town をwang む. Image from "Grand Tokyo Photo Post" (1930). Unattributed record, released via Wikimedia Commons, public domain.
+The main subject of the picture is the depth of the street: the streetscape of Showa-dori, the buildings and signboards in the direction of Kibachi-cho form the scene; Showa-dori is the main road in Tokyo and is named after the era. The photo is therefore an archive of Tokyo's urban planning and street history.
+In 1930, Showa Street in Tokyo was one of the main roads rebuilt after the earthquake, and the area around Kibachi was a commercial district. The "Greater Tokyo Photo Post" systematically registered city streets. This photo recorded the width of the main road and the shape along the street. It is a regular material for the history of urban space.
+In 1930, Showa-dori was one of the main roads rebuilt after the earthquake, and the area around Kimancho was a commercial district. The photo post system registered city streets. This photo records the width of the main road and the shape of the street. The naming of the era itself is a footnote to the times. When looking at this photo, first look at the street width and building facades - the planning scale of the main road; Showa Street in a photo is the starting point of modern streets in Tokyo, and the era name itself is a footnote to the times.

@@ -78,12 +78,42 @@ note: '一帧 1998 年 12 月 6 日的航天影像：以黑暗太空为背景，
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya approach》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Zarya approach (NASA, c. 1998) is a photographic print work from transregional contexts, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Zarya approach (NASA, 1998) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from December 6, 1998: Against the background of dark space, Dawn is approaching the space
+  shuttle Endeavor, STS-88 mission, record signed NASA, public domain. The source recording shows that this is a scene during
+  the rendezvous.
+
+  Dawn has been flying independently in orbit for two weeks, waiting to be picked up by Endeavor; this image captures the
+  distant view of the "approach" stage: a module outlines in the darkness, approaching the camera and the orbiter. In the
+  first integration of the International Space Station, all the drama was compressed in this slow approach - there wa'
+why_here_zh: 《Zarya approach》（NASA，1998-12-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zarya approach (NASA, 1998-12-06) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zarya approach，NASA
+- 年代/地区：1998-12-06，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zarya approach — NASA'
+- 'Date/region: 1998-12-06 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zarya_approach.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12-06, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12-06，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zarya approach](https://photo20c.chenhua.net/photos/1990s/auto-950dcd52-30fc4d2c.jpg)
@@ -97,6 +127,7 @@ why_here_en: In the transregional contexts sequence, Zarya approach (NASA, 1998)
 
 ## English
 
-Zarya approach (NASA, c. 1998) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Zarya approach (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 6, 1998: Against the background of dark space, Dawn is approaching the space shuttle Endeavor, STS-88 mission, record signed NASA, public domain. The source recording shows that this is a scene during the rendezvous.
+Dawn has been flying independently in orbit for two weeks, waiting to be picked up by Endeavor; this image captures the distant view of the "approach" stage: a module outlines in the darkness, approaching the camera and the orbiter. In the first integration of the International Space Station, all the drama was compressed in this slow approach - there was no soundtrack, only the tiny pulses of the attitude control engines.
+When looking at this image, first look for the bright parts and docking ports of the capsule: the metal outline in the dark is the most honest appearance of an "object" in space - no background, no reference, only the shape.
+Supplement: The bright part of the capsule and the docking port in the picture are facing the camera, the background is dark space, and there is no ground reference; the frame is from NASA archives and was taken during the rendezvous stage on December 6, 1998.

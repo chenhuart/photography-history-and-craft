@@ -90,14 +90,42 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entranc by Rijksmuseum
-  (c. 1850) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag
-  (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An albumen print from about 1850–1900, with the original Dutch title "Gezicht op de zuid poort van de Taj
+  Mahal in Agra, gezien vanuit de Taj Mahal" - looking back at the south gate from the platform of the Taj Mahal. The author
+  is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02436),
+  open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
+
+  This angle is rare in ordinary tourist photos: most photos are taken from the gate to the mausoleum, but this one is taken
+  from the mausoleum back'
+why_here_zh: 《Gezicht op de zuid poort van de Taj Mahal in Agra,》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Ta (Rijksmuseum, 1850) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gezicht op de zuid poort van de Taj Maha，Rijksmuseum
+- 年代/地区：1850，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gezicht op de zuid poort van de Taj Mahal in Agra, — Rijksmuseum'
+- 'Date/region: 1850 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_zuid_poort_van_de_Taj_Mahal_in_Agra,_gezien_vanuit_de_Taj_Mahal_Agra-Entrancegate_to_Taj-Mahal-seen_from_terrace_of_Taj_(titel_op_object),_RP-F-F02436.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gezicht op de zuid poort van de Taj Ma](https://photo19c.chenhua.net/photos/1850s/auto-f0a5ba19-573ab357.jpg)
@@ -110,6 +138,6 @@ why_here_en: In the South Asia sequence, Gezicht op de zuid poort van de Taj Mah
 
 ## English
 
-Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Agra-Entranc by Rijksmuseum (c. 1850) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal Ag (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from about 1850–1900, with the original Dutch title "Gezicht op de zuid poort van de Taj Mahal in Agra, gezien vanuit de Taj Mahal" - looking back at the south gate from the platform of the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02436), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
+This angle is rare in ordinary tourist photos: most photos are taken from the gate to the mausoleum, but this one is taken from the mausoleum back to the gate - standing on the main building and looking back at the way forward, the other end of the central axis is included in the frame. In the mid-to-late 19th century, this kind of "reverse perspective" shows that photographers have begun to consciously explore architectural space, rather than just recording the appearance; this batch of Indian images in the Rijksmuseum of the Netherlands belongs to the archives of the British India period, and the author is unknown.
+When looking at this photo, first look for the height relationship between the door and the platform: looking from above, the architectural sequence becomes a floor plan - a photo turns the experience of "walking in" into "looking at the panorama". This is the unique contribution of photography to architecture.

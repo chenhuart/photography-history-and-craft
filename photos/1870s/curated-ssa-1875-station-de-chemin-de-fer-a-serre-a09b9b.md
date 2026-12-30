@@ -158,6 +158,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Adelphoi Zangaki (the Zangaki Brothers, George Zangaki and Constantine Zangaki, active 1870s–1890s)
+  date_original: '1875'
+  source_year: 1875
+  license: Public domain
+  object_name: Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and
+    a passenger train in 1875
+  description: 'Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and
+    a passenger train in 1875. An 1875 view of an Egyptian passenger train in Suez, with a 2-4-0 steam locomotive, a livestock
+    van and '
 ---
 
 ## 中文

@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 15 February 2022, 17:25
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Schachfiguren, Bauern -- 2022 -- 0022 (bw)
+  description: 'Chess pieces : pawns (one and another)'
 ---
 
 ## 中文

@@ -76,12 +76,42 @@ note: '一张 1900 年的纪实照片：波多黎各阿瓜迪亚（Aguadilla）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aguadilla - Funeral Procession》，作者或署名为R.Y. Young，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to R.Y. Young, Aguadilla - Funeral Procession uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Aguadilla - Funeral Procession (R.Y. Young, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1900: a funeral procession in Aguadilla, Puerto Rico. Record signed R.Y. Young,
+  from a private collection, made available via Wikimedia Commons, in the public domain.
+
+  The source account is brief: Funeral Procession at Aguadilla, 1900. Funerals are important rituals in community life, and
+  procession images are precious materials of social history: participants, costumes, and routes record how a community faces
+  death. At the turn of the century, Puerto Rico was in the midst of a period of social transition following the U.S. takeover,
+  and such images document the continu'
+why_here_zh: 《Aguadilla - Funeral Procession》（R.Y. Young，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Aguadilla - Funeral Procession (R.Y. Young, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Aguadilla - Funeral Procession，R.Y. Young
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Aguadilla - Funeral Procession — R.Y. Young'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Aguadilla_-_Funeral_Procession.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Aguadilla - Funeral Procession](https://photo20c.chenhua.net/photos/1900s/auto-cb425c25-af5cab9a.jpg)
@@ -92,6 +122,5 @@ why_here_en: In the transregional contexts sequence, Aguadilla - Funeral Process
 
 ## English
 
-Dated around 1900 and attributed to R.Y. Young, Aguadilla - Funeral Procession uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Aguadilla - Funeral Procession (R.Y. Young, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: a funeral procession in Aguadilla, Puerto Rico. Record signed R.Y. Young, from a private collection, made available via Wikimedia Commons, in the public domain.
+The source account is brief: Funeral Procession at Aguadilla, 1900. Funerals are important rituals in community life, and procession images are precious materials of social history: participants, costumes, and routes record how a community faces death. At the turn of the century, Puerto Rico was in the midst of a period of social transition following the U.S. takeover, and such images document the continuation of local traditions. When looking at this photo, first pay attention to the arrangement of the queue and the costumes of the people, and then look for the background of the streets and buildings - the order of the funeral itself is a cultural record. Images of funeral processions serve as records of community cohesion in Caribbean social history: the number of participants, their costumes, and their routes all reflect the local religious and social structure. This photograph from a private collection preserves the memory of a small town ceremony. Funeral images in Caribbean towns document the intertwining of local religion and community: the streets and buildings through which the funeral procession passes are ritual uses of community space. The fact that such photos remain in private collections illustrates the weight of images in family memories.

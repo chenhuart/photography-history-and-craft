@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: William Vaughn Tupper Flickr uploader BPL
+  date_original: 'December 21, 1892—March 8, 1893 Flickr upload date: 2008-05-01 17:14:38'
+  source_year: 1892
+  license: Public domain
+  object_name: Zangaki. 0258. Arab Woman Riding
+  description: 'BPLDC no.: 08_04_000048 Page Title: Arab Woman Riding Collection: Tupper Scrapbooks Collection Album: Volume
+    26: Lower Egypt. Pyramids. Call no. 4098B.104 v26 (p. 47) Creator: Tupper, William Vaughn Description: Scrapbook page
+    with one capt'
 ---
 
 ## 中文

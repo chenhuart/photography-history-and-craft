@@ -86,14 +86,42 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum, c. 1850) is a photographic
-  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum,
-  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An albumen print from about 1850–1900, with the Dutch title "Gezicht op de Taj Mahal vanaf de zijkant in
+  Agra" - side view of the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the
+  Rijksmuseum of the Netherlands (No. RP-F-F02433), open through Wikimedia Commons, CC0; the carrier is an albumen print,
+  mounted on paper and cardboard.
+
+  The combination of side angles, front and back forms a "multi-perspective archive" of 19th-century Taj Mahal photography:
+  this batch of photos from the Rijksmuseum of the Netherlands photographed the building from four dire'
+why_here_zh: 《Gezicht op de Taj Mahal vanaf de zijkant in Agra A》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side v (Rijksmuseum, 1850) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gezicht op de Taj Mahal vanaf de zijkant，Rijksmuseum
+- 年代/地区：1850，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gezicht op de Taj Mahal vanaf de zijkant in Agra A — Rijksmuseum'
+- 'Date/region: 1850 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_vanaf_de_zijkant_in_Agra_Agra-Taj-Mahal_side_view_(titel_op_object),_RP-F-F02433.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gezicht op de Taj Mahal vanaf de zijka](https://photo19c.chenhua.net/photos/1850s/auto-c32f9a86-50b73958.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the South Asia sequence, Gezicht op de Taj Mahal vanaf de zijkan
 
 ## English
 
-Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum, c. 1850) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Gezicht op de Taj Mahal vanaf de zijkant in Agra Agra-Taj-Mahal side view (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from about 1850–1900, with the Dutch title "Gezicht op de Taj Mahal vanaf de zijkant in Agra" - side view of the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02433), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
+The combination of side angles, front and back forms a "multi-perspective archive" of 19th-century Taj Mahal photography: this batch of photos from the Rijksmuseum of the Netherlands photographed the building from four directions, similar to a set of iconographies. The side photo best shows the volumetric relationship between the dome and the four small towers, as well as the layout of the mausoleum, platform, and garden—the front looks at the momentum, and the side looks at the structure.
+When looking at this photo, first look for the symmetry between the arc of the dome and the tower: the symmetry of the Taj Mahal is most obvious on the front, but becomes another order on the side - the same building, taken from different directions, equals different photos; the value of the side photo is that it clarifies the structure that the "front photo" cannot.

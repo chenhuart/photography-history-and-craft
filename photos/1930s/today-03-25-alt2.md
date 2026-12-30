@@ -47,12 +47,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: d0059166c8bd5f8702ed22dd821db370ffde155228e22102c045e9ad47db3fd7
 description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 2》，作者或署名为George Grantham Bain Collection，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '纽约三角内衣工厂火灾 · 影像 2 by George Grantham Bain Collection (c. 1934) is a photography work in the regional visual
-  tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1934-03-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
+  theme: Another historical clue from the same day.
+
+  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
+  the file name, it is a close-up of a fire engine at the Triangle Fireengine crop; the record is signed by George Grantham
+  Bain Collection (Bain Library), sourced from Wikimedia Commons, public domain.
+
+  The image is directly related to the theme: the Triangle Fire on March 25, 1911 was one of the deadliest industrial disast'
+why_here_zh: 《纽约三角内衣工厂火灾 · 影像 2》（George Grantham Bain Collect，1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：纽约三角内衣工厂火灾 · 影像 2，George Grantham Bain Collectio
+- 年代/地区：1934-03-25，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 纽约三角内衣工厂火灾 · 影像 2 — George Grantham Bain Collection'
+- 'Date/region: 1934-03-25 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:TriangleFireengine_crop.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -77,6 +106,14 @@ why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像
 
 ## English
 
-纽约三角内衣工厂火灾 · 影像 2 by George Grantham Bain Collection (c. 1934) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is a close-up of a fire engine at the Triangle Fireengine crop; the record is signed by George Grantham Bain Collection (Bain Library), sourced from Wikimedia Commons, public domain.
+The image is directly related to the theme: the Triangle Fire on March 25, 1911 was one of the deadliest industrial disasters in New York history, in which 146 workers (mostly immigrant young women) lost their lives. This photo should record a fire engine at the scene of the fire. It was dated on the same day as the theme anchor (March 25) and is a core image of the fire event.
+When looking at photos of fire trucks, first look for the vehicle and the scene: fire-fighting equipment in 1911 - the fire-fighting capabilities at that time were not enough to control such a fire; this photo records the first scene of disaster response and is also a key material for understanding the consequences of the fire - the fire-fighting capabilities in 1911 were powerless against an eight-story building, and the fire was uncontrollable when the fire trucks arrived; this close-up is therefore a footnote of "technical limitations" in the history of disasters.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is a close-up of a fire engine at the Triangle Fireengine crop; the record is signed by George Grantham Bain Collection (Bain Library), sourced from Wikimedia Commons, public domain.
+The image is directly related to the theme: the Triangle Fire on March 25, 1911 was one of the deadliest industrial disasters in New York history, in which 146 workers (mostly immigrant young women) lost their lives. This photo should record a fire engine at the scene of the fire. It was dated on the same day as the theme anchor (March 25) and is a core image of the fire event.
 
-In the the world sequence, 纽约三角内衣工厂火灾 · 影像 2 (George Grantham Bain Collection, 1934) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+When looking at photos of fire trucks, first look for the vehicle and the scene: fire-fighting equipment in 1911 - the fire-fighting capabilities at that time were not enough to control such a fire; this photo records the first scene of disaster response and is also a key material for understanding the consequences of the fire - the fire-fighting capabilities in 1911 were powerless against an eight-story building, and the fire was uncontrollable when the fire trucks arrived; this close-up is therefore a footnote of "technical limitations" in the history of disasters.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is a close-up of a fire engine at the Triangle Fireengine crop; the record is signed by George Grantham Bain Collection (Bain Library), sourced from Wikimedia Commons, public domain.
+The image is directly related to the theme: the Triangle Fire on March 25, 1911 was one of the deadliest industrial disasters in New York history, in which 146 workers (mostly immigrant young women) lost their lives. This photo should record a fire engine at the scene of the fire. It was dated on the same day as the theme anchor (March 25) and is a core image of the fire event.
+When looking at photos of fire trucks, first look for the vehicle and the scene: fire-fighting equipment in 1911 - the fire-fighting capabilities at that time were not enough to control such a fire; this photo records the first scene of disaster response and is also a key material for understanding the consequences of the fire - the fire-fighting capabilities in 1911 were powerless against an eight-story building, and the fire was uncontrollable when the fire trucks arrived; this close-up is therefore a footnote of "technical limitations" in the history of disasters.

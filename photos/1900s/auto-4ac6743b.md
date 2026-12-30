@@ -85,12 +85,42 @@ note: '一张 1900 年的黑白纪实照片：《西雅图每日时报》（The 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Seattle Daily Times office - 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Seattle Daily Times office - 1900 by the attributed maker (c. 1900) is a photographic print work in the regional
-  visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Seattle Daily Times office - 1900 (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1900 black-and-white documentary photo of The Seattle Daily Times business department, author unknown,
+  from the 1900 commemorative book Seattle and the Orient. Recorded in the edition edited by Alfred D. Bowen, photo unattributed,
+  public domain.
+
+  The source notes: This photo appears in the volume’s lengthy section on The Daily Times—the newspaper itself that published
+  this commemorative volume; in 1900 the Times was located in the Boston Block on the southeast corner of Second Avenue and
+  Columbia Street in Seattle. The Times is the predecessor of the current "Seattle Times". The turn of the c'
+why_here_zh: 《Seattle Daily Times office - 1900》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Seattle Daily Times office - 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 北美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Seattle Daily Times office - 1900，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Seattle Daily Times office - 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Seattle_Daily_Times_office_-_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Seattle Daily Times office - 1900](https://photo20c.chenhua.net/photos/1900s/auto-4ac6743b-8049df3d.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the North America sequence, Seattle Daily Times office - 1900 (t
 
 ## English
 
-Seattle Daily Times office - 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Seattle Daily Times office - 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 black-and-white documentary photo of The Seattle Daily Times business department, author unknown, from the 1900 commemorative book Seattle and the Orient. Recorded in the edition edited by Alfred D. Bowen, photo unattributed, public domain.
+The source notes: This photo appears in the volume’s lengthy section on The Daily Times—the newspaper itself that published this commemorative volume; in 1900 the Times was located in the Boston Block on the southeast corner of Second Avenue and Columbia Street in Seattle. The Times is the predecessor of the current "Seattle Times". The turn of the century was an era of expansion of the American daily newspaper industry. Newspapers were both journalism and commercial entities: the sales department had editorial, advertising and distribution functions. This commemorative book is a showcase of Seattle's business community in 1900, with newspapers listed alongside shipyards and ports as evidence of the city's strength. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the signboard and display window: the facade of a newspaper is its location on a city commercial street.

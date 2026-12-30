@@ -82,13 +82,41 @@ note: '一帧约 1860 年的纪实影像：《圣体升天游行》（Corpus Chr
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Corpus Christi Procession - Google Art》，作者或署名为作者不详（源站未著录），年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Corpus Christi Procession - Google Art by the attributed maker (c. 1860) is a photographic print work in
-  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Corpus Christi Procession - Google Art (the attributed maker, 1860) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary image from about 1860: "Corpus Christi Procession", from the title series "Aboriginal Weddings/Funerals/Honeymoons/Corpus
+  Christi Processions". The record is signed anonymously, and the source site relates to a group of Cajamarca photographers
+  (circa 1860–1900). It is open to the public domain through Wikimedia Commons. The image was scanned by the Google Art Project.
+
+  The Blessing of the Eucharist and the procession of Corpus Christi are one of the most important public festivals of Catholicism:
+  the monstrance is ushered out of the church and the faithful process it along the str'
+why_here_zh: 《Corpus Christi Procession - Google Art》（作者不详（源站未著录），1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Corpus Christi Procession - Google Art (作者不详（源站未著录）, 1860) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Corpus Christi Procession - Google Art，作者不详（源站未著录）
+- 年代/地区：1860，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Corpus Christi Procession - Google Art — 作者不详（源站未著录）'
+- 'Date/region: 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Corpus_Christi_Procession_-_Google_Art_Project.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Corpus Christi Procession - Google Art](https://photo19c.chenhua.net/photos/1860s/auto-58cdcbcb-ac3a4f05.jpg)
@@ -102,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Corpus Christi Procession -
 
 ## English
 
-Corpus Christi Procession - Google Art by the attributed maker (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Corpus Christi Procession - Google Art (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary image from about 1860: "Corpus Christi Procession", from the title series "Aboriginal Weddings/Funerals/Honeymoons/Corpus Christi Processions". The record is signed anonymously, and the source site relates to a group of Cajamarca photographers (circa 1860–1900). It is open to the public domain through Wikimedia Commons. The image was scanned by the Google Art Project.
+The Blessing of the Eucharist and the procession of Corpus Christi are one of the most important public festivals of Catholicism: the monstrance is ushered out of the church and the faithful process it along the streets. The source site digitized this piece at the maximum zoom level of the Google Art Project. The Wedding, Funeral and Honeymoon in the title suggests that it originally belonged to a group of photos documenting life in northern Peru—the parade was just one scene, not an isolated scene.
+When looking at this photo, first look for the direction of the procession and the position of the Eucharist, and then look at the crowds on both sides of the street: how religious rituals lead people in a city to the same road is the focus of this image.
+Supplement: The picture shows the procession of the Assumption of the Eucharist, with characters and streets forming a scene; when watching, first look for the direction of the procession, and then look at the arrangement of the characters.

@@ -76,13 +76,42 @@ note: '一张 1863 至 1870 年间拍摄的影像：西姆拉（Simla）康伯�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Simla. The Mall near Combermere Bridge》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to Samuel Bourne, Simla. The Mall near Combermere Bridge uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image taken between 1863 and 1870 of the Mall near Combermere Bridge in Simla. Attributed to British photographer
+  Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.4), open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. Shimla is a hilly
+  summer resort in British India, the Mall is the main boulevard in the town, and Combermere Bridge is the landmark of the
+  town - these kinds of photos take public spaces in colonial society: tree-lined avenues, bridges, and distant mountains
+  form th'
+why_here_zh: 《Simla. The Mall near Combermere Bridge》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Simla. The Mall near Combermere Bridge，Samuel Bourne
+- 年代/地区：1863–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Simla. The Mall near Combermere Bridge — Samuel Bourne'
+- 'Date/region: 1863–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.4
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Simla. The Mall near Combermere Bridge](https://photo19c.chenhua.net/photos/1860s/cle-d3b861a5-17b1d79a.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Simla. The Mall near Comber
 
 ## English
 
-Dated around 1863 and attributed to Samuel Bourne, Simla. The Mall near Combermere Bridge uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Simla. The Mall near Combermere Bridge (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image taken between 1863 and 1870 of the Mall near Combermere Bridge in Simla. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.4), open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. Shimla is a hilly summer resort in British India, the Mall is the main boulevard in the town, and Combermere Bridge is the landmark of the town - these kinds of photos take public spaces in colonial society: tree-lined avenues, bridges, and distant mountains form the background of British officials' holiday scenes. In the 1860s, many of Bourne's images were taken and published throughout India, and such landscape photos were a standard feature in travel albums of the time. Shimla was undergoing a period of rapid construction in the 1860s, and the Mall and the bridge were the earliest public spaces in this hill town.
+Looking at this photo, first look for the direction of the roads and bridges: how the order of artificial construction is placed in the mountains; then look at the tree crowns and vistas - the landscape value of the Mall lies in the "constructed nature", which is also a key to understanding colonial mountain towns.

@@ -88,14 +88,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v》，作者或署名为Ann
   Rosener，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann Rosener, c. 1943) is a photographic
-  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann
-  Rosener, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1943 American wartime documentary photo: Mrs. Arlene Corbin, an attendance clerk at the Richmond Shipyard
+  in California, sent her two-and-a-half-year-old daughter Arlene to daycare every morning and then went home to sleep - she
+  worked the night shift from midnight to 7:30 in the morning. The record is signed by Ann Rosener and belongs to the U.S.
+  Farm Security Administration (FSA) Wartime Documentary Project. The image is held by the Library of Congress (digital number
+  fsa.8b09929) and is open to the public domain through Wikimedia Commons.
+
+  The Richmond Shipyard in 1943 was the hub of shipb'
+why_here_zh: 《Mrs. Arlene Corbin, time checker in a Richmond, Ca》（Ann Rosener，1943）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b (Ann Rosener, 1943) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mrs. Arlene Corbin, time checker in a Ri，Ann Rosener
+- 年代/地区：1943，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mrs. Arlene Corbin, time checker in a Richmond, Ca — Ann Rosener'
+- 'Date/region: 1943 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mrs._Arlene_Corbin,_time_checker_in_a_Richmond,_California_shipyard_8b09929v.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1943, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v](https://photo20c.chenhua.net/photos/1940s/auto-1627fbef-8af51cf1.jpg)
@@ -108,6 +136,6 @@ why_here_en: In the North America sequence, Mrs. Arlene Corbin, time checker in 
 
 ## English
 
-Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann Rosener, c. 1943) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Mrs. Arlene Corbin, time checker in a Richmond, California shipyard 8b09929v (Ann Rosener, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1943 American wartime documentary photo: Mrs. Arlene Corbin, an attendance clerk at the Richmond Shipyard in California, sent her two-and-a-half-year-old daughter Arlene to daycare every morning and then went home to sleep - she worked the night shift from midnight to 7:30 in the morning. The record is signed by Ann Rosener and belongs to the U.S. Farm Security Administration (FSA) Wartime Documentary Project. The image is held by the Library of Congress (digital number fsa.8b09929) and is open to the public domain through Wikimedia Commons.
+The Richmond Shipyard in 1943 was the hub of shipbuilding during World War II. It operated in three shifts day and night, all day long, and a large number of female workers took over male positions. The problem for mothers who worked the night shift ensued: she had to sleep when the children were awake, and the children were already asleep when she was awake. Nurseries thus became part of the infrastructure of the wartime labor force—and Rosener’s photographs document how the war rearranged sleep, childcare, and motherhood.
+When looking at this photo, let’s first look at the time spent by the mother and daughter: delivering child care in the morning, and the mother going home to catch up on her sleep. The day’s schedule is rewritten by the whistle at the dock. This is the most realistic division of labor on the home front during wartime.

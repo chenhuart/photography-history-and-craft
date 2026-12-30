@@ -79,12 +79,42 @@ note: '一张 1878 年的北美纪实照片：布鲁克林大桥（Brooklyn Brid
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Brooklyn Bridge Under Construction 1878》，作者或署名为佚名，年代著录为1878。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1878 and attributed to Anonymous, Brooklyn Bridge Under Construction 1878 uses photographic print
-  to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1878，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Brooklyn Bridge Under Construction 1878 (Anonymous, 1878) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A North American documentary photo from 1878: Steel cables are being erected during construction of the Brooklyn
+  Bridge. Author unknown, released via Wikimedia Commons, public domain.
+
+  The source station record states: In 1878, the bridge connected Brooklyn and Manhattan, giving Wall Street employees an
+  additional commuting option; the picture shows the cable being erected. The Brooklyn Bridge was the longest suspension bridge
+  in the world at the time. It took more than ten years of construction before it opened to traffic in 1883; cable erection
+  was a key stage of the project - steel wires wer'
+why_here_zh: 《Brooklyn Bridge Under Construction 1878》（佚名，1878）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Brooklyn Bridge Under Construction 1878 (Anonymous, 1878) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Brooklyn Bridge Under Construction 1878，佚名
+- 年代/地区：1878，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Brooklyn Bridge Under Construction 1878 — Anonymous'
+- 'Date/region: 1878 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Under_Construction_1878.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1878, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1878，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Brooklyn Bridge Under Construction 1878](https://photo19c.chenhua.net/photos/1870s/auto-f5c4b578-24c89773.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the North America sequence, Brooklyn Bridge Under Construction 1
 
 ## English
 
-Dated around 1878 and attributed to Anonymous, Brooklyn Bridge Under Construction 1878 uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Brooklyn Bridge Under Construction 1878 (Anonymous, 1878) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A North American documentary photo from 1878: Steel cables are being erected during construction of the Brooklyn Bridge. Author unknown, released via Wikimedia Commons, public domain.
+The source station record states: In 1878, the bridge connected Brooklyn and Manhattan, giving Wall Street employees an additional commuting option; the picture shows the cable being erected. The Brooklyn Bridge was the longest suspension bridge in the world at the time. It took more than ten years of construction before it opened to traffic in 1883; cable erection was a key stage of the project - steel wires were pulled from the opposite bank, and each cable was composed of tens of thousands of steel wires. The value of this type of photos lies in the "process": the bridge is not "built", but "erected" section by section. The photos preserve this process and also preserve the position of the workers - behind every steel wire of the bridge, there are people and machines.
+When looking at this photo, first look for the direction of the cable: how the steel wire crosses the water and where the anchor is; then look at the bridge tower and scaffolding - the "on-site feeling" of the construction is what distinguishes this type of photo from the completion photo.

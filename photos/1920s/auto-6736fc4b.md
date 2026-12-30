@@ -81,14 +81,42 @@ note: '一张约 1920 年的照片：夏日海滩，穿泳装的男女嬉闹场�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 by the attributed maker (c. 1920) is a
-  photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (the
-  attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo circa 1920 showing men and women in swimsuits frolicking on a summer beach. Uncredited, from the
+  Hungarian Fotopán Image Archive (No. 16755), public domain via Wikimedia Commons; source tagged: scene, beach, swimsuit,
+  play, fun, summer.
+
+  A series documenting the same occasion as the photo numbered 16754: Beach photos from the 1920s record the leisure style
+  of young people in post-war Europe - swimsuits, frolics and sunshine, forming a local slice of Jazz Age lifestyle. The value
+  of the Fotopán archive lies in the preservation of these moments of everyday life: history is not just about'
+why_here_zh: 《Tableau, beach, bathing suit, jesting, fun, summer》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (作者不详（源站未著录）, 1920) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Tableau, beach, bathing suit, jesting, f，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Tableau, beach, bathing suit, jesting, fun, summer — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tableau,_beach,_bathing_suit,_jesting,_fun,_summer_Fortepan_16755.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755](https://photo20c.chenhua.net/photos/1920s/auto-6736fc4b-3aabf321.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Tableau, beach, bathing sui
 
 ## English
 
-Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 by the attributed maker (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Tableau, beach, bathing suit, jesting, fun, summer Fortepan 16755 (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1920 showing men and women in swimsuits frolicking on a summer beach. Uncredited, from the Hungarian Fotopán Image Archive (No. 16755), public domain via Wikimedia Commons; source tagged: scene, beach, swimsuit, play, fun, summer.
+A series documenting the same occasion as the photo numbered 16754: Beach photos from the 1920s record the leisure style of young people in post-war Europe - swimsuits, frolics and sunshine, forming a local slice of Jazz Age lifestyle. The value of the Fotopán archive lies in the preservation of these moments of everyday life: history is not just about big events, but also about summer beaches.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the interaction between the characters and the shape of the swimsuits: the difference in men's and women's swimsuits and the playful postures indicate that this is a leisure rather than a sports occasion - the photo captures the post-war relaxation of a generation; pay attention to the landforms and vegetation in the background, which are the local characteristics of the beach.

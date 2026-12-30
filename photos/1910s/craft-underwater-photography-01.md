@@ -74,14 +74,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3d04e098bb5655f007bac2eba928b61c195e1558a3fcfedab306405d927543a9
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《水下拍摄产卵的杜父鱼》，作者或署名为Jacob Ellsworth Reighard，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by Jacob Ellsworth Reighard, FMIB 42287 Photograph of adace in the act of spawning The
-  female is in the upright positio belongs to the visual tradition of North America and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, FMIB 42287 Photograph of adace in the act of spawning The female is in the uprig
-  (Jacob Ellsworth Reighard, 1910) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1910 underwater photograph of a fish spawning recorded by Jacob Ellsworth Reinhard: Record titled "Spawning
+  Sculpin: Female upright, male not yet complete coupling", Wikimedia Commons, public domain. The picture shows the reproductive
+  behavior of underwater fish - Reihard is a zoologist at the University of Michigan, who has been conducting underwater photography
+  experiments in Lake Michigan for a long time: he designed underwater camera housings and waterproof devices, turning "underwater
+  observation" from speculation into image evidence. This kind of scientific images are representative of'
+why_here_zh: 《水下拍摄产卵的杜父鱼》（Jacob Ellsworth Reighard，1910 date QS:P571,+1910-00-00T00:00:00Z/9）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: FMIB 42287 Photograph of adace in the act of spawning The female is in (Jacob Ellsworth Reighard, 1910 date QS:P571,+1910-00-00T00:00:00Z/9)
+  adds a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：水下拍摄产卵的杜父鱼，Jacob Ellsworth Reighard
+- 年代/地区：1910 date QS:P571,+1910-00-00T00:00:00Z/9，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: FMIB 42287 Photograph of adace in the act of spawn — Jacob Ellsworth Reighard'
+- 'Date/region: 1910 date QS:P571,+1910-00-00T00:00:00Z/9 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910 date QS:P571,+1910-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![水下拍摄产卵的杜父鱼](https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -92,6 +117,5 @@ why_here_en: In the North America sequence, FMIB 42287 Photograph of adace in th
 
 ## English
 
-Created around 1910 by Jacob Ellsworth Reighard, FMIB 42287 Photograph of adace in the act of spawning The female is in the upright positio belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, FMIB 42287 Photograph of adace in the act of spawning The female is in the uprig (Jacob Ellsworth Reighard, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1910 underwater photograph of a fish spawning recorded by Jacob Ellsworth Reinhard: Record titled "Spawning Sculpin: Female upright, male not yet complete coupling", Wikimedia Commons, public domain. The picture shows the reproductive behavior of underwater fish - Reihard is a zoologist at the University of Michigan, who has been conducting underwater photography experiments in Lake Michigan for a long time: he designed underwater camera housings and waterproof devices, turning "underwater observation" from speculation into image evidence. This kind of scientific images are representative of early underwater photography. In 1910, the first problem that needed to be solved for underwater photography was light and refraction - the water's absorption of red light made the underwater image bluish, and the photographer had to rely on artificial lighting or buoys for positioning; the second problem was movement - the instantaneous movements of fish schools required high-speed shutter speeds.
+This photo first looks at the posture of the fish: the female fish is upright and the male fish is surrounding the pair - the value of behavioral records lies in the timing; then look at the transparency of the water - visibility determines the limit of this type of photo.

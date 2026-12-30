@@ -68,14 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b5c12fcb71c3a73b85b261e02c55d3ad17fb6be55ef382eadd74376fbdd2fa24
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《War Eagle 桥剪影》，作者或署名为Alejandro Forero Cuervo from Zurich, Swi，年代著录为2007-04-21 20:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2007 and attributed to Alejandro Forero Cuervo from Zurich, Switzerland, War Eagle Bridge in
-  silhouette.jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it
-  as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2007-04-21 20:34，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Swi,
-  2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A silhouette photo of the War Eagle Bridge taken by Alejandro Forero Cuervo from Zurich on April 21, 2007:
+  Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows the silhouette of a bridge in the morning fog
+  - the strong backlight suppresses the characters and buildings into pure black outlines. Metering the bright parts or the
+  dark parts determines the silhouette or the details: metering the bright parts will make the dark parts completely black
+  (silhouette), and metering the dark parts will make the bright parts overexposed (details). The exposure decision for high-cont'
+why_here_zh: 《War Eagle 桥剪影》（Alejandro Forero Cuervo from，2007-04-21 20:34）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, 2007-04-21 20:34) adds a 彩色照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：War Eagle 桥剪影，Alejandro Forero Cuervo from Z
+- 年代/地区：2007-04-21 20:34，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: War Eagle Bridge in silhouette.jpg — Alejandro Forero Cuervo from Zurich'
+- 'Date/region: 2007-04-21 20:34 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:War_Eagle_Bridge_in_silhouette.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2007-04-21 20:34, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +111,5 @@ why_here_en: In the North America sequence, War Eagle Bridge in silhouette.jpg (
 
 ## English
 
-Dated around 2007 and attributed to Alejandro Forero Cuervo from Zurich, Switzerland, War Eagle Bridge in silhouette.jpg uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, War Eagle Bridge in silhouette.jpg (Alejandro Forero Cuervo from Zurich, Swi, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A silhouette photo of the War Eagle Bridge taken by Alejandro Forero Cuervo from Zurich on April 21, 2007: Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows the silhouette of a bridge in the morning fog - the strong backlight suppresses the characters and buildings into pure black outlines. Metering the bright parts or the dark parts determines the silhouette or the details: metering the bright parts will make the dark parts completely black (silhouette), and metering the dark parts will make the bright parts overexposed (details). The exposure decision for high-contrast scenes starts from here. There is no "all-in-one" option, only the choice of "what you want". Silhouette is an extreme simplification of tone: details are removed, leaving only the shape; the same is true for the silhouette of a bridge in the morning fog - the fog is a natural soft light mask, and black and white give way to the outline; shape is the entire language of the silhouette.
+In this photo, we first look for the outline: whether the outline of the bridge is complete - the silhouette is all about shape; then we look at the level of fog - the gray scale of the morning fog prevents the silhouette from being completely black; and finally we think about the metering decision - for the same scene, different light metering points will give two results. The success or failure of silhouette photography lies in the "readability" of the outline: if the shape is too complex, it will become a black mass, if it is too simple, it will lose information - a good silhouette is a balance of shapes.

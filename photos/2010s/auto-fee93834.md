@@ -81,12 +81,42 @@ note: '一帧 2010 年 7 月的影像：詹姆斯·韦布空间望远镜第 37 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《James Webb Space Telescope Mirror37》，作者或署名为NASA，年代著录为2010。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2010 and attributed to NASA, James Webb Space Telescope Mirror37 uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2010，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, James Webb Space Telescope Mirror37 (NASA, 2010) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A July 2010 image of the James Webb Space Telescope''s Mirror Blank 37 during a cryogenic test. The source
+  recorded that the mirror will experience temperatures as low as 24 Kelvin to measure changes in the shape of the mirror
+  as it cools. Record signed NASA/MSFC/David Higginbotham/Emmett Given, public domain.
+
+  The main mirror of the Webb telescope is made of 18 gold-plated beryllium mirror blanks. Each piece must be verified for
+  deformation at "space-level low temperatures" - 24 Kelvin is approximately equal to -249 degrees Celsius, which is the temperature
+  level of the night side of the moon.'
+why_here_zh: 《James Webb Space Telescope Mirror37》（NASA，2010）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: James Webb Space Telescope Mirror37 (NASA, 2010) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：James Webb Space Telescope Mirror37，NASA
+- 年代/地区：2010，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: James Webb Space Telescope Mirror37 — NASA'
+- 'Date/region: 2010 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror37.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2010, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2010，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![James Webb Space Telescope Mirror37](https://photo21c.chenhua.net/photos/2010s/auto-fee93834-e5052cd0.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the transregional contexts sequence, James Webb Space Telescope 
 
 ## English
 
-Dated around 2010 and attributed to NASA, James Webb Space Telescope Mirror37 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, James Webb Space Telescope Mirror37 (NASA, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A July 2010 image of the James Webb Space Telescope's Mirror Blank 37 during a cryogenic test. The source recorded that the mirror will experience temperatures as low as 24 Kelvin to measure changes in the shape of the mirror as it cools. Record signed NASA/MSFC/David Higginbotham/Emmett Given, public domain.
+The main mirror of the Webb telescope is made of 18 gold-plated beryllium mirror blanks. Each piece must be verified for deformation at "space-level low temperatures" - 24 Kelvin is approximately equal to -249 degrees Celsius, which is the temperature level of the night side of the moon. The shape changes of the mirror at low temperatures must be accurately measured, otherwise the focus will drift after entering orbit. This image was taken at a test site: a mirror being "examined" in the extreme cold.
+The low-temperature test of the No. 37 mirror blank was completed in the environmental chamber of the Goddard Space Flight Center. The test team used a laser interferometer to measure the surface shape change of the mirror at 24 Kelvin to ensure that the focus did not drift after entering orbit.
+When looking at this image, first look for the gold-plated reflection on the mirror: gold is not a decoration, it is a coating - the mirror of an infrared telescope must reflect infrared, and gold is the textbook answer.

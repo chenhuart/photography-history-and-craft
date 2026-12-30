@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a726187b1115865194f5fff7e61856152ee79e2403dcbd1e7a787d201fb82aa9
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《显示器校准现场》，作者或署名为© Ra Boe / Wikipedia Create the proper a，年代著录为2010-10-31。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2010 by © Ra Boe / Wikipedia Create the proper attribution, Monitor Calibration 2010-by-RaBoe-20.jpg
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2010-10-31，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create
-  the proper a, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photo of the monitor calibration scene taken on October 31, 2010, taken by Ra Boe (signed from Wikimedia
+  Commons), licensed under CC BY-SA 3.0 de; the source site number contains "Monitor Calibration 2010-by-RaBoe-20".
+
+  The reading of the original note is "the starting point of the color management chain": a real shot of the monitor calibration
+  scene - the color calibrator is adsorbed on the screen and runs the calibration software. This is the starting point of
+  the color management chain. Calibration is not magic, it is measurement: the colorimeter reads the color patches emitted
+  by the scre'
+why_here_zh: 《显示器校准现场》（© Ra Boe / Wikipedia Create ，2010-10-31）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the pro, 2010-10-31) adds a 彩色照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：显示器校准现场，© Ra Boe / Wikipedia Create th
+- 年代/地区：2010-10-31，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Monitor Calibration 2010-by-RaBoe-20.jpg — © Ra Boe / Wikipedia Create the pro'
+- 'Date/region: 2010-10-31 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Monitor_Calibration_2010-by-RaBoe-20.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-10-31, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![显示器校准现场](https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -96,6 +122,8 @@ why_here_en: In the transregional contexts sequence, Monitor Calibration 2010-by
 
 ## English
 
-Created around 2010 by © Ra Boe / Wikipedia Create the proper attribution, Monitor Calibration 2010-by-RaBoe-20.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Monitor Calibration 2010-by-RaBoe-20.jpg (© Ra Boe / Wikipedia Create the proper a, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the monitor calibration scene taken on October 31, 2010, taken by Ra Boe (signed from Wikimedia Commons), licensed under CC BY-SA 3.0 de; the source site number contains "Monitor Calibration 2010-by-RaBoe-20".
+The reading of the original note is "the starting point of the color management chain": a real shot of the monitor calibration scene - the color calibrator is adsorbed on the screen and runs the calibration software. This is the starting point of the color management chain. Calibration is not magic, it is measurement: the colorimeter reads the color patches emitted by the screen, the software generates a corrected profile, and the monitor works according to the profile from then on. If the first link of the chain is not calibrated correctly, all subsequent printing and output will be misaligned.
+This color calibration site and the ColorHug2 records belong to the same theme of "monitor calibration", one is the site and the other is the equipment.
+Looking at this on-site photo, first look for the adsorption position of the color calibrator and the calibration software interface on the screen - the working status of the starting point of the chain, which is the first quality inspection of all color work.
+In the on-site photo, the color calibrator is in the same frame as the screen and software interface - the complete status of the calibration work is recorded, and the working method of the starting point of the chain is visible.

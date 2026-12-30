@@ -81,14 +81,42 @@ note: '一张 1965 年的明信片：宾夕法尼亚州阿伦敦（Allentown）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的明信片文献《1965 - W T Grant - Parkway Shopping Center - Allentown PA》，作者或署名为作者不详（源站未著录），年代著录为1965。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed maker, c. 1965) is a photographic
-  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1965，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed
-  maker, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A 1965 postcard of the W T Grant department store at Parkway Mall in Allentown, Pennsylvania. The author
+  of the record is unknown (the source site does not record it), the postcard printer is unknown (unknown postcard printer),
+  the image is open to the public domain through Wikimedia Commons.
+
+  In the United States in the 1960s, shopping centers and chain department stores were symbols of suburban commerce: W. T.
+  Grant was a chain of five-cent and department stores in the southern United States, and its presence in the mall represented
+  the consumption pattern of post-war American suburbs; postca'
+why_here_zh: 《1965 - W T Grant - Parkway Shopping Center - Allen》（作者不详（源站未著录），1965）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1965 - W T Grant - Parkway Shopping Center - Allentown PA (作者不详（源站未著录）, 1965) adds a 明信片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1965 - W T Grant - Parkway Shopping Cent，作者不详（源站未著录）
+- 年代/地区：1965，跨地域
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1965 - W T Grant - Parkway Shopping Center - Allen — 作者不详（源站未著录）'
+- 'Date/region: 1965 — 跨地域'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1965_-_W_T_Grant_-_Parkway_Shopping_Center_-_Allentown_PA.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1965, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1965，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1965 - W T Grant - Parkway Shopping Ce](https://photo20c.chenhua.net/photos/1960s/auto-bb20fcc5-7d314131.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the transregional contexts sequence, 1965 - W T Grant - Parkway 
 
 ## English
 
-1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed maker, c. 1965) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 1965 - W T Grant - Parkway Shopping Center - Allentown PA (the attributed maker, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1965 postcard of the W T Grant department store at Parkway Mall in Allentown, Pennsylvania. The author of the record is unknown (the source site does not record it), the postcard printer is unknown (unknown postcard printer), the image is open to the public domain through Wikimedia Commons.
+In the United States in the 1960s, shopping centers and chain department stores were symbols of suburban commerce: W. T. Grant was a chain of five-cent and department stores in the southern United States, and its presence in the mall represented the consumption pattern of post-war American suburbs; postcards printed the appearance of the store as a souvenir, which was a record of the local commercial landscape, and the printing factory was unknown.
+When looking at this postcard, first look at the storefront: the layout of the sign, entrance and parking lot - a shopping mall department store in 1965 is a picture card of the history of American suburban business; the automobile age moved stores from street markets to parking lots, and shopping malls were the center of suburban life. The 1965 postcard records this change. Cars and stores shape each other, and the size of the parking lot determines the size of the store. Such is the geometry of suburban business.

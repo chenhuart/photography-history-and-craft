@@ -78,12 +78,42 @@ note: '一帧摄于 1869 年的印度风景照片：《有树与三人的风景�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Landscape with Tree and Three Men, India》，作者或署名为John Edward Saché，年代著录为1869。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Landscape with Tree and Three Men, India (John Edward Saché, c. 1869) is a photographic print work from South
-  Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Landscape with Tree and Three Men, India (John Edward Saché, 1869) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of an Indian landscape taken in 1869: Landscape with Tree and Three Men, India. Record signature:
+  John Edward Saché (1824–1900, German-born photographer) - active in India in the mid-19th century, famous for his images
+  of people and landscapes in Bombay and central India. Currently in the collection of the Cleveland Museum of Art, accession
+  number 2018.495, available under CC0.
+
+  The source site does not include a description of the scene; from the title, we can tell that the scene is of three figures
+  under or next to a big tree: the people and the tree are juxtaposed, and the human'
+why_here_zh: 《Landscape with Tree and Three Men, India》（John Edward Saché，1869）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Landscape with Tree and Three Men, India (John Edward Saché, 1869) adds a 纪实照片 sample to the 南亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Landscape with Tree and Three Men, India，John Edward Saché
+- 年代/地区：1869，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Landscape with Tree and Three Men, India — John Edward Saché'
+- 'Date/region: 1869 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2018.495
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1869, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Landscape with Tree and Three Men, India](https://photo19c.chenhua.net/photos/1860s/cle-73b1a8f6-565b21e6.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the South Asia sequence, Landscape with Tree and Three Men, Indi
 
 ## English
 
-Landscape with Tree and Three Men, India (John Edward Saché, c. 1869) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Landscape with Tree and Three Men, India (John Edward Saché, 1869) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph of an Indian landscape taken in 1869: Landscape with Tree and Three Men, India. Record signature: John Edward Saché (1824–1900, German-born photographer) - active in India in the mid-19th century, famous for his images of people and landscapes in Bombay and central India. Currently in the collection of the Cleveland Museum of Art, accession number 2018.495, available under CC0.
+The source site does not include a description of the scene; from the title, we can tell that the scene is of three figures under or next to a big tree: the people and the tree are juxtaposed, and the human scale appears in the scenery. Sashe's images of India are mostly recorded during his travels, with characters often used as embellishments of the environment. Judging from the age, this picture is mostly an albumen print.
+In Indian photography in the late 1860s, landscapes and figures were often indistinguishable from each other: trees served as both shade and landmarks, and the appearance of the three figures gave the landscape a sense of life. CC0 means the photo can be freely downloaded and reused.
+When looking at this photo, first look for the size of the tree and the proportion of the people: how a tree becomes the anchor of the picture; then look at the posture and orientation of the characters - whether they are working, resting or passing by, the posture hides the daily life of India in 1869.

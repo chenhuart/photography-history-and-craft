@@ -80,14 +80,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec》，作者或署名为Raja
   Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1882 by Raja Deen Dayal, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser,
-  Neemuch (recto, left); belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec
-  (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo taken in South Asia around 1882-87, from an albumen (albumen print) album. The photo is divided into
+  two parts: on the right is the interior of the church in Neemuch, and on the left is the tomb of Dr. Falwasser in Neemuch.
+  Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, No. 2023.121.4, open
+  under CC0; the source site is not attached, and the content of the picture is based on the title.
+
+  Dayal was the most prolific native photographer in British India in the second half of the 19th century. He was born in
+  the Hyderabad court. His work'
+why_here_zh: 《Interior of Church, Neemuch (recto, right); Grave 》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Interior of Church, Neemuch (recto, righ，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Interior of Church, Neemuch (recto, right); Grave  — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.4
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)
@@ -100,6 +128,6 @@ why_here_en: In the South Asia sequence, Interior of Church, Neemuch (recto, rig
 
 ## English
 
-Created around 1882 by Raja Deen Dayal, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (recto, left); belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Neemuch (rec (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken in South Asia around 1882-87, from an albumen (albumen print) album. The photo is divided into two parts: on the right is the interior of the church in Neemuch, and on the left is the tomb of Dr. Falwasser in Neemuch. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, No. 2023.121.4, open under CC0; the source site is not attached, and the content of the picture is based on the title.
+Dayal was the most prolific native photographer in British India in the second half of the 19th century. He was born in the Hyderabad court. His works are distributed in museums around the world in the form of albums of albums. Such albums often have multiple pages per page, each marked with handwritten or printed titles. They are both photography and colonial "image archives." Namuchhi in central India was under the jurisdiction of the Central Provinces (Central Provinces) in the 19th century. Most of the churches and tombs are the remains of European expatriates. The picture records the belief and memorial space of an expatriate community.
+When looking at this photo, first look at the dividing line: the two scenes on the same page have their own titles and compositions, indicating that they were cut from the album; and then look at where the light source of the church interior comes from - that is a clue to judge the shooting time and technical conditions.

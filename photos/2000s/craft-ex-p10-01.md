@@ -70,13 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c3e79880487e6c05ada60b10b0ce33e26588773a9a91bd68a71da474a587f5ba
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《喀仑丁山脉的岩群》，作者或署名为ManoSeca，年代著录为2008-10-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Selby Campground, Selby Rocks from Caliente Range.jpg by ManoSeca (c. 2008) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2008-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008) serves
-  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A photo of the Caliente Range rock formations taken by ManoSeca on October 21, 2008: Record titled "View
+  from the Caliente Range towards Selby Camp", source Wikimedia Commons, public domain. The picture shows the nearby rock
+  group and the distant ridge - looking towards the Carentine Mountains from Selby Campground: the nearby rock group is the
+  entrance, the distant ridge is the destination, and the foreground opens the door to the picture; low camera position, near
+  foreground, distant sea and sky, three layers of depth are arranged in one stone. The foreground is the "opening" that is
+  most ea'
+why_here_zh: 《喀仑丁山脉的岩群》（ManoSeca，2008-10-21）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008-10-21) adds a 彩色照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：喀仑丁山脉的岩群，ManoSeca
+- 年代/地区：2008-10-21，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Selby Campground, Selby Rocks from Caliente Range. — ManoSeca'
+- 'Date/region: 2008-10-21 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Selby_Campground,_Selby_Rocks_from_Caliente_Range.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-10-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the North America sequence, Selby Campground, Selby Rocks from C
 
 ## English
 
-Selby Campground, Selby Rocks from Caliente Range.jpg by ManoSeca (c. 2008) is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Selby Campground, Selby Rocks from Caliente Range.jpg (ManoSeca, 2008) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Caliente Range rock formations taken by ManoSeca on October 21, 2008: Record titled "View from the Caliente Range towards Selby Camp", source Wikimedia Commons, public domain. The picture shows the nearby rock group and the distant ridge - looking towards the Carentine Mountains from Selby Campground: the nearby rock group is the entrance, the distant ridge is the destination, and the foreground opens the door to the picture; low camera position, near foreground, distant sea and sky, three layers of depth are arranged in one stone. The foreground is the "opening" that is most easily ignored in landscape films. Scenery and foreground exercises: The nearby rocks are the entrance, and the distant ridges are the destination; the foreground determines the depth of the picture, and the scenery without the foreground is only half-the sense of distance from near to far in the picture depends entirely on the contrast between the foreground and the distant view.
+The depth of the scenery and foreground is first measured: the close-up rocks, the mid-ground campground, and the distant ridge, all three levels are in the frame - if the foreground collapses, the depth is gone; then look at the texture of the rock group - the texture of the foreground is the opening of the picture. The texture of the rock formations in the Carentine Mountains is fully revealed under low-angle light. The rough texture in the foreground contrasts with the soft contours of the distant mountains. It is this "texture difference" that creates depth.

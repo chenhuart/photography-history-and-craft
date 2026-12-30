@@ -80,13 +80,42 @@ note: '一张约 19 世纪末的摄影影像，馆藏题名为《Untitled (Venet
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Venetian Gondola)》，作者或署名为作者不详（源站未著录），年代著录为late 1800s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Untitled (Venetian Gondola) by the attributed maker (c. 1875) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为late 1800s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (Venetian Gondola) (the attributed maker, 1875) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photographic image from around the end of the 19th century, titled "Untitled (Venetian Gondola)" (Untitled,
+  Venetian Gondola), author unknown, now in the collection of the Cleveland Museum of Art (Acquisition No. 1986.171), open
+  to CC0 1.0.
+
+  The source website does not provide a description of the scene, and the confirmable information focuses on the title and
+  age: Gondola is a traditional flat-bottomed rowing boat in Venice. In the mid-to-late 19th century, canals, boats and water
+  city street scenes were one of the most common subjects after cameras entered Venice, and they were also a large'
+why_here_zh: 《Untitled (Venetian Gondola)》（作者不详（源站未著录），late 1800s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Venetian Gondola) (作者不详（源站未著录）, late 1800s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (Venetian Gondola)，作者不详（源站未著录）
+- 年代/地区：late 1800s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Venetian Gondola) — 作者不详（源站未著录）'
+- 'Date/region: late 1800s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1986.171
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated late 1800s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为late 1800s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Venetian Gondola)](https://photo19c.chenhua.net/photos/1870s/cle-b65d5a09-e3e6e6b9.jpg)
@@ -103,6 +132,8 @@ why_here_en: In the transregional contexts sequence, Untitled (Venetian Gondola)
 
 ## English
 
-Untitled (Venetian Gondola) by the attributed maker (c. 1875) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Untitled (Venetian Gondola) (the attributed maker, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from around the end of the 19th century, titled "Untitled (Venetian Gondola)" (Untitled, Venetian Gondola), author unknown, now in the collection of the Cleveland Museum of Art (Acquisition No. 1986.171), open to CC0 1.0.
+The source website does not provide a description of the scene, and the confirmable information focuses on the title and age: Gondola is a traditional flat-bottomed rowing boat in Venice. In the mid-to-late 19th century, canals, boats and water city street scenes were one of the most common subjects after cameras entered Venice, and they were also a large number of images sold to tourists. This photo most likely belongs to this type of water city scenery record.
+Images of Venice in the late 19th century were mostly produced by local photo studios and travel photographers, allowing visitors to take away memories of the city.
+The museum has collected many photos of Shuicheng from the same period in the same batch, which can be used as reference for each other.
+When looking at this photo, first look for the curve of the boat's hull, the boatman and the oars, and then pay attention to the reflections of the water and buildings - the flavor of the gondola theme is mostly in the combination of water light and arches. Images of Venice in the late 19th century were mostly produced by local photo studios and travel photographers, allowing visitors to take away memories of the city.

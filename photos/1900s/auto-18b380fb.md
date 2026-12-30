@@ -80,14 +80,42 @@ note: '一张拍摄于 1900 至 1910 年间的纪实照片：一个大家庭为�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 200935 Family posing for》，作者或署名为State Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by State Library of Queensland, StateLibQld 1 200935 Family posing for belongs to the
-  visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 200935 Family posing for (State Library of Queensland,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo taken between 1900 and 1910: a large family poses for a photo - most of the members are
+  girls, many wearing tartan clothes. Record attributed to the State Library of Queensland, held in the John Oxley Library,
+  available through Wikimedia Commons, in the public domain.
+
+  Most of these family photos were taken from urban photo studios: the exposure time at that time still required the subjects
+  to maintain their posture for a long time, so the whole family lined up in a fixed formation—the adults in the middle, the
+  children in front, with a solemn expression. The source account'
+why_here_zh: 《StateLibQld 1 200935 Family posing for》（State Library of Queensland，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 200935 Family posing for (State Library of Queensland, 1900) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 200935 Family posing for，State Library of Queensland
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 200935 Family posing for — State Library of Queensland'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_200935_Family_posing_for_a_portrait,_1900-1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 200935 Family posing for](https://photo20c.chenhua.net/photos/1900s/auto-18b380fb-9e3baedb.jpg)
@@ -100,6 +128,6 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 200935 Family
 
 ## English
 
-Created around 1900 by State Library of Queensland, StateLibQld 1 200935 Family posing for belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, StateLibQld 1 200935 Family posing for (State Library of Queensland, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken between 1900 and 1910: a large family poses for a photo - most of the members are girls, many wearing tartan clothes. Record attributed to the State Library of Queensland, held in the John Oxley Library, available through Wikimedia Commons, in the public domain.
+Most of these family photos were taken from urban photo studios: the exposure time at that time still required the subjects to maintain their posture for a long time, so the whole family lined up in a fixed formation—the adults in the middle, the children in front, with a solemn expression. The source account specifically mentions plaid clothing: tartan was a common choice for everyday clothing at the turn of the century, and was often associated with Scottish interest. The names and stories of the family members are not recorded in the photo, but the gesture of a row of people looking into the camera together is the universal grammar of family images of that era: taking pictures is an important event, worthy of being dressed up.
+When looking at this photo, first count the heads and arrangement, then look at the pattern of the clothing material - the repetition of the plaid pattern echoes the order of the picture; finally, think about the weight of the nameless people: an unnamed family portrait is the most honest sample of the daily life of the era.

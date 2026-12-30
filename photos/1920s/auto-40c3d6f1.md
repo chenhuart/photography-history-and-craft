@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table set》，作者或署名为Johnston,
   Frances Benjamin, 1864-1952，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1920 and attributed to Johnston, Frances Benjamin, 1864-1952, Mrs. Phoebe Apperson Hearst's home,
-  Pleasanton, Cal.- dining room with table setting for f uses photographic print to address selected themes imagery in the
-  visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface
-  with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with
-  table set (Johnston, Frances Benjamin, 1864-1952, 1920) serves as a photographic print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'A circa 1920 photograph of a table setting for four in the dining room of Mrs. Phoebe Apperson Hearst''s
+  house in Pleasanton, California. Attributed to Frances Benjamin Johnston (1864–1952, pioneer of American documentary and
+  portrait photography), Library of Congress (No. LCCN2004677152), public domain.
+
+  Johnston was one of the most important early professional women photographers in the United States, documenting everything
+  from the Reconstruction South to Hollywood; Phoebe Hearst was a publishing magnate and philanthropist whose Pleasanton ranch
+  home was the center of California social life.'
+why_here_zh: 《Mrs. Phoebe Apperson Hearst's home, Pleasanton, Ca》（Johnston, Frances Benjamin, ，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with (Johnston, Frances Benjamin, 1864-19,
+  1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mrs. Phoebe Apperson Hearst's home, Plea，Johnston, Frances Benjamin, 18
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mrs. Phoebe Apperson Hearst''s home, Pleasanton, Ca — Johnston, Frances Benjamin, 1864-19'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mrs._Phoebe_Apperson_Hearst%27s_home,_Pleasanton,_Cal.-_dining_room_with_table_setting_for_four_LCCN2004677152.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mrs. Phoebe Apperson Hearst's home, Pl](https://photo20c.chenhua.net/photos/1920s/auto-40c3d6f1-6b153d02.jpg)
@@ -105,6 +133,6 @@ Johnston 是美国早期最重要的职业女摄影师之一，记录了从南�
 
 ## English
 
-Dated around 1920 and attributed to Johnston, Frances Benjamin, 1864-1952, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table setting for f uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Mrs. Phoebe Apperson Hearst's home, Pleasanton, Cal.- dining room with table set (Johnston, Frances Benjamin, 1864-1952, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1920 photograph of a table setting for four in the dining room of Mrs. Phoebe Apperson Hearst's house in Pleasanton, California. Attributed to Frances Benjamin Johnston (1864–1952, pioneer of American documentary and portrait photography), Library of Congress (No. LCCN2004677152), public domain.
+Johnston was one of the most important early professional women photographers in the United States, documenting everything from the Reconstruction South to Hollywood; Phoebe Hearst was a publishing magnate and philanthropist whose Pleasanton ranch home was the center of California social life. This photo of the dining room is a frame from a series of architectural photographs of Johnston House, documenting interior life during the late Gilded Age—a statement of space as class.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first pay attention to the table setting and interior decoration: the orderliness of the tableware, the texture of the fabric, and the light outside the window indicate that the purpose of recording the photo is to present the dignity of the mansion—a dining room photo is a description of the lifestyle; pay attention to the mix and match of furniture styles, which is the taste of California ranch aristocrats.

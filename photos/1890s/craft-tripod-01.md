@@ -70,14 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f6ac786e53c30038feb552f5df1f6006613c6d4dbfb9d7fa5a7b0d641d4d8390
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《阿穆尔河野外拍摄现场》，作者或署名为William Henry Jackson，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg (William Henry Jackson,
-  c. 1895) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of
-  selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128 (William
-  Henry Jackson, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photograph of a field operation on the banks of the Amur River (Heilongjiang) taken by the American photographer
+  William Henry Jackson in 1895: Record titled "Photographing the Gordian Shaman on the Amur River north of Khabarovsk", source
+  Wikimedia Commons, public domain. The picture shows the setting-up site of a tripod and camera - there were no portable
+  cameras in field photography at the end of the 19th century: the glass wet plate was required to be exposed within ten minutes
+  after casting. The photographer had to set up a temporary darkroom in the wild with a dark tent, liquid medicine'
+why_here_zh: 《阿穆尔河野外拍摄现场》（William Henry Jackson，1895）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN (William Henry Jackson, 1895) adds a 纪实照片
+  sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：阿穆尔河野外拍摄现场，William Henry Jackson
+- 年代/地区：1895，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photographing Goldi shaman on the Amur River, nort — William Henry Jackson'
+- 'Date/region: 1895 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photographing_Goldi_shaman_on_the_Amur_River,_north_of_Khabarovsk_LCCN2004708128.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1895, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![阿穆尔河野外拍摄现场](https://upload.wikimedia.org/wikipedia/commons/1/17/Photographing_Goldi_shaman_on_the_Amur_River%2C_north_of_Khabarovsk_LCCN2004708128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -88,6 +112,5 @@ why_here_en: In the East Asia sequence, Photographing Goldi shaman on the Amur R
 
 ## English
 
-Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128.jpg (William Henry Jackson, c. 1895) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Photographing Goldi shaman on the Amur River, north of Khabarovsk LCCN2004708128 (William Henry Jackson, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a field operation on the banks of the Amur River (Heilongjiang) taken by the American photographer William Henry Jackson in 1895: Record titled "Photographing the Gordian Shaman on the Amur River north of Khabarovsk", source Wikimedia Commons, public domain. The picture shows the setting-up site of a tripod and camera - there were no portable cameras in field photography at the end of the 19th century: the glass wet plate was required to be exposed within ten minutes after casting. The photographer had to set up a temporary darkroom in the wild with a dark tent, liquid medicine and a landline phone. The tripod was not an accessory but the fulcrum of the entire process. Jackson is a master of survey photography in the western United States. This picture records the process of "how to take a photo in the wild": setting up the camera, focusing, covering, and exposing - every action is a race against time.
+In this photo, we first look for the tripod and camera: the angle of the camera body and the position of the photographer - the geometry of field photography; then we look at the peripheral equipment - a cart of belongings was the mobile darkroom at that time.

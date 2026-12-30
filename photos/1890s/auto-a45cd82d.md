@@ -81,12 +81,42 @@ note: '一张 1893 年的照片：教堂内部，一位希腊妇女点亮还愿�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Church Interior (Ralli)》，作者或署名为Théodore Ralli，年代著录为1893。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Church Interior (Ralli) by Théodore Ralli (c. 1893) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1893，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Church Interior (Ralli) (Théodore Ralli, 1893) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1893 photo of a Greek woman lighting a sanctuary lamp inside a church. The record is signed by Théodore
+  Ralli and is in the public domain via Wikimedia Commons; the source is titled "Church Interior (Ralli)" and is also noted
+  as "Greek Woman Lighting Sanctuary Lamp".
+
+  Theodore Lali was a member of the Greek family of Chios. The family was influential in both the Ottoman Empire and European
+  business circles. The name Lali was often found in the Mediterranean trade network. The photo records the Orthodox tradition:
+  votive lamps (lampas/sanctuary lamps) are lit in front of the icon, and believe'
+why_here_zh: 《Church Interior (Ralli)》（Théodore Ralli，1893）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Church Interior (Ralli) (Théodore Ralli, 1893) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Church Interior (Ralli)，Théodore Ralli
+- 年代/地区：1893，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Church Interior (Ralli) — Théodore Ralli'
+- 'Date/region: 1893 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Church_Interior_(Ralli).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1893, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Church Interior (Ralli)](https://photo19c.chenhua.net/photos/1890s/auto-a45cd82d-fe92a33c.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Church Interior (Ralli) (Th
 
 ## English
 
-Church Interior (Ralli) by Théodore Ralli (c. 1893) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Church Interior (Ralli) (Théodore Ralli, 1893) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1893 photo of a Greek woman lighting a sanctuary lamp inside a church. The record is signed by Théodore Ralli and is in the public domain via Wikimedia Commons; the source is titled "Church Interior (Ralli)" and is also noted as "Greek Woman Lighting Sanctuary Lamp".
+Theodore Lali was a member of the Greek family of Chios. The family was influential in both the Ottoman Empire and European business circles. The name Lali was often found in the Mediterranean trade network. The photo records the Orthodox tradition: votive lamps (lampas/sanctuary lamps) are lit in front of the icon, and believers light the lamps as a substitute for prayer. Candlelight is the most lasting light source in the Orthodox church. With it as the center of the photo, it is equivalent to recording the most daily piety. Photography in 1893 still posed a challenge to low light indoors. The exposure and grain of this frame are a specimen of "dark part technology": candle flames, gold-backed icons, and folds of clothing in the dark constitute the layers of light.
+When looking at this photo, first look for the iconostasis: in the Orthodox church, the iconostasis separates the nave and the Holy of Holies and is the skeleton of the space; then look at the posture of the woman lighting the lamp - the relationship between hands, lamp and candle flame is the core of the action; finally, look at the light ratio: whether the candle flame is the only light source or supplemented by window light, determines the atmosphere of the picture.

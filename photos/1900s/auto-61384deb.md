@@ -81,14 +81,42 @@ note: '一张约 1900 年的黑白纪实照片：君士坦丁堡（伊斯坦布�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Constantinople - street LCCN2014715175》，作者或署名为Bain News Service, publisher，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Bain News Service, publisher, Constantinople - street LCCN2014715175 belongs to the
-  visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Constantinople - street LCCN2014715175 (Bain News Service, publisher,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A black and white documentary photograph of a street in Constantinople (Istanbul), circa 1900, No. LCCN2014715175,
+  Attribution to Bain News Service (Publisher), Library of Congress, Glass negative 5×7 inches or smaller, Public domain.
+
+  Constantinople was the capital of the Ottoman Empire. At the turn of the century, the city was undergoing Westernization
+  transformation in the late Tanzemat Reform period: stone buildings, trams, and European-style streets gradually appeared,
+  and traditional neighborhoods coexisted with new districts. As the last decade of the empire, the streetscape here is a
+  mi'
+why_here_zh: 《Constantinople - street LCCN2014715175》（Bain News Service, publisher，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Constantinople - street LCCN2014715175 (Bain News Service, publisher, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Constantinople - street LCCN2014715175，Bain News Service, publisher
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Constantinople - street LCCN2014715175 — Bain News Service, publisher'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Constantinople_-_street_LCCN2014715175.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Constantinople - street LCCN2014715175](https://photo20c.chenhua.net/photos/1900s/auto-61384deb-a3909ac0.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the West Asia and North Africa sequence, Constantinople - street
 
 ## English
 
-Created around 1900 by Bain News Service, publisher, Constantinople - street LCCN2014715175 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Constantinople - street LCCN2014715175 (Bain News Service, publisher, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph of a street in Constantinople (Istanbul), circa 1900, No. LCCN2014715175, Attribution to Bain News Service (Publisher), Library of Congress, Glass negative 5×7 inches or smaller, Public domain.
+Constantinople was the capital of the Ottoman Empire. At the turn of the century, the city was undergoing Westernization transformation in the late Tanzemat Reform period: stone buildings, trams, and European-style streets gradually appeared, and traditional neighborhoods coexisted with new districts. As the last decade of the empire, the streetscape here is a mixture of remnants of the old order and experiments with the new order. Bain News Service is a news photo agency in New York. Its Library of Congress collection covers news images from around the world in the early 20th century, mostly negatives distributed with newsletters. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the mixed style of street paving and building facades: In Istanbul at the turn of the century, you can see the dialogue between the old city and the new district of the empire on one street.

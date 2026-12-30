@@ -78,12 +78,42 @@ note: '一张约 1843 年的银版照片：画面是一个人把自己留在画�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的银版文献《一个人把自己拍进了画室》，作者或署名为作者不详（源站未著录），年代著录为约 1843。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '一个人把自己拍进了画室 by the attributed maker (c. 1843) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件银版样本，年代著录为约 1843，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 一个人把自己拍进了画室 (the attributed maker, 1843) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A daguerreotype, circa 1843, of a man alone in his studio—presumably an image of the photographer in his
+  studio, author unknown, now in the collection of the Cleveland Museum of Art, open to CC0.
+
+  In 1839, Daguerre announced the daguerreotype. Within a few years, some people turned the camera around and pointed it at
+  themselves: before, to leave "I am here", you had to rely on a brush and other people''s hands; after that, you can do it
+  yourself. There was no negative in the daguerreotype, and each copper plate photographed was a unique one. The exposure
+  took tens of seconds, and the subject had'
+why_here_zh: 《一个人把自己拍进了画室》（作者不详（源站未著录），约 1843）为欧洲序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 一个人把自己拍进了画室 (作者不详（源站未著录）, 约 1843) adds a 银版 sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- daguerreotype
+key_facts_zh:
+- 题名/署名：一个人把自己拍进了画室，作者不详（源站未著录）
+- 年代/地区：约 1843，欧洲
+- 媒介/来源：银版，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: 一个人把自己拍进了画室 — 作者不详（源站未著录）'
+- 'Date/region: 约 1843 — 欧洲'
+- 'Medium/source: 银版 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1997.56
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 银版 sample to the 欧洲 sequence, dated 约 1843, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件银版样本，年代著录为约 1843，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![一个人把自己拍进了画室](https://photo19c.chenhua.net/photos/1840s/1843-daguerreotype-4b2a9b00.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the Europe sequence, 一个人把自己拍进了画室 (the attr
 
 ## English
 
-一个人把自己拍进了画室 by the attributed maker (c. 1843) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 一个人把自己拍进了画室 (the attributed maker, 1843) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A daguerreotype, circa 1843, of a man alone in his studio—presumably an image of the photographer in his studio, author unknown, now in the collection of the Cleveland Museum of Art, open to CC0.
+In 1839, Daguerre announced the daguerreotype. Within a few years, some people turned the camera around and pointed it at themselves: before, to leave "I am here", you had to rely on a brush and other people's hands; after that, you can do it yourself. There was no negative in the daguerreotype, and each copper plate photographed was a unique one. The exposure took tens of seconds, and the subject had to remain extremely still in front of the camera. Therefore, this "selfie" also carries the tension unique to that era - not unnatural, but the solemnity that one had to have when completing the entire process of lighting, exposure, and development alone. The image is reversed depending on the angle and the mirror image is difficult to distinguish left and right, which are recognized characteristics of the daguerreotype.
+When looking at this photo, first look for the positive and negative inversion of the image: the daguerreotype only reveals its true appearance under oblique light. This was a fixed action for viewing photos in the 19th century, and it is also what this copper plate is still doing today - fixing the presence of a person in 1843 into a piece of metal that cannot be copied.

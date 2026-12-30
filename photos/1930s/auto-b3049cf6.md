@@ -83,14 +83,42 @@ note: '一张 1937 年 5 月 6 日（拍摄于 5 月 7 日归档）的新闻照�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Flaming Hindenburg wreckage 1937》，作者或署名为International News Soundphoto，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Flaming Hindenburg wreckage 1937 (International News Soundphoto, c. 1937) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A press photo from May 6, 1937 (taken and filed on May 7): the burning wreckage of the Hindenburg. Photography
+  from International News Soundphoto; Source website account: The wreckage of the airship is burning on the ground in Lakehurst,
+  New Jersey. People wearing white hats can be seen in the lower left corner of the picture, suspected to be sailors from
+  the Lakehurst Navy. Image is in the public domain via Wikimedia Commons.
+
+  The picture is dominated by burning wreckage: flames on the ground, wreckage components and people wearing white hats constitute
+  the scene; the descriptions of the white'
+why_here_zh: 《Flaming Hindenburg wreckage 1937》（International News Soundphot，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Flaming Hindenburg wreckage 1937，International News Soundphoto
+- 年代/地区：1937，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flaming Hindenburg wreckage 1937 — International News Soundphoto'
+- 'Date/region: 1937 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Flaming_Hindenburg_wreckage_1937.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Flaming Hindenburg wreckage 1937](https://photo20c.chenhua.net/photos/1930s/auto-b3049cf6-f28bc071.jpg)
@@ -105,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Flaming Hindenburg wreckage
 
 ## English
 
-Flaming Hindenburg wreckage 1937 (International News Soundphoto, c. 1937) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Flaming Hindenburg wreckage 1937 (International News Soundphoto, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from May 6, 1937 (taken and filed on May 7): the burning wreckage of the Hindenburg. Photography from International News Soundphoto; Source website account: The wreckage of the airship is burning on the ground in Lakehurst, New Jersey. People wearing white hats can be seen in the lower left corner of the picture, suspected to be sailors from the Lakehurst Navy. Image is in the public domain via Wikimedia Commons.
+The picture is dominated by burning wreckage: flames on the ground, wreckage components and people wearing white hats constitute the scene; the descriptions of the white hat personnel provide clues about the people on the scene - details of the presence of naval personnel, illustrating the military participation in disaster response.
+After the Hindenburg burned down on May 6, 1937, naval forces participated in the on-site disposal; the photo agency system of International News Soundphoto made this photo into newspapers and magazines around the world; it was an interchangeable version with other disaster-themed photos from the same batch, forming a complete image record.
+When looking at this photo, first look for the personnel wearing white hats - the distribution of roles at the disaster scene; the fire and the crowd in one photo are a complete narrative of the end of the airship era.

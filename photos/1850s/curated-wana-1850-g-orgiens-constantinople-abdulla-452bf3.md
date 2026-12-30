@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Abdullah frères
+  date_original: 19 th century date QS:P,+1850-00-00T00:00:00Z/7
+  source_year: 1850
+  license: Public domain
+  object_name: Géorgiens, Constantinople, Abdullah Freres
+  description: Abdullah Biraderler tarafından çekilmiş "Gürcüler" başlıklı fotoğraf, İstanbul
 ---
 
 ## 中文

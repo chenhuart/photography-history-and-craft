@@ -76,12 +76,42 @@ note: '一张 1878–80 年间的蛋白印相照片：「Lalpura from the Ferry�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Lalpura from the Ferry》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Lalpura from the Ferry by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lalpura from the Ferry (John Burke, 1878) serves as a albumen print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: "Lalpura from the Ferry" - view of Lalpura from the Ferry. Record signed as
+  John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.bb, Open CC0 1.0. The source station
+  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
+  batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  Lalpura is a village and fortress in the Khyber area, and the ferry (ferry) indicates that the shooting point'
+why_here_zh: 《Lalpura from the Ferry》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lalpura from the Ferry (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Lalpura from the Ferry，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Lalpura from the Ferry — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.bb
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lalpura from the Ferry](https://photo19c.chenhua.net/photos/1870s/cle-72f08fc2-4703e9c9.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Lalpura from the Ferry (Joh
 
 ## English
 
-Lalpura from the Ferry by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Lalpura from the Ferry (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: "Lalpura from the Ferry" - view of Lalpura from the Ferry. Record signed as John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.bb, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: Lalpura is a village and fortress in the Khyber area, and the ferry (ferry) indicates that the shooting point was on the waterside on the other side - the ferry is this type of frontier Common camera positions for images: looking back at the village before crossing the river. The village, river and distant mountains form a "picture before arrival"; water is never just a scenery in marching records, it marks the nodes of the route and supplies. Albumen printing was the mainstream process for photo reproduction at that time, and the picture has a warm silver-brown tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first look for traces of the ferry: how the boat, rope or shoal points out the location of the "ferry" - the key point of this type of image is the perspective: the sense of distance from one end of the river; then look at the height of the village on the other side, which explains its pattern of being surrounded by mountains.

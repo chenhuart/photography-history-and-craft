@@ -80,12 +80,42 @@ note: '一张 1989 年 11 月的纪实照片：柏林墙尚未倒塌，有人已
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《有人在柏林墙上玩杂耍》，作者或署名为作者不详（源站未著录），年代著录为1989-11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '有人在柏林墙上玩杂耍 by the attributed maker (c. 1989) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1989-11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 有人在柏林墙上玩杂耍 (the attributed maker, 1989) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from November 1989: The Berlin Wall has not yet fallen, but someone is already standing
+  on it and juggling. Uncredited author, sourced from Wikimedia Commons, licensed under CC BY-SA 3.0. The source station record
+  states: The black and red graffiti banner under the wall is painted with a pair of assault hammers, alluding to the movie
+  "The Wall", and there is also spray-painted text on the banner.
+
+  After the wall opened on November 9, 1989, the Berlin Wall transformed from a "death strip" into a square: some climbed
+  up to dance, some spray-painted, and some performed. This va'
+why_here_zh: 《有人在柏林墙上玩杂耍》（作者不详（源站未著录），1989-11）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 有人在柏林墙上玩杂耍 (作者不详（源站未著录）, 1989-11) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：有人在柏林墙上玩杂耍，作者不详（源站未著录）
+- 年代/地区：1989-11，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 有人在柏林墙上玩杂耍 — 作者不详（源站未著录）'
+- 'Date/region: 1989-11 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Juggling_on_the_Berlin_Wall_1a.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1989-11, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1989-11，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![有人在柏林墙上玩杂耍](https://photo20c.chenhua.net/photos/1980s/commons-1989-berlin-d5de7b51.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the Europe sequence, 有人在柏林墙上玩杂耍 (the attribu
 
 ## English
 
-有人在柏林墙上玩杂耍 by the attributed maker (c. 1989) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 有人在柏林墙上玩杂耍 (the attributed maker, 1989) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from November 1989: The Berlin Wall has not yet fallen, but someone is already standing on it and juggling. Uncredited author, sourced from Wikimedia Commons, licensed under CC BY-SA 3.0. The source station record states: The black and red graffiti banner under the wall is painted with a pair of assault hammers, alluding to the movie "The Wall", and there is also spray-painted text on the banner.
+After the wall opened on November 9, 1989, the Berlin Wall transformed from a "death strip" into a square: some climbed up to dance, some spray-painted, and some performed. This vaudeville image is an impromptu footnote of that winter - the most moving evidence of historical turning points is often not an official photo, but someone's improvisation: a wall originally used to separate suddenly became a stage.
+Looking at this photo, first look for the graffiti on the wall: the juggler is on top, the hammer and slogan are below - the "content" of the wall is louder than the wall itself.
+Supplement: The performer is standing on the top of the wall, and a black and red graffiti banner below is painted with a charging hammer and spray-painted text; the frame is from the Wikimedia Commons archive image.

@@ -149,6 +149,17 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Globetrotteur17... Ici, là-bas ou ailleurs... from La Rochelle, FRANCE
+  date_original: 2013-01-20 00:00
+  source_year: 2013
+  license: CC BY-SA 2.0
+  object_name: Près de Nyaung-U- Bagan- Myanmar ex Birmanie- Burma (49959299461)
+  description: Pour terminer cette série N&B. Un portrait d'une femme Padaung appelée également femme girafe. Il y aurait
+    beaucoup à dire sur cette tribu Padaung. C’est autour de l’âge de cinq ans que les fillettes reçoivent leur premier collier-spirale
+    e
 ---
 
 ## 中文

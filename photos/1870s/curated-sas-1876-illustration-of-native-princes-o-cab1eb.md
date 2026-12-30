@@ -152,6 +152,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: The Graphic
+  date_original: 22 January 1876
+  source_year: 1876
+  license: Public domain
+  object_name: Illustration of native princes on the reception platform of Prinsep Ghat, The Graphic, 22 January 1876 (detail)
+  description: 'Illustration of native princes on the reception platform of Prinsep Ghat, Calcutta, India, The Graphic, 22
+    January 1876 (detail of Mohinder Singh of Patiala). Caption: "AFTER THE ARRIVAL OF THE PRINCE––CALCUTTA: A group of native
+    princes on'
 ---
 
 ## 中文

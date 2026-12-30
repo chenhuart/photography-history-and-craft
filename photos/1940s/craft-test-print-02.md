@@ -68,14 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9aba0441e1b61ad9dc5107776cb907f4e0a68e96356aa461059b0315d52a2be0
 description_zh: 本页是一件收录于北美图像序列的摄影文献《工业实验室的印相师》，作者或署名为Dow Chemical Company，年代著录为1947-Jan-13。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c (Dow Chemical Company,
-  c. 1947) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1947-Jan-13，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f
-  (Dow Chemical Company, 1947) serves as a photography example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photograph of Ford Powers printed at the Dow Chemical Photography Laboratory on January 13, 1947: Attribution
+  to Dow Chemical Company, made public domain via Wikimedia Commons via the Digital Public Library (DPLA). The picture shows
+  the printing process in an industrial laboratory - Bowers is operating in front of the enlarger, and the test strips are
+  at hand; in the era of mass production of photos, test printing was the first step in the assembly line: small strips were
+  used to test out the exposure and development time, and then formal photo paper was applied. Industrial discipline turned'
+why_here_zh: 《工业实验室的印相师》（Dow Chemical Company，1947-Jan-13）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA (Dow Chemical Company, 1947-Jan-13) adds
+  a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：工业实验室的印相师，Dow Chemical Company
+- 年代/地区：1947-Jan-13，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ford Bowers printing photographs in Dow Photograph — Dow Chemical Company'
+- 'Date/region: 1947-Jan-13 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1947-Jan-13, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![工业实验室的印相师](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1920px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -86,6 +110,5 @@ why_here_en: In the North America sequence, Ford Bowers printing photographs in 
 
 ## English
 
-Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c (Dow Chemical Company, c. 1947) is a photography work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f (Dow Chemical Company, 1947) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Ford Powers printed at the Dow Chemical Photography Laboratory on January 13, 1947: Attribution to Dow Chemical Company, made public domain via Wikimedia Commons via the Digital Public Library (DPLA). The picture shows the printing process in an industrial laboratory - Bowers is operating in front of the enlarger, and the test strips are at hand; in the era of mass production of photos, test printing was the first step in the assembly line: small strips were used to test out the exposure and development time, and then formal photo paper was applied. Industrial discipline turned the "feel" of the darkroom into a replicable process. It is an iron rule of the darkroom that magnified exposure starts with test strips - the same negative must be re-tried on different photographic papers, different chemicals, and different light sources; the discipline of industrial laboratories has made this "minimization of trial and error costs" a standard process: test strips cost only pennies, and full-page photo paper is dozens of times more expensive. Trying first and then printing is arithmetic, not a ritual.
+In this photo, first look for the test strip: the small paper strip next to the enlarger - the location of the test print is the entrance to experience; then look at the arrangement of the enlarger and photo paper - the printing process in the laboratory is clear at a glance.

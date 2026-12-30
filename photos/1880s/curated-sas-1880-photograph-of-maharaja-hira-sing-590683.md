@@ -146,6 +146,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bourne and Shepherd
+  date_original: ca.1880 (albumen print on card); ca.1871–75 (original photograph)
+  source_year: 1880
+  license: Public domain
+  object_name: Photograph of Maharaja Hira Singh of Nabha State, Bourne and Shepherd, ca.1880
+  description: 'Photograph of Maharaja Hira Singh of Nabha State, Bourne and Shepherd, ca.1880. However, the original photograph
+    was likely taken in ca.1871–75. Bonhams description for the auction-lot: A group of photographs of Sikh rulers and notables,
+    co'
 ---
 
 ## 中文

@@ -75,14 +75,42 @@ note: '一张 1859 年的照片：题名「叙利亚阿德拉利特城堡，海�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Kaalat el Athlit, Syria, View from the Seaside》，作者或署名为Louis de Clercq，年代著录为1859。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, c. 1859) is a photographic print work from
-  West Asia and North Africa, placed within regional visual tradition and centred on the theme of landscape. Look first at
-  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1859，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq,
-  1859) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An 1859 photo titled "Kaalat el Athlit, Syria, View from the Seaside" (Kaalat el Athlit, Syria, View from
+  the Seaside) shows the Kaalat el Athlit (present-day Athlit) on the coast of Lebanon. Attribution to Louis de Clercq (1836–1901),
+  French photographer, Cleveland Museum of Art, no. 1996.254, open CC0.
+
+  Adralit was a port castle from the Crusader era in the Middle Ages, and the existing ruins are from the Crusader period.
+  The east coast of the Mediterranean in the 1850s was the center of visual production of French "Orientalism": Crusader historical
+  sites, bays and ancient ports constituted a'
+why_here_zh: 《Kaalat el Athlit, Syria, View from the Seaside》（Louis de Clercq，1859）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, 1859) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kaalat el Athlit, Syria, View from the S，Louis de Clercq
+- 年代/地区：1859，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Kaalat el Athlit, Syria, View from the Seaside — Louis de Clercq'
+- 'Date/region: 1859 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.254
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1859, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1859，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kaalat el Athlit, Syria, View from the Seaside](https://photo19c.chenhua.net/photos/1850s/cle-b8adefa9-55c57144.jpg)
@@ -95,6 +123,6 @@ why_here_en: In the West Asia and North Africa sequence, Kaalat el Athlit, Syria
 
 ## English
 
-Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, c. 1859) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Kaalat el Athlit, Syria, View from the Seaside (Louis de Clercq, 1859) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1859 photo titled "Kaalat el Athlit, Syria, View from the Seaside" (Kaalat el Athlit, Syria, View from the Seaside) shows the Kaalat el Athlit (present-day Athlit) on the coast of Lebanon. Attribution to Louis de Clercq (1836–1901), French photographer, Cleveland Museum of Art, no. 1996.254, open CC0.
+Adralit was a port castle from the Crusader era in the Middle Ages, and the existing ruins are from the Crusader period. The east coast of the Mediterranean in the 1850s was the center of visual production of French "Orientalism": Crusader historical sites, bays and ancient ports constituted a golden shelf for travel photography. Photographers - mostly members of French official or quasi-official expedition teams - shot the scenes according to the dual script of academics and curiosity. De Clercq was only twenty-three years old at the time, and most of his works were related to his expedition to the Levant during this period. Such images have the dual character of archaeological record and landscape painting.
+Looking at this photo, first look for the relationship between the coastline and the remnants of the castle: how the sea water surrounded the stone wall - the narrative of the rise and fall of the Crusader port can be told in one frame of the seascape.

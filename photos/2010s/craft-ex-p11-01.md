@@ -72,13 +72,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60eb2a8669408119bc7ab8b3b4f1a442bf0c2a5eb14fd4f976552b312d943004
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《忒修斯神庙》，作者或署名为Dietmar Rabich，年代著录为Taken on 14 June 2018, 19:39。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, c. 2018) is a photographic print work
-  from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 14 June 2018, 19:39，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, 2018) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An architectural photo taken in the evening of June 14, 2018: the Temple of Theseus in the Volkspark, Vienna,
+  photographed by Dietmar Rabich, licensed under CC BY-SA 4.0, and the original film number is recorded as "Vienna, Volkspark,
+  Temple of Theseus, 2018".
+
+  The temple is named after Theseus of Athens. It is a monumental building in the neoclassical style of the 19th century.
+  The colonnade in the photo was originally called "an examination paper for architectural photos" - the camera position must
+  be correct so that the lines can stand. The basic skills of architectural photography are here:'
+why_here_zh: 《忒修斯神庙》（Dietmar Rabich，Taken on 14 June 2018, 19:39）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, Taken on 14 June 2018, 19:39) adds a 彩色照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：忒修斯神庙，Dietmar Rabich
+- 年代/地区：Taken on 14 June 2018, 19:39，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wien, Volksgarten, Theseustempel -- 2018 -- 3128.j — Dietmar Rabich'
+- 'Date/region: Taken on 14 June 2018, 19:39 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wien,_Volksgarten,_Theseustempel_--_2018_--_3128.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 14 June 2018, 19:39, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +124,8 @@ why_here_en: In the Europe sequence, Wien, Volksgarten, Theseustempel -- 2018 --
 
 ## English
 
-Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, c. 2018) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Wien, Volksgarten, Theseustempel -- 2018 -- 3128.jpg (Dietmar Rabich, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An architectural photo taken in the evening of June 14, 2018: the Temple of Theseus in the Volkspark, Vienna, photographed by Dietmar Rabich, licensed under CC BY-SA 4.0, and the original film number is recorded as "Vienna, Volkspark, Temple of Theseus, 2018".
+The temple is named after Theseus of Athens. It is a monumental building in the neoclassical style of the 19th century. The colonnade in the photo was originally called "an examination paper for architectural photos" - the camera position must be correct so that the lines can stand. The basic skills of architectural photography are here: the vertical line of the colonnade is the lifeblood. Whichever way the line tilts, the perspective will tilt; the essence of tilt shifting or post-correction is to return the vertical line to the eye.
+The side light in the evening gives the columns a distinct gradation of light and dark, making it a good time to examine the lines.
+The side light in the evening makes the columns of light and dark distinct, which is a good time to check the lines - the vertical line of the colonnade is the lifeblood, and which way the lines tilt, the perspective will tilt.
+When looking at this photo, first check the vertical lines: the eye defaults to vertical lines, and if the picture is crooked for it, it will be noticed - if the colonnade is crooked to one side, the perspective will be wrong.

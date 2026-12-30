@@ -43,6 +43,9 @@ chapters:
     caption: 巴勃罗·毕卡索 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 83
+quality_reviewed: '2026-12-30'
 ---
 
 巴勃罗·鲁伊斯·毕加索（西班牙语：Pablo Ruiz Picasso；1881年10月25日—1973年4月8日），西班牙画家、雕塑家、版画家、舞台设计师、作家和法国共产党党员，和乔治·布拉克同为立体主义的创始者，是20世纪现代艺术的主要代表人物之一，遗作逾两万件。毕加索、马塞尔·杜象和亨利·马蒂斯是三位在二十世纪初期开始造型艺术革命性发展的艺术家，在绘画、雕塑、版画及陶瓷上都有显著的进展。在西班牙与萨尔瓦多·达利和胡安·米罗被称为西班牙后三大艺术家。 1881年10月25日，毕加索生于西班牙王国安达鲁西亚自治区的马拉加市圣母赎虏广场（Plaza de la Merced，又名梅尔塞德广场）15号，是何塞·路伊思·布拉斯可（José Ruiz y Blasco）和玛莉亚·毕加索·罗培兹（María Picasso y López）的第一个孩子。毕加索受洗后，被授以教名巴勃罗·迭戈·何塞·弗朗西斯科·德保拉·胡安·内波穆塞诺·马里亚·德洛斯雷梅迪奥斯·西普里亚诺·德拉桑蒂西马·特立尼达·鲁伊斯-毕加索（西班牙语：Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Ruíz y Picasso），一连串的教名代表对多位圣徒与亲戚的敬意，另外按照西班牙人的命名习惯加上分别父母亲的姓氏“路伊兹和毕加索（Ruiz y Pica…

@@ -72,12 +72,42 @@ note: '一张约 1880 年代初的照片：一张无题的婚礼肖像（marriag
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (marriage portrait)》，作者或署名为H.J. Neick，年代著录为early 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1880 by H.J. Neick, Untitled (marriage portrait) belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为early 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (marriage portrait) (H.J. Neick, 1880) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from around the early 1880s: an untitled marriage portrait. Record signed H.J. Neick (American,
+  active 1883–1904), now in the collection of the Cleveland Museum of Art (no. 2022.355), open to CC0.
+
+  In the United States in the late 19th century, wedding photography was still an emerging consumption—studio wedding photos
+  gradually moved from “special occasion luxury” to middle-class daily life. Wedding photos recorded moments when two people
+  wanted to be recorded—which was still an emerging consumption at the time. Neick''s studio caters to this type of family
+  commemoration needs. Mar'
+why_here_zh: 《Untitled (marriage portrait)》（H.J. Neick，early 1880s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (marriage portrait) (H.J. Neick, early 1880s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (marriage portrait)，H.J. Neick
+- 年代/地区：early 1880s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (marriage portrait) — H.J. Neick'
+- 'Date/region: early 1880s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.355
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated early 1880s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为early 1880s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (marriage portrait)](https://photo19c.chenhua.net/photos/1880s/cle-cd526ab4-02a94da2.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the transregional contexts sequence, Untitled (marriage portrait
 
 ## English
 
-Created around 1880 by H.J. Neick, Untitled (marriage portrait) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Untitled (marriage portrait) (H.J. Neick, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from around the early 1880s: an untitled marriage portrait. Record signed H.J. Neick (American, active 1883–1904), now in the collection of the Cleveland Museum of Art (no. 2022.355), open to CC0.
+In the United States in the late 19th century, wedding photography was still an emerging consumption—studio wedding photos gradually moved from “special occasion luxury” to middle-class daily life. Wedding photos recorded moments when two people wanted to be recorded—which was still an emerging consumption at the time. Neick's studio caters to this type of family commemoration needs. Marriage images are the highest-profile and most frequently reproduced category in the studio's product line. Wedding photos are the pinnacle of family images. The specifications of wedding photos determine its position in the album. When looking at this photo, first look for the ceremony props: the bouquet, gloves, and seat arrangements—everything has a purpose, and all the symbols of a wedding in the 1880s are in the picture; in the untitled archive, the props are the beginning of the story—the bouquet and gloves, leaving all the symbols of a wedding.

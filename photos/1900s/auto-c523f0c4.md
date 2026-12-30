@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《10 cents - British Ceylon - Silver (1900) Coin.empire 01》，作者或署名为The government of the
   British colony of ，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 10 cents - British Ceylon - Silver (1900) Coin.empire 01 (The government of the British colony of Ceylon,
-  c. 1900) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 10 cents - British Ceylon - Silver (1900) Coin.empire 01 (The government of the British
-  colony of , 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An image of a 1900 silver coin: a 10-cent piece issued in British Ceylon (now Sri Lanka). The record is signed
+  by the British Colonial Government of Ceylon, opened through Wikimedia Commons, and is in the public domain; the picture
+  is from the online coin collection page (coin.empire), and the original is a display of coins on sale.
+
+  The source station records provide information about the physical object: 1900, silver, portrait of Queen Victoria, 10 CENTS.
+  Ceylon was a British colony in 1900, and the Queen''s portrait and colonial inscription on the silver coins were typical
+  of the imperial mon'
+why_here_zh: 《10 cents - British Ceylon - Silver (1900) Coin.emp》（The government of the Britis，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 10 cents - British Ceylon - Silver (1900) Coin.empire 01 (The government of the British colon, 1900) adds a 纪实照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：10 cents - British Ceylon - Silver (1900，The government of the British '
+- 年代/地区：1900，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 10 cents - British Ceylon - Silver (1900) Coin.emp — The government of the British colon'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:10_cents_-_British_Ceylon_-_Silver_(1900)_Coin.empire_01.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![10 cents - British Ceylon - Silver (1900) Coin.empire 01](https://photo20c.chenhua.net/photos/1900s/auto-c523f0c4-2d789639.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the Europe sequence, 10 cents - British Ceylon - Silver (1900) C
 
 ## English
 
-10 cents - British Ceylon - Silver (1900) Coin.empire 01 (The government of the British colony of Ceylon, c. 1900) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, 10 cents - British Ceylon - Silver (1900) Coin.empire 01 (The government of the British colony of , 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image of a 1900 silver coin: a 10-cent piece issued in British Ceylon (now Sri Lanka). The record is signed by the British Colonial Government of Ceylon, opened through Wikimedia Commons, and is in the public domain; the picture is from the online coin collection page (coin.empire), and the original is a display of coins on sale.
+The source station records provide information about the physical object: 1900, silver, portrait of Queen Victoria, 10 CENTS. Ceylon was a British colony in 1900, and the Queen's portrait and colonial inscription on the silver coins were typical of the imperial monetary system. Coin images are miniature historical archives: portrait, face value, and year. A silver coin condenses the political affiliation of the colony. When looking at this picture, first pay attention to the portrait and inscription layout on the coin, and then think about the time node of Queen Victoria's late reign (died in 1901) - this coin is a monetary witness to the late empire. The Queen Victoria Head silver coin circulated throughout the British Empire and was a symbol of the monetary unity of the Empire. 1900 was the last year of the Queen's reign, so this coin has the significance of commemorating the end of the dynasty. Coin photography is also a product of collecting culture.

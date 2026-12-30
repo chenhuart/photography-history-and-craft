@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc by File URL IIIF manifest Catalog
-  record (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The
-  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
-  the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc
-  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from around 1900: "Arcade-Interior, 1900, CP00411" - the interior of an arcade mall.
+  Record from DPLA (Digital Public Library Alliance) cataloging, open via Wikimedia Commons, public domain. The source record
+  states: The perspective is from the Superior Avenue side looking toward the Euclid Avenue end - the Arcade in Cleveland,
+  Ohio, USA, was a famous commercial arcade building at the time.
+
+  The arcade at the end of the 19th century was a commercial pedestrian street with a glass roof: shops were arranged along
+  the corridor, and pedestrians walked through it. It was a pionee'
+why_here_zh: 《Arcade-Interior, 1900, CP00411 - DPLA - fd192c89ca》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2 (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Arcade-Interior, 1900, CP00411 - DPLA - ，File URL IIIF manifest Catalog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Arcade-Interior, 1900, CP00411 - DPLA - fd192c89ca — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Arcade-Interior,_1900,_CP00411_-_DPLA_-_fd192c89cad5dd63dca397cfd156e2bc.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc](https://photo20c.chenhua.net/photos/1900s/auto-09be189a-52a35e09.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Arcade-Interior, 1900, CP00
 
 ## English
 
-Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc by File URL IIIF manifest Catalog record (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Arcade-Interior, 1900, CP00411 - DPLA - fd192c89cad5dd63dca397cfd156e2bc (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from around 1900: "Arcade-Interior, 1900, CP00411" - the interior of an arcade mall. Record from DPLA (Digital Public Library Alliance) cataloging, open via Wikimedia Commons, public domain. The source record states: The perspective is from the Superior Avenue side looking toward the Euclid Avenue end - the Arcade in Cleveland, Ohio, USA, was a famous commercial arcade building at the time.
+The arcade at the end of the 19th century was a commercial pedestrian street with a glass roof: shops were arranged along the corridor, and pedestrians walked through it. It was a pioneer style of urban commercial architecture at the end of the century; Euclid Avenue in Cleveland was called "the most gorgeous street in the United States", and the arcade was part of its commercial prosperity. This type of indoor photos record the lighting and circulation of commercial spaces - the glass on the ceiling brings daylight into the room, making shopping a daytime activity.
+When looking at this photo, first pay attention to the perspective and ceiling structure of the arcade: the continuous facades of glass, iron frames and shops - the interior of a fin-de-siècle shopping mall is captured in this photo.

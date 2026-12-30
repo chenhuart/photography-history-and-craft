@@ -148,6 +148,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 1 September 2022
+  source_year: 2022
+  license: Public domain
+  object_name: Fires and Deforestation in Brazil and Bolivia (MODIS 2022-09-05)
+  description: Smoke and fires continue to mark increasing deforestation in the Amazon Rainforest through early September
+    2022. According to Global Forest Watch, there were 6,423,870 integrated deforestation alerts reported in Brazil between
+    August 24, 20
 ---
 
 ## 中文

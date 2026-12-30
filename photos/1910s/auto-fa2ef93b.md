@@ -82,13 +82,42 @@ note: '一张 1910 年的新闻照片：棒球手 Johnny Evers（1881–1947）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Johnny Evers 1910 FINAL2sh》，作者或署名为George Grantham Bain Collection，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Johnny Evers 1910 FINAL2sh by George Grantham Bain Collection (c. 1910) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Johnny Evers 1910 FINAL2sh (George Grantham Bain Collection, 1910) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1910 press photo of baseball player Johnny Evers (1881–1947). Record signed George Grantham Bain Collection,
+  Library of Congress (cph.3c09114), public domain; Source: Evers is a Major League Baseball player and manager.
+
+  Johnny Evers was one of the most famous second basemen in the major leagues in the 1910s. He was known for his defensive
+  skills and on-field intelligence while playing for the Chicago Cubs. He was also a member of the famous "Tinker to Evers
+  to Chance" double play team and was later inducted into the Baseball Hall of Fame. BeIN Photo Agency took a portrait of
+  him, recording t'
+why_here_zh: 《Johnny Evers 1910 FINAL2sh》（George Grantham Bain Collect，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Johnny Evers 1910 FINAL2sh (George Grantham Bain Collection, 1910) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Johnny Evers 1910 FINAL2sh，George Grantham Bain Collectio
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Johnny Evers 1910 FINAL2sh — George Grantham Bain Collection'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Johnny_Evers_1910_FINAL2sh.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Johnny Evers 1910 FINAL2sh](https://photo20c.chenhua.net/photos/1910s/auto-fa2ef93b-334b4fc9.jpg)
@@ -101,6 +130,6 @@ Johnny Evers 是 1910 年代大联盟最著名的二垒手之一，效力芝加�
 
 ## English
 
-Johnny Evers 1910 FINAL2sh by George Grantham Bain Collection (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Johnny Evers 1910 FINAL2sh (George Grantham Bain Collection, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1910 press photo of baseball player Johnny Evers (1881–1947). Record signed George Grantham Bain Collection, Library of Congress (cph.3c09114), public domain; Source: Evers is a Major League Baseball player and manager.
+Johnny Evers was one of the most famous second basemen in the major leagues in the 1910s. He was known for his defensive skills and on-field intelligence while playing for the Chicago Cubs. He was also a member of the famous "Tinker to Evers to Chance" double play team and was later inducted into the Baseball Hall of Fame. BeIN Photo Agency took a portrait of him, recording the public image of baseball stars at the turn of the century - celebrity faces are the hard currency of sports news, and photos are the basic material of the star system.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first pay attention to the player's clothing and posture: the early shape of the baseball uniform and the formality of the stance indicate that this is a portrait photo rather than a game photo - the function of star photos is to turn athletes into recognizable public symbols; pay attention to the details of gloves and ball caps, which are the prop language of the player's identity and the basis for age judgment.

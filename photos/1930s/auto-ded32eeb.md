@@ -83,13 +83,43 @@ note: '一张 1930 年的美国纪实照片：大急流城机场（Grand Rapids 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Grand Rapids Airport hangar, 1930》，作者或署名为Murch S. Morris，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Grand Rapids Airport hangar, 1930 by Murch S. Morris (c. 1930) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1930 U.S. documentary photo of a Grand Rapids Airport hangar showing two cars parked outside. Photography
+  by Murch S. Morris; image by Grand Rapids Public Library. Open domain via Wikimedia Commons.
+
+  The main body of the picture is a hangar: the hangar building, two cars and the airport environment constitute the scene;
+  the collection of the public library illustrates the local archival nature of this photo - local institutions systematically
+  record local facilities, and hangar photos are conventional records of airport history.
+
+  In 1930, most local airports in the United States were privately'
+why_here_zh: 《Grand Rapids Airport hangar, 1930》（Murch S. Morris，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Grand Rapids Airport hangar, 1930，Murch S. Morris
+- 年代/地区：1930，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Grand Rapids Airport hangar, 1930 — Murch S. Morris'
+- 'Date/region: 1930 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Grand_Rapids_Airport_hangar,_1930.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Grand Rapids Airport hangar, 1930](https://photo20c.chenhua.net/photos/1930s/auto-ded32eeb-e79fa37c.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Grand Rapids Airport hangar
 
 ## English
 
-Grand Rapids Airport hangar, 1930 by Murch S. Morris (c. 1930) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Grand Rapids Airport hangar, 1930 (Murch S. Morris, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1930 U.S. documentary photo of a Grand Rapids Airport hangar showing two cars parked outside. Photography by Murch S. Morris; image by Grand Rapids Public Library. Open domain via Wikimedia Commons.
+The main body of the picture is a hangar: the hangar building, two cars and the airport environment constitute the scene; the collection of the public library illustrates the local archival nature of this photo - local institutions systematically record local facilities, and hangar photos are conventional records of airport history.
+In 1930, most local airports in the United States were privately or municipally operated, and Grand Rapids Airport was the aviation node in western Michigan; the details of two cars outside the hangar provide the context of ground transportation—the connection between early airports and the automobile era.
+In 1930, most regional airports in the United States were privately or municipally operated, and Grand Rapids Airport was an aviation node in western Michigan; a detail of two cars outside a hangar provides context for ground transportation, and a public library collection makes it a local archive. When looking at this photo, first look for the scale relationship between the hangar and the cars - the daily life of the early airport; the hangar in a photo is the starting point of local aviation history, and cars are its ground partners.

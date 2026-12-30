@@ -83,12 +83,42 @@ note: '一张 1945 年 11 月 21 日的东京纪实照片：废墟中的日本�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Japanese children Tokyo 1945 SLNSW FL9537385》，作者或署名为Ray Olson，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, c. 1945) is a photographic print work from East Asia,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, 1945) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Tokyo on November 21, 1945: Japanese children in ruins. The record is signed by Ray
+  Olson and is a silver halide film negative (vintage film negative). It belongs to the collection of the State Library of
+  New South Wales and is open to the public domain through Wikimedia Commons.
+
+  Tokyo at the end of 1945 was still devastated by the air raids: ruins were the daily background of the city, and children
+  playing around the rubble were a real picture of Japanese cities in the early days of the war. Olson’s photos are included
+  in the Australian library system and are part of th'
+why_here_zh: 《Japanese children Tokyo 1945 SLNSW FL9537385》（Ray Olson，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, 1945) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Japanese children Tokyo 1945 SLNSW FL953，Ray Olson
+- 年代/地区：1945，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Japanese children Tokyo 1945 SLNSW FL9537385 — Ray Olson'
+- 'Date/region: 1945 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Japanese_children_Tokyo_1945_SLNSW_FL9537385.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Japanese children Tokyo 1945 SLNSW FL9](https://photo20c.chenhua.net/photos/1940s/auto-d7e731c9-13ed121a.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the East Asia sequence, Japanese children Tokyo 1945 SLNSW FL953
 
 ## English
 
-Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Japanese children Tokyo 1945 SLNSW FL9537385 (Ray Olson, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Tokyo on November 21, 1945: Japanese children in ruins. The record is signed by Ray Olson and is a silver halide film negative (vintage film negative). It belongs to the collection of the State Library of New South Wales and is open to the public domain through Wikimedia Commons.
+Tokyo at the end of 1945 was still devastated by the air raids: ruins were the daily background of the city, and children playing around the rubble were a real picture of Japanese cities in the early days of the war. Olson’s photos are included in the Australian library system and are part of the post-war Allied image record. Olson archived them as negatives. What the camera captured was not only the damage to the buildings, but also the people living in the ruins, especially children. On the streets of post-war Tokyo, children were more dazzling than the rubble. Childhood in the ruins was the most silent testimony of Japan’s defeat. The existence of children showed that the city still had a future.
+When looking at this photo, first look at the children and the ruins: the clothes of the children and the scale of the surrounding ruins - a group of children standing in the ruins, it goes without saying that the state of war in a city is.

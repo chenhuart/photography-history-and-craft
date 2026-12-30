@@ -74,12 +74,42 @@ note: '一张 1899 年的照片：「Rue du Regard」——观察街，巴黎。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rue du Regard》，作者或署名为Eugène Atget，年代著录为1899。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1899 by Eugène Atget, Rue du Regard belongs to the visual tradition of transregional contexts
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1899，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rue du Regard (Eugène Atget, 1899) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from 1899: "Rue du Regard" - Rue Observation, Paris. Attributed to Eugène Atget, Cleveland Museum
+  of Art, No. 1980.35, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described
+  in accordance with the title and the conventions of this batch of images.
+
+  "Regard" means "gaze, gaze" in French; this street name is no longer easy to correspond to in today''s Paris street archives.
+  Atget''s photos are archived under the street name, and the street itself has become a footnote in toponymy. Atget has been
+  photographing streets and buildings for the Paris'
+why_here_zh: 《Rue du Regard》（Eugène Atget，1899）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rue du Regard (Eugène Atget, 1899) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rue du Regard，Eugène Atget
+- 年代/地区：1899，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Rue du Regard — Eugène Atget'
+- 'Date/region: 1899 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1980.35
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1899, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1899，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rue du Regard](https://photo19c.chenhua.net/photos/1890s/cle-dcfd3b29-07b499eb.jpg)
@@ -92,6 +122,6 @@ why_here_en: In the transregional contexts sequence, Rue du Regard (Eugène Atge
 
 ## English
 
-Created around 1899 by Eugène Atget, Rue du Regard belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Rue du Regard (Eugène Atget, 1899) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from 1899: "Rue du Regard" - Rue Observation, Paris. Attributed to Eugène Atget, Cleveland Museum of Art, No. 1980.35, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+"Regard" means "gaze, gaze" in French; this street name is no longer easy to correspond to in today's Paris street archives. Atget's photos are archived under the street name, and the street itself has become a footnote in toponymy. Atget has been photographing streets and buildings for the Paris Historical Library system since 1898. The value of these photos lies in the "complete appearance of the nameless streets" - the walls, paving, signboards and lights are all part of the city's memory. This is how Paris was preserved street by street at the end of the century.
+When looking at this photo, first pay attention to the width and facade of the street: what Atje photographed was not a famous place, but a street that ordinary people pass by every day - the photo turns "daily life" into archives; the names of the streets in this picture also mean "watching".

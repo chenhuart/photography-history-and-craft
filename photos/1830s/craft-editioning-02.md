@@ -69,14 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1feeecbc51acdfea96fc1156cf9c17b5962a6aa8937b9051d295f1f1215bdaa5
 description_zh: 本页是一件收录于北美图像序列的摄影文献《美术学院铜版画》，作者或署名为Childs, Cephas Grier, 1793-1871, engrave，年代著录为1831。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1831 and attributed to Childs, Cephas Grier, 1793-1871, engraver, Pennsylvania Academy of the
-  Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg uses photography to address selected themes imagery in the visual culture
-  of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1831，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg
-  (Childs, Cephas Grier, 1793-1871, engrave, 1831) serves as a photography example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: An 1831 etching of the Pennsylvania Academy of the Fine Arts Building, by the American engraver Cephas Greer
+  Childs (1793–1871), from the Library of Congress (LCCN2015650311), public domain. Copper engraving is a process in which
+  an image is carved on a copper plate with a carving knife and then printed with ink. In the era of engraving, the number
+  of prints was controlled by limited editions and signatures - the plates wear out with printing, and the later the printing,
+  the lighter the lines. "The earlier, the better" is an endogenous market rule. Collectors pursue early printings just like
+  l
+why_here_zh: 《美术学院铜版画》（Childs, Cephas Grier, 1793-1，1831）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015 (Childs, Cephas Grier, 1793-1871, en,
+  1831) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：美术学院铜版画，Childs, Cephas Grier, 1793-187
+- 年代/地区：1831，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Pennsylvania Academy of the Fine Arts - engd. by C — Childs, Cephas Grier, 1793-1871, en'
+- 'Date/region: 1831 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1831, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![美术学院铜版画](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg/1920px-Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -87,6 +112,5 @@ why_here_en: In the North America sequence, Pennsylvania Academy of the Fine Art
 
 ## English
 
-Dated around 1831 and attributed to Childs, Cephas Grier, 1793-1871, engraver, Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Pennsylvania Academy of the Fine Arts - engd. by C.G. Childs. LCCN2015650311.jpg (Childs, Cephas Grier, 1793-1871, engrave, 1831) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1831 etching of the Pennsylvania Academy of the Fine Arts Building, by the American engraver Cephas Greer Childs (1793–1871), from the Library of Congress (LCCN2015650311), public domain. Copper engraving is a process in which an image is carved on a copper plate with a carving knife and then printed with ink. In the era of engraving, the number of prints was controlled by limited editions and signatures - the plates wear out with printing, and the later the printing, the lighter the lines. "The earlier, the better" is an endogenous market rule. Collectors pursue early printings just like later generations pursue first editions. Today's limited editions (such as the 12/50 pencil-numbered edition) are its direct descendants: scarcity and traceability guarantee the value of the image. Childers was an important engraver in the United States in the early 19th century. His architectural copperplates were both records and promotional materials for the institution: by engraving the buildings into engravings, the college was tantamount to printing "We have decent school buildings" to the whole country.
+In this print, we first look at the lines: how the lines and cross lines are constructed by the engraving knife to create volume and light and shade; then look at the inscription area at the bottom of the page - the signature, age and edition information are the "contract" of the print.

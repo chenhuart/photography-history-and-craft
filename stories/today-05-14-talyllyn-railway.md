@@ -47,6 +47,9 @@ chapters:
     caption: 泰尔依铁路 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 泰尔依铁道（英语：Talyllyn Railway，威尔士语：Rheilffordd Talyllyn）是英国的一条窄轨观光铁路，由泰尔依至Nant Gwernol，全长12公里（7.25英里）。本路于1866年开始营运，将Bryn Eglwys的板岩运到泰尔依，是获英国国会法令授权建造的第一条以蒸汽动力载客的窄轨铁路。虽然铁路投资严重不足，仍然得以维持营运，并在1951年起成为世界第一条由志工运作的观光铁路。 转型为观光铁路后本路持续努力吸引观光客，购入机车与客车，并在1976年，沿着旧运矿路线，将路线由bergynolwyn延伸到Nant Gwernol的新站。2001年，保留铁路的团体庆祝50周年纪念。2005年开始了大型重建计划与往Tywyn码头站的延伸，窄轨铁路博物馆也进行扩充。

@@ -149,6 +149,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown author Unknown author or not provided
+  date_original: 20 June 1942 date QS:P571,+1942-06-20T00:00:00Z/11
+  source_year: 1942
+  license: Public domain
+  object_name: Letter from Ansel Adams to Associate Director National Park Service A. E. Demaray
+  description: 'Scope and content: In this letter, Ansel Adams reports on the progress of his work, noting that he has completed
+    photography in Grand Canyon, Rocky Mountain, Yosemite, and Teton National Parks.'
 ---
 
 ## 中文

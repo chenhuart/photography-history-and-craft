@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Victuallers
+  date_original: Taken on 21 November 2021 (according to Exif data)
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Scottish Cyclist for climate change 2021
+  description: Scottish Cyclist from Galashiels for climate change 2021 pictured in the Scottish Borders
 ---
 
 ## 中文

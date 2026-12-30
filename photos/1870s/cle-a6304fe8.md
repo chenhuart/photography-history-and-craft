@@ -76,13 +76,42 @@ note: '一张 1872 年的照片：「Canon of Kanab Wash, Looking South, Colorad
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Canon of Kanab Wash, Looking South, Colorado River》，作者或署名为William H. Bell，年代著录为1872。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1872 by William H. Bell, Canon of Kanab Wash, Looking South, Colorado River belongs to the
-  visual tradition of North America and is rendered in photographic print. It can be read as a landscape image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1872，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) serves
-  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'An 1872 photograph: "Canon of Kanab Wash, Looking South, Colorado River." Recorded as William H. Bell (American,
+  1830–1910), Source Cleveland Museum of Art, Collection No. 2021.204, Open CC0 1.0. The source station is recorded in a simplified
+  form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+
+  William H. Bell and John K. Hill took images of the Grand Canyon area for the Union Pacific Railroad Survey in 1871–72.
+  These photos were among the first to systematically record the area and served for geographical survey and publicity along
+  the'
+why_here_zh: 《Canon of Kanab Wash, Looking South, Colorado River》（William H. Bell，1872）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Canon of Kanab Wash, Looking South, Colo，William H. Bell
+- 年代/地区：1872，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Canon of Kanab Wash, Looking South, Colorado River — William H. Bell'
+- 'Date/region: 1872 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.204
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1872, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1872，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Canon of Kanab Wash, Looking South, Colorado River](https://photo19c.chenhua.net/photos/1870s/cle-a6304fe8-09367799.jpg)
@@ -95,6 +124,6 @@ William H. Bell 与 John K. Hill 在 1871–72 年为联合太平洋铁路勘测
 
 ## English
 
-Created around 1872 by William H. Bell, Canon of Kanab Wash, Looking South, Colorado River belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Canon of Kanab Wash, Looking South, Colorado River (William H. Bell, 1872) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1872 photograph: "Canon of Kanab Wash, Looking South, Colorado River." Recorded as William H. Bell (American, 1830–1910), Source Cleveland Museum of Art, Collection No. 2021.204, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+William H. Bell and John K. Hill took images of the Grand Canyon area for the Union Pacific Railroad Survey in 1871–72. These photos were among the first to systematically record the area and served for geographical survey and publicity along the railroad; Kanab Wash. (Area) belongs to the tributary valley of the Grand Canyon area. The recording logic of the canyon images is the geomorphological archive: the direction of the cliffs, the cutting depth of the river channel and the opening direction of the valley are all used as verifiable surveying and mapping materials. Most of the photos at that time were albumen prints: in silvery-brown tones, the depth of the canyon was entirely due to the decreasing tones of the cliff walls. Burke's geomorphological frames and Bell's geological frames belong to the same tradition of "photographing for survey."
+Looking at this photo, first look for the river: how the thin line of the Colorado River is caught by the cliff in the canyon - the highlight of this type of image is the "depth of cutting": the height difference between the river channel and the top of the cliff is the narrative of the terrain; look at the horizontal divisions of the cliffs, which is the way the shooting angle conveys the geology.

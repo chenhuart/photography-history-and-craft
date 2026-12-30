@@ -87,13 +87,42 @@ note: '一张二十世纪初摄于耶路撒冷的全景照片：从东南方向�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem panorama early twentieth century2》，作者或署名为American Colony，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to American Colony, Jerusalem panorama early twentieth century2 uses photographic
-  print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Jerusalem panorama early twentieth century2 (American Colony, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A panoramic photo of Jerusalem taken in the early 20th century: looking across the city from the southeast,
+  with the city walls, Dome of the Rock and Al-Aqsa Mosque visible in the picture, from the Jerusalem Photographic Division
+  of the American Colony (American Colony), collected by the Library of Congress, number ppmsca.18901, open to the public
+  domain via Wikimedia Commons.
+
+  The American Colony Photography Department systematically photographed the urban and religious landscapes of the Holy Land
+  from the 1870s to the 1930s. This type of panoramic photo is the most representative type: the en'
+why_here_zh: 《Jerusalem panorama early twentieth century2》（American Colony，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jerusalem panorama early twentieth century2 (American Colony, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jerusalem panorama early twentieth centu，American Colony
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jerusalem panorama early twentieth century2 — American Colony'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jerusalem_panorama_early_twentieth_century2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jerusalem panorama early twentieth cen](https://photo20c.chenhua.net/photos/1900s/auto-7fe175e2-4b605bd7.jpg)
@@ -108,6 +137,7 @@ American Colony 照相部在 1870 年代至 1930 年代系统拍摄了圣地的�
 
 ## English
 
-Dated around 1900 and attributed to American Colony, Jerusalem panorama early twentieth century2 uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Jerusalem panorama early twentieth century2 (American Colony, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A panoramic photo of Jerusalem taken in the early 20th century: looking across the city from the southeast, with the city walls, Dome of the Rock and Al-Aqsa Mosque visible in the picture, from the Jerusalem Photographic Division of the American Colony (American Colony), collected by the Library of Congress, number ppmsca.18901, open to the public domain via Wikimedia Commons.
+The American Colony Photography Department systematically photographed the urban and religious landscapes of the Holy Land from the 1870s to the 1930s. This type of panoramic photo is the most representative type: the entire city is captured from a high angle of view, and the layers of city walls, mosques, and residential buildings are clearly visible. The Dome of the Rock and Al-Aqsa Mosque are located in the Temple Mount area and are the core of the skyline of Jerusalem's Old City. The source station description clearly clarifies the shooting location and the subject of the picture, providing reliable coordinates for study.
+These photos were mostly used to show the Holy Land to European and American audiences, and the negatives were later digitized for collection by the Library of Congress. Public domain means free to study and cite.
+When looking at this photo, first find the relative positions of the city wall and the two mosques according to the recorded directions, and then count the density of buildings within the city wall - a panoramic view is a cross-sectional description of a city.

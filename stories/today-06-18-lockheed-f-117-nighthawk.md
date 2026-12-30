@@ -39,6 +39,9 @@ chapters:
     caption: F-117夜鹰攻击机 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 77
+quality_reviewed: '2026-12-30'
 ---
 
 F-117“夜鹰”（英语：F-117 Nighthawk）是美国空军的一种隐身攻击机，也是世界上第一款完全以隐形技术设计的飞机。F-117由洛克希德公司设计生产，它的原型技术直接来源于拥蓝（Have Blue）计划。 F-117在1989年美国入侵巴拿马时第一次投入实战。在这次战役中，两架F-117对巴拿马军方的Río Hato基地发动突袭。然而，由于通信失误，与计划临时被更动之原因，本次作战并不十分成功。

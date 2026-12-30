@@ -87,13 +87,42 @@ note: '一张 1900 至 1910 年间的纪实照片：蒸汽船「Potsdam」号（
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Potsdam, steamship (1900) - LoC 4a20379u》，作者或署名为Fred Pansing，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Fred Pansing, Potsdam, steamship (1900) - LoC 4a20379u uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1900 to 1910 of the steamship Potsdam (ocean liner). The record is signed by Fred
+  Pansing (1854–1912), sourced from Wikimedia Commons, public domain, and stored in the Library of Congress (no. det. 4a20379);
+  the source directory indicates that this is an ocean liner.
+
+  Fred Pansing was a photographer and publisher active in New York at the turn of the century. He was famous for his photography
+  of ports, ships and cityscapes. The "Potsdam" recorded in this photo belongs to the era of ocean liner at the turn of the
+  century: steam-engined and sail-powered cruise ships regul'
+why_here_zh: 《Potsdam, steamship (1900) - LoC 4a20379u》（Fred Pansing，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Potsdam, steamship (1900) - LoC 4a20379u，Fred Pansing
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Potsdam, steamship (1900) - LoC 4a20379u — Fred Pansing'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Potsdam,_steamship_(1900)_-_LoC_4a20379u.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Potsdam, steamship (1900) - LoC 4a2037](https://photo20c.chenhua.net/photos/1900s/auto-fc176e11-6c2e4229.jpg)
@@ -108,6 +137,7 @@ Fred Pansing 是世纪之交活跃于纽约的摄影师与出版者，以拍摄�
 
 ## English
 
-Dated around 1900 and attributed to Fred Pansing, Potsdam, steamship (1900) - LoC 4a20379u uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Potsdam, steamship (1900) - LoC 4a20379u (Fred Pansing, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900 to 1910 of the steamship Potsdam (ocean liner). The record is signed by Fred Pansing (1854–1912), sourced from Wikimedia Commons, public domain, and stored in the Library of Congress (no. det. 4a20379); the source directory indicates that this is an ocean liner.
+Fred Pansing was a photographer and publisher active in New York at the turn of the century. He was famous for his photography of ports, ships and cityscapes. The "Potsdam" recorded in this photo belongs to the era of ocean liner at the turn of the century: steam-engined and sail-powered cruise ships regularly crossed the Atlantic Ocean, transporting European immigrants and goods to the Americas. When looking at this photo, first look for the features of the ship's hull: the chimney, masts and hull lines - the hallmarks of liners at the turn of the century; then look at the ship's name and registration mark.
+The golden age of transatlantic shipping was around 1900; Pansing's photographs are cataloged by the Library of Congress and are in the public domain.
+When looking at this photo, first look for the combination of the chimney and the mast: the coexistence of steam and sail ropes was the transitional form of the liner in 1900; then look at the scale of the hull - the proportion of the ocean liner's volume in the picture.

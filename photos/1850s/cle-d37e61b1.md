@@ -75,13 +75,42 @@ note: '一张 1858 年的蛋白印相照片：题名「马杜赖米纳克希·�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Entrance to the Minakshi Sundareshvara Temple, Madurai》，作者或署名为Captain Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Entrance to the Minakshi Sundareshvara Temple, Madurai by Captain Linnaeus Tripe (c. 1858) is a albumen print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus
-  Tripe, 1858) serves as a albumen print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An 1858 albumen print titled "Entrance to the Minakshi Sundareshvara Temple, Madurai" shows the entrance
+  gatehouse of the temple in Madurai. Recorded signed Captain Linnaeus Tripe (1822–1902), now in the collection of the Cleveland
+  Museum of Art, no. 2020.212, open to CC0.
+
+  Meenakshi Sundeshwara Temple is dedicated to Meenakshi, the wife of Shiva. It is the city center of Madurai. The temple
+  complex has been expanded through the ages, and the gatehouse (gopuram) is as tall as a tower. Tripe''s records of Indian
+  architecture are based on the standard of "one temple, many frames": the entrance, co'
+why_here_zh: 《Entrance to the Minakshi Sundareshvara Temple, Mad》（Captain Linnaeus Tripe，1858）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) adds a 蛋白印相 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Entrance to the Minakshi Sundareshvara T，Captain Linnaeus Tripe
+- 年代/地区：1858，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Entrance to the Minakshi Sundareshvara Temple, Mad — Captain Linnaeus Tripe'
+- 'Date/region: 1858 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2020.212
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1858, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Entrance to the Minakshi Sundareshvara Temple, Madurai](https://photo19c.chenhua.net/photos/1850s/cle-d37e61b1-de79e7dd.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Entrance to the Minakshi Su
 
 ## English
 
-Entrance to the Minakshi Sundareshvara Temple, Madurai by Captain Linnaeus Tripe (c. 1858) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Entrance to the Minakshi Sundareshvara Temple, Madurai (Captain Linnaeus Tripe, 1858) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1858 albumen print titled "Entrance to the Minakshi Sundareshvara Temple, Madurai" shows the entrance gatehouse of the temple in Madurai. Recorded signed Captain Linnaeus Tripe (1822–1902), now in the collection of the Cleveland Museum of Art, no. 2020.212, open to CC0.
+Meenakshi Sundeshwara Temple is dedicated to Meenakshi, the wife of Shiva. It is the city center of Madurai. The temple complex has been expanded through the ages, and the gatehouse (gopuram) is as tall as a tower. Tripe's records of Indian architecture are based on the standard of "one temple, many frames": the entrance, courtyard, and tower walls are all in the mirror one by one, and the titles are accurate as on the drawings. Albumen prints, which became mainstream in the 1850s, offer delicate tones and are suitable for albums - which is how his pictures circulated in official and collector markets. The gatehouse is both a building and a symbol in the camera: the "face" of the temple and a declaration of the city's identity.
+Looking at this photo, first look for the vertical levels of the gatehouse: the base, the tower, and the finials - the "upward" of the Hindu gatehouse is the translation of the cosmology, and Tripe photographed it as the grammar of the facade.

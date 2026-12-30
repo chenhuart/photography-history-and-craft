@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: 1936-08
+  source_year: 1936
+  license: Public domain
+  object_name: Street meeting. San Francisco, California
+  description: 'TMS ID: 22332 TMS Object Number: 009727-D c.3 Universal Unique Identifier (UUID): f20f2cc0-82c7-0136-ef32-2f7583154c47'
 ---
 
 ## 中文

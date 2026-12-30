@@ -84,12 +84,40 @@ note: '一张 1921 年的照片：喜马拉雅山东缘考察记录。记录署�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《喜马拉雅东缘考察记录（1921）》，作者或署名为Ward, Francis Kingdon, 1885-1958，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, c. 1921) is a photographic print work from China, placed
-  within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1921，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, 1921) serves as a photographic print
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1921 photograph: Records of an expedition to the eastern edge of the Himalayas. Record signed Francis Kingdon
+  Ward (1885–1958, British plant collector and explorer), published in Seeley, Service, London, scanned from the public domain
+  with no known copyright restrictions.
+
+  Ward was one of the most famous plant hunters at the beginning of the 20th century. He collected a large number of plant
+  specimens and seeds in the Himalayas, Yunnan and the Myanmar border; his 1921 expedition records were published in the form
+  of pictures and texts to show the public the nature and ethnography of the Hengd'
+why_here_zh: 《喜马拉雅东缘考察记录（1921）》（Ward, Francis Kingdon, 1885-，1921）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, 1921) adds a 纪实照片 sample to the 中国 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：喜马拉雅东缘考察记录（1921），Ward, Francis Kingdon, 1885-19
+- 年代/地区：1921，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 喜马拉雅东缘考察记录（1921） — Ward, Francis Kingdon, 1885-1958'
+- 'Date/region: 1921 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:In_farthest_Burma_-_the_record_of_an_arduous_journey_of_exploration_and_research_through_the_unknown_frontier_territory_of_Burma_and_Tibet_(1921)_(14784336365).jpg
+- title: License / rights reference
+  url: https://www.flickr.com/commons/usage/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1921, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![喜马拉雅东缘考察记录](https://photo20c.chenhua.net/photos/1920s/auto-70dda300-3ad75fc8.jpg)
@@ -102,6 +130,6 @@ Ward 是 20 世纪初最著名的植物猎人之一，在喜马拉雅、云南�
 
 ## English
 
-喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, c. 1921) is a photographic print work from China, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, 喜马拉雅东缘考察记录（1921） (Ward, Francis Kingdon, 1885-1958, 1921) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A 1921 photograph: Records of an expedition to the eastern edge of the Himalayas. Record signed Francis Kingdon Ward (1885–1958, British plant collector and explorer), published in Seeley, Service, London, scanned from the public domain with no known copyright restrictions.
+Ward was one of the most famous plant hunters at the beginning of the 20th century. He collected a large number of plant specimens and seeds in the Himalayas, Yunnan and the Myanmar border; his 1921 expedition records were published in the form of pictures and texts to show the public the nature and ethnography of the Hengduan Mountains and the eastern edge of the Himalayas. Such expedition images have the dual nature of scientific records and adventure narratives: the photos serve botany as well as public reading.
+Source: Wikimedia Commons, public domain scan. When looking at this photo, first pay attention to the scale of the mountainous landscape and the people accompanying it: the depth of the mountain canyon and the insignificance of the people illustrate the geographical difficulty of this expedition - the photo captures not only the scenery, but also the scene of a scientific expedition; pay attention to the position of the equipment and guide, which is the daily configuration of the expedition team.

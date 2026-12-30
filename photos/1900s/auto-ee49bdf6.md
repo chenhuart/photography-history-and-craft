@@ -84,12 +84,42 @@ note: '一张 1900 年的影像记录：题为「Bandera argentina」（阿根�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Bandera argentina cao 1900》，作者或署名为José María Cao，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Bandera argentina cao 1900 (José María Cao, c. 1900) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Bandera argentina cao 1900 (José María Cao, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image record from 1900: Photograph titled "Bandera argentina" (Argentine Flag), signed José María Cao,
+  source Wikimedia Commons, public domain; the source site notes: La Bandera Argentina is a short poem published in the magazine
+  Caras y Caretas.
+
+  Caras y Caretas was one of the most important popular magazines in Argentina at the turn of the century. It was founded
+  by José González and others, and its content covered political satire, literature, and jokes. This photo is related to a
+  short poem in the magazine titled "The Argentine Flag." The recorded signature is Cao (José María Cao, 1862–1'
+why_here_zh: 《Bandera argentina cao 1900》（José María Cao，1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bandera argentina cao 1900 (José María Cao, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bandera argentina cao 1900，José María Cao
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bandera argentina cao 1900 — José María Cao'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bandera_argentina_cao_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bandera argentina cao 1900](https://photo20c.chenhua.net/photos/1900s/auto-ee49bdf6-a21df3a7.jpg)
@@ -104,6 +134,7 @@ Caras y Caretas 是阿根廷世纪之交最重要的通俗杂志之一，由何�
 
 ## English
 
-Bandera argentina cao 1900 (José María Cao, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Bandera argentina cao 1900 (José María Cao, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image record from 1900: Photograph titled "Bandera argentina" (Argentine Flag), signed José María Cao, source Wikimedia Commons, public domain; the source site notes: La Bandera Argentina is a short poem published in the magazine Caras y Caretas.
+Caras y Caretas was one of the most important popular magazines in Argentina at the turn of the century. It was founded by José González and others, and its content covered political satire, literature, and jokes. This photo is related to a short poem in the magazine titled "The Argentine Flag." The recorded signature is Cao (José María Cao, 1862–1918), who may be the illustrator or the photographer of the photo. When looking at this record, first pay attention to the relationship between image and text: the juxtaposition of a poem and a photo indicates that the photo may have originated from an illustrated page of a magazine. The source website has limited information. The text is based on the title and signature, and no fictitious picture details are used.
+Argentina in 1900 was undergoing a wave of modernization and immigration; Caras y Caretas' illustrations and photographs were an everyday part of the city's public culture. This photo is in the public domain.
+When looking at this photo, first look for the relationship between the image and the poem: is the picture a national flag, a crowd, or another scene? Then think about the context of the magazine—a flag poem paired with a photo is a composite of pictures and texts with a patriotic theme.

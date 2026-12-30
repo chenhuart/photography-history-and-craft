@@ -80,14 +80,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: '本页是一件收录于南亚图像序列的纪实照片文献《Shimla 17th May 1887: Viceregal party. Lord William Beresford, Military Secretar》，作者或署名为Raja
   Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Dated around 1887 and attributed to Raja Deen Dayal, Shimla 17th May 1887: Viceregal party. Lord William
-  Beresford, Military Secretary, Captain uses photographic print to address selected themes imagery in the visual culture
-  of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from
-  the same region and period.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the South Asia sequence, Shimla 17th May 1887: Viceregal party. Lord William Beresford, Military Secretar
-  (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.'
+description_en: 'A multi-frame photomontage taken in Shimla on May 17, 1887: a collective record of the list of entourage
+  of the Viceregal. The front shows the names of the people listed - including the Earl and Countess of Dufferin, Military
+  Secretary Beresford, aide-de-camp and attachés, etc.; the reverse shows an image of the "Viceregal''s entourage". Recorded
+  as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.26), open to CC0.
+
+  In 1887, Lord Dufferin was appointed Lieutenant Governor of India, and the list of his accompanying staff is preserved in
+  photographs,'
+why_here_zh: '《Shimla 17th May 1887: Viceregal party. Lord Willia》（Raja Deen Dayal，1887）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
+why_here_en: 'Shimla 17th May 1887: Viceregal party. Lord William Beresford, Militar (Raja Deen Dayal, 1887) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Shimla 17th May 1887: Viceregal party. L，Raja Deen Dayal'
+- 年代/地区：1887，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Shimla 17th May 1887: Viceregal party. Lord Willia — Raja Deen Dayal'
+- 'Date/region: 1887 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.26
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1887, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Shimla 17th May 1887: Viceregal party. Lord William Beresford, Militar](https://photo19c.chenhua.net/photos/1880s/cle-5f7dcee1-375f42a0.jpg)
@@ -98,6 +126,5 @@ why_here_en: 'In the South Asia sequence, Shimla 17th May 1887: Viceregal party.
 
 ## English
 
-Dated around 1887 and attributed to Raja Deen Dayal, Shimla 17th May 1887: Viceregal party. Lord William Beresford, Military Secretary, Captain uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Shimla 17th May 1887: Viceregal party. Lord William Beresford, Military Secretar (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photomontage taken in Shimla on May 17, 1887: a collective record of the list of entourage of the Viceregal. The front shows the names of the people listed - including the Earl and Countess of Dufferin, Military Secretary Beresford, aide-de-camp and attachés, etc.; the reverse shows an image of the "Viceregal's entourage". Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.26), open to CC0.
+In 1887, Lord Dufferin was appointed Lieutenant Governor of India, and the list of his accompanying staff is preserved in photographs, which is a rare material for studying colonial officialdom. Deen Dayal took the official itinerary that year and directly captured the "personnel list" into the image - a photo is both a group photo and an archive. Each name on the list can find its place in the frame. This one-to-one correspondence is extremely rare in 19th-century images. When looking at this photo, first look for the person on the list: the experience of one-to-one correspondence between names and faces makes most of the value of this photo - it is a visual roster of colonial officialdom.

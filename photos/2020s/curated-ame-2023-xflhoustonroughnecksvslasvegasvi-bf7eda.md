@@ -142,6 +142,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 2C2K Photography from Houston, TX, USA
+  date_original: 2023-04-15 00:12
+  source_year: 2023
+  license: CC BY 2.0
+  object_name: XFLHoustonRoughnecksvsLasVegasVipers41523-33 (52822710272)
+  description: XFL Houston Roughnecks vs. Las Vegas Vipers Football TDECU Stadium Houston, TX 4-15-23
 ---
 
 ## 中文

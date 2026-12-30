@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Abdullah frères
+  date_original: pre-1880
+  source_year: 1880
+  license: Public domain
+  object_name: Portrait of Çerkes Abdi Pasha by Abdullah Freres
+  description: Portrait photograph of the Ottoman military officer and statesman Çerkes Abdi Pasha.
 ---
 
 ## 中文

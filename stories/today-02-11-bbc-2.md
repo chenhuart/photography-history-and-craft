@@ -45,6 +45,9 @@ chapters:
     caption: 英国广播公司 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 76
+quality_reviewed: '2026-12-30'
 ---
 
 英国广播公司（英语：British Broadcasting Corporation），简称及通称BBC，是英国主要的公共媒体机构。此外，BBC的前身为1922年成立的英国广播有限公司（英语：British Broadcasting Company Limited，通称：British Broadcasting Company，简称：BBC），并于1927年获取皇家特许状而改组成立；另外，BBC是世界第一家由国家成立的广播机构，也是全球最大的媒体（按照雇员人数）。身为英国的法定法人机构之一，现今受传媒主管大臣的监管。其营运资金主要来自于英国国民所缴纳的电视牌照费。 BBC成立初始仅提供电台服务，至1936年开始提供电视服务，是世界上第一家电视台。1967年，BBC首次采用彩色信号播报温布尔登网球锦标赛，从而开启了彩色电视时代。今日的BBC是在全球拥有高知名度及广泛信誉的传媒机构，还经营着其他业务，包括书籍出版、报刊、英语教学、交响乐团、互联网新闻等。

@@ -142,6 +142,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dorothea Lange
+  date_original: Taken in March 1937
+  source_year: 1937
+  license: CC BY-SA 4.0
+  object_name: Filipino boy of a labor gang cutting cauliflower near Santa Maria, California
+  description: 'TMS ID: 23061 TMS Object Number: 016200-E Universal Unique Identifier (UUID): 66715110-83be-0136-0de0-37c6c0c31c8a'
 ---
 
 ## 中文

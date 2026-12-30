@@ -85,12 +85,42 @@ note: '一张 1940 年的伦敦纪实照片：伦敦大轰炸（The London Blitz
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《THE LONDON BLITZ, 1940 HU112280》，作者或署名为Cecil Beaton，年代著录为1939。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'THE LONDON BLITZ, 1940 HU112280 by Cecil Beaton (c. 1939) is a photographic print work in the regional visual
-  tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space
-  and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1939，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, THE LONDON BLITZ, 1940 HU112280 (Cecil Beaton, 1939) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of London in 1940: Westminster Abbey and the bronze statue of Richard I during The London
+  Blitz. Photography by Cecil Beaton; image from the Imperial War Museum Collection (no. HU 112280). Records circa 1939–1945,
+  public domain via Wikimedia Commons.
+
+  The main part of the picture is churches and statues: the facade of Westminster Abbey, the bronze statue of Richard I and
+  the possible wartime environment; Beaton''s photo records the war in the state of landmarks under bombing - religious symbols
+  and symbols of royal power are in the same frame, and the image of wartime propaga'
+why_here_zh: 《THE LONDON BLITZ, 1940 HU112280》（Cecil Beaton，1939）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: THE LONDON BLITZ, 1940 HU112280 (Cecil Beaton, 1939) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：THE LONDON BLITZ, 1940 HU112280，Cecil Beaton
+- 年代/地区：1939，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: THE LONDON BLITZ, 1940 HU112280 — Cecil Beaton'
+- 'Date/region: 1939 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:THE_LONDON_BLITZ,_1940_HU112280.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1939, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1939，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![THE LONDON BLITZ, 1940 HU112280](https://photo20c.chenhua.net/photos/1930s/auto-67f9ec22-388d08b1.jpg)
@@ -105,6 +135,7 @@ why_here_en: In the Europe sequence, THE LONDON BLITZ, 1940 HU112280 (Cecil Beat
 
 ## English
 
-THE LONDON BLITZ, 1940 HU112280 by Cecil Beaton (c. 1939) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, THE LONDON BLITZ, 1940 HU112280 (Cecil Beaton, 1939) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of London in 1940: Westminster Abbey and the bronze statue of Richard I during The London Blitz. Photography by Cecil Beaton; image from the Imperial War Museum Collection (no. HU 112280). Records circa 1939–1945, public domain via Wikimedia Commons.
+The main part of the picture is churches and statues: the facade of Westminster Abbey, the bronze statue of Richard I and the possible wartime environment; Beaton's photo records the war in the state of landmarks under bombing - religious symbols and symbols of royal power are in the same frame, and the image of wartime propaganda is strong.
+The 1940 bombing of London was part of the Air War over Britain in World War II; Cecil Beaton served as the official record photographer during the war, and his photos of the bombing of London had both archival and promotional functions - the image of landmarks in flames of war was a visual construction of the spirit of wartime Britain.
+When looking at this photo, first look for the composition of the church and the statue - a symbolic photography of wartime landmarks; the ruins and landmarks in a photo are the visual grammar of war propaganda.

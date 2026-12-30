@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke》，作者或署名为Yamahata
   Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, c. 1945) is a
-  photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata
-  Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo of Nagasaki on August 10, 1945: a street scene in Ibinokuchi-machi, Nagasaki City, where
+  the state of the neighborhood after the disaster was recorded point by point. The record is signed by Yamahata Yōsuke, and
+  the source is quoted from Iwanami Shoten''s "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5).
+  The image is open to the public domain through Wikimedia Commons.
+
+  After the atomic bombing of Nagasaki on August 9, Yamahata Yusuke was one of the few local photographers who stayed in the
+  city to record the disaster; this frame of Iinoguchi Tow'
+why_here_zh: 《View of Ibinokuchi-machi, Nagasaki City - 10 Augus》（Yamahata Yōsuke，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yō (Yamahata Yōsuke, 1945) adds a 纪实照片 sample
+  to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of Ibinokuchi-machi, Nagasaki City ，Yamahata Yōsuke
+- 年代/地区：1945，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: View of Ibinokuchi-machi, Nagasaki City - 10 Augus — Yamahata Yōsuke'
+- 'Date/region: 1945 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:View_of_Ibinokuchi-machi,_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of Ibinokuchi-machi, Nagasaki Cit](https://photo20c.chenhua.net/photos/1940s/auto-882a49be-9cfb32d0.png)
@@ -103,6 +131,6 @@ why_here_en: In the East Asia sequence, View of Ibinokuchi-machi, Nagasaki City 
 
 ## English
 
-View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, View of Ibinokuchi-machi, Nagasaki City - 10 August 1945 - Yamahata Yōsuke (Yamahata Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Nagasaki on August 10, 1945: a street scene in Ibinokuchi-machi, Nagasaki City, where the state of the neighborhood after the disaster was recorded point by point. The record is signed by Yamahata Yōsuke, and the source is quoted from Iwanami Shoten's "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5). The image is open to the public domain through Wikimedia Commons.
+After the atomic bombing of Nagasaki on August 9, Yamahata Yusuke was one of the few local photographers who stayed in the city to record the disaster; this frame of Iinoguchi Town was taken on the day after the bombing and belongs to a group he recorded in Nagasaki. The lenses of local photographers record not macroscopic damage assessments, but the specific conditions of streets and houses—the house numbers in the ruins and the fallen walls give the disaster a tangible scale—the names of the streets and the remains of the houses are memories that are deeper than statistics and are evidence of a local perspective.
+Looking at this photo, first look for the details of the block: the shape of the collapsed houses, the structures that are still standing, and the distribution of rubble. The extent of damage to a street is more intuitive than statistics.

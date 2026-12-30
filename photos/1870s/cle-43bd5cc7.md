@@ -75,14 +75,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Case with portraits of a man and woman and hair ornaments)》，作者或署名为作者不详（源站未著录），年代著录为c.
   1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to the attributed maker, Untitled (Case with portraits of a man and woman
-  and hair ornaments) uses photographic print to address selected themes imagery in the visual culture of transregional contexts.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (Case with portraits of a man and woman and hair ornaments)
-  (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photograph circa 1870s: "Untitled: Portrait of a man and woman in a box with hair accessories" - untitled
+  image. The author of the record is unknown (the source site is not documented), sourced from the Cleveland Museum of Art,
+  collection number 2017.9, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described
+  in a condensed manner according to the title.
+
+  The title describes the content of a group of still life photos: a box contains portraits of men and women and hair accessories
+  - this may be a fragment of a personal memorial album, a photographer'
+why_here_zh: 《Untitled (Case with portraits of a man and woman a》（作者不详（源站未著录），c. 1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Case with portraits of a man and woman and hair ornaments) (作者不详（源站未著录）, c. 1870s) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (Case with portraits of a man a，作者不详（源站未著录）
+- 年代/地区：c. 1870s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Case with portraits of a man and woman a — 作者不详（源站未著录）'
+- 'Date/region: c. 1870s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2017.9
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Case with portraits of a man and woman and hair ornaments)](https://photo19c.chenhua.net/photos/1870s/cle-43bd5cc7-01aa45fc.jpg)
@@ -95,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Untitled (Case with portrai
 
 ## English
 
-Dated around 1870 and attributed to the attributed maker, Untitled (Case with portraits of a man and woman and hair ornaments) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Untitled (Case with portraits of a man and woman and hair ornaments) (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1870s: "Untitled: Portrait of a man and woman in a box with hair accessories" - untitled image. The author of the record is unknown (the source site is not documented), sourced from the Cleveland Museum of Art, collection number 2017.9, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in a condensed manner according to the title.
+The title describes the content of a group of still life photos: a box contains portraits of men and women and hair accessories - this may be a fragment of a personal memorial album, a photographer's sample box, or a combination of objects related to funerals and commemorations: Putting portraits and relics into the same box was a common practice for private commemorations in the 19th century. The author did not specify that its origin could not be verified, and it was only collected in physical form. Most of the photos at that time were albumen prints: in silver-brown tones, the details of the portrait's face and hair accessories were layered with tones.
+When looking at this photo, first look at the "box": the relationship between the portrait and the hair accessories in the box - the point of this type of image is not the single photo, but the way the photo is collected as an "object"; then look at the juxtaposition of the male and female portraits: the only clue to whether they are the same pair and what kind of relationship they are is the picture itself.

@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Michal Klajban
+  date_original: '2020-10-15 19:11:01'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Tūranga (library), Christchurch City, New Zealand
+  description: Tūranga, Christchurch City, New Zealand
 ---
 
 ## 中文

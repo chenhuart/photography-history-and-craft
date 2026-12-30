@@ -85,12 +85,42 @@ note: '一张约 1912 年的照片：马丘比丘全景，约半数城址入画�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Machupicchu hb10》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1912 and attributed to the attributed maker, Machupicchu hb10 uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Machupicchu hb10 (the attributed maker, 1912) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1912: Panoramic view of Machu Picchu, with about half of the city included. Records related
+  to Hiram Bingham III''s 1912 Peruvian Expedition (funded by Yale University and the National Geographic Society), published
+  in the expedition report Work Accomplished by the Peruvian Expedition of 1912, available in the public domain via Wikimedia
+  Commons.
+
+  The source station description gives the structure of the picture: on the left are the agricultural terraces in the west,
+  and above is the sacred square, with the main temple and the three-window temple on it. After the discovery in'
+why_here_zh: 《Machupicchu hb10》（作者不详（源站未著录），1912）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Machupicchu hb10 (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 中南美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Machupicchu hb10，作者不详（源站未著录）
+- 年代/地区：1912，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Machupicchu hb10 — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Machupicchu_hb10.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Machupicchu hb10](https://photo20c.chenhua.net/photos/1910s/auto-9a9b7a02-f0bbb810.jpg)
@@ -103,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Machupicchu hb10 (the attri
 
 ## English
 
-Dated around 1912 and attributed to the attributed maker, Machupicchu hb10 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Machupicchu hb10 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1912: Panoramic view of Machu Picchu, with about half of the city included. Records related to Hiram Bingham III's 1912 Peruvian Expedition (funded by Yale University and the National Geographic Society), published in the expedition report Work Accomplished by the Peruvian Expedition of 1912, available in the public domain via Wikimedia Commons.
+The source station description gives the structure of the picture: on the left are the agricultural terraces in the west, and above is the sacred square, with the main temple and the three-window temple on it. After the discovery in 1911, the 1912 expedition team carried out a large-scale clearing of vegetation. This batch of photos is the record after half of the clearing, and it is the first time for the public to piece together the overall layout of Machu Picchu. The image here assumes the function of spatial description: a photo is a page of inspection report.
+Source is Wikimedia Commons, public domain. When looking at this photo, first look for three things in the order of description: terraces, squares, and temples. The way to read the photo is the way to read the report. The image here is responsible for spatial description rather than aesthetic display. Comparing it with the 1911 photo, you can intuitively see how much the cleanup work has changed.

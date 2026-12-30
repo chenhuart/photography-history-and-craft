@@ -72,12 +72,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fca3b215e8ac44ac63f0fdc88925afc50a53bd729aaac69439a9bc3fd692a2d6
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Felsenegg 日出 HDR》，作者或署名为Daniel Kraft，年代著录为Taken on 15 January 2020, 07:40:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2020 by Daniel Kraft, Felsenegg sunrise HDR 20200115.jpg belongs to the visual tradition of
-  Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 15 January 2020, 07:40:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, 2020) serves as a photographic print
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken at 7:40 in the morning on January 15, 2020: Felsenegg sunrise HDR, Switzerland, photographed
+  by Daniel Kraft, licensed under CC BY-SA 3.0; the title of the source site is "Felsenegg sunrise HDR 20200115".
+
+  The original note reads "the light ratio cannot be fully captured in a single frame": the details of both the sky and the
+  ground are obtained after using a bracketed exposure sequence. High dynamic range synthesis: The light ratio that cannot
+  be captured in a single frame is synthesized using a bracketed exposure sequence; the sky and the ground are suppressed
+  at the same time,'
+why_here_zh: 《Felsenegg 日出 HDR》（Daniel Kraft，Taken on 15 January 2020, 07:40:24）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, Taken on 15 January 2020, 07:40:24) adds a 彩色照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Felsenegg 日出 HDR，Daniel Kraft
+- 年代/地区：Taken on 15 January 2020, 07:40:24，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Felsenegg sunrise HDR 20200115.jpg — Daniel Kraft'
+- 'Date/region: Taken on 15 January 2020, 07:40:24 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Felsenegg_sunrise_HDR_20200115.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 15 January 2020, 07:40:24, for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +122,7 @@ why_here_en: In the Europe sequence, Felsenegg sunrise HDR 20200115.jpg (Daniel 
 
 ## English
 
-Created around 2020 by Daniel Kraft, Felsenegg sunrise HDR 20200115.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Felsenegg sunrise HDR 20200115.jpg (Daniel Kraft, 2020) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo taken at 7:40 in the morning on January 15, 2020: Felsenegg sunrise HDR, Switzerland, photographed by Daniel Kraft, licensed under CC BY-SA 3.0; the title of the source site is "Felsenegg sunrise HDR 20200115".
+The original note reads "the light ratio cannot be fully captured in a single frame": the details of both the sky and the ground are obtained after using a bracketed exposure sequence. High dynamic range synthesis: The light ratio that cannot be captured in a single frame is synthesized using a bracketed exposure sequence; the sky and the ground are suppressed at the same time, and highlights and shadows retain details - a common practice for urban themes and sunrises and sunsets, but be careful of halos and noise amplification.
+When looking at this HDR, check the halo first: the bright edge at the junction of the sky and the ground is a flaw in the synthesis - good HDR makes the light ratio disappear without a trace. The sky at sunrise is the most test of this: the light ratio between the highlight near the sun and the shadow of the mountain ridge is extremely high. A single frame will inevitably focus on one and lose the other. The bracketed exposure sequence is the correct solution.
+This HDR records the sunrise on the ridge on the north shore of Lake Geneva: the sun has not yet crossed the mountain line, the sky has already turned orange and blue, and only the outline of the mountain remains - the height difference and light ratio are both on the surface, which is a natural test question to test the quality of HDR synthesis.

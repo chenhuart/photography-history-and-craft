@@ -73,13 +73,42 @@ note: '一张 1886 年的照片「Rowing Home the Schoof-Stuff」：把收割的
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Rowing Home the Schoof-Stuff》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1886 by Peter Henry Emerson, Rowing Home the Schoof-Stuff belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rowing Home the Schoof-Stuff (Peter Henry Emerson, 1886) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1886 photo of "Rowing Home the Schoof-Stuff" showing harvested hay being brought back by rowing boats.
+  Recorded as Peter Henry Emerson (1856–1936), British-American photographer and advocate of the "naturalistic photography"
+  movement; now in the collection of the Cleveland Museum of Art (No. 1983.206), open to CC0.
+
+  In the mid-1880s, Emerson photographed farmers working in the swamps of Norwich, England - hauling grass, punting, and harvesting
+  - and used photography to practice his "naturalism" proposition: photos should be as faithful to what is seen as the artist''s
+  sketches, and the daily'
+why_here_zh: 《Rowing Home the Schoof-Stuff》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rowing Home the Schoof-Stuff (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rowing Home the Schoof-Stuff，Peter Henry Emerson
+- 年代/地区：1886，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Rowing Home the Schoof-Stuff — Peter Henry Emerson'
+- 'Date/region: 1886 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1983.206
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rowing Home the Schoof-Stuff](https://photo19c.chenhua.net/photos/1880s/cle-b5cd91a5-9fd8d999.jpg)
@@ -90,6 +119,5 @@ why_here_en: In the transregional contexts sequence, Rowing Home the Schoof-Stuf
 
 ## English
 
-Created around 1886 by Peter Henry Emerson, Rowing Home the Schoof-Stuff belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Rowing Home the Schoof-Stuff (Peter Henry Emerson, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1886 photo of "Rowing Home the Schoof-Stuff" showing harvested hay being brought back by rowing boats. Recorded as Peter Henry Emerson (1856–1936), British-American photographer and advocate of the "naturalistic photography" movement; now in the collection of the Cleveland Museum of Art (No. 1983.206), open to CC0.
+In the mid-1880s, Emerson photographed farmers working in the swamps of Norwich, England - hauling grass, punting, and harvesting - and used photography to practice his "naturalism" proposition: photos should be as faithful to what is seen as the artist's sketches, and the daily life of labor deserves to be solemnly recorded by the camera; forage is the harvested product of the swamps, and boating transportation is daily life in the area, and it is also an old production method that is about to disappear. Forage is harvested in swamp areas, and transportation by boat is a daily routine in the area. It is also an old production method that is about to disappear. When looking at this photo, first look at the horizontal line and the position of the characters working: Emerson's labor images capture daily actions into compositions, and for the first time labor has a "picturesque" dignity under the lens - the laborers become the protagonists of the picture.

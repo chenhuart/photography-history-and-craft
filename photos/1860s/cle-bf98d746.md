@@ -78,12 +78,42 @@ note: '一帧摄于 1865 年的山站照片：《西姆拉》（Shimla）。记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla》，作者或署名为Dr. John Murray，年代著录为1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1865 and attributed to Dr. John Murray, Shimla uses photographic print to address selected themes
-  imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and
-  surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Shimla (Dr. John Murray, 1865) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of the hill station taken in 1865: Shimla. The record is signed by Dr. John Murray (1809–1898,
+  Scotsman) - the son of publisher John Murray. He is also a mountaineering and photography enthusiast, and records images
+  along with his Himalayan journey. Currently in the collection of the Cleveland Museum of Art, accession number 2021.206,
+  available under CC0.
+
+  The source station does not include a separate description of the scene; from the title, we can know that the scene is a
+  panoramic or partial view of Shimla: the hill station buildings, tree-lined avenues and surrounding mountain'
+why_here_zh: 《Shimla》（Dr. John Murray，1865）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Shimla (Dr. John Murray, 1865) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Shimla，Dr. John Murray
+- 年代/地区：1865，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Shimla — Dr. John Murray'
+- 'Date/region: 1865 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.206
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Shimla](https://photo19c.chenhua.net/photos/1860s/cle-bf98d746-2bf15535.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the South Asia sequence, Shimla (Dr. John Murray, 1865) serves a
 
 ## English
 
-Dated around 1865 and attributed to Dr. John Murray, Shimla uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Shimla (Dr. John Murray, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the hill station taken in 1865: Shimla. The record is signed by Dr. John Murray (1809–1898, Scotsman) - the son of publisher John Murray. He is also a mountaineering and photography enthusiast, and records images along with his Himalayan journey. Currently in the collection of the Cleveland Museum of Art, accession number 2021.206, available under CC0.
+The source station does not include a separate description of the scene; from the title, we can know that the scene is a panoramic or partial view of Shimla: the hill station buildings, tree-lined avenues and surrounding mountains constitute the scene of the summer capital of British India. Shimla was under construction in 1865, and the photograph captures its transition from camp to city. Judging from the age, this picture is mostly an albumen print.
+The construction of Shimla in the 1860s coincided with the advancement of railways and roads. Images are both tourist commemorations and witnesses of development; Dr. Murray's photography belongs to the amateur collection of hill station images - photography was also a gentleman's hobby in the 19th century. This photo can be used freely under a CC0 license.
+Looking at this photo, first look for the ratio between architecture and nature: how the houses on the hill station are embedded in the valley; then look at the traces of planning of roads and open spaces - Shimla in 1865, the photo can read a state of "being formed".

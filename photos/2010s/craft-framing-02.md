@@ -71,13 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5a5a22a8ec86c25f8ac03b0040f57674ee0c88075a7b4f20aa6b2327509f2706
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《琥珀嵌花画框》，作者或署名为Shakko，年代著录为2012-06-20 12:13:29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2012 and attributed to Shakko, Amber frame with florentine mosaic Taste (modern reconstruction)
-  01.JPG uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2012-06-20 12:13:29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (Shakko, 2012)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo of the frame taken on June 20, 2012: Large amber inlaid frame, photo by Shakko, licensed under CC
+  BY-SA 4.0; the source site credits it as a modern reproduction of the Florentine mosaic "Taste".
+
+  The original note reads "the relationship between the frame and the work": a modern reproduction of Florentine mosaic craftsmanship
+  - the frame can be part of the work, or just the background. Florentine mosaic (commesso fiorentino) is an ancient craft
+  that uses colored stone flakes to spell out patterns. It is famous for inlaying gem-like stone flakes; this large amber
+  frame is decorated with'
+why_here_zh: 《琥珀嵌花画框》（Shakko，2012-06-20 12:13:29）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Amber frame with florentine mosaic Taste (modern reconstruction) 01.JP (Shakko, 2012-06-20 12:13:29) adds a 彩色照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：琥珀嵌花画框，Shakko
+- 年代/地区：2012-06-20 12:13:29，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Amber frame with florentine mosaic Taste (modern r — Shakko'
+- 'Date/region: 2012-06-20 12:13:29 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Amber_frame_with_florentine_mosaic_Taste_(modern_reconstruction)_01.JPG
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2012-06-20 12:13:29, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +120,7 @@ why_here_en: In the Europe sequence, Amber frame with florentine mosaic Taste (m
 
 ## English
 
-Dated around 2012 and attributed to Shakko, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Amber frame with florentine mosaic Taste (modern reconstruction) 01.JPG (Shakko, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the frame taken on June 20, 2012: Large amber inlaid frame, photo by Shakko, licensed under CC BY-SA 4.0; the source site credits it as a modern reproduction of the Florentine mosaic "Taste".
+The original note reads "the relationship between the frame and the work": a modern reproduction of Florentine mosaic craftsmanship - the frame can be part of the work, or just the background. Florentine mosaic (commesso fiorentino) is an ancient craft that uses colored stone flakes to spell out patterns. It is famous for inlaying gem-like stone flakes; this large amber frame is decorated with stone inlays, which itself is a display of craftsmanship. The general convention for framing is to press the cardboard window against the edge of the painting to leave room for breathing. The frame-like wall corresponds to the different temperaments of the work - and in this case, the frame is the work.
+Florentine mosaic is an ancient craft that uses colored stone flakes to spell out patterns, and is famous for its inlays of gem-like stone flakes. This large amber frame is decorated with stone flake inlays, which itself is a showcase of craftsmanship.
+When looking at this frame, first distinguish two layers: the pattern of the stone inlay is one layer, and the relationship between the frame and the painting is another layer - first recognize the craftsmanship, and then think about whether the frame should steal the show.

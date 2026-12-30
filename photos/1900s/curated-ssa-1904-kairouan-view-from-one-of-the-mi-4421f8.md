@@ -149,6 +149,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lehnert & Landrock, photographer
+  date_original: '1904'
+  source_year: 1904
+  license: Public domain
+  object_name: Kairouan. View from one of the minarets showing the city wall - Lehnert et Landrock, Tunis. LCCN2003690046
+  description: 'Title: Kairouan. View from one of the minarets showing the city wall / Lehnert et Landrock, Tunis. Abstract/medium:
+    1 photographic print.'
 ---
 
 ## 中文

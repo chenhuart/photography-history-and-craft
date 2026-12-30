@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table》，作者或署名为Francis
   Stewart，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. (Francis Stewart, c. 1943)
-  is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table
-  (Francis Stewart, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo from January 3, 1943: In the adobe factory of the Japanese segregation camp in Poston,
+  Arizona, female workers loaded adobe bricks onto a mixing table. The record is signed by Francis Stewart. The image belongs
+  to the collection of the National Archives of the United States (NARA) and is open to the public domain through Wikimedia
+  Commons.
+
+  In 1942, Roosevelt signed Executive Order No. 9066, which forced about 120,000 Japanese Americans into segregation camps
+  in the West. Boston was one of them. Residents in the camps made their own livelihoods within the confines of barbed'
+why_here_zh: 《Poston, Arizona. Adobe factory. Women workers carr》（Francis Stewart，1943）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Poston, Arizona. Adobe factory. Women workers carrying adobe to the mi (Francis Stewart, 1943) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Poston, Arizona. Adobe factory. Women wo，Francis Stewart
+- 年代/地区：1943，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Poston, Arizona. Adobe factory. Women workers carr — Francis Stewart'
+- 'Date/region: 1943 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Poston,_Arizona._Adobe_factory._Women_workers_carrying_adobe_to_the_mixing_table._-_NARA_-_536673.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1943, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://photo20c.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the North America sequence, Poston, Arizona. Adobe factory. Wome
 
 ## English
 
-Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table. (Francis Stewart, c. 1943) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table (Francis Stewart, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from January 3, 1943: In the adobe factory of the Japanese segregation camp in Poston, Arizona, female workers loaded adobe bricks onto a mixing table. The record is signed by Francis Stewart. The image belongs to the collection of the National Archives of the United States (NARA) and is open to the public domain through Wikimedia Commons.
+In 1942, Roosevelt signed Executive Order No. 9066, which forced about 120,000 Japanese Americans into segregation camps in the West. Boston was one of them. Residents in the camps made their own livelihoods within the confines of barbed wire fences. The adobe factory was one of the small-scale industries in the segregation camps. Stewart is an FSA photographer based in the southwest. His photos leave behind a layer of daily life in the isolation camp: the imprisoned people are still working and still organizing production—the adobe bricks are taken from the earth field near the camp, and the brick factory and mixing station are facilities built by residents. The weight of this photo lies entirely in its context: labor and imprisonment in the same frame.
+When looking at this photo, first look at their postures: the female workers carrying bricks and the layout of the mixing station - a brick factory in the camp, which is the simplest cross-section of the quarantine camp economy.

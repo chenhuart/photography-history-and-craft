@@ -68,13 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a46836c2848b826bd067ed7a91a144492fcd4f9093f8e5104037df181736d744
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康相机顶视图》，作者或署名为Paxtons Camera Video Digital，年代著录为2015-03-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2015 by Paxtons Camera Video Digital, Nikon camera top angle.jpg belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015-03-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A top view photo of a Nikon camera taken by Paxtons Camera Video Digital on March 12, 2015: Record source
+  Wikimedia Commons, licensed under CC BY 2.0. The picture shows a top-down view of the Nikon camera: the mode dial, exposure
+  compensation and shutter speed are all in place - familiarity with the top cover layout is the first step in blind exposure
+  practice; the layout of the Nikon camera top is a "mechanical order" inherited from the film era: the mode dial, shutter
+  speed dial, exposure compensation dial each occupy a position, and you can touch it without looking at it with your fingers.'
+why_here_zh: 《尼康相机顶视图》（Paxtons Camera Video Digital，2015-03-12）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015-03-12) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：尼康相机顶视图，Paxtons Camera Video Digital
+- 年代/地区：2015-03-12，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nikon camera top angle.jpg — Paxtons Camera Video Digital'
+- 'Date/region: 2015-03-12 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nikon_camera_top_angle.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-12, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +111,5 @@ why_here_en: In the transregional contexts sequence, Nikon camera top angle.jpg 
 
 ## English
 
-Created around 2015 by Paxtons Camera Video Digital, Nikon camera top angle.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Nikon camera top angle.jpg (Paxtons Camera Video Digital, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A top view photo of a Nikon camera taken by Paxtons Camera Video Digital on March 12, 2015: Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows a top-down view of the Nikon camera: the mode dial, exposure compensation and shutter speed are all in place - familiarity with the top cover layout is the first step in blind exposure practice; the layout of the Nikon camera top is a "mechanical order" inherited from the film era: the mode dial, shutter speed dial, exposure compensation dial each occupy a position, and you can touch it without looking at it with your fingers. Exposure triangle exercise: The linkage relationship between shutter, aperture, and sensitivity is the basis of photographic exposure; in the top view of the Nikon machine, the mode dial, exposure compensation, and shutter speed are all in place - being familiar with the top cover layout is equivalent to having the exposure logic in your hands. When practicing, fix one corner first and watch how the other two corners pay the bill for you.
+First look for the three element dials on the top of the camera: shutter, aperture, and exposure compensation each occupy a position - the layout is logical, and you can adjust it with your eyes closed once you are familiar with it. Nikon's top cover layout has been basically stable after iterations from film to digital. The muscle memory of veteran photographers can still be used after changing cameras - the inheritance of the layout is the inheritance of the brand.

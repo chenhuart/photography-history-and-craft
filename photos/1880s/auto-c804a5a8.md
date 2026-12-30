@@ -91,12 +91,42 @@ note: '一幅 1883 年的彩色石版画：《Currier and Ives Brooklyn Bridge�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的彩色石版画文献《Currier and Ives Brooklyn Bridge2》，作者或署名为Currier and Ives，年代著录为1883。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Currier and Ives Brooklyn Bridge2 (Currier and Ives, c. 1883) is a photographic print work from North America,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件彩色石版画样本，年代著录为1883，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1883 chromolithograph: Currier and Ives Brooklyn Bridge, attributed to Currier and Ives, New York; source
+  Wikimedia Commons, public domain.
+
+  The source station records provide images and data: looking westward at the bridge from Brooklyn; the original description
+  stated that the bridge spanned the river with a single span of 1,595 feet, suspended by four main cables 15½ inches in diameter,
+  each composed of 5,434 parallel steel wires. Currier and Ives was the most famous printmaker and printing house in the United
+  States in the 19th century. Its lithographic prints of landscapes, cities, and'
+why_here_zh: 《Currier and Ives Brooklyn Bridge2》（Currier and Ives，1883）为北美序列提供一件彩色石版画样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) adds a 彩色石版画 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Currier and Ives Brooklyn Bridge2，Currier and Ives
+- 年代/地区：1883，北美
+- 媒介/来源：彩色石版画，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Currier and Ives Brooklyn Bridge2 — Currier and Ives'
+- 'Date/region: 1883 — 北美'
+- 'Medium/source: 彩色石版画 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Currier_and_Ives_Brooklyn_Bridge2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色石版画 sample to the 北美 sequence, dated 1883, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色石版画样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Currier and Ives Brooklyn Bridge2](https://photo19c.chenhua.net/photos/1880s/auto-c804a5a8-38153dab.jpg)
@@ -111,6 +141,7 @@ why_here_en: In the North America sequence, Currier and Ives Brooklyn Bridge2 (C
 
 ## English
 
-Currier and Ives Brooklyn Bridge2 (Currier and Ives, c. 1883) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Currier and Ives Brooklyn Bridge2 (Currier and Ives, 1883) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1883 chromolithograph: Currier and Ives Brooklyn Bridge, attributed to Currier and Ives, New York; source Wikimedia Commons, public domain.
+The source station records provide images and data: looking westward at the bridge from Brooklyn; the original description stated that the bridge spanned the river with a single span of 1,595 feet, suspended by four main cables 15½ inches in diameter, each composed of 5,434 parallel steel wires. Currier and Ives was the most famous printmaker and printing house in the United States in the 19th century. Its lithographic prints of landscapes, cities, and life were circulated throughout the country; commemorative prints of the year the bridge opened to traffic were one of its themes.
+When the bridge opened to traffic in 1883, engineering data and images came into public view—color lithographs made the “digital wonders” readable.
+When looking at this print, first look for the single-span structure of the bridge and the arc of the cables, and then compare it with the original figure - a single span of 1,595 feet. The proportion in the picture is the source of its shock. Color lithography brings engineering data and images into public view. The ratio of the numbers in the original description to the picture is the source of the bridge’s shock.

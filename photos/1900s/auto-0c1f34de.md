@@ -85,14 +85,41 @@ note: '一张约 1909 至 1920 年间的照片：「Botafogo Bay, Rio de Janeiro
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u》，作者或署名为作者不详（源站未著录），年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u by the attributed maker (c.
-  1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress
-  20412u (the attributed maker, 1909) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photograph circa 1909-1920: "Botafogo Bay, Rio de Janeiro" - BOTAFogo Bay, Rio de Janeiro. Record from
+  the collection of the National Photo Company, Library of Congress, No. 20412u, glass dry plate negative (5 × 7 inches or
+  smaller), open through Wikimedia Commons, public domain; record author unknown, chronology according to the collection.
+
+  BOTA Fogo Bay is an integral part of the bay of Rio de Janeiro. At the turn of the century, Rio was in the process of modernizing
+  the capital. The National Photo Company is a long-established photography agency in Washington. Its inventory covers landsca'
+why_here_zh: 《Botafogo Bay ca1910s Rio de Janeiro photo from USA》（作者不详（源站未著录），1909）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress (作者不详（源站未著录）, 1909) adds a 纪实照片 sample
+  to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Botafogo Bay ca1910s Rio de Janeiro phot，作者不详（源站未著录）
+- 年代/地区：1909，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Botafogo Bay ca1910s Rio de Janeiro photo from USA — 作者不详（源站未著录）'
+- 'Date/region: 1909 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Botafogo_Bay_ca1910s_Rio_de_Janeiro_photo_from_USA_Library_of_Congress_20412u.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1909, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Botafogo Bay ca1910s Rio de Janeiro ph](https://photo20c.chenhua.net/photos/1900s/auto-0c1f34de-dd8ebb01.jpg)
@@ -105,6 +132,6 @@ BOTAFogo 湾是里约热内卢海湾的组成部分，世纪之交的里约正�
 
 ## English
 
-Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u by the attributed maker (c. 1909) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Botafogo Bay ca1910s Rio de Janeiro photo from USA Library of Congress 20412u (the attributed maker, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1909-1920: "Botafogo Bay, Rio de Janeiro" - BOTAFogo Bay, Rio de Janeiro. Record from the collection of the National Photo Company, Library of Congress, No. 20412u, glass dry plate negative (5 × 7 inches or smaller), open through Wikimedia Commons, public domain; record author unknown, chronology according to the collection.
+BOTA Fogo Bay is an integral part of the bay of Rio de Janeiro. At the turn of the century, Rio was in the process of modernizing the capital. The National Photo Company is a long-established photography agency in Washington. Its inventory covers landscapes and urban images from various Latin American countries. Such photos were mostly commissioned by the United States official or commercial agencies. They are an image archive of South America in the eyes of the United States during the "Monroe Doctrine" era.
+When looking at this photo, first pay attention to the relationship between the bay's waterfront and the hills: the city of Rio is built on the mountains and sea. In the picture of BOTA Fogo Bay, the water surface, slopes and buildings are all in their proper places - the geography of a city is its photo composition. The city of Rio is built on the mountains and sea. In the picture of BOTA Fogo Bay, the water surface, slopes and buildings are all in their place - the geography of a city is its photo composition; the bay has therefore become Rio's business card.

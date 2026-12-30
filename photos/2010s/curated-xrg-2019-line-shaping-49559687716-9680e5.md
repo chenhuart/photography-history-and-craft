@@ -142,6 +142,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Gauthier DELECROIX - 郭天 from Qingdao, China
+  date_original: 2019-11-17 11:36
+  source_year: 2019
+  license: CC BY 2.0
+  object_name: Line shaping (49559687716)
+  description: “This recognition, in real life, of a rhythm of surfaces, lines, and values is for me the essence of photography;
+    composition should be a constant of preoccupation, being a simultaneous coalition – an organic coordination of visual
+    elements
 ---
 
 ## 中文

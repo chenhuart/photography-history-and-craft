@@ -68,14 +68,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e44664d9ce70d060565b463398f000ed22d98cc1bc585a09384ba94100788370
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《社区档案笔记本》，作者或署名为Adam, Kristi L; Franklinton Area Commiss，年代著录为September 1996 date QS:P571,+1996-09-00T。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (pa by Adam, Kristi
-  L; Franklinton Area Commission (Colum (c. 1996) is a photographic print work in the regional visual tradition tradition
-  of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为September 1996 date QS:P571,+1996-09-00T，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c326
-  (Adam, Kristi L; Franklinton Area Commiss, 1996) serves as a photographic print example of selected themes imagery and a
-  point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a September 1996 Columbus Franklinton Area Commission archival notebook (page 12): Attribution
+  Adam, Kristi L, and Franklinton Area Commission, made public domain via Wikimedia Commons via Digital Public Library (DPLA).
+  The screen shows handwritten timetables and lists - the notebook contains plans for community activities: who is responsible,
+  when meetings will be held, and what needs to be done; a sample of the era of paper plans is this kind of handwritten file:
+  it is not perfect, with erasures and page additions, but "how it was decided at the time" is all in it, and the honesty'
+why_here_zh: 《社区档案笔记本》（Adam, Kristi L; Franklinton ，September 1996 date QS:P571,+1996-09-00T00:00:00Z/10）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed (Adam, Kristi L; Franklinton Area Co,
+  September 1996 date QS:P571,+1996-09-00T00:00:00Z/10) adds a 彩色照片 sample to the 北美 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：社区档案笔记本，Adam, Kristi L; Franklinton Ar
+- 年代/地区：September 1996 date QS:P571,+1996-09-00T00:00:00Z/10，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Franklinton Area Commission Profile Notebook - DPL — Adam, Kristi L; Franklinton Area Co'
+- 'Date/region: September 1996 date QS:P571,+1996-09-00T00:00:00Z/10 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_(page_12).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated September 1996 date QS:P571,+1996-09-00T00:00:00Z/10, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![社区档案笔记本](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -86,6 +112,5 @@ why_here_en: In the North America sequence, Franklinton Area Commission Profile 
 
 ## English
 
-Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c32611f98f (pa by Adam, Kristi L; Franklinton Area Commission (Colum (c. 1996) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Franklinton Area Commission Profile Notebook - DPLA - edf7210d01a840ed3aacd4c326 (Adam, Kristi L; Franklinton Area Commiss, 1996) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a September 1996 Columbus Franklinton Area Commission archival notebook (page 12): Attribution Adam, Kristi L, and Franklinton Area Commission, made public domain via Wikimedia Commons via Digital Public Library (DPLA). The screen shows handwritten timetables and lists - the notebook contains plans for community activities: who is responsible, when meetings will be held, and what needs to be done; a sample of the era of paper plans is this kind of handwritten file: it is not perfect, with erasures and page additions, but "how it was decided at the time" is all in it, and the honesty of the file lies in its lack of embellishment. The value of handwritten archives lies in their authenticity: there is no typesetting modification, no digital retrieval, and each page is a slice of the decision-making scene - the memory of community governance exists in this kind of notebook. If you look back many years later, even the alterations will be history.
+On this page of notes, we first look for the schedule and list - the skeleton of the plan; then we look at the corrections and supplementary pages - the "sense of presence" of the handwritten file. The digitization of paper archives has been a trend in community memory preservation in recent years: scanning and archiving allow handwritten notebooks to enter the retrieval system, and originals continue to be stored according to acid-free standards.

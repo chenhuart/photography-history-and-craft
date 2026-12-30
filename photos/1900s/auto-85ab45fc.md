@@ -86,13 +86,42 @@ note: '一张 1900 年的里约热内卢城市地图（Planta da cidade do Rio d
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Planta da cidade do Rio de Janeiro LOC》，作者或署名为Reis, Manoel Pereira，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, c. 1900) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1900 map of the city of Rio de Janeiro (Planta da cidade do Rio de Janeiro), Library of Congress, No. 2012593122,
+  by Reis, Manoel Pereira, available via Wikimedia Commons. Description of the source site: The terrain is represented by
+  contour lines, pointing north to the lower right; there is a handwritten ink on the back stating "Brazil (City of Rio Janeiro)
+  1900", which provides a reliable basis for the date; the map is pieced together into one piece and mounted on cloth; the
+  Library of Congress also provides a raster image.
+
+  In 1900, Rio was the capital of Brazil and one of the largest citi'
+why_here_zh: 《Planta da cidade do Rio de Janeiro LOC》（Reis, Manoel Pereira，1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, 1900) adds a 纪实照片 sample to the 中南美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Planta da cidade do Rio de Janeiro LOC，Reis, Manoel Pereira
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Planta da cidade do Rio de Janeiro LOC — Reis, Manoel Pereira'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Planta_da_cidade_do_Rio_de_Janeiro_LOC_2012593122.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Planta da cidade do Rio de Janeiro LOC](https://photo20c.chenhua.net/photos/1900s/auto-85ab45fc-2973414d.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Planta da cidade do Rio de 
 
 ## English
 
-Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Planta da cidade do Rio de Janeiro LOC (Reis, Manoel Pereira, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 map of the city of Rio de Janeiro (Planta da cidade do Rio de Janeiro), Library of Congress, No. 2012593122, by Reis, Manoel Pereira, available via Wikimedia Commons. Description of the source site: The terrain is represented by contour lines, pointing north to the lower right; there is a handwritten ink on the back stating "Brazil (City of Rio Janeiro) 1900", which provides a reliable basis for the date; the map is pieced together into one piece and mounted on cloth; the Library of Congress also provides a raster image.
+In 1900, Rio was the capital of Brazil and one of the largest cities in South America; this map uses contour lines to present the urban terrain, indicating that the painter was focused on the relationship between landforms and cities - Rio's hills, bays and urban layout are all visible on the map. The fragmentation and fabric mounting indicate that this is a practical map for display or long-term preservation. The signature of the author, Reis, makes it a traceable survey record.
+The Library of Congress's collection makes Brazil's history globally searchable. It should be noted: This is a map rather than a photographic image. It is recorded as a marginal case in the classification of photo stations. However, the age of the map and the information on the city's appearance are of equal value.
+Looking at this picture, first look for the relationship between the coastline and the contours of the hills, and then compare it with the handwritten date on the back - 1900 on a map, which more accurately defines the boundaries of the city than the photo.

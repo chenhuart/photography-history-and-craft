@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Agnes Monkelbaan
+  date_original: '2020-08-12 08:02:54'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Westpolderbrêge. 12-08-2020. (actm.) 04
+  description: Westpolderbrêge. A bridge over Broeresleat, realized in 2020.
 ---
 
 ## 中文

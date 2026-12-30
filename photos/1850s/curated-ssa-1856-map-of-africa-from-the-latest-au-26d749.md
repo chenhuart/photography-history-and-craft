@@ -158,6 +158,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mitchell, Samuel Augustus
+  date_original: '2026-09-09 13:58:58'
+  source_year: 2026
+  license: Public domain
+  object_name: Map of Africa from the Latest Authorities. 73. Entered according to Act of Congress in the year 1856 by Charles
+    Desilver in the Clerk's office if the District C
+  description: 'Zoomable full resolution image available at davidrumsey.com . This image 4557.074 is a part of image group
+    4557.000 . Countries shown in tinted color. Meridian Greenwich. Lists of states by county. Inset Map of the Republic of
+    Liberia From '
 ---
 
 ## 中文

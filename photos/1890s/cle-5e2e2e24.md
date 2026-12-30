@@ -78,13 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck》，作者或署名为Photoglob
   Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Photoglob Co, India. Calcutta. Upper Chitpore Road (A), after photo by
-  Dr. Kurt Boeck uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as
-  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1890–1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck (Photoglob
-  Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photograph circa 1890-1910: "India. Calcutta. Upper Chitpore Road" - Upper Chitpore Road, Calcutta, India,
+  based on Dr. Kurt Bock''s original photograph. Recorded by Photoglob GmbH, Zurich, Cleveland Museum of Art, no. 2019.187,
+  open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with
+  the title and the conventions of this batch of images.
+
+  Photoglob uses photolithographic color technology to create published pictures of street scenes in cities around the world.
+  These photos "produced based on original photos" indicate that the o'
+why_here_zh: 《India. Calcutta. Upper Chitpore Road (A), after ph》（Photoglob Co，c. 1890–1910）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec (Photoglob Co, c. 1890–1910) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：India. Calcutta. Upper Chitpore Road (A)，Photoglob Co
+- 年代/地区：c. 1890–1910，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: India. Calcutta. Upper Chitpore Road (A), after ph — Photoglob Co'
+- 'Date/region: c. 1890–1910 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2019.187
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1890–1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)
@@ -97,6 +126,6 @@ Photoglob 以光刻彩色工艺把世界城市的街景做成出版画片，这�
 
 ## English
 
-Dated around 1890 and attributed to Photoglob Co, India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boeck (Photoglob Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1890-1910: "India. Calcutta. Upper Chitpore Road" - Upper Chitpore Road, Calcutta, India, based on Dr. Kurt Bock's original photograph. Recorded by Photoglob GmbH, Zurich, Cleveland Museum of Art, no. 2019.187, open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Photoglob uses photolithographic color technology to create published pictures of street scenes in cities around the world. These photos "produced based on original photos" indicate that the original photos were taken by Dr. Bock, indicating that Photoglob acts as a publisher rather than a photographer. The Chitpore Road area was the commercial and residential area of ​​Calcutta at the end of the century. The street images belong to common categories in colonial city archives - roads, shops, pedestrians, and carriages, forming a daily aspect of the capital of British India.
+When looking at this photo, first pay attention to the depth of the street and the facades on both sides: street scenes in colonial cities often use one-point perspective to describe roads. The value of the photo lies in making this road that has disappeared or been renamed again walkable - this picture is evidence of its former existence.

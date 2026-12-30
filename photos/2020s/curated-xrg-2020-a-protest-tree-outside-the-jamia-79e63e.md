@@ -140,6 +140,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: DTM
+  date_original: '2020-02-15 14:17:44'
+  source_year: 2020
+  license: CC0
+  object_name: A protest tree outside the Jamia Millia Islamia campus on 15 Feb 2020
+  description: A protest tree outside the Jamia Millia Islamia campus on 15 Feb 2020
 ---
 
 ## 中文

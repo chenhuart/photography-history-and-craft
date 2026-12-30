@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ed92471ac15b3bae0309655d3f21a2c7419957cbba0d04d256508cc220956f78
 description_zh: 本页是一件收录于跨地域图像序列的摄影文献《中画幅黑白试印》，作者或署名为ArildV，年代著录为2025-10-02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2025 and attributed to ArildV, Photographic printing BW 645.jpg uses photography to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件摄影样本，年代著录为2025-10-02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photographic printing BW 645.jpg (ArildV, 2025) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on October 2, 2025: medium format black and white test print - shot with Minolta 645 medium
+  format camera, developed by Ilford HP5, photographed by ArildV, licensed under CC BY-SA 4.0; the title of the source site
+  is "Black and White Photographic Print 645".
+
+  The original note reads as "a routine in the darkroom": test prints one by one to determine exposure and development times,
+  and verify them on test paper before formal enlargement. Test printing is a routine in the darkroom: the grid of medium
+  format black and white test printing is a reflection of darkroom discipline - enlar'
+why_here_zh: 《中画幅黑白试印》（ArildV，2025-10-02）为跨地域序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。读者可结合构图、材质与来源页著录进一步核对。
+why_here_en: Photographic printing BW 645.jpg (ArildV, 2025-10-02) adds a 摄影 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：中画幅黑白试印，ArildV
+- 年代/地区：2025-10-02，跨地域
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photographic printing BW 645.jpg — ArildV'
+- 'Date/region: 2025-10-02 — 跨地域'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photographic_printing_BW_645.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 跨地域 sequence, dated 2025-10-02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Photographic printing BW 64
 
 ## English
 
-Dated around 2025 and attributed to ArildV, Photographic printing BW 645.jpg uses photography to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Photographic printing BW 645.jpg (ArildV, 2025) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on October 2, 2025: medium format black and white test print - shot with Minolta 645 medium format camera, developed by Ilford HP5, photographed by ArildV, licensed under CC BY-SA 4.0; the title of the source site is "Black and White Photographic Print 645".
+The original note reads as "a routine in the darkroom": test prints one by one to determine exposure and development times, and verify them on test paper before formal enlargement. Test printing is a routine in the darkroom: the grid of medium format black and white test printing is a reflection of darkroom discipline - enlarging without test printing is tantamount to gambling; test strips are the insurance policy of the darkroom, and the exposure and development time tested one by one are all the basis before enlarging.
+When looking at the test strip, count the number of grids first: test the exposure and development time one grid at a time - enlarging without test printing is equivalent to gambling. The test strip is the insurance policy of the darkroom, and the grid is its evidence.
+The test printing grids are arranged one by one, and the tone of each grid changes step by step - the physical evidence form of the darkroom discipline is directly recorded, and the evidentiary properties of the test strips as insurance policies are clear at a glance.

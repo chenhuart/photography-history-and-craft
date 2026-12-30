@@ -78,14 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the 》，作者或署名为Andrés
   and Francisco Hernández，年代著录为c. 1910s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus (Andrés and Francisco
-  Hernández, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and
-  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
-  return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1910s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding
-  the  (Andrés and Francisco Hernández, 1910) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A photo from about the 1910s of a group of children in a semicircle, with a girl in the center dressed as
+  an angel holding the Infant Jesus. Record signed by Andrés and Francisco Hernández (Costa Rican photography workshop, active
+  from about 1910 to 1930s), collected by the Cleveland Museum of Art (No. 2022.342), open under CC0; the source website description
+  does not provide a description of the scene, and it is expanded here based on the title and craft category.
+
+  Photography workshops in Latin America at the beginning of the 20th century often undertook ceremonial photography for churches
+  an'
+why_here_zh: 《Untitled (Semi-Circle of Children, Central Girl Dr》（Andrés and Francisco Hernánd，c. 1910s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Ho (Andrés and Francisco Hernández, c. 1910s)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (Semi-Circle of Children, Centr，Andrés and Francisco Hernández
+- 年代/地区：c. 1910s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Semi-Circle of Children, Central Girl Dr — Andrés and Francisco Hernández'
+- 'Date/region: c. 1910s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.342
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1910s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1910s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus)](https://photo20c.chenhua.net/photos/1910s/cle-4bf60bb5-688b8756.jpg)
@@ -98,6 +126,6 @@ why_here_en: In the transregional contexts sequence, Untitled (Semi-Circle of Ch
 
 ## English
 
-Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the Baby Jesus (Andrés and Francisco Hernández, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Untitled (Semi-Circle of Children, Central Girl Dressed as an Angel Holding the  (Andrés and Francisco Hernández, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about the 1910s of a group of children in a semicircle, with a girl in the center dressed as an angel holding the Infant Jesus. Record signed by Andrés and Francisco Hernández (Costa Rican photography workshop, active from about 1910 to 1930s), collected by the Cleveland Museum of Art (No. 2022.342), open under CC0; the source website description does not provide a description of the scene, and it is expanded here based on the title and craft category.
+Photography workshops in Latin America at the beginning of the 20th century often undertook ceremonial photography for churches and communities: Christmas manger plays, statues of the Holy Child and angel costumes were common themes. Group portraits of children playing angels were both family memorials and community archives. The Hernández duo’s workshop specialized in photographic documentation of Mesoamerica, photographs that find their way into art collections today.
+Source: Cleveland Museum of Art Open Data, CC0 1.0. When looking at this photo, first pay attention to the angel costume and the props of the Holy Child: cloth wings, crown and doll in arms, which constitute a set of ritual image language - what the photo records is not a game, but a community belief practice preserved by the camera.

@@ -78,12 +78,42 @@ note: '一张 1941 年的纪实照片：美国的「印第安牛仔」（Indian 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Indian cowboys working cattle - NARA -》，作者或署名为作者不详（源站未著录），年代著录为1941。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1941 by the attributed maker, Indian cowboys working cattle - NARA - belongs to the visual
-  tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1941，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Indian cowboys working cattle - NARA - (the attributed maker, 1941) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1941 documentary photo of American "Indian cowboys" grazing cattle. The author of the record is unknown
+  (the source site does not record it). The image belongs to the collection of the National Archives of the United States
+  (NARA) and is open to the public domain through Wikimedia Commons.
+
+  In 1941, the United States was on the eve of wartime mobilization, and the cowboy tradition in the western pastoral areas
+  continued. The term "Indian cowboy" pointed to ranch workers with Native American backgrounds. In reservations such as Navajo
+  and western ranches, indigenous people had long been respon'
+why_here_zh: 《Indian cowboys working cattle - NARA -》（作者不详（源站未著录），1941）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Indian cowboys working cattle - NARA - (作者不详（源站未著录）, 1941) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Indian cowboys working cattle - NARA -，作者不详（源站未著录）
+- 年代/地区：1941，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Indian cowboys working cattle - NARA - — 作者不详（源站未著录）'
+- 'Date/region: 1941 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Indian_cowboys_working_cattle_-_NARA_-_285306.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1941, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1941，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Indian cowboys working cattle - NARA -](https://photo20c.chenhua.net/photos/1940s/auto-ca575c93-3f817e6d.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the South Asia sequence, Indian cowboys working cattle - NARA - 
 
 ## English
 
-Created around 1941 by the attributed maker, Indian cowboys working cattle - NARA - belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Indian cowboys working cattle - NARA - (the attributed maker, 1941) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1941 documentary photo of American "Indian cowboys" grazing cattle. The author of the record is unknown (the source site does not record it). The image belongs to the collection of the National Archives of the United States (NARA) and is open to the public domain through Wikimedia Commons.
+In 1941, the United States was on the eve of wartime mobilization, and the cowboy tradition in the western pastoral areas continued. The term "Indian cowboy" pointed to ranch workers with Native American backgrounds. In reservations such as Navajo and western ranches, indigenous people had long been responsible for cattle herding and equestrian work. Cowboy culture was shaped by multiple ethnic groups. This batch of photos comes from NARA’s documentary photography archives, which record the daily pastoral life of the American West, where cowboy tradition is intertwined with indigenous labor. The wartime archives not only contain battlefields, but also ranches.
+When looking at this photo, first look at the grazing scene: riders, cattle and open fields - a set of cowboy images in 1941, recording the continuation of the western lifestyle - daily life on horseback, and also a page from the wartime home front - in the United States in 1941, the pastoral past of the West had not been interrupted by the war.

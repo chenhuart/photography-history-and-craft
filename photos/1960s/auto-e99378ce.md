@@ -84,14 +84,42 @@ note: '一张 1960 年 6 月 29 日的纪实照片：斯洛文尼亚语「Ribiš
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1960 and attributed to the attributed maker, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna
-  prireditev 1960 uses photographic print to address selected themes imagery in the visual culture of transregional contexts.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960
-  (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo from June 29, 1960: scene from "Nastop cicibanov v vrtcu v Ribiški ulici - zaključna
+  prireditev" (Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev) in Slovene. The author of the record is unknown
+  (the source site is not documented). The image is from the Večer website (No. 155576), open to the public domain via Wikimedia
+  Commons.
+
+  The same title as another frame in the same series: June 29, 1960, the closing performance of Ribiška Street Kindergarten
+  - children performed and parents watched, which is a daily record of public education in the socialist era. The'
+why_here_zh: 《Nastop cicibanov v vrtcu v Ribiški ulici - zaključ》（作者不详（源站未著录），1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (作者不详（源站未著录）, 1960) adds a 纪实照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Nastop cicibanov v vrtcu v Ribiški ulici，作者不详（源站未著录）
+- 年代/地区：1960，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nastop cicibanov v vrtcu v Ribiški ulici - zaključ — 作者不详（源站未著录）'
+- 'Date/region: 1960 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nastop_cicibanov_v_vrtcu_v_Ribi%C5%A1ki_ulici_-_zaklju%C4%8Dna_prireditev_1960.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Nastop cicibanov v vrtcu v Ribiški uli](https://photo20c.chenhua.net/photos/1960s/auto-e99378ce-eb1da6dd.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Nastop cicibanov v vrtcu v 
 
 ## English
 
-Dated around 1960 and attributed to the attributed maker, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev 1960 (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from June 29, 1960: scene from "Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev" (Nastop cicibanov v vrtcu v Ribiški ulici - zaključna prireditev) in Slovene. The author of the record is unknown (the source site is not documented). The image is from the Večer website (No. 155576), open to the public domain via Wikimedia Commons.
+The same title as another frame in the same series: June 29, 1960, the closing performance of Ribiška Street Kindergarten - children performed and parents watched, which is a daily record of public education in the socialist era. The multiple numbers of the same performance illustrate the continuity of the newspaper archive, and the photos together constitute a record of the cultural life of the town; the closing performance is the closing ceremony of the kindergarten school year.
+When looking at this photo, let’s first look at the performance: the children’s performance posture and the arrangement of the auditorium - a kindergarten graduation performance in 1960, which complements another frame of the same scene; the two numbered archives indicate that the performance is fully recorded, the graduation performance is the closing ceremony of the school year, the child’s program is a small town program, and the graduation performance is a major event on the community calendar. The consecutive photo numbers indicate that the archive is complete.

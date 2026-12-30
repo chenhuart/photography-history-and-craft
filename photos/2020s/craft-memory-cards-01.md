@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0147421c598b71547f79d1578c10bb7184b9c752408a17de92aeffb3dae03e12
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《尼康用 SanDisk 8MB CF 卡》，作者或署名为Threecharlie，年代著录为2021-11-16 14:21:33。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2021 and attributed to Threecharlie, SanDisk CompactFlash card 8MB for Nikon.jpg uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-11-16 14:21:33，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of a memory card taken on the afternoon of November 16, 2021: SanDisk 8MB CompactFlash Card (for
+  Nikon), photographed by Threecharlie, licensed under CC BY-SA 4.0; the title of the source site is "SanDisk 8MB CF Card
+  for Nikon".
+
+  The original note reads "The history of capacity is the history of pixels": from 8MB to 2TB, the capacity history of memory
+  cards is a footnote to the history of pixels; this 8MB CF card is a memory card from the Nikon era - today''s cameras have
+  long been replaced by CFexpress and SD, but the anxiety of "how many cards to take out" has never changed. The memory'
+why_here_zh: 《尼康用 SanDisk 8MB CF 卡》（Threecharlie，2021-11-16 14:21:33）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021-11-16 14:21:33) adds a 彩色照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：尼康用 SanDisk 8MB CF 卡，Threecharlie
+- 年代/地区：2021-11-16 14:21:33，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: SanDisk CompactFlash card 8MB for Nikon.jpg — Threecharlie'
+- 'Date/region: 2021-11-16 14:21:33 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:SanDisk_CompactFlash_card_8MB_for_Nikon.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-11-16 14:21:33, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +121,7 @@ why_here_en: In the transregional contexts sequence, SanDisk CompactFlash card 8
 
 ## English
 
-Dated around 2021 and attributed to Threecharlie, SanDisk CompactFlash card 8MB for Nikon.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, SanDisk CompactFlash card 8MB for Nikon.jpg (Threecharlie, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a memory card taken on the afternoon of November 16, 2021: SanDisk 8MB CompactFlash Card (for Nikon), photographed by Threecharlie, licensed under CC BY-SA 4.0; the title of the source site is "SanDisk 8MB CF Card for Nikon".
+The original note reads "The history of capacity is the history of pixels": from 8MB to 2TB, the capacity history of memory cards is a footnote to the history of pixels; this 8MB CF card is a memory card from the Nikon era - today's cameras have long been replaced by CFexpress and SD, but the anxiety of "how many cards to take out" has never changed. The memory card is a consumable part and a bottleneck: the speed determines the upper limit of continuous shooting and video, and the capacity determines how many frames are taken out; from 8MB CF card to CFexpress, the adapter is a transitional bridge during the bayonet specification replacement period - but don't take the adapter as the norm, it has one more failure point.
+When looking at this card, first check the capacity and specifications: an 8MB CF card cannot hold a single photo - memory cards are consumables and bottlenecks, and the history of capacity is a footnote to the history of pixels; this 8MB CF card is a memory card from the Nikon era - today's cameras have long been replaced by CFexpress and SD, but the anxiety of "how many cards to take out" has never changed.
+The front of the card body faces the camera, and the brand logo and capacity label are clearly identifiable - the number 8MB is directly captured in the screen, making the comparison of capacity history more intuitive.

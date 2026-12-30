@@ -85,14 +85,42 @@ note: '一张 1900 年的立体照片：弗拉基米尔教堂（Vladimirskaya Ch
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Vladimirskaya Church 1900》，作者或署名为Graves, C. H. , d. 1943., Philadeldelphi，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphia, c. 1900) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphi,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1900 stereogram of Vladimirskaya Church. Attributed to Carleton H. Graves (d. 1943), Philadelphia; Source:
+  Wikimedia Commons, Public Domain, Library of Congress (no. cph.3c01811); Source notes indicate this is a stereocard photo
+  print.
+
+  Stereoscopic card photos were the most popular viewing commodity in the United States at the turn of the century: photographers
+  took double-image photos, printed them on cards, and merged them into deep images when viewed through a stereoscope; travel,
+  cities, and religious buildings were the three major themes of stereoscopic photos. This stereoscopic photogr'
+why_here_zh: 《Vladimirskaya Church 1900》（Graves, C. H. , d. 1943., Ph，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeld, 1900) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Vladimirskaya Church 1900，Graves, C. H. , d. 1943., Phil
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vladimirskaya Church 1900 — Graves, C. H. , d. 1943., Philadeld'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vladimirskaya_Church_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Vladimirskaya Church 1900](https://photo20c.chenhua.net/photos/1900s/auto-eb9b2d9d-77b13e79.jpg)
@@ -107,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Vladimirskaya Church 1900 (
 
 ## English
 
-Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphia, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Vladimirskaya Church 1900 (Graves, C. H. , d. 1943., Philadeldelphi, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 stereogram of Vladimirskaya Church. Attributed to Carleton H. Graves (d. 1943), Philadelphia; Source: Wikimedia Commons, Public Domain, Library of Congress (no. cph.3c01811); Source notes indicate this is a stereocard photo print.
+Stereoscopic card photos were the most popular viewing commodity in the United States at the turn of the century: photographers took double-image photos, printed them on cards, and merged them into deep images when viewed through a stereoscope; travel, cities, and religious buildings were the three major themes of stereoscopic photos. This stereoscopic photograph of Vladimir's Church, taken by Graves of Philadelphia, is in the Archives of the Library of Congress. When looking at this photo, first look for the double-image structure: the two juxtaposed images on the left and right are the source of the three-dimensional effect; then look at the facade of the church and the surrounding environment - the relationship between the church's location in the city.
+The title of Vladimirskaya Church does not specify the specific city, but is converged to "Vladimirskaya Church" according to the record field, and the location details are not fictitious; this photo is open to the public domain.
+When looking at this photo, first focus on the two images: the two slightly different images are the "3D" of the stereoscope era; then look for the relationship between the church and the street - the central position of religious buildings in the city in 1900.

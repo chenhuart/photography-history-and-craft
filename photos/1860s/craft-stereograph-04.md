@@ -70,12 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 379f447cc757980d9aaf09a1140d766ca80ac7489b747cef6c4cf9eb2328c93c
 description_zh: 本页是一件收录于南亚图像序列的蛋白印相文献《泰米尔 Nadu 寺门立体照片》，作者或署名为Unknown author，年代著录为c. 1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by Unknown author, Tamil Gateway (Gopura), Tamil Nadu belongs to the visual tradition
-  of South Asia and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件蛋白印相样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Tamil Gateway (Gopura), Tamil Nadu (Unknown author, 1860) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A glass negative three-dimensional albumen photograph of a gopura, Tamil Nadu, South India, circa 1860: Attribution
+  unknown, Cleveland Museum of Art (No. 2019.71), CC0. The gopura is the entrance tower of a South Indian temple. It is usually
+  taller than the main temple. The tower is covered with layers of carvings. It was an inescapable subject for photographers
+  who visited South India in the 19th century. To European audiences at the time, such photos were exotic evidence of "pagan
+  architecture" and were part of the collection of knowledge in the colonial era. Two stereoscopic photos are take'
+why_here_zh: 《泰米尔 Nadu 寺门立体照片》（Unknown author，c. 1860）为南亚序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tamil Gateway (Gopura), Tamil Nadu (Unknown author, c. 1860) adds a 蛋白印相 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：泰米尔 Nadu 寺门立体照片，Unknown author
+- 年代/地区：c. 1860，南亚
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Tamil Gateway (Gopura), Tamil Nadu — Unknown author'
+- 'Date/region: c. 1860 — 南亚'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/2019.71
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 蛋白印相 sample to the 南亚 sequence, dated c. 1860, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +113,5 @@ why_here_en: In the South Asia sequence, Tamil Gateway (Gopura), Tamil Nadu (Unk
 
 ## English
 
-Created around 1860 by Unknown author, Tamil Gateway (Gopura), Tamil Nadu belongs to the visual tradition of South Asia and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Tamil Gateway (Gopura), Tamil Nadu (Unknown author, 1860) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass negative three-dimensional albumen photograph of a gopura, Tamil Nadu, South India, circa 1860: Attribution unknown, Cleveland Museum of Art (No. 2019.71), CC0. The gopura is the entrance tower of a South Indian temple. It is usually taller than the main temple. The tower is covered with layers of carvings. It was an inescapable subject for photographers who visited South India in the 19th century. To European audiences at the time, such photos were exotic evidence of "pagan architecture" and were part of the collection of knowledge in the colonial era. Two stereoscopic photos are taken from slightly different angles and combined into a deep image when viewed through a stereoscope - glass negative three-dimensional albumen prints were the commercial standard for stereoscopic photos at that time. For viewers at the time, this was a way to "visit" distant temples without leaving home.
+This photo first thinks of a stereoscope: two slightly different photos are fused through double mirrors, and the layered carvings of the gate tower gain depth - the advantage of stereoscopic photos on architectural themes is precisely to make "height" and "depth" visible at the same time.

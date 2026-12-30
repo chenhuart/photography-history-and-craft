@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 7 February 2021, 07:49
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Dülmen, Hausdülmen, Große Teichsmühle -- 2021 -- 4741
+  description: Große Teichsmühle (during the storm Tristan/Darcy) in Hausdülmen, Dülmen , North Rhine-Westphalia , Germany
+    The Große Teichsmühle (Great Pond Mill) has been in existence since the 14th century, making it several hundred years
+    old. It is bel
 ---
 
 ## 中文

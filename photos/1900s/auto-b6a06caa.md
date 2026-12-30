@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的印刷品文献《Children gathering firewood in street, Panama (City) LCCN2002697849》，作者或署名为Library of
   Congress，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Children gathering firewood in street, Panama (City) LCCN2002697849 by Library of Congress (c. 1900) is a
-  photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为中南美序列补充一件印刷品样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Children gathering firewood in street, Panama (City) LCCN2002697849 (Library
-  of Congress, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A print from about 1900: halftone color stereograph showing children collecting firewood on the streets of
+  Panama City. Record from Library of Congress, LCCN2002697849, public domain.
+
+  The original recording explains the form: a photomechanical print on a stereo card, that is, a mechanical print on a stereo
+  card. The stereograph was the most popular medium for home viewing in the United States at the turn of the century: two
+  photos on the left and right are viewed through a stereoscope to create a composite image with depth. Panama City was at
+  the heart of the construction of the Canal Zone in'
+why_here_zh: 《Children gathering firewood in street, Panama (Cit》（Library of Congress，1900）为中南美序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Children gathering firewood in street, Panama (City) LCCN2002697849 (Library of Congress, 1900) adds a 印刷品 sample
+  to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Children gathering firewood in street, P，Library of Congress
+- 年代/地区：1900，中南美
+- 媒介/来源：印刷品，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Children gathering firewood in street, Panama (Cit — Library of Congress'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 印刷品 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Children_gathering_firewood_in_street,_Panama_(City)_LCCN2002697849.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 印刷品 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件印刷品样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Children gathering firewood in street, Panama (City) LCCN2002697849](https://photo20c.chenhua.net/photos/1900s/auto-b6a06caa-e986c648.jpg)
@@ -101,6 +129,5 @@ why_here_en: In the transregional contexts sequence, Children gathering firewood
 
 ## English
 
-Children gathering firewood in street, Panama (City) LCCN2002697849 by Library of Congress (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Children gathering firewood in street, Panama (City) LCCN2002697849 (Library of Congress, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A print from about 1900: halftone color stereograph showing children collecting firewood on the streets of Panama City. Record from Library of Congress, LCCN2002697849, public domain.
+The original recording explains the form: a photomechanical print on a stereo card, that is, a mechanical print on a stereo card. The stereograph was the most popular medium for home viewing in the United States at the turn of the century: two photos on the left and right are viewed through a stereoscope to create a composite image with depth. Panama City was at the heart of the construction of the Canal Zone in the 1900s. When looking at this card, first pay attention to the dots and colors of the printing - color three-dimensional printing was a commercial technology at the time; then think about the children's work in the picture, which is a daily corner of Panama City during the canal construction era. Color stereoscopic photo cards were the living room entertainment of middle-class American families at the turn of the century: a pair of photos, a stereoscope, and a book of picture cards, you could "visit" Panama. Images of the Canal Zone's construction years thus carry an optimistic narrative of construction. Viewing the color stereoscopic photo card requires a stereoscope: the two slightly angled photos on the left and right are fused by the lens, and the picture appears in depth. This in-home 3D experience was extremely popular in American homes at the turn of the century, giving images of Canal Zone construction its widest audience.

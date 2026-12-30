@@ -81,12 +81,42 @@ note: '一张约 1870 至 1880 年代的摄影影像，题名《Baveno, Lake Mag
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Baveno, Lake Maggiore, Italy》，作者或署名为作者不详（源站未著录），年代著录为c. 1870–80s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to the attributed maker, Baveno, Lake Maggiore, Italy uses photographic print
-  to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its
-  composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870–80s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Baveno, Lake Maggiore, Italy (the attributed maker, 1870) serves as a photographic print
-  example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from around the 1870s and 1880s, titled "Baveno, Lake Maggiore, Italy" (Baveno, Lake
+  Maggiore, Italy), author unknown (source not listed); sourced from the Cleveland Museum of Art (Collection No. 1998.190),
+  open to CC0 1.0.
+
+  The source site does not provide a description of the scene, and the confirmable information comes from the title and age:
+  Baveno is a small town on the shores of Lake Maggiore in northwest Italy. It has been a favorite vacation spot for nobles
+  and travelers since the 19th century. Lakeside villas and gardens appear repeatedly in travel notes and images'
+why_here_zh: 《Baveno, Lake Maggiore, Italy》（作者不详（源站未著录），c. 1870–80s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Baveno, Lake Maggiore, Italy (作者不详（源站未著录）, c. 1870–80s) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Baveno, Lake Maggiore, Italy，作者不详（源站未著录）
+- 年代/地区：c. 1870–80s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Baveno, Lake Maggiore, Italy — 作者不详（源站未著录）'
+- 'Date/region: c. 1870–80s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1998.190
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870–80s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870–80s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Baveno, Lake Maggiore, Italy](https://photo19c.chenhua.net/photos/1870s/cle-de2ad45d-36bae387.jpg)
@@ -103,6 +133,8 @@ why_here_en: In the Europe sequence, Baveno, Lake Maggiore, Italy (the attribute
 
 ## English
 
-Dated around 1870 and attributed to the attributed maker, Baveno, Lake Maggiore, Italy uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Baveno, Lake Maggiore, Italy (the attributed maker, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from around the 1870s and 1880s, titled "Baveno, Lake Maggiore, Italy" (Baveno, Lake Maggiore, Italy), author unknown (source not listed); sourced from the Cleveland Museum of Art (Collection No. 1998.190), open to CC0 1.0.
+The source site does not provide a description of the scene, and the confirmable information comes from the title and age: Baveno is a small town on the shores of Lake Maggiore in northwest Italy. It has been a favorite vacation spot for nobles and travelers since the 19th century. Lakeside villas and gardens appear repeatedly in travel notes and images. In the 1870s, Italian landscape photography was quite mature, and albumen printing was the mainstream process. Lakeside landscape photos were mostly marketed for travel souvenirs and collections.
+The value of this type of image lies in transforming the "vacation destination" into a portable image memory.
+The museum has collected many European landscape photos in the same batch, which can be used as reference for each other.
+When looking at this photo, first look for the relationship between the lake shoreline and the distant mountains, and then look at the lakeside buildings and tree shadows - the taste of the Lake Maggiore theme is mostly in the layers of water, villas and hillsides.

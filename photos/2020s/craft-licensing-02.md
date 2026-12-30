@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b6d51dc5d62efc00e399d0ea51c3b3a72dc80acbcdf77102c883eacef7d3c276
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《桌上的摄影书》，作者或署名为Praveenapraviii，年代著录为2023-12-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2023 and attributed to Praveenapraviii, Book still photography.jpg uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-12-17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Book still photography.jpg (Praveenapraviii, 2023) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on December 17, 2023: a photography book spread out on a table, photographed by Praveenapraviii,
+  licensed under CC0; the title of the source site is "Still Life·Photography Book".
+
+  The original note reads "Authorization and royalties are written between the pages of the book": Photography authorization
+  and royalties are written between the contract and the pages of the book - signature, purpose, term, and region. The four
+  dimensions determine how a photo can be used. The last page before signing is when the quotation and authorization are on
+  paper; for works without authorization'
+why_here_zh: 《桌上的摄影书》（Praveenapraviii，2023-12-17）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Book still photography.jpg (Praveenapraviii, 2023-12-17) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：桌上的摄影书，Praveenapraviii
+- 年代/地区：2023-12-17，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Book still photography.jpg — Praveenapraviii'
+- 'Date/region: 2023-12-17 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Book_still_photography.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-12-17, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Book still photography.jpg 
 
 ## English
 
-Dated around 2023 and attributed to Praveenapraviii, Book still photography.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Book still photography.jpg (Praveenapraviii, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on December 17, 2023: a photography book spread out on a table, photographed by Praveenapraviii, licensed under CC0; the title of the source site is "Still Life·Photography Book".
+The original note reads "Authorization and royalties are written between the pages of the book": Photography authorization and royalties are written between the contract and the pages of the book - signature, purpose, term, and region. The four dimensions determine how a photo can be used. The last page before signing is when the quotation and authorization are on paper; for works without authorization terms, the circulation depends entirely on trust.
+When looking at authorization, first ask four questions: to whom it is signed, where it is used, how long it is used, and in which regions - these four answers determine the commercial life of a photo. The knowledge of authorization between the pages of the book is the basis of this business; photography books are the most concentrated carrier of authorization terms - signature, purpose, term, and region. Each of them is written in the contract and between the pages of this type of book.
+The spread pages and cover occupy the main body of the picture - books are the most concentrated carrier of licensing terms, and the still life shooting method exactly echoes the title of the source website "Still Life·Photography Book".

@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f5e40d8ab718dbdd7345174b21b530b29324b6529e45a7fd9df02c882fd09919
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《花卉印花布试印样张》，作者或署名为Unknown artist Unknown artist，年代著录为1790–1800。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1790 by Unknown artist Unknown artist, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH
-  18102903).jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1790–1800，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown
-  artist, 1790) serves as a photography example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph of a trial print of a floral print made between 1790 and 1800: a trial print of intertwining
+  patterns of tulips and morning glories. The record is signed by an unknown author. It is in the collection of the Victoria
+  and Albert Museum (no. CH 18102903), sourced from Wikimedia Commons, public domain. Chintz is a printed cotton fabric, one
+  of the best-selling civilian fabrics in Europe at the end of the 18th century; a trial proof is a sample printed before
+  formal mass production - engravers and printers use it to check the color, plate alignment and pattern density, which is
+  equival'
+why_here_zh: 《花卉印花布试印样张》（Unknown artist Unknown artis，1790–1800）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown artist, 1790–1800)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：花卉印花布试印样张，Unknown artist Unknown artist
+- 年代/地区：1790–1800，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Print, Trial Proof for a Flower Chintz, 1790–1800  — Unknown artist Unknown artist'
+- 'Date/region: 1790–1800 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Print,_Trial_Proof_for_a_Flower_Chintz,_1790%E2%80%931800_(CH_18102903).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1790–1800, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +114,5 @@ why_here_en: In the Europe sequence, Print, Trial Proof for a Flower Chintz, 179
 
 ## English
 
-Created around 1790 by Unknown artist Unknown artist, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Print, Trial Proof for a Flower Chintz, 1790–1800 (CH 18102903).jpg (Unknown artist Unknown artist, 1790) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a trial print of a floral print made between 1790 and 1800: a trial print of intertwining patterns of tulips and morning glories. The record is signed by an unknown author. It is in the collection of the Victoria and Albert Museum (no. CH 18102903), sourced from Wikimedia Commons, public domain. Chintz is a printed cotton fabric, one of the best-selling civilian fabrics in Europe at the end of the 18th century; a trial proof is a sample printed before formal mass production - engravers and printers use it to check the color, plate alignment and pattern density, which is equivalent to the soft proof before leaving the factory. If it is not qualified, it will be re-engraved and adjusted. Today's soft proofing has become an on-screen operation: use the printer's ICC profile to preview the finished product on the monitor, saving paper, ink and waiting; but the screen is never equal to paper, and final verification must rely on trial printing - the proofs in the 1790s are exactly the same as the logic of the color workflow in the digital age: let the color fall on the paper first, and then decide on mass production.
+In this sample, first look at the joints of the patterns and branches: the plate alignment is a test question for trial printing; then look at the transition of color shades - before mass production, each printing version is tested on paper first.

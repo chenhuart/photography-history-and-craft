@@ -69,14 +69,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8e282bc6ea0c74e5ed4580098b5c0f7d2e639bc3cd995cb04ec18d0a11762be1
 description_zh: 本页是一件收录于北美图像序列的立体照片文献《1860 年代立体照片组卡》，作者或署名为Unknown author Unknown author，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by Unknown author Unknown author, -Group of 9 Stereograph Views of Carriages, Stagecoaches,
-  and Wagons- MET DP75416.jpg belongs to the visual tradition of North America and is rendered in photographic print. It can
-  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件立体照片样本，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP7541
-  (Unknown author Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A set of 1860s stereographic view card photographs: nine in total, depicting horse-drawn carriages, stagecoaches,
+  and freight carriages, from the Metropolitan Museum of Art (No. DP75416), attributed to unknown author, from Wikimedia Commons,
+  CC0. Stereoscopic photos are a pair of photos taken from two slightly different angles on the left and right, and are pasted
+  on the same cardboard. When viewed through a stereoscope, the two images are merged into a single image with depth in the
+  brain - this was the most popular home entertainment from 1850 to 1900, equivalent to the "3D movie" of that er'
+why_here_zh: 《1860 年代立体照片组卡》（Unknown author Unknown autho，1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s）为北美序列提供一件立体照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons-  (Unknown author Unknown author, 1860s
+  date QS:P571,+1860-00-00T00:00:00Z/8 –80s) adds a 立体照片 sample to the 北美 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1860 年代立体照片组卡，Unknown author Unknown author
+- 年代/地区：1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s，北美
+- 媒介/来源：立体照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: -Group of 9 Stereograph Views of Carriages, Stagec — Unknown author Unknown author'
+- 'Date/region: 1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s — 北美'
+- 'Medium/source: 立体照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:-Group_of_9_Stereograph_Views_of_Carriages,_Stagecoaches,_and_Wagons-_MET_DP75416.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated 1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s, for comparison with
+  related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1860 年代立体照片组卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -87,6 +113,5 @@ why_here_en: In the North America sequence, -Group of 9 Stereograph Views of Car
 
 ## English
 
-Created around 1860 by Unknown author Unknown author, -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP75416.jpg belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, -Group of 9 Stereograph Views of Carriages, Stagecoaches, and Wagons- MET DP7541 (Unknown author Unknown author, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A set of 1860s stereographic view card photographs: nine in total, depicting horse-drawn carriages, stagecoaches, and freight carriages, from the Metropolitan Museum of Art (No. DP75416), attributed to unknown author, from Wikimedia Commons, CC0. Stereoscopic photos are a pair of photos taken from two slightly different angles on the left and right, and are pasted on the same cardboard. When viewed through a stereoscope, the two images are merged into a single image with depth in the brain - this was the most popular home entertainment from 1850 to 1900, equivalent to the "3D movie" of that era. A pair of photos must have the same baseline and consistent exposure, so that the fusion will not cause dizziness. Production is a craft with technical thresholds. The horse-drawn carriage theme is an everyday slice of the traffic scene at that time: stagecoaches, cargo carriages and private carriages all perform their own duties. The three-dimensional effect makes the depth of the street and the structure of the carriages stand out, making looking at the carriages like looking at the scenery.
+This set of view cards first imagines the usage scenario: the card is inserted into the stereoscope, the knob adjusts the focus, and the flat image "stands up" in front of the eyes - 3D in the 19th century does not rely on glasses, but on the brain.

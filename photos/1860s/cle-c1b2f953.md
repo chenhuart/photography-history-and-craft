@@ -77,14 +77,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of the Actor Pierre Bocage and Friend》，作者或署名为Jean-Baptiste Émile Colliau，年代著录为c.
   1860。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) is a photographic print
-  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau,
-  1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photographic image circa 1860: French actor Pierre Bocage poses with friends. Recorded as Jean-Baptiste
+  Émile (Eugène) Colliau (French, 1826–1884), now in the collection of the Cleveland Museum of Art (no. 1999.21), open under
+  CC0.
+
+  The source standing recording is minimalist, and the details of the picture are yet to be verified; as can be seen from
+  the title, this is a double portrait: the actor and his friend are placed side by side in the mirror, which is a common
+  commemorative group photo of that era. The 1860s was the period when photography became commercialized - cameras moved from
+  la'
+why_here_zh: 《Portrait of the Actor Pierre Bocage and Friend》（Jean-Baptiste Émile Colliau，c. 1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of the Actor Pierre Bocage and ，Jean-Baptiste Émile Colliau
+- 年代/地区：c. 1860，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of the Actor Pierre Bocage and Friend — Jean-Baptiste Émile Colliau'
+- 'Date/region: c. 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1999.21
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of the Actor Pierre Bocage and Friend](https://photo19c.chenhua.net/photos/1860s/cle-c1b2f953-03911e16.jpg)
@@ -97,6 +126,6 @@ why_here_en: In the transregional contexts sequence, Portrait of the Actor Pierr
 
 ## English
 
-Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, c. 1860) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Portrait of the Actor Pierre Bocage and Friend (Jean-Baptiste Émile Colliau, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image circa 1860: French actor Pierre Bocage poses with friends. Recorded as Jean-Baptiste Émile (Eugène) Colliau (French, 1826–1884), now in the collection of the Cleveland Museum of Art (no. 1999.21), open under CC0.
+The source standing recording is minimalist, and the details of the picture are yet to be verified; as can be seen from the title, this is a double portrait: the actor and his friend are placed side by side in the mirror, which is a common commemorative group photo of that era. The 1860s was the period when photography became commercialized - cameras moved from laboratories to street studios, taking pictures changed from a rare event to a commonplace, and taking photos of actors was especially common: a portrait was both a memorial and proof of one's existence in the public eye. The value of this photo lies here: it records a personal moment of a French actor, and is signed by the photographer Colliau, who is active in the Paris photography circle.
+When looking at this photo, first look at the position, relationship and clothing of the two people - the order and distance of the group photo can often explain the relationship better than their expressions; then look at whether the background is simple, which is a typical arrangement of early portraits.

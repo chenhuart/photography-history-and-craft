@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ArildV
+  date_original: Taken on 6 January 2022, 11:35:38
+  source_year: 2022
+  license: CC BY-SA 4.0
+  object_name: Cityvarvet January 2022 10
+  description: The site of the former Götaverken Cityvarvet (Götaverken City Shipyards) in Gothenburg,
 ---
 
 ## 中文

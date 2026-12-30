@@ -87,14 +87,41 @@ note: '一张约 1910 年的肖像照片：戴帽子的女士坐在风景挂毯�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap》，作者或署名为Rijksmuseum，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, c. 1910) is a photographic
-  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap
-  (Rijksmuseum, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A portrait circa 1910 of a lady in a hat seated in front of a landscape tapestry, viewed from the front and
+  side. Document attributed to photographer Francis Bruguière, Rijksmuseum, Amsterdam (no. RP-F-F15156), open under CC0.
+
+  Bruguière was a photographer active in Paris and New York at the turn of the century. He was famous for his pictorial photography
+  and later stage lighting design. The composition of this photo is noteworthy - the figure is placed in front of a landscape
+  tapestry, and the fabric pattern and the figure''s clothing form a layer-by-layer spatial superposition. The juxtapositi'
+why_here_zh: 《Portret van een vrouw met hoed, zittend voor een w》（Rijksmuseum，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portret van een vrouw met hoed, zittend voor een wandtapijt met landsc (Rijksmuseum, 1910) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portret van een vrouw met hoed, zittend ，Rijksmuseum
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portret van een vrouw met hoed, zittend voor een w — Rijksmuseum'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portret_van_een_vrouw_met_hoed,_zittend_voor_een_wandtapijt_met_landschap,_RP-F-F15156.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portret van een vrouw met hoed, zitten](https://photo20c.chenhua.net/photos/1910s/auto-843ff6a2-5baa326f.jpg)
@@ -107,6 +134,6 @@ Bruguière 是世纪之交活跃于巴黎与纽约的摄影师，以画意摄影
 
 ## English
 
-Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Portret van een vrouw met hoed, zittend voor een wandtapijt met landschap (Rijksmuseum, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A portrait circa 1910 of a lady in a hat seated in front of a landscape tapestry, viewed from the front and side. Document attributed to photographer Francis Bruguière, Rijksmuseum, Amsterdam (no. RP-F-F15156), open under CC0.
+Bruguière was a photographer active in Paris and New York at the turn of the century. He was famous for his pictorial photography and later stage lighting design. The composition of this photo is noteworthy - the figure is placed in front of a landscape tapestry, and the fabric pattern and the figure's clothing form a layer-by-layer spatial superposition. The juxtaposition of the front and side images adds to the compositional interest. This type of portrait was a common style of pictorial photography in the 1910s: background props were used to tell the story of the person's interest and identity.
+The source is the open data of the Rijksmuseum in Amsterdam, CC0 1.0, and can be copied and modified freely. When looking at this photo, first look for the echo between the pattern of the tapestry and the brim of the character's hat: the background is not a set board, but a part of the scenery "worn" by the character - this arrangement was the idiom for self-presentation of middle-class portraits of that era; and then look at the superimposition of the two front and side images, which is Bruguière's compositional sensitivity.

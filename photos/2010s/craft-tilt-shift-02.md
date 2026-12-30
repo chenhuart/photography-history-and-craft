@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 2953f228f1cb5e6b956eda7494478297e14345fe7ff8c9f9d6a2bc75826bd633
 description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《移轴镜头 shift 后（维多利亚峰）》，作者或署名为ChristianSchd Christian Schröder，年代著录为2012-12-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hong Kong Peak Tilt Shift Lens shifted.jpg by ChristianSchd Christian Schröder (c. 2012) is a photographic
-  print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为2012-12-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Hong Kong Peak Tilt Shift Lens shifted.jpg (ChristianSchd Christian Schröder, 2012)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A landscape photo taken in Hong Kong on December 26, 2012: a version of the same scene with an upward shift
+  as the previous one, photographed by Christian Schröder, licensed under CC BY 3.0; the title of the source site is "Victoria
+  Peak after a tilt-shift lens shift".
+
+  The reading of the original note is "Contrast is the principle": after upward shift is performed on the same scene, the
+  vertical lines remain parallel - you can understand the principle of shift correction perspective by comparing the two pictures.
+  Ordinary lenses must converge when shooting from above. Tilt-shift lenses rely on'
+why_here_zh: 《移轴镜头 shift 后（维多利亚峰）》（ChristianSchd Christian Schr，2012-12-26）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hong Kong Peak Tilt Shift Lens shifted.jpg (ChristianSchd Christian Schröder, 2012-12-26) adds a 彩色照片 sample
+  to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：移轴镜头 shift 后（维多利亚峰），ChristianSchd Christian Schröd
+- 年代/地区：2012-12-26，东亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hong Kong Peak Tilt Shift Lens shifted.jpg — ChristianSchd Christian Schröder'
+- 'Date/region: 2012-12-26 — 东亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hong_Kong_Peak_Tilt_Shift_Lens_shifted.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/3.0/
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2012-12-26, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +121,7 @@ shift 之后峰景垂直线保持平行——与未矫正版对照，透视校�
 
 ## English
 
-Hong Kong Peak Tilt Shift Lens shifted.jpg by ChristianSchd Christian Schröder (c. 2012) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Hong Kong Peak Tilt Shift Lens shifted.jpg (ChristianSchd Christian Schröder, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A landscape photo taken in Hong Kong on December 26, 2012: a version of the same scene with an upward shift as the previous one, photographed by Christian Schröder, licensed under CC BY 3.0; the title of the source site is "Victoria Peak after a tilt-shift lens shift".
+The reading of the original note is "Contrast is the principle": after upward shift is performed on the same scene, the vertical lines remain parallel - you can understand the principle of shift correction perspective by comparing the two pictures. Ordinary lenses must converge when shooting from above. Tilt-shift lenses rely on the translation of the lens relative to the photosensitive surface to restore the "skewed" perspective to "straight"; shift tube perspective and tilt tube focal plane are the two major divisions of labor of the tilt-shift lens. This pair of records is the standard picture in the tilt-shift textbook: two pictures of the same scene on the same day, with only one shift operation, and the cause and effect of perspective are compressed into two frames.
+Look at these two vertical lines and compare them side by side: the vertical line without shift converges toward the top, and the vertical line after shift remains parallel - the principle does not need to be explained in words, the comparison is the explanation.
+After shift, the vertical lines of the peak view remain parallel - compared with the uncorrected version, the cause and effect of perspective correction is compressed into two frames. The principle does not need to be explained in words, the comparison is the explanation.

@@ -67,12 +67,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b10ddfe632b7571e48907c245d75ed7568545e5a301a4acbe2665e9617b62336
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Canon EOS-1D X 机身》，作者或署名为decltype，年代著录为2013-05-27 17:00:05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2013 by decltype, Canon EOS-1D X body.JPG belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-05-27 17:00:05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Canon EOS-1D X body.JPG (decltype, 2013) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A Canon EOS-1D X body photo taken on May 27, 2013 by decltype: Record source Wikimedia Commons, licensed
+  under CC BY-SA 3.0. The screen shows the EOS-1D The backup machine is not to buy a more expensive one, but to buy the same
+  one: the same bayonet, the same button layout, the same menu logic, so you don’t need to learn it again when it breaks down.
+  The reason why sports and news machines always have two machines is because it keeps the "replacement cost" to a minimum
+  - operating muscle memory is more important than parameters. Replacing a machine is not a change of equipment, but a change
+  of'
+why_here_zh: 《Canon EOS-1D X 机身》（decltype，2013-05-27 17:00:05）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Canon EOS-1D X body.JPG (decltype, 2013-05-27 17:00:05) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Canon EOS-1D X 机身，decltype
+- 年代/地区：2013-05-27 17:00:05，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Canon EOS-1D X body.JPG — decltype'
+- 'Date/region: 2013-05-27 17:00:05 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Canon_EOS-1D_X_body.JPG
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-05-27 17:00:05, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -84,6 +111,5 @@ why_here_en: In the transregional contexts sequence, Canon EOS-1D X body.JPG (de
 
 ## English
 
-Created around 2013 by decltype, Canon EOS-1D X body.JPG belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Canon EOS-1D X body.JPG (decltype, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Canon EOS-1D X body photo taken on May 27, 2013 by decltype: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows the EOS-1D The backup machine is not to buy a more expensive one, but to buy the same one: the same bayonet, the same button layout, the same menu logic, so you don’t need to learn it again when it breaks down. The reason why sports and news machines always have two machines is because it keeps the "replacement cost" to a minimum - operating muscle memory is more important than parameters. Replacing a machine is not a change of equipment, but a change of "hands".
+For this machine, first look for the dual card slots and handles - the reliable configuration of a professional machine; then look at the button layout - the physical basis of muscle memory. The dual battery handle and dual card slot design of EOS-1D

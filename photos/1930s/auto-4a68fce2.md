@@ -87,13 +87,42 @@ note: '一张 1937 年的新闻照片：兴登堡号部分船员在灾难后聚�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Some of the Hindenburg crew after the disaster 1937》，作者或署名为Associated Press，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1937 and attributed to Associated Press, Some of the Hindenburg crew after the disaster 1937
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Some of the Hindenburg crew after the disaster 1937 (Associated Press,
-  1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1937 press photo showing some of the Hindenburg''s crew gathering after the disaster. AP records: Surviving
+  Hindenburg officers and crew gathered at Lakehurst Air Station three days after the disaster; some were wearing U.S. Marine
+  Corps uniforms because their personal belongings were destroyed in the fire—many had to shed their burning clothing to escape.
+  Image is in the public domain via Wikimedia Commons.
+
+  The main part of the picture is a group portrait of the crew: the gathered officers and crew, a mixture of uniforms and
+  civilian clothes constitute the scene; the details of "wearing a Ma'
+why_here_zh: 《Some of the Hindenburg crew after the disaster 193》（Associated Press，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Some of the Hindenburg crew after the disaster 1937 (Associated Press, 1937) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Some of the Hindenburg crew after the di，Associated Press
+- 年代/地区：1937，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Some of the Hindenburg crew after the disaster 193 — Associated Press'
+- 'Date/region: 1937 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Some_of_the_Hindenburg_crew_after_the_disaster_1937.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Some of the Hindenburg crew after the disaster 1937](https://photo20c.chenhua.net/photos/1930s/auto-4a68fce2-c9aa68f8.jpg)
@@ -108,6 +137,7 @@ why_here_en: In the transregional contexts sequence, Some of the Hindenburg crew
 
 ## English
 
-Dated around 1937 and attributed to Associated Press, Some of the Hindenburg crew after the disaster 1937 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Some of the Hindenburg crew after the disaster 1937 (Associated Press, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1937 press photo showing some of the Hindenburg's crew gathering after the disaster. AP records: Surviving Hindenburg officers and crew gathered at Lakehurst Air Station three days after the disaster; some were wearing U.S. Marine Corps uniforms because their personal belongings were destroyed in the fire—many had to shed their burning clothing to escape. Image is in the public domain via Wikimedia Commons.
+The main part of the picture is a group portrait of the crew: the gathered officers and crew, a mixture of uniforms and civilian clothes constitute the scene; the details of "wearing a Marine uniform" are pointed out in the description, which is evidence of the "people" in the disaster image - what the photo records is not the airship, but the embarrassment and order of the survivors.
+The Hindenburg disaster occurred on May 6, 1937; the crew rendezvous photo taken three days later is the final chapter in the disaster narrative: the airship disappeared, the people remained; the AP photo series thus constitutes a complete archive from the disaster to the aftermath.
+Looking at this photo, first look for the mix of crew uniforms - the juxtaposition of Marine Corps uniforms and original clothing is physical evidence of escape; the history of clothing in a photo is more honest than words.

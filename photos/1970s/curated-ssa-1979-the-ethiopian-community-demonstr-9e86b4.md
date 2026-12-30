@@ -153,6 +153,17 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: IPPA photographer
+  date_original: Taken in 1979
+  source_year: 1979
+  license: CC BY 4.0
+  object_name: The Ethiopian community demonstrated today demanding the immigration of their families who still remain in
+    Ethiopia
+  description: The Ethiopian community demonstrated today demanding the immigration of their families who still remain in
+    Ethiopia.
 ---
 
 ## 中文

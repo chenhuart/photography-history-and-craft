@@ -86,14 +86,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《A cat sitting in the fairlead of the barque PAMIR, 1947》，作者或署名为Australian National Maritime
   Museum on T，年代著录为1947。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1947 by Australian National Maritime Museum on The Commons, A cat sitting in the fairlead
-  of the barque PAMIR, 1947 belongs to the visual tradition of Central Asia and is rendered in photographic print. It can
-  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1947，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, A cat sitting in the fairlead of the barque PAMIR, 1947 (Australian National Maritime
-  Museum on T, 1947) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo from 1947: a cat sitting in the fairlead of the three-masted sailing ship PAMIR. The
+  source station record states: Between the 1900s and the 1950s, Sydney photographer Sam Hood took hundreds of photos of ships
+  and crews visiting Sydney for the crew to take as souvenirs or send home. This photo shows the ship''s cat, one of the largest
+  merchant ships on the world''s shipping lanes at that time - the grain cargo hold was its hunting ground. Record from the
+  Commons project of the Australian National Maritime Museum, available through Wikimedia Commons with no known copyright
+  res'
+why_here_zh: 《A cat sitting in the fairlead of the barque PAMIR,》（Australian National Maritime，1947）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A cat sitting in the fairlead of the barque PAMIR, 1947 (Australian National Maritime Museum, 1947) adds a 纪实照片
+  sample to the 中亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A cat sitting in the fairlead of the bar，Australian National Maritime M
+- 年代/地区：1947，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A cat sitting in the fairlead of the barque PAMIR, — Australian National Maritime Museum'
+- 'Date/region: 1947 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR,_1947_(8183697984).jpg
+- title: License / rights reference
+  url: https://www.flickr.com/commons/usage/
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1947, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![A cat sitting in the fairlead of the b](https://photo20c.chenhua.net/photos/1940s/auto-ce0acff1-22cef411.jpg)
@@ -106,6 +131,6 @@ why_here_en: In the Central Asia sequence, A cat sitting in the fairlead of the 
 
 ## English
 
-Created around 1947 by Australian National Maritime Museum on The Commons, A cat sitting in the fairlead of the barque PAMIR, 1947 belongs to the visual tradition of Central Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Central Asia sequence, A cat sitting in the fairlead of the barque PAMIR, 1947 (Australian National Maritime Museum on T, 1947) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1947: a cat sitting in the fairlead of the three-masted sailing ship PAMIR. The source station record states: Between the 1900s and the 1950s, Sydney photographer Sam Hood took hundreds of photos of ships and crews visiting Sydney for the crew to take as souvenirs or send home. This photo shows the ship's cat, one of the largest merchant ships on the world's shipping lanes at that time - the grain cargo hold was its hunting ground. Record from the Commons project of the Australian National Maritime Museum, available through Wikimedia Commons with no known copyright restrictions.
+Ship cats in the sailing era are classic roles in shipping culture: cats on ships catch mice, protect cargo, and sail with the crew; when large merchant ships such as the Pamir visited Sydney, it was common practice at the time for photographers to take souvenir photos of the crew. This cat photo belongs to the most relaxed page in the "ship and crew" image system - a big ship, a cable hole and a cat.
+When looking at this photo, first look at the position of the cat: the cat's posture in the mooring hole, the cable and the hull - a ship cat is a gentle footnote to the shipping life in the sailing era.

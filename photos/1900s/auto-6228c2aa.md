@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029》，作者或署名为Matson
   Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Matson Collection, Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029
-  belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a
-  selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029
-  (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A black and white documentary photograph of the northern facade of the Damascus Gate in Jerusalem, circa
+  1900, matpc.00029. Attribution of record to G. Eric and Edith Matson (Matson Collection), Library of Congress, glass negative,
+  public domain. The source website description indicates that the carrier is a negative.
+
+  The Damascus Gate is the main gate on the northern wall of the Old City of Jerusalem. Outside the gate is the road leading
+  to Samaria and Jaffa. At the turn of the century, the square in front of the gate was a market and transportation hub, where
+  caravans and donkey teams gather'
+why_here_zh: 《Damascus Gate and environs. Damascus Gate from the》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Damascus Gate and environs. Damascus Gate from the north LOC matpc.000 (Matson Collection, 1900) adds a 纪实照片
+  sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Damascus Gate and environs. Damascus Gat，Matson Collection
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Damascus Gate and environs. Damascus Gate from the — Matson Collection'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Damascus_Gate_and_environs._Damascus_Gate_from_the_north_LOC_matpc.00029.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Damascus Gate and environs. Damascus G](https://photo20c.chenhua.net/photos/1900s/auto-6228c2aa-705ae093.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the West Asia and North Africa sequence, Damascus Gate and envir
 
 ## English
 
-Created around 1900 by Matson Collection, Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Damascus Gate and environs. Damascus Gate from the north LOC matpc.00029 (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph of the northern facade of the Damascus Gate in Jerusalem, circa 1900, matpc.00029. Attribution of record to G. Eric and Edith Matson (Matson Collection), Library of Congress, glass negative, public domain. The source website description indicates that the carrier is a negative.
+The Damascus Gate is the main gate on the northern wall of the Old City of Jerusalem. Outside the gate is the road leading to Samaria and Jaffa. At the turn of the century, the square in front of the gate was a market and transportation hub, where caravans and donkey teams gathered. The Matson Collection photographed the same city gate from both north and south directions - this north side appearance and another south side appearance form a complete record: the two sides of a city gate are the two attitudes of the city in two directions. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the relationship between the doorway and the road outside the door: outside the north door is the downhill road leading to Samaria and Jaffa by the sea - the posture of a city gate is determined by the direction it faces; the north and south two are combined to form a complete city gate.

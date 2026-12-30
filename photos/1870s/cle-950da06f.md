@@ -76,12 +76,41 @@ note: '一张 1878–80 年间的蛋白印相照片：「Safed Sang Camp from 51
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Safed Sang Camp from 51st Camp》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Safed Sang Camp from 51st Camp (John Burke, c. 1878) is a albumen print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Safed Sang Camp from 51st Camp (John Burke, 1878) serves as a albumen
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: “Safed Sang Camp from 51st Regiment Camp.” Recorded signed as John Burke (Irish,
+  1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.mm, open under CC0 1.0. The source station is recorded in
+  a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  Safidsan is a place name in the Khyber area, and the "51st Camp" in the title points to the camp location of the 51st Li'
+why_here_zh: 《Safed Sang Camp from 51st Camp》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Safed Sang Camp from 51st Camp (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Safed Sang Camp from 51st Camp，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Safed Sang Camp from 51st Camp — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.mm
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Safed Sang Camp from 51st Camp](https://photo19c.chenhua.net/photos/1870s/cle-950da06f-3f9601f3.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Safed Sang Camp from 51st C
 
 ## English
 
-Safed Sang Camp from 51st Camp (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Safed Sang Camp from 51st Camp (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: “Safed Sang Camp from 51st Regiment Camp.” Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.mm, open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: Safidsan is a place name in the Khyber area, and the "51st Camp" in the title points to the camp location of the 51st Light Infantry Regiment of the British Army - the framing of "looking at a certain battalion from a certain battalion", indicating that the photos record the mutual overlooking and deployment relationship between the camps: the distance between the two garrisons, the line of sight and the terrain are all deployment information that the marching images care about. Albumen printing was the mainstream process for photo reproduction at that time: egg white and salt-toned photosensitive paper were used for contact printing in separate plates, which was suitable for batch circulation. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first look for the two camps: their position and spacing in the picture - the key point of this kind of "camp-viewing" image is the deployment relationship: the distance explains the response and warning; then look at how the terrain separates them, the ridges and valleys determine the choice of campsite.

@@ -75,12 +75,42 @@ note: '一张 1849–52 年的照片：源站题名「Pathway in the Forest of F
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Pathway in the Forest of Fontainebleau》，作者或署名为Gustave Le Gray，年代著录为1849–52。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1849 by Gustave Le Gray, Pathway in the Forest of Fontainebleau belongs to the visual tradition
-  of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1849–52，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from 1849–52: Source title "Pathway in the Forest of Fontainebleau" - a path in the Forest of
+  Fontainebleau. Record signed Gustave Le Gray (French, 1820–1884), a representative figure of French pictorial photography
+  in the 1850s, famous for his wet plate processing of sky and seascapes, now in the collection of the Cleveland Museum of
+  Art (No. 1988.64), open to CC0.
+
+  In the 1840s and 1850s, the Fontainebleau Forest was an outing for Parisian artists and writers, and the Barbizon School
+  sketched here - photographers followed the forest with their cameras, turning "landscape" into a'
+why_here_zh: 《Pathway in the Forest of Fontainebleau》（Gustave Le Gray，1849–52）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849–52) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pathway in the Forest of Fontainebleau，Gustave Le Gray
+- 年代/地区：1849–52，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Pathway in the Forest of Fontainebleau — Gustave Le Gray'
+- 'Date/region: 1849–52 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1988.64
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1849–52, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1849–52，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pathway in the Forest of Fontainebleau](https://photo19c.chenhua.net/photos/1840s/cle-1cc45b11-90304b37.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the Europe sequence, Pathway in the Forest of Fontainebleau (Gus
 
 ## English
 
-Created around 1849 by Gustave Le Gray, Pathway in the Forest of Fontainebleau belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Pathway in the Forest of Fontainebleau (Gustave Le Gray, 1849) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1849–52: Source title "Pathway in the Forest of Fontainebleau" - a path in the Forest of Fontainebleau. Record signed Gustave Le Gray (French, 1820–1884), a representative figure of French pictorial photography in the 1850s, famous for his wet plate processing of sky and seascapes, now in the collection of the Cleveland Museum of Art (No. 1988.64), open to CC0.
+In the 1840s and 1850s, the Fontainebleau Forest was an outing for Parisian artists and writers, and the Barbizon School sketched here - photographers followed the forest with their cameras, turning "landscape" into a printable subject. At that time, Le Gray mostly worked with wax paper negatives and albumen prints. This forest path is an example of how he brought the compositional sense of painting into photography: the curve of the path, the shelter of the tree canopy, and the path of light falling through the gaps in the leaves are all "seen" first and then "photographed". The photos are documentary photos, and the source site does not indicate the specific craftsmanship.
+When looking at this photo, first look for the perspective line of the trail: how the shadows of the trees and the road lead the line of sight into the depths of the forest - the starting point of pictorial photography is to first compose the landscape as if it were a painting, and then talk about exposure.

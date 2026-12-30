@@ -80,14 +80,41 @@ note: 一张 1912 年拍摄的纪实照片：埃尔默·库克在多米格斯山
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1912 and attributed to the attributed maker, Elmer Cooke in a Curtiss biplane at the Dominguez
-  Hills Air Meet 1912 CHS-11707 uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912
-  CHS-11707 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A 1912 documentary photo of Elmer Cook flying a Curtiss biplane at the Domiguez Air Field, documenting a
+  1912 air show. Cook is in the center of the screen, facing to the right, holding a joystick in one hand and reaching for
+  another controller with the other hand. He is wearing a heavy jacket, gloves, and a hat with ear protection. Author unknown,
+  source from Southern California Historical Society collection, open via Wikimedia Commons, public domain. The air shows
+  of 1912 were mass showcases for the emerging sport: Curtis was one of the pioneers of American aviation, contemporaneous
+  with the'
+why_here_zh: 《Elmer Cooke in a Curtiss biplane at the Dominguez 》（作者不详（源站未著录），1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912  (作者不详（源站未著录）, 1912) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Elmer Cooke in a Curtiss biplane at the ，作者不详（源站未著录）
+- 年代/地区：1912，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Elmer Cooke in a Curtiss biplane at the Dominguez  — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Elmer_Cooke_in_a_Curtiss_biplane_at_the_Dominguez_Hills_Air_Meet_1912_CHS-11707.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Elmer Cooke in a Curtiss biplane at th](https://photo20c.chenhua.net/photos/1910s/auto-0defcf86-37e1f3a1.jpg)
@@ -96,6 +123,4 @@ why_here_en: In the transregional contexts sequence, Elmer Cooke in a Curtiss bi
 
 ## English
 
-Dated around 1912 and attributed to the attributed maker, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Elmer Cooke in a Curtiss biplane at the Dominguez Hills Air Meet 1912 CHS-11707 (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1912 documentary photo of Elmer Cook flying a Curtiss biplane at the Domiguez Air Field, documenting a 1912 air show. Cook is in the center of the screen, facing to the right, holding a joystick in one hand and reaching for another controller with the other hand. He is wearing a heavy jacket, gloves, and a hat with ear protection. Author unknown, source from Southern California Historical Society collection, open via Wikimedia Commons, public domain. The air shows of 1912 were mass showcases for the emerging sport: Curtis was one of the pioneers of American aviation, contemporaneous with the Wright brothers' patent disputes, and such air shows served as both competition and advertising. The photos were common news or archival photography at the time, and were mostly silver salt prints. When looking at this photo, first look at the pilot's equipment - jacket, gloves, and ear protection caps, which were standard equipment in the era when there was no cockpit warmth and protection; then look at the shape of the joystick, which is the physical form of the early aircraft control system.

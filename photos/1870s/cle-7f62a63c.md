@@ -75,13 +75,42 @@ note: '一张 1870 年代末的蛋白印相照片：「Man with Walking Stick」
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Man with Walking Stick》，作者或署名为Auguste Giraudon's Artist，年代著录为late 1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Man with Walking Stick by Auguste Giraudon''s Artist (c. 1870) is a albumen print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为late 1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Man with Walking Stick (Auguste Giraudon's Artist, 1870) serves as a
-  albumen print example of selected themes imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'An albumen print from the late 1870s: "Man with Walking Stick." Recorded attribution Auguste Giraudon Studio
+  Creator (France), Source Cleveland Museum of Art, Collection No. 2010.7, Open CC0 1.0. The source station is recorded in
+  a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+
+  Giraudon Studio is famous for undertaking reproductions of artworks, landscapes, and folkloric images. The works are often
+  produced under the name of a team rather than an individual. This "Man with a Stick" belongs to the collection of "type
+  fig'
+why_here_zh: 《Man with Walking Stick》（Auguste Giraudon's Artist，late 1870s）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Man with Walking Stick (Auguste Giraudon's Artist, late 1870s) adds a 蛋白印相 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Man with Walking Stick，Auguste Giraudon's Artist
+- 年代/地区：late 1870s，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Man with Walking Stick — Auguste Giraudon''s Artist'
+- 'Date/region: late 1870s — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2010.7
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated late 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为late 1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Man with Walking Stick](https://photo19c.chenhua.net/photos/1870s/cle-7f62a63c-997787e0.jpg)
@@ -94,6 +123,6 @@ Giraudon 工作室以承接艺术品复制与风景、民俗影像著称，作�
 
 ## English
 
-Man with Walking Stick by Auguste Giraudon's Artist (c. 1870) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Man with Walking Stick (Auguste Giraudon's Artist, 1870) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from the late 1870s: "Man with Walking Stick." Recorded attribution Auguste Giraudon Studio Creator (France), Source Cleveland Museum of Art, Collection No. 2010.7, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Giraudon Studio is famous for undertaking reproductions of artworks, landscapes, and folkloric images. The works are often produced under the name of a team rather than an individual. This "Man with a Stick" belongs to the collection of "type figures" common in the 19th century: it is not a portrait of a specific person, but an image displayed through a person's posture - the cane, clothing and posture constitute a symbol of "masculinity" or "identity". This type of image has the same origin as folkloric genre films: characters are photographed as "categories" while individuals disappear. Albumen printing was the mainstream process for photo reproduction at that time: the picture has a warm silver-brown tone, and the layers of the face and clothing are explained by the shadow tone.
+When looking at this photo, first read the cane: how it is held and where it is pointed - the prop is an "identity sentence" in genre films; then look at the character's stance and line of sight: whether it is a set posture or a momentary capture determines whether it is an archive or an observation.

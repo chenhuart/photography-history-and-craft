@@ -84,14 +84,42 @@ note: '一张约 1895 至 1905 年的照片：加州临近收获季的葡萄园�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Vineyard near harvest, southern California, ca.1900 (CHS-2041)》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Vineyard near harvest, southern California, ca.1900 (CHS-2041) (the attributed maker, c. 1895) is a photographic
-  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Vineyard near harvest, southern California, ca.1900 (CHS-2041) (the attributed
-  maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo circa 1895-1905 of a California vineyard near harvest. Author unknown (undocumented on the source
+  site), public domain via Wikimedia Commons; numbered CHS-2041, from the collection of the California Historical Society.
+  Source site description: The vineyard is located in Los Angeles County or Riverside County, with mountains visible in the
+  background.
+
+  At the end of the 19th century, California was in the midst of a wave of agricultural capitalization: after the completion
+  of the railroad, citrus, grape and vegetable cultivation moved from river valleys to the mountains, and irrigation p'
+why_here_zh: 《Vineyard near harvest, southern California, ca.190》（作者不详（源站未著录），1895）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vineyard near harvest, southern California, ca.1900 (CHS-2041) (作者不详（源站未著录）, 1895) adds a 纪实照片 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Vineyard near harvest, southern Californ，作者不详（源站未著录）
+- 年代/地区：1895，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vineyard near harvest, southern California, ca.190 — 作者不详（源站未著录）'
+- 'Date/region: 1895 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vineyard_near_harvest,_southern_California,_ca.1900_(CHS-2041).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Vineyard near harvest, southern Califo](https://photo19c.chenhua.net/photos/1890s/auto-5371cf6c-74fef31e.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the North America sequence, Vineyard near harvest, southern Cali
 
 ## English
 
-Vineyard near harvest, southern California, ca.1900 (CHS-2041) (the attributed maker, c. 1895) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Vineyard near harvest, southern California, ca.1900 (CHS-2041) (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1895-1905 of a California vineyard near harvest. Author unknown (undocumented on the source site), public domain via Wikimedia Commons; numbered CHS-2041, from the collection of the California Historical Society. Source site description: The vineyard is located in Los Angeles County or Riverside County, with mountains visible in the background.
+At the end of the 19th century, California was in the midst of a wave of agricultural capitalization: after the completion of the railroad, citrus, grape and vegetable cultivation moved from river valleys to the mountains, and irrigation projects (such as the Southern California Aqueduct) turned the arid coast into an "orchard paradise." Vineyards are especially connected to the wine industry and fresh food exports; the photos record the moments before harvest - the bunches are pressed, the rows are neat, and there is a sense of order waiting to be picked. This frame is a sister to the olive grove photo (CHS-2030) from the same series: one frame depicts grapes, one depicts olives, and together they form an image catalog of California agriculture.
+When looking at this photo, first look for the arrangement of the grapevines: the row spacing and brackets are evidence to judge the scale of planting; then look at the outline of the distant mountains - that is the natural background of California valley agriculture; and finally, look for whether there are people in the picture: the traces of labor during the harvest season are clues to determine the timing of the shooting.

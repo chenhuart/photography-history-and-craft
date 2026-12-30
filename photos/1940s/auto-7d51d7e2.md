@@ -83,13 +83,42 @@ note: '一张 1942 年的纪实照片：威斯康星州马尼托沃克（Manitow
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《As the shift changes, workers pour out》，作者或署名为Ann Rosener，年代著录为1942。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: As the shift changes, workers pour out (Ann Rosener, c. 1942) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1942，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, As the shift changes, workers pour out (Ann Rosener, 1942) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1942: Workers stream out of the shipyard at Manitowoc, Wisconsin, at shift time—submarines
+  being built here were produced 24 hours a day, seven days a week. The record is signed by Ann Rosener and belongs to the
+  U.S. Farm Security Administration (FSA) Wartime Documentary Project. The image is held by the Library of Congress (digital
+  number fsa.8b07454) and is open to the public domain through Wikimedia Commons.
+
+  In 1942, the United States entered the war for only half a year. Submarines were a key weapon in anti-submarine warfare
+  in the Atlantic, and Manitowoc''s shipyar'
+why_here_zh: 《As the shift changes, workers pour out》（Ann Rosener，1942）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: As the shift changes, workers pour out (Ann Rosener, 1942) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：As the shift changes, workers pour out，Ann Rosener
+- 年代/地区：1942，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: As the shift changes, workers pour out — Ann Rosener'
+- 'Date/region: 1942 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:As_the_shift_changes,_workers_pour_out_of_the_shipyards_8b07454v.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1942, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1942，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![As the shift changes, workers pour out](https://photo20c.chenhua.net/photos/1940s/auto-7d51d7e2-61c270c1.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the transregional contexts sequence, As the shift changes, worke
 
 ## English
 
-As the shift changes, workers pour out (Ann Rosener, c. 1942) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, As the shift changes, workers pour out (Ann Rosener, 1942) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1942: Workers stream out of the shipyard at Manitowoc, Wisconsin, at shift time—submarines being built here were produced 24 hours a day, seven days a week. The record is signed by Ann Rosener and belongs to the U.S. Farm Security Administration (FSA) Wartime Documentary Project. The image is held by the Library of Congress (digital number fsa.8b07454) and is open to the public domain through Wikimedia Commons.
+In 1942, the United States entered the war for only half a year. Submarines were a key weapon in anti-submarine warfare in the Atlantic, and Manitowoc's shipyards were operating at full speed. "Shift work" meant that workers had no real rest days, and the flow of people during shift changes was the pulse of wartime industry. Manitowoc therefore became a famous town for submarine production in the Midwest, and the lights on the shipyards were kept on day and night. Rosenner's photos record the time system of the war industry: twenty-four hours, seven days a week, people follow the slipway.
+When looking at this photo, first look for the flow of people: the density of workers pouring out of the factory gate, and the sense of time during shift changes - a war production without daylight is written right at the factory gate.

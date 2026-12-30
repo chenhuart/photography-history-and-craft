@@ -145,6 +145,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out
+    of the Wikimedia project scope. This file is lic
+  date_original: tirada a 09 de Junho de 2020
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: -2020-06-09 China City, Station Road, Cromer
+  description: China City is a Chinese take-away located on Station Road in Suffield park within the town of Cromer Norfolk.
 ---
 
 ## 中文

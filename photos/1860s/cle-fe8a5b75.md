@@ -75,12 +75,42 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：加尔各答（C
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Calcutta. Old Court House Street》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to Samuel Bourne, Calcutta. Old Court House Street uses photographic print
-  to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Calcutta. Old Court House Street (Samuel Bourne, 1863) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: Old Court House Street, Calcutta. Attributed
+  to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.48),
+  open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. Kolkata is the
+  most important port city in British India. Old Court Street is the administrative and commercial center: banks, business
+  stores and office buildings facing the street form the core area of ​​the colonial city: administration, comm'
+why_here_zh: 《Calcutta. Old Court House Street》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Calcutta. Old Court House Street (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Calcutta. Old Court House Street，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Calcutta. Old Court House Street — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.48
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Calcutta. Old Court House Street](https://photo19c.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the South Asia sequence, Calcutta. Old Court House Street (Samue
 
 ## English
 
-Dated around 1863 and attributed to Samuel Bourne, Calcutta. Old Court House Street uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Calcutta. Old Court House Street (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of South Asia taken between 1863 and 1870: Old Court House Street, Calcutta. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.48), open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. Kolkata is the most important port city in British India. Old Court Street is the administrative and commercial center: banks, business stores and office buildings facing the street form the core area of ​​the colonial city: administration, commerce and residence are overlapped here. Bourne's images of Indian cities record the appearance of South Asian cities in the 1860s - streets, buildings, pedestrians and vehicles. They are first-hand materials for understanding colonial urban space: the value of street photos lies in preserving the surface of urban operation, as well as the hierarchy and order beneath the surface.
+When looking at this photo, first look for the facade of the building: the rhythm of the colonnades, windows and signboards are the basic clues for reading the commercial street; then look at the vehicles and pedestrians on the street - the value of urban photos lies in preserving the appearance of daily flow.

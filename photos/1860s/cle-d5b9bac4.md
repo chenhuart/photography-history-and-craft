@@ -74,12 +74,42 @@ note: '一张约 1860 年代的欧洲纪实照片：巴黎凯旋门的影像。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Arc de Triomphe de l'Etoile, Paris》，作者或署名为Édouard Baldus，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860) is a photographic print work from Europe, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, 1860) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of Europe circa 1860s: image of the Arc de Triomphe in Paris. Attributed to French
+  photographer Édouard Baldus (1813–1889), now in the collection of the Cleveland Museum of Art (No. 2022.16), available under
+  CC0.
+
+  Baldus was a representative of French official documentary photography in the 1850s and 1860s: he was commissioned by the
+  state to photograph churches, monuments and large-scale projects, using photography as a tool for archiving cultural relics.
+  The Arc de Triomphe is a monument built by Napoleon to commemorate his victory in the war. It was completed in 1836'
+why_here_zh: 《Arc de Triomphe de l'Etoile, Paris》（Édouard Baldus，c. 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860s) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Arc de Triomphe de l'Etoile, Paris，Édouard Baldus
+- 年代/地区：c. 1860s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Arc de Triomphe de l''Etoile, Paris — Édouard Baldus'
+- 'Date/region: c. 1860s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.16
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Arc de Triomphe de l'Etoile, Paris](https://photo19c.chenhua.net/photos/1860s/cle-d5b9bac4-86f00c9c.jpg)
@@ -92,6 +122,6 @@ Baldus 是 1850 至 60 年代法国官方纪实摄影的代表：他受国家委
 
 ## English
 
-Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, c. 1860) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Arc de Triomphe de l'Etoile, Paris (Édouard Baldus, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Europe circa 1860s: image of the Arc de Triomphe in Paris. Attributed to French photographer Édouard Baldus (1813–1889), now in the collection of the Cleveland Museum of Art (No. 2022.16), available under CC0.
+Baldus was a representative of French official documentary photography in the 1850s and 1860s: he was commissioned by the state to photograph churches, monuments and large-scale projects, using photography as a tool for archiving cultural relics. The Arc de Triomphe is a monument built by Napoleon to commemorate his victory in the war. It was completed in 1836. By the 1860s, it had become one of the most important urban landmarks in Paris; through the lens of this historic photographer, the Arc de Triomphe was both a building and an image of the country. The source station record does not specify the angle of the scene, but this type of official photography usually adopts a frontal or symmetrical composition, and the building is photographed as a sculpture.
+When looking at this photo, first look for the relationship between the building and the sky: photos of monumental buildings are mostly taken from an elevation or a frontal view, emphasizing the volume; then look at whether there is a flow of people or vehicles around - the vitality of the city is hidden at the foot of the monument.

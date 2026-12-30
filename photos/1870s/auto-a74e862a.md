@@ -85,14 +85,42 @@ note: '一张 1870 年的东南亚纪实照片：从湖上远眺仰光（Rangoon
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger B》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by Rijksmuseum, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar
-  (vroeger Birma), RP- belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger
-  B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo of Southeast Asia from 1870: The Shwedagon Pagoda (Shwedagon Pagoda) in Rangoon is seen
+  from the lake. Document from the Rijksmuseum of the Netherlands (no. RP-F-00-6672-6), photo with handwritten inscription
+  "View of the Golden Pagoda from the Lakes - Rangoon -" on the front, released under CC0.
+
+  The original station record states: The picture shows the Golden Temple viewed from a distance on the lake, with a handwritten
+  inscription explaining the perspective; the photo belongs to the album collection of the Rijksmuseum of the Netherlands.
+  The Shwedagon Pagoda is a religiou'
+why_here_zh: 《Gezicht op de Gouden Pagode vanaf een meer, Rangoo》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar  (Rijksmuseum, 1870) adds a 纪实照片 sample
+  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gezicht op de Gouden Pagode vanaf een me，Rijksmuseum
+- 年代/地区：1870，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gezicht op de Gouden Pagode vanaf een meer, Rangoo — Rijksmuseum'
+- 'Date/region: 1870 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Gouden_Pagode_vanaf_een_meer,_Rangoon,_Unie_van_Myanmar_(vroeger_Birma),_RP-F-00-6672-6.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP-F-00-6672-6](https://photo19c.chenhua.net/photos/1870s/auto-a74e862a-f4dedffa.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Southeast Asia sequence, Gezicht op de Gouden Pagode vanaf e
 
 ## English
 
-Created around 1870 by Rijksmuseum, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger Birma), RP- belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, Gezicht op de Gouden Pagode vanaf een meer, Rangoon, Unie van Myanmar (vroeger B (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Southeast Asia from 1870: The Shwedagon Pagoda (Shwedagon Pagoda) in Rangoon is seen from the lake. Document from the Rijksmuseum of the Netherlands (no. RP-F-00-6672-6), photo with handwritten inscription "View of the Golden Pagoda from the Lakes - Rangoon -" on the front, released under CC0.
+The original station record states: The picture shows the Golden Temple viewed from a distance on the lake, with a handwritten inscription explaining the perspective; the photo belongs to the album collection of the Rijksmuseum of the Netherlands. The Shwedagon Pagoda is a religious landmark in Yangon. The golden spire is clearly visible in the city and on the lake. "Looking at the Shwedagon Pagoda from the lake" was a common perspective in the 19th century - the reflection and distance of the water surface make the tower appear farther and more sacred. It is an angle loved by tourists and painters. The value of this type of photo lies in the "perspective": it records the relationship between urban and religious landmarks in the natural terrain - the tower is on the mountain, the lake is in front, and the line of sight is naturally elevated.
+Looking at this photo, first look for the relationship between the golden pagoda and the lake: the reflection, distance and foreground of the pagoda; then look at the surrounding terrain - why the golden pagoda was built on the mountain, the terrain in the photo is the answer.

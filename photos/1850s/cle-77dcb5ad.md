@@ -75,14 +75,42 @@ note: '一张约 1854 年的照片：题名「索菲喷泉，君士坦丁堡」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Fountaine de la Sophie, Constantinople》，作者或署名为Ernest de Caranza，年代著录为c. 1854。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) is a photographic print work from West
-  Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at
-  the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为c. 1854，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Fountaine de la Sophie, Constantinople (Ernest de Caranza, 1854)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph from about 1854: titled "Fountaine de la Sophie, Constantinople" (Fountaine de la Sophie, Constantinople),
+  the subject of the picture is a fountain in Istanbul. Attributed to Ernest de Caranza (1837–1863), French photographer.
+  Cleveland Museum of Art, no. 2001.148, open to CC0.
+
+  Constantinople in the 1850s was a must-stop for European travellers: the Crimean War (1853–56) was fought right next door,
+  making the city particularly visible to Western readers. "Oriental" themes - fountains, minarets, markets - formed the mainstream
+  shelves of early travel photography. Photographers dist'
+why_here_zh: 《Fountaine de la Sophie, Constantinople》（Ernest de Caranza，c. 1854）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fountaine de la Sophie, Constantinople，Ernest de Caranza
+- 年代/地区：c. 1854，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Fountaine de la Sophie, Constantinople — Ernest de Caranza'
+- 'Date/region: c. 1854 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2001.148
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated c. 1854, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为c. 1854，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fountaine de la Sophie, Constantinople](https://photo19c.chenhua.net/photos/1850s/cle-77dcb5ad-171c4ae7.jpg)
@@ -95,6 +123,6 @@ why_here_en: In the West Asia and North Africa sequence, Fountaine de la Sophie,
 
 ## English
 
-Fountaine de la Sophie, Constantinople (Ernest de Caranza, c. 1854) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Fountaine de la Sophie, Constantinople (Ernest de Caranza, 1854) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from about 1854: titled "Fountaine de la Sophie, Constantinople" (Fountaine de la Sophie, Constantinople), the subject of the picture is a fountain in Istanbul. Attributed to Ernest de Caranza (1837–1863), French photographer. Cleveland Museum of Art, no. 2001.148, open to CC0.
+Constantinople in the 1850s was a must-stop for European travellers: the Crimean War (1853–56) was fought right next door, making the city particularly visible to Western readers. "Oriental" themes - fountains, minarets, markets - formed the mainstream shelves of early travel photography. Photographers distributed goods according to tourists' expectations, and tourists accepted them according to their own imagination. Carranza was only twenty-six years old when he died, making the works he left behind extremely valuable. In the wet plate era, outdoor exposure took several seconds, and both the still people and the moving people in the picture had record value.
+When looking at this photo, first look for the arch of the fountain and the trajectory of the water: the architectural geometry and the disorder of the water coexist in one frame, which is the eternal highlight of the fountain theme; then look at the distant view - what is in the city skyline in 1854.

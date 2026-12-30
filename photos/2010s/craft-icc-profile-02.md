@@ -73,12 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5027b4e5e14790c9c290f1e6e2f3444c183a97d410467f94969266c53190d65f
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《喷墨介质色彩管理色标》，作者或署名为Smokeonthewater，年代著录为2014-05-20 11:58:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2014 and attributed to Smokeonthewater, LFP Color Management Charts.jpg uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2014-05-20 11:58:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, LFP Color Management Charts.jpg (Smokeonthewater, 2014) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of the color mark group taken on May 20, 2014: the color management color mark of inkjet output,
+  photographed by Smokeonthewater, licensed under CC BY-SA 4.0; the title of the source site is "Color Management Color Marker".
+
+  The reading of the original note is "for the same process, different media require one cross-section": textile, ceramics,
+  paper, and transfer film each require one color code. In the color management link, cameras, monitors, and printers each
+  have color profile (ICC), and link verification relies on standard color patches—IT8 calibration target pieces and inkjet
+  med'
+why_here_zh: 《喷墨介质色彩管理色标》（Smokeonthewater，2014-05-20 11:58:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: LFP Color Management Charts.jpg (Smokeonthewater, 2014-05-20 11:58:02) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：喷墨介质色彩管理色标，Smokeonthewater
+- 年代/地区：2014-05-20 11:58:02，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: LFP Color Management Charts.jpg — Smokeonthewater'
+- 'Date/region: 2014-05-20 11:58:02 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:LFP_Color_Management_Charts.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-05-20 11:58:02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +124,8 @@ why_here_en: In the transregional contexts sequence, LFP Color Management Charts
 
 ## English
 
-Dated around 2014 and attributed to Smokeonthewater, LFP Color Management Charts.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, LFP Color Management Charts.jpg (Smokeonthewater, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the color mark group taken on May 20, 2014: the color management color mark of inkjet output, photographed by Smokeonthewater, licensed under CC BY-SA 4.0; the title of the source site is "Color Management Color Marker".
+The reading of the original note is "for the same process, different media require one cross-section": textile, ceramics, paper, and transfer film each require one color code. In the color management link, cameras, monitors, and printers each have color profile (ICC), and link verification relies on standard color patches—IT8 calibration target pieces and inkjet media color patch sets, which is the infrastructure that makes "what you see is what you get" possible. Without calibration, color is just luck.
+For the same printing process, if you change the media, you will need to create a new profile. This is the reason why the media color code exists.
+When looking at this set of color swatches, first count the media: textile, ceramics, paper, and transfer film each account for one - each color swatch is a control experiment of "same process, different media."
+This set of color patches is presented in real shots, with multiple media proofs displayed in the same frame - the differences between the media are directly put into the picture, and the reason for the existence of the color patch set is clear at a glance.

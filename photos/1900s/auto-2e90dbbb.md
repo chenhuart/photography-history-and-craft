@@ -83,14 +83,42 @@ note: '一张约 1900 年的纪实照片：桑给巴尔（Zanzibar）的英国�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《British Residency, Zanzibar LCCN897084》，作者或署名为Frank and Frances Carpenter Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Frank and Frances Carpenter Collection, British Residency, Zanzibar LCCN897084 belongs
-  to the visual tradition of Sub-Saharan Africa and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collection,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photograph of the British Residency in Zanzibar, circa 1900. Record from the Frank and Frances
+  Carpenter Collection, original image by P. De Lord Brothers, Library of Congress, accession number LCCN89708471, public
+  domain via Wikimedia Commons.
+
+  Zanzibar is a lilac island on the Swahili coast of the Indian Ocean that came under British control at the end of the nineteenth
+  century: in 1890 it became a British protectorate. The official residence of the resident minister is the facade of the
+  empire''s administrative agencies in the distance - white walls, arcades, palm trees, Europea'
+why_here_zh: 《British Residency, Zanzibar LCCN897084》（Frank and Frances Carpenter ，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collect, 1900) adds a 纪实照片 sample to the
+  撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：British Residency, Zanzibar LCCN897084，Frank and Frances Carpenter Co
+- 年代/地区：1900，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: British Residency, Zanzibar LCCN897084 — Frank and Frances Carpenter Collect'
+- 'Date/region: 1900 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:British_Residency,_Zanzibar_LCCN89708471.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![British Residency, Zanzibar LCCN897084](https://photo20c.chenhua.net/photos/1900s/auto-2e90dbbb-af259783.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the Sub-Saharan Africa sequence, British Residency, Zanzibar LCC
 
 ## English
 
-Created around 1900 by Frank and Frances Carpenter Collection, British Residency, Zanzibar LCCN897084 belongs to the visual tradition of Sub-Saharan Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Sub-Saharan Africa sequence, British Residency, Zanzibar LCCN897084 (Frank and Frances Carpenter Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of the British Residency in Zanzibar, circa 1900. Record from the Frank and Frances Carpenter Collection, original image by P. De Lord Brothers, Library of Congress, accession number LCCN89708471, public domain via Wikimedia Commons.
+Zanzibar is a lilac island on the Swahili coast of the Indian Ocean that came under British control at the end of the nineteenth century: in 1890 it became a British protectorate. The official residence of the resident minister is the facade of the empire's administrative agencies in the distance - white walls, arcades, palm trees, European-style residential blocks standing on the tropical coast. The Carpenters were photography collectors who traveled around the world at the turn of the century, and their archive covers a large number of port city images in Asia, Africa and Latin America. The value of such architectural photos lies in the "imperial space": an official residence is the geographical location of treaties, trade and influence.
+When looking at this photo, first read the shape of the building: how the facade, columns, roof and walls are combined; then look at its relationship with the coast and vegetation - how a European official residence fares in the Indian Ocean climate.

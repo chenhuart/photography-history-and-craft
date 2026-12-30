@@ -90,14 +90,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. Ju》，作者或署名为Library
   of Congress，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) ( by Library of
-  Congress (c. 1948) is a photographic print work in the regional visual tradition tradition of North America. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca.
-  Ju (Library of Congress, 1948) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A color documentary photo of New York City, circa July 1948: West 52nd Street on a rainy night, with neon
+  lights reflecting off the wet street surface. The record is attributed to the Library of Congress and belongs to the Photography
+  Collection of Sir William P. Gottlieb. The negative is color, 3¼ × 4¼ inches, and is open to the public domain through Wikimedia
+  Commons.
+
+  In 1948, 52nd Street in New York was the center of jazz and nightlife, and neon signs were the nighttime signs of this street.
+  Gottlieb is famous for his portraits of jazz musicians, but this batch of negatives also contains ci'
+why_here_zh: 《Neon lights reflect off rain-soaked street, (52nd 》（Library of Congress，1948）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Neon lights reflect off rain-soaked street, (52nd Street, New York, N. (Library of Congress, 1948) adds a 纪实照片
+  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Neon lights reflect off rain-soaked stre，Library of Congress
+- 年代/地区：1948，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Neon lights reflect off rain-soaked street, (52nd  — Library of Congress'
+- 'Date/region: 1948 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Neon_lights_reflect_off_rain-soaked_street,_(52nd_Street,_New_York,_N.Y.,_ca._July_1948)_(LOC)_(4977075418)_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Neon lights reflect off rain-soaked st](https://photo20c.chenhua.net/photos/1940s/auto-c8ee83db-5eb1c074.jpg)
@@ -110,6 +138,6 @@ why_here_en: In the North America sequence, Neon lights reflect off rain-soaked 
 
 ## English
 
-Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. July 1948) ( by Library of Congress (c. 1948) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Neon lights reflect off rain-soaked street, (52nd Street, New York, N.Y., ca. Ju (Library of Congress, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color documentary photo of New York City, circa July 1948: West 52nd Street on a rainy night, with neon lights reflecting off the wet street surface. The record is attributed to the Library of Congress and belongs to the Photography Collection of Sir William P. Gottlieb. The negative is color, 3¼ × 4¼ inches, and is open to the public domain through Wikimedia Commons.
+In 1948, 52nd Street in New York was the center of jazz and nightlife, and neon signs were the nighttime signs of this street. Gottlieb is famous for his portraits of jazz musicians, but this batch of negatives also contains city night scenes - the neon reflection after the rain, which is the most poetic picture of the post-war New York night. Color negatives were rare in the 1940s, so this street scene is both part of the Jazz Age and part of the history of color photography.
+When looking at this photo, first look at the rain and light: the reflection of neon on the wet pavement and the color temperature of the street - a street scene on a rainy night is the color of the New York night in 1948 - rain, neon and street, one photo captures the entire night of 52nd Street - the color negative film gives the night warmth - the colors of neon blur in the rain.

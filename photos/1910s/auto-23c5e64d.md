@@ -75,14 +75,41 @@ note: 一张约 1910 年的照片，题为「齐伯林伯爵」，出自齐诺�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)》，作者或署名为Hilsdorf, Jacob，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, c. 1910) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, 1910)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: A circa 1910 photograph titled "Count Zeppelin" from the Zino Digital Library's Image Collection by Jacob
+  Hildorff. Source is Wikimedia Commons, public domain. Ferdinand von Zeppelin was the founder of the German airship industry.
+  Rigid airships were regarded as future passenger transport and military tools at the beginning of the 20th century. His
+  name was tied to this new mode of transportation, and his portrait also entered the image library along with the subject
+  matter. In an era when airships were still regarded as a miracle, the founder himself was the most successful advertisement
+  for
+why_here_zh: 《Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)》（Hilsdorf, Jacob，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, 1910) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hilsdorf, Jacob - Graf Zeppelin (Zeno Fo，Hilsdorf, Jacob
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) — Hilsdorf, Jacob'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hilsdorf,_Jacob_-_Graf_Zeppelin_(Zeno_Fotografie).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie)](https://photo20c.chenhua.net/photos/1910s/auto-23c5e64d-486a8ef4.jpg)
@@ -91,6 +118,4 @@ why_here_en: In the transregional contexts sequence, Hilsdorf, Jacob - Graf Zepp
 
 ## English
 
-Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Hilsdorf, Jacob - Graf Zeppelin (Zeno Fotografie) (Hilsdorf, Jacob, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1910 photograph titled "Count Zeppelin" from the Zino Digital Library's Image Collection by Jacob Hildorff. Source is Wikimedia Commons, public domain. Ferdinand von Zeppelin was the founder of the German airship industry. Rigid airships were regarded as future passenger transport and military tools at the beginning of the 20th century. His name was tied to this new mode of transportation, and his portrait also entered the image library along with the subject matter. In an era when airships were still regarded as a miracle, the founder himself was the most successful advertisement for this technology. Most of these photos are silver salt prints, which are a common form of archival photography - the subject faces the camera from the front or three-quarters, and their clothing and posture reflect their identity. When looking at this photo, first look for the characters' clothing and posture, and then look at the arrangement of the background - the setting of early celebrity portraits is often a part of their identity; Zeppelin's airship career is the background of this portrait.

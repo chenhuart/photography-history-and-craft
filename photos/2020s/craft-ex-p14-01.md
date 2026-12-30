@@ -75,14 +75,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 803c19fafc7353e8137bab5d80dd7c621d927b8c62253fcd3cc373f697dd94f4
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《黄昏的粉蓝公寓》，作者或署名为PattayaPatrol，年代著录为2025-10-14 18:00:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2025 by PattayaPatrol, DFC 2247 A colorful pink-and-blue apartment building lines a quiet
-  street at dusk as a mot belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-10-14 18:00:32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, DFC 2247 A colorful pink-and-blue apartment building lines a quiet street
-  at dus (PattayaPatrol, 2025) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo taken on the evening of October 14, 2025: Pink and blue apartment buildings at dusk, photographed
+  by PattayaPatrol, licensed under CC BY-SA 4.0; full title of the source site: Colorful pink and blue apartment buildings
+  line up along a quiet street, a motorcycle with a sidecar passes by at dusk, and the street lights turn on.
+
+  The reading of the original note is "You don''t have to look for contrast between cold and warm, dusk comes with it": the
+  cold blue of the sky and the warm pink of the wall are in the same frame. Dusk is a natural palette for color photography:
+  the sky turns colder,'
+why_here_zh: 《黄昏的粉蓝公寓》（PattayaPatrol，2025-10-14 18:00:32）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: DFC 2247 A colorful pink-and-blue apartment building lines a quiet str (PattayaPatrol, 2025-10-14 18:00:32) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：黄昏的粉蓝公寓，PattayaPatrol
+- 年代/地区：2025-10-14 18:00:32，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: DFC 2247 A colorful pink-and-blue apartment buildi — PattayaPatrol'
+- 'Date/region: 2025-10-14 18:00:32 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-10-14 18:00:32, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![黄昏的粉蓝公寓](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg/1920px-DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -97,6 +123,7 @@ why_here_en: In the transregional contexts sequence, DFC 2247 A colorful pink-an
 
 ## English
 
-Created around 2025 by PattayaPatrol, DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dusk as a mot belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, DFC 2247 A colorful pink-and-blue apartment building lines a quiet street at dus (PattayaPatrol, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the evening of October 14, 2025: Pink and blue apartment buildings at dusk, photographed by PattayaPatrol, licensed under CC BY-SA 4.0; full title of the source site: Colorful pink and blue apartment buildings line up along a quiet street, a motorcycle with a sidecar passes by at dusk, and the street lights turn on.
+The reading of the original note is "You don't have to look for contrast between cold and warm, dusk comes with it": the cold blue of the sky and the warm pink of the wall are in the same frame. Dusk is a natural palette for color photography: the sky turns colder, but the walls remain warm, and the contrast between cold and warm is naturally established in the same frame; the street lights have just turned on and the cars have just passed, which are typical moments in the dusk period. The color management of urban street scenes here is not about restoring, but about seizing the light and color given by the time of day.
+The street lights have just turned on and the cars have just passed, which are typical moments in the dusk period - the color management of urban street scenes here is not about restoring, but seizing the light color given by the time period.
+When looking at this photo, first look for the boundary between warm and cold: where the blue of the sky meets the pink of the wall - the contrast between warm and cold at dusk is the entire color tension of this photo.

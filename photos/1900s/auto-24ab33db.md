@@ -85,13 +85,42 @@ note: '一张约 1900 年的明信片影像：英格兰西萨塞克斯郡纳赫�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的明信片文献《Nuthurst Primary School, West Sussex, England - 19th century》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Nuthurst Primary School, West Sussex, England - 19th century by the attributed maker (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Nuthurst Primary School, West Sussex, England - 19th century (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A postcard image of St Andrew Primary School in Nuthurst, West Sussex, England, circa 1900. Documented by
+  the undocumented photographer, released via Wikimedia Commons, and in the public domain.
+
+  The source station records explain the history of the school: it was originally built in 1856 as the National School on
+  the site of an earlier school in 1824; it was later converted into a one-room mixed school with a capacity of 76 students,
+  with additional teachers'' residences, and was later expanded at the rear. In other words, this postcard records the most
+  standard form of the British rural educat'
+why_here_zh: 《Nuthurst Primary School, West Sussex, England - 19》（作者不详（源站未著录），1900）为欧洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nuthurst Primary School, West Sussex, England - 19th century (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 欧洲
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Nuthurst Primary School, West Sussex, En，作者不详（源站未著录）
+- 年代/地区：1900，欧洲
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nuthurst Primary School, West Sussex, England - 19 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nuthurst_Primary_School,_West_Sussex,_England_-_19th_century.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Nuthurst Primary School, West Sussex, England - 19th century](https://photo20c.chenhua.net/photos/1900s/auto-24ab33db-8d098036.jpg)
@@ -104,6 +133,6 @@ why_here_en: In the Europe sequence, Nuthurst Primary School, West Sussex, Engla
 
 ## English
 
-Nuthurst Primary School, West Sussex, England - 19th century by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Nuthurst Primary School, West Sussex, England - 19th century (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A postcard image of St Andrew Primary School in Nuthurst, West Sussex, England, circa 1900. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public domain.
+The source station records explain the history of the school: it was originally built in 1856 as the National School on the site of an earlier school in 1824; it was later converted into a one-room mixed school with a capacity of 76 students, with additional teachers' residences, and was later expanded at the rear. In other words, this postcard records the most standard form of the British rural education system: a classroom, a teacher, and a parish. The "National School" movement was the main force in popularizing primary education in Britain in the 19th century. The postcard medium adds another layer of contemporary context: rural landscapes and architecture at the turn of the century are carriers of travel memories, and “local institutions” such as schools have also entered the picture.
+When looking at this postcard, first look for classroom windows and doors—how light and space were separated in a one-room school; then think about what it meant to have 76 students crammed into one classroom: the true scale of rural education at the turn of the century.

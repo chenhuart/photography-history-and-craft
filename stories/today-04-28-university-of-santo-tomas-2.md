@@ -40,6 +40,9 @@ chapters:
     caption: 圣多默大学 (菲律宾) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: C
+quality_score: 63
+quality_reviewed: '2026-12-30'
 ---
 
 圣多默大学（英文：University of Santo Tomas, UST），全称宗座与皇家圣多默大学（英文：Pontifical and Royal University of Santo Tomas），即菲律宾天主教大学（英文：The Catholic University of the Philippines），又译为圣托马斯大学、圣多马大学、圣多玛斯大学等，简称UST，是一所位于菲律宾马尼拉的宗座（天主教）、皇家、私立、综合性、研究型大学。该大学由马尼拉总教区前大主教米格尔·德贝纳维德斯于1611年创立，1785 年被西班牙国王查理三世授予皇家大学地位。1902 年，圣座（罗马天主教会）教皇良十三世将 UST 封为宗座大学。1947 年，教皇庇护十二世授予其“菲律宾天主教大学（The Catholic University of the Philippines）”称号。UST是亚洲最古老的大学和全球最大的单一校区天主教大学。 UST于1611年4月28日由天主教马尼拉总教区总主教米格尔·德贝纳维德斯（Miguel de Benavides）主持创办，是亚洲最古老的大学，论单校园学生人数，圣多默大学亦是全球最大的天主教大学。圣多默大学通过提供多元化学科的天主教教育，培养了英雄、圣人、殉道者和总统在内的众多学生，对菲律宾人民和国家发展贡献良多。如菲律宾国父黎刹就曾在此接受教育。

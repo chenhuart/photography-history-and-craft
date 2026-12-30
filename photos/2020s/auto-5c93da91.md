@@ -85,14 +85,42 @@ note: '一帧 2025 年 5 月的航天影像：从国际空间站拍摄的埃及�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Sohag, Egypt, on the River Nile's fertile plain, pictured from the International》，作者或署名为NASA，年代著录为2025。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2025 by NASA, Sohag, Egypt, on the River Nile''s fertile plain, pictured from the International
-  Space Sta belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2025，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sohag, Egypt, on the River Nile's fertile plain, pictured from the International
-  (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A frame of aerospace image in May 2025: the city of Sohag, Egypt, taken from the International Space Station.
+  The source station record states that it was taken around 12:17 local time. The space station passed the top at an altitude
+  of about 417 kilometers. The city has a population of about 270,000. It is located on the fertile plains of the Nile River.
+  No. iss073e0134645. The record is signed by NASA Johnson Space Center, public domain.
+
+  Photographing a city in the early morning is the "dark side perspective" of astronaut photography: without sunlight, only
+  the outline of the city remains. S'
+why_here_zh: 《Sohag, Egypt, on the River Nile's fertile plain, p》（NASA，2025）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sohag, Egypt, on the River Nile's fertile plain, pictured from the Int (NASA, 2025) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sohag, Egypt, on the River Nile's fertil，NASA
+- 年代/地区：2025，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sohag, Egypt, on the River Nile''s fertile plain, p — NASA'
+- 'Date/region: 2025 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sohag,_Egypt,_on_the_River_Nile%27s_fertile_plain,_pictured_from_the_International_Space_Station_(iss073e0134645).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2025, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2025，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sohag, Egypt, on the River Nile's fert](https://photo21c.chenhua.net/photos/2020s/auto-5c93da91-ea543ae2.jpg)
@@ -106,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Sohag, Egypt, on the River 
 
 ## English
 
-Created around 2025 by NASA, Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Sta belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Sohag, Egypt, on the River Nile's fertile plain, pictured from the International (NASA, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image in May 2025: the city of Sohag, Egypt, taken from the International Space Station. The source station record states that it was taken around 12:17 local time. The space station passed the top at an altitude of about 417 kilometers. The city has a population of about 270,000. It is located on the fertile plains of the Nile River. No. iss073e0134645. The record is signed by NASA Johnson Space Center, public domain.
+Photographing a city in the early morning is the "dark side perspective" of astronaut photography: without sunlight, only the outline of the city remains. Sohag is on the Nile plain - a river defines a city, and the distribution of lights is the shape of the river network. Space station photography here becomes a record of urban geography: the relationship between human settlements and water sources is best seen from orbit.
+When looking at this image, first look for the direction of the lights and the river: the lights shine along the river - the "water" in the map and the "light" in the photo are talking about the same thing.
+Supplement: The picture shows the city of Sohag taken from the space station. The city lights and the Nile River form the main body in the early morning. When watching, look for the city lights first, and then look at the direction of the river.

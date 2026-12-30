@@ -86,12 +86,41 @@ note: '一张 1937 年 5 月 6 日的新闻照片：兴登堡号燃烧，初始�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hindenburg burning, 1937》，作者或署名为Gus Pasquarella，年代著录为1937。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1937 by Gus Pasquarella, Hindenburg burning, 1937 belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1937，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hindenburg burning, 1937 (Gus Pasquarella, 1937) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A press photo from May 6, 1937: Hindenburg burning, moments of initial explosion. Photography by Gus Pasquarella;
+  Source: This photo taken during the Hindenburg''s initial explosion shows the 804-foot-long German airship before a subsequent
+  explosion sent it crashing to the ground; roaring flames silhouette two people atop the right mooring tower as they dangerously
+  close to the explosion. The scene spurred live coverage on NBC broadcasts. Image is in the public domain via Wikimedia Commons.
+
+  The main body of the picture is flames and mooring towers: the burning airship and the silhouettes of tw'
+why_here_zh: 《Hindenburg burning, 1937》（Gus Pasquarella，1937）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hindenburg burning, 1937 (Gus Pasquarella, 1937) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hindenburg burning, 1937，Gus Pasquarella
+- 年代/地区：1937，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hindenburg burning, 1937 — Gus Pasquarella'
+- 'Date/region: 1937 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hindenburg_burning,_1937.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1937, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1937，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hindenburg burning, 1937](https://photo20c.chenhua.net/photos/1930s/auto-c8a17c7b-d826376b.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Hindenburg burning, 1937 (G
 
 ## English
 
-Created around 1937 by Gus Pasquarella, Hindenburg burning, 1937 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Hindenburg burning, 1937 (Gus Pasquarella, 1937) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from May 6, 1937: Hindenburg burning, moments of initial explosion. Photography by Gus Pasquarella; Source: This photo taken during the Hindenburg's initial explosion shows the 804-foot-long German airship before a subsequent explosion sent it crashing to the ground; roaring flames silhouette two people atop the right mooring tower as they dangerously close to the explosion. The scene spurred live coverage on NBC broadcasts. Image is in the public domain via Wikimedia Commons.
+The main body of the picture is flames and mooring towers: the burning airship and the silhouettes of two people on the top of the tower form the scene; the silhouettes of the two people are the visual focus and human focus of the photo - the people present in the disaster. The photo therefore changes from an engineering record to a human record.
+The Hindenburg burned on May 6, 1937; NBC broadcast reporter Herbert Morrison's live report ("oh, the humanity!") and photographs together form the media memory of the disaster; Pasquarella's photo is one of the most widely circulated versions, and the figure on the mooring tower has become an iconic detail.
+When looking at this photo, first look for the silhouettes of the two people on the top of the mooring tower—those present in the disaster; the silhouettes in a photo are the human coordinates of the end of the airship era.

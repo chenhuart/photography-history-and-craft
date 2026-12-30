@@ -76,12 +76,42 @@ note: '一张约 1900 年的明信片：奥地利克恩顿州（Carinthia）Vill
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Paternion Ort 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Paternion Ort 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Paternion Ort 1900 (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Postcard circa 1900: View southward of the small town of Paternion, Villach-Land County, Carinthia, Austria.
+  The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
+
+  The original station record explains the location and direction: View of Paternion circa 1900, photographed facing south.
+  Postcards were a standardized travel medium at the turn of the century: small town scenes printed on cardboard and mailed
+  from the Alps. When looking at this card, first pay attention to the layout of the village and the surrounding mountains,
+  and then think ab'
+why_here_zh: 《Paternion Ort 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Paternion Ort 1900 (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Paternion Ort 1900，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Paternion Ort 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Paternion_Ort_1900.JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Paternion Ort 1900](https://photo20c.chenhua.net/photos/1900s/auto-bf18bec2-f2e29a53.jpg)
@@ -92,6 +122,5 @@ why_here_en: In the transregional contexts sequence, Paternion Ort 1900 (the att
 
 ## English
 
-Paternion Ort 1900 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Paternion Ort 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Postcard circa 1900: View southward of the small town of Paternion, Villach-Land County, Carinthia, Austria. The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
+The original station record explains the location and direction: View of Paternion circa 1900, photographed facing south. Postcards were a standardized travel medium at the turn of the century: small town scenes printed on cardboard and mailed from the Alps. When looking at this card, first pay attention to the layout of the village and the surrounding mountains, and then think about the circulation of the postcard - a piece of cardboard sends the daily life of an Alpine town to relatives and friends far away. Carinthia's village postcards are mostly produced by local printers, and the south-facing perspective allows the Alpine landscape to become the backdrop. Postcards are a medium for small towns to communicate with the outside world. The village on a piece of cardboard is its business card sent to distant places. Carinthia was dominated by agriculture and forestry at the turn of the century, so village postcards capture the everyday landscape of the Alpine foothills: wooden houses, hay and church steeples. The south-facing perspective allows the distant mountains to form the backdrop, a standard composition for Alpine postcards.

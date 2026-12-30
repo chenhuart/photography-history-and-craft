@@ -72,13 +72,42 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：莫恩的克里格�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Major Creagh's home, Mhon (verso)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1882 and attributed to Raja Deen Dayal, Major Creagh's home, Mhon (verso) uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Major Creagh's home, Mhon (verso) (Raja Deen Dayal, 1882) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A multi-frame photomontage circa 1882-1887: Major Krieger''s house in Morne, reverse. Record signed as Raja
+  Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.3.3), open to CC0.
+
+  Juxtaposed with the residences of Col. Carpendale’s family and Captain Falkner on the front of the same page, this residence
+  image belongs to Deen Dayal’s resident building product line: photographing the exterior of residences for military officer
+  customers and circulating them in the same album as the portraits. This type of image had limited survival in India in the
+  1880s and w'
+why_here_zh: 《Major Creagh's home, Mhon (verso)》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Major Creagh's home, Mhon (verso) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Major Creagh's home, Mhon (verso)，Raja Deen Dayal
+- 年代/地区：c. 1882–87，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Major Creagh''s home, Mhon (verso) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.3.3
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Major Creagh's home, Mhon (verso)](https://photo19c.chenhua.net/photos/1880s/cle-d3ba3ce5-f30b7a13.jpg)
@@ -89,6 +118,5 @@ why_here_en: In the transregional contexts sequence, Major Creagh's home, Mhon (
 
 ## English
 
-Dated around 1882 and attributed to Raja Deen Dayal, Major Creagh's home, Mhon (verso) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Major Creagh's home, Mhon (verso) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photomontage circa 1882-1887: Major Krieger's house in Morne, reverse. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.3.3), open to CC0.
+Juxtaposed with the residences of Col. Carpendale’s family and Captain Falkner on the front of the same page, this residence image belongs to Deen Dayal’s resident building product line: photographing the exterior of residences for military officer customers and circulating them in the same album as the portraits. This type of image had limited survival in India in the 1880s and was one of the few materials used to reconstruct the appearance of the resident town. The residences of three families of officers are on the same page, which is equivalent to putting a map of the residence on one page. This type of image survived only in India in the 1880s, and was one of the few materials used to reconstruct the appearance of the garrison town - three families of officers' houses were on the same page, which is equivalent to putting a garrison map on one page. When looking at this photo, first look at the proportions of the building’s verandahs and doors and windows: the differences in the shapes of the residential buildings hide the rank and budget of the officers—the architecture is also a footnote to identity.

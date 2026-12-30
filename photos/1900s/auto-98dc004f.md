@@ -82,12 +82,42 @@ note: '一张 1900 年前后摄于中亚的老照片：撒马尔罕（Samarkand�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《OldSamarkand3》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: OldSamarkand3 (the attributed maker, c. 1900) is a photographic print work from Central Asia, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, OldSamarkand3 (the attributed maker, 1900) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An old photograph taken in Central Asia around 1900: the Bibi-Khanim mosque in Samarkand. The source site
+  records an old photograph (Old photograph before 1900). The author is unknown (the source site does not record it). It is
+  open to the public domain through Wikimedia Commons. This is the third frame in the Old Samarkand series, and it belongs
+  to the same group of old city images as the Ulugh Begum frame (auto-6e54b361).
+
+  The Bibi-Khanum Mosque was built by Timur, the founder of the Timur Empire, for his wife Bibi-Khanum. It was built at the
+  end of the 14th century. Its giant dome and iwan a'
+why_here_zh: 《OldSamarkand3》（作者不详（源站未著录），1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: OldSamarkand3 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中亚 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：OldSamarkand3，作者不详（源站未著录）
+- 年代/地区：1900，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: OldSamarkand3 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:OldSamarkand3.JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![OldSamarkand3](https://photo20c.chenhua.net/photos/1900s/auto-98dc004f-acd89a3a.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the Central Asia sequence, OldSamarkand3 (the attributed maker, 
 
 ## English
 
-OldSamarkand3 (the attributed maker, c. 1900) is a photographic print work from Central Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Central Asia sequence, OldSamarkand3 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An old photograph taken in Central Asia around 1900: the Bibi-Khanim mosque in Samarkand. The source site records an old photograph (Old photograph before 1900). The author is unknown (the source site does not record it). It is open to the public domain through Wikimedia Commons. This is the third frame in the Old Samarkand series, and it belongs to the same group of old city images as the Ulugh Begum frame (auto-6e54b361).
+The Bibi-Khanum Mosque was built by Timur, the founder of the Timur Empire, for his wife Bibi-Khanum. It was built at the end of the 14th century. Its giant dome and iwan arch are milestones in the history of Central Asian architecture. It is recorded that Timur was conceited about the scale of the dome, and "Bibi-Khanum" means "lady." This pre-1900 photo documents the mosque's status in the 19th century: after the decline of the Timurid Empire, Samarkand continued as a regional city and the mosque remained the city's spiritual center.
+Most of these old photos come from expeditions, travelers or local archives at the end of the 19th century, and have been reopened through digital platforms. Public domain means free research.
+When looking at this photo, first look for the outline of the dome and arch, and then compare it with a frame from the same series of Ulugh Beg Academy - two buildings, half a century apart, in the same city.

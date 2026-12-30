@@ -84,12 +84,42 @@ note: '一张 1900 年 5 月的纪实照片：波罗的海沿岸船厂的下水�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Baltic shipyard launch》，作者或署名为Karl Bulla，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Karl Bulla, Baltic shipyard launch belongs to the visual tradition of Europe and is
-  rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Baltic shipyard launch (Karl Bulla, 1900) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from May 1900: the launching ceremony of the battleship "Pobeda" (Victory) at a shipyard
+  on the Baltic Sea coast. Record signed by Karl Bulla, source Wikimedia Commons, public domain; the source site notes that
+  the image is from the Russian magazine "Niva", Issue 21, page 424a, May 20, 1900, scanned and digitized from the paper version
+  in 2007.
+
+  Karl Bulla was a German photographer who was active in Russia at the turn of the century. He was famous for photographing
+  Russian social and industrial scenes. This shipyard launching photo is one of his masterpieces. The launching o'
+why_here_zh: 《Baltic shipyard launch》（Karl Bulla，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Baltic shipyard launch (Karl Bulla, 1900) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Baltic shipyard launch，Karl Bulla
+- 年代/地区：1900，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Baltic shipyard launch — Karl Bulla'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Baltic_shipyard_launch.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Baltic shipyard launch](https://photo20c.chenhua.net/photos/1900s/auto-d41faf64-e2ac2db6.jpg)
@@ -104,6 +134,7 @@ Karl Bulla 是世纪之交在俄国活动的德国摄影家，以拍摄俄国社
 
 ## English
 
-Created around 1900 by Karl Bulla, Baltic shipyard launch belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Baltic shipyard launch (Karl Bulla, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from May 1900: the launching ceremony of the battleship "Pobeda" (Victory) at a shipyard on the Baltic Sea coast. Record signed by Karl Bulla, source Wikimedia Commons, public domain; the source site notes that the image is from the Russian magazine "Niva", Issue 21, page 424a, May 20, 1900, scanned and digitized from the paper version in 2007.
+Karl Bulla was a German photographer who was active in Russia at the turn of the century. He was famous for photographing Russian social and industrial scenes. This shipyard launching photo is one of his masterpieces. The launching of a battleship was the most important industrial ceremony at the time: the moment the hull slid into the water was simultaneously recorded by photography and printmaking. In 1900, it was during the expansion period of the Russian Navy, and the launch of the "Pobeda" belonged to this wave of shipbuilding. When looking at this photo, first look for the angle between the hull and the launching frame - the bow of the ship facing downwards and not yet fully immersed in the water is the "launching moment"; then look at the shipyard's overhead crane, scaffolding and the crowd of onlookers.
+The page number and scanned source of "Niva" magazine give this photo a double archive: it is both an image and an object of printing history.
+When looking at this photo, first look for the name of the ship and the launch frame: the battleship’s size is set off by the shipyard’s crane; then look at the position of the crowd - the auditorium for the launch ceremony is the stand of the industrial era.

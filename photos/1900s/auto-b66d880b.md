@@ -80,13 +80,42 @@ note: '一张 1900 年代的纪实照片：德国巴格达铁路工程，在幼�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Building》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Matson Collection, German Baghdad Railway, 190 . Building belongs to the visual tradition
-  of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Building (Matson Collection, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from the 1900s: Railway project in Baghdad, Germany, building a temporary bridge over
+  the Euphrates River. Record from the G. Eric and Edith Matson Photograph Collection, Library of Congress, matpc.04663, public
+  domain.
+
+  The source station account explains the subject: the construction of a temporary bridge over the Euphrates River during
+  the construction of the German Baghdad Railway. The Baghdad Railway was the core project of the German Empire''s Near East
+  expansion and was under construction in the 1900s across today''s Syria and Iraq. When looking at this photo, first loo'
+why_here_zh: 《German Baghdad Railway, 190 . Building》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: German Baghdad Railway, 190 . Building (Matson Collection, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：German Baghdad Railway, 190 . Building，Matson Collection
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: German Baghdad Railway, 190 . Building — Matson Collection'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:German_Baghdad_Railway,_190_._Building_temporary_bridge_over_the_Euphrates_LOC_matpc.04663.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![German Baghdad Railway, 190 . Building](https://photo20c.chenhua.net/photos/1900s/auto-b66d880b-ed38ff65.jpg)
@@ -97,6 +126,5 @@ why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway,
 
 ## English
 
-Created around 1900 by Matson Collection, German Baghdad Railway, 190 . Building belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Building (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from the 1900s: Railway project in Baghdad, Germany, building a temporary bridge over the Euphrates River. Record from the G. Eric and Edith Matson Photograph Collection, Library of Congress, matpc.04663, public domain.
+The source station account explains the subject: the construction of a temporary bridge over the Euphrates River during the construction of the German Baghdad Railway. The Baghdad Railway was the core project of the German Empire's Near East expansion and was under construction in the 1900s across today's Syria and Iraq. When looking at this photo, first look for the relationship between the structure of the temporary bridge and the river surface, and then pay attention to the distribution of construction materials and personnel - on-site records of large-scale infrastructure often illustrate the difficulty of the project better than the finished product. The Baghdad Railway was surveyed in 1899 when it was granted a concession, and entered a period of intensive construction in the 1900s. The temporary bridge across the Euphrates River is a key node in the history of engineering, and photographs like this document the infrastructure race of European powers in the Near East. The temporary bridge over the Euphrates River is a test of engineering skills: the water flow, sediment and construction window are all uncertain, and the shape of the bridge must be adjusted at any time. Such photos record the direct dialogue between large-scale infrastructure and the natural environment, and are on-site materials for the study of engineering history.

@@ -77,12 +77,42 @@ note: '一张 1873 年的摄影影像，题名《Yuen Fu Rapids》（元府滩�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Yuen Fu Rapids》，作者或署名为John Thomson，年代著录为1873。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1873 and attributed to John Thomson, Yuen Fu Rapids uses photographic print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1873，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Yuen Fu Rapids (John Thomson, 1873) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1873 photographic image titled "Yuen Fu Rapids" by Scottish photographer John Thomson (1837–1921); sourced
+  from the Cleveland Museum of Art (Collection No. 2026.62), open to CC0 1.0.
+
+  The source website does not provide a description of the scene, but the confirmable information comes from the title and
+  author''s background: Thomson first visited China between 1868 and 1872, and then revisited it many times. He traveled all
+  over the coastal and riverine areas, leaving a large number of records in the "China Tenth Anniversary Photography" and
+  other albums; "Yuanfu" is the transliteration of th'
+why_here_zh: 《Yuen Fu Rapids》（John Thomson，1873）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Yuen Fu Rapids (John Thomson, 1873) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Yuen Fu Rapids，John Thomson
+- 年代/地区：1873，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Yuen Fu Rapids — John Thomson'
+- 'Date/region: 1873 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.62
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1873, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1873，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Yuen Fu Rapids](https://photo19c.chenhua.net/photos/1870s/cle-d4ae8939-18cc46d7.jpg)
@@ -97,6 +127,7 @@ why_here_en: In the transregional contexts sequence, Yuen Fu Rapids (John Thomso
 
 ## English
 
-Dated around 1873 and attributed to John Thomson, Yuen Fu Rapids uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Yuen Fu Rapids (John Thomson, 1873) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1873 photographic image titled "Yuen Fu Rapids" by Scottish photographer John Thomson (1837–1921); sourced from the Cleveland Museum of Art (Collection No. 2026.62), open to CC0 1.0.
+The source website does not provide a description of the scene, but the confirmable information comes from the title and author's background: Thomson first visited China between 1868 and 1872, and then revisited it many times. He traveled all over the coastal and riverine areas, leaving a large number of records in the "China Tenth Anniversary Photography" and other albums; "Yuanfu" is the transliteration of the place names in his itinerary, and Rapids refers to the rapids of the beach. Such photos of mountains and rivers are an integral part of Thomson's complete collection, which not only serves as an iconography, but also provides Western readers with a geographical impression of China.
+In the early 1870s, mainland China was still a marginal area for Western photographers, so landscape and folklore photos carried the connotation of "geographical discovery."
+When looking at this photo, first look at the shape of the water flow and the terrain on both sides of the bank, and then look at whether there are people or boats in the composition - Thomson's landscapes are still based on human scale, and the relationship between beach danger and people is the focus.

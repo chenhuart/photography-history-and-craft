@@ -78,14 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《India. Calcutta. Harrison Road I with Group of Jogees, after photo by》，作者或署名为Photoglob
   Co，年代著录为c. 1890–1910。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob Co, c. 1890) is a photographic
-  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1890–1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob
-  Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo from about 1890 to 1910: "India. Calcutta. Harrison Road with Group of Jogees" - Harrison Road, Calcutta,
+  India, a group of mendicants (Jogees). Recorded by Photoglob, Zurich, Cleveland Museum of Art, accession 2019.186, open
+  under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the
+  title and the conventions of this batch of images.
+
+  Harrison Road was one of the commercial streets of Calcutta at the end of the century; Photoglob''s lithography color paintings
+  use "city + crowd" as the classic formula - the street explains th'
+why_here_zh: 《India. Calcutta. Harrison Road I with Group of Jog》（Photoglob Co，c. 1890–1910）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob Co, c. 1890–1910) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：India. Calcutta. Harrison Road I with Gr，Photoglob Co
+- 年代/地区：c. 1890–1910，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: India. Calcutta. Harrison Road I with Group of Jog — Photoglob Co'
+- 'Date/region: c. 1890–1910 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2019.186
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1890–1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![India. Calcutta. Harrison Road I with Group of Jogees, after photo by](https://photo19c.chenhua.net/photos/1890s/cle-a8385c2f-394f845a.jpg)
@@ -98,6 +126,6 @@ why_here_en: In the South Asia sequence, India. Calcutta. Harrison Road I with G
 
 ## English
 
-India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob Co, c. 1890) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, India. Calcutta. Harrison Road I with Group of Jogees, after photo by (Photoglob Co, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about 1890 to 1910: "India. Calcutta. Harrison Road with Group of Jogees" - Harrison Road, Calcutta, India, a group of mendicants (Jogees). Recorded by Photoglob, Zurich, Cleveland Museum of Art, accession 2019.186, open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Harrison Road was one of the commercial streets of Calcutta at the end of the century; Photoglob's lithography color paintings use "city + crowd" as the classic formula - the street explains the space, and the crowd explains the "ethnography", which is a common practice of visual consumption in the colonial era. Jogees refer to Hindu ascetic or wandering practitioners. Paintings on the streets are in line with the exotic narrative of this type of publication. The city and the practitioners are framed together, forming a standard picture of "Impression of India".
+When looking at this photo, first pay attention to the position of the group of practitioners: are they the protagonists or embellishments in the street scene? This ratio is the way of viewing India at that time; the photo puts the streets of Calcutta and the people on the streets together in the publication.

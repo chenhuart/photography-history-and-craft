@@ -90,14 +90,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the》，作者或署名为U.S.
   Army Signal Corps，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by U.S. Army Signal Corps, Genuine jazz for the yankee wounded In the courtyard of a
-  Paris hospital for the American  belongs to the visual tradition of North America and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the
-  (U.S. Army Signal Corps, 1918) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A circa 1918 press photo: A black U.S. military band, led by Lieutenant James R. Europe, plays for wounded
+  soldiers in the courtyard of a wounded soldiers'' hospital in Paris. The record comes from the U.S. Army Signal Corps, is
+  stored in the Library of Congress (No. LCCN2016651602), and is in the public domain; the source title is "Genuine jazz for
+  the yankee wounded".
+
+  During World War I, the U.S. military set up hospitals for wounded soldiers in France, and band playing was part of the
+  rehabilitation and entertainment; this photo records the scene of a black military band playing for wounded'
+why_here_zh: 《Genuine jazz for the yankee wounded In the courtya》（U.S. Army Signal Corps，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Genuine jazz for the yankee wounded In the courtyard of a Paris hospit (U.S. Army Signal Corps, 1918) adds a
+  纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Genuine jazz for the yankee wounded In t，U.S. Army Signal Corps
+- 年代/地区：1918，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Genuine jazz for the yankee wounded In the courtya — U.S. Army Signal Corps'
+- 'Date/region: 1918 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Genuine_jazz_for_the_yankee_wounded_In_the_courtyard_of_a_Paris_hospital_for_the_American_wounded,_an_American_negro_military_band,_led_by_Lt._James_R._Europe,_entertains_the_patients_with_LCCN2016651602.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by L](https://photo20c.chenhua.net/photos/1910s/auto-fa939bb8-df6e07b8.jpg)
@@ -110,6 +138,6 @@ why_here_en: In the North America sequence, Genuine jazz for the yankee wounded 
 
 ## English
 
-Created around 1918 by U.S. Army Signal Corps, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the American  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Genuine jazz for the yankee wounded In the courtyard of a Paris hospital for the (U.S. Army Signal Corps, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1918 press photo: A black U.S. military band, led by Lieutenant James R. Europe, plays for wounded soldiers in the courtyard of a wounded soldiers' hospital in Paris. The record comes from the U.S. Army Signal Corps, is stored in the Library of Congress (No. LCCN2016651602), and is in the public domain; the source title is "Genuine jazz for the yankee wounded".
+During World War I, the U.S. military set up hospitals for wounded soldiers in France, and band playing was part of the rehabilitation and entertainment; this photo records the scene of a black military band playing for wounded soldiers - the "jazz" in the title shows that jazz has been introduced to Europe with the army, and the dual context of race and war gave this photo special weight in 1918: music here is therapy, and it is also a microscopic scene of race relations.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first pay attention to the positional relationship between the performer and the listener: the interaction between the band and the hospital bed, and the soldier and the music, indicating that the photo records the human moments on the rear of the war - music here is not decoration, but therapy; pay attention to the type of instruments, which was the early form of jazz.

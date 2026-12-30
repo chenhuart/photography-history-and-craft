@@ -72,12 +72,42 @@ note: '一张约 1880 年代的照片「Ceylonese Woman」：锡兰（Ceylon，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ceylonese Woman》，作者或署名为Scowen & Co，年代著录为c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ceylonese Woman by Scowen & Co (c. 1880) is a photographic print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Ceylonese Woman (Scowen & Co, 1880) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from around the 1880s called "Ceylonese Woman": an image of a woman in Ceylon (now Sri Lanka).
+  Recorded signed Scowen & Co. (British-owned studio, active in Ceylon, 1876–1895), now in the collection of the Cleveland
+  Museum of Art (no. 2018.220), open to CC0.
+
+  After the British took complete control of Ceylon in 1876, photography studios in Colombo opened their doors to both local
+  residents and Europeans. The single portraits of "Ceylonese" mostly served Western audiences'' imagination of the tropical
+  colony - the clothes and postures of the subjects were often arranged as "typical".'
+why_here_zh: 《Ceylonese Woman》（Scowen & Co，c. 1880s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ceylonese Woman (Scowen & Co, c. 1880s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Ceylonese Woman，Scowen & Co
+- 年代/地区：c. 1880s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Ceylonese Woman — Scowen & Co'
+- 'Date/region: c. 1880s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2018.220
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1880s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1880s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ceylonese Woman](https://photo19c.chenhua.net/photos/1880s/cle-6055fcce-47dc71e2.jpg)
@@ -88,6 +118,5 @@ why_here_en: In the transregional contexts sequence, Ceylonese Woman (Scowen & C
 
 ## English
 
-Ceylonese Woman by Scowen & Co (c. 1880) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Ceylonese Woman (Scowen & Co, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from around the 1880s called "Ceylonese Woman": an image of a woman in Ceylon (now Sri Lanka). Recorded signed Scowen & Co. (British-owned studio, active in Ceylon, 1876–1895), now in the collection of the Cleveland Museum of Art (no. 2018.220), open to CC0.
+After the British took complete control of Ceylon in 1876, photography studios in Colombo opened their doors to both local residents and Europeans. The single portraits of "Ceylonese" mostly served Western audiences' imagination of the tropical colony - the clothes and postures of the subjects were often arranged as "typical". There was another frame of "Sinhalese Man" in the same studio that belonged to the same series. Such images of people categorized by ethnic groups were a common practice in image production during the colonial era and were also the starting point for ethnographic imagery. When looking at this photo, first look at the costumes and background: the choice of studio set and real environment determines the extent to which this image is an "arranged ethnography" - the way of viewing itself is power. The way of seeing itself is power - the arranged typical is the basic grammar of the colonial image.

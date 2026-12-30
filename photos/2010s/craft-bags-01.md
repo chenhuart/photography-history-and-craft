@@ -67,14 +67,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9bbf54573c25a804ec1b52bcb964359ceca6ed5b928523c43961dcb138d3effd
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《摄影师背包》，作者或署名为Alexander Andrews alex_andrews，年代著录为2017-04-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2017 by Alexander Andrews alex_andrews, The Photographers Backpack (Unsplash).jpg belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-04-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews,
-  2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo of a photographer''s backpack taken by Alexander Andrews on April 26, 2017: Record via Unsplash,
+  source Wikimedia Commons, CC0. The picture shows a photography backpack filled with equipment—a home with two cameras, two
+  mirrors, lights, and a computer: The center of gravity of the backpack system and the order in which it is placed determines
+  the feel of a day''s shooting; the bag is not just a container, it is a "mobile entrance to the darkroom": the order in
+  which the equipment is placed determines whether you will miss that half-second when you capture the photo. The carrying
+  system o'
+why_here_zh: 《摄影师背包》（Alexander Andrews alex_andre，2017-04-26）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017-04-26) adds a 彩色照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：摄影师背包，Alexander Andrews alex_andrews
+- 年代/地区：2017-04-26，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Photographers Backpack (Unsplash).jpg — Alexander Andrews alex_andrews'
+- 'Date/region: 2017-04-26 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Photographers_Backpack_(Unsplash).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-04-26, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +111,5 @@ why_here_en: In the transregional contexts sequence, The Photographers Backpack 
 
 ## English
 
-Created around 2017 by Alexander Andrews alex_andrews, The Photographers Backpack (Unsplash).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The Photographers Backpack (Unsplash).jpg (Alexander Andrews alex_andrews, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a photographer's backpack taken by Alexander Andrews on April 26, 2017: Record via Unsplash, source Wikimedia Commons, CC0. The picture shows a photography backpack filled with equipment—a home with two cameras, two mirrors, lights, and a computer: The center of gravity of the backpack system and the order in which it is placed determines the feel of a day's shooting; the bag is not just a container, it is a "mobile entrance to the darkroom": the order in which the equipment is placed determines whether you will miss that half-second when you capture the photo. The carrying system of the camera bag determines the feel of the day's shooting: the center of gravity is close to the back, easy to take and place, and the compartments are cushioned. The weight of the dual cameras, dual mirrors, lights, and computer are all placed on the shoulder straps. Good distribution allows the weight to fall on the hips instead of the shoulders - the shoulder straps are decoration, and the belt is the load-bearing structure. The inner bag is the bag within the bag. It separates the camera body and the lens and maintains order in the bag.
+This bag needs to be carried first: the distribution of the shoulder straps, waistband and center of gravity - where the weight falls determines the physical strength of the day; then look at the compartments - the order of the equipment is the efficiency of picking and placing it. The feel comes from practice.

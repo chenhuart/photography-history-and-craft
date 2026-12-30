@@ -73,12 +73,41 @@ note: 一张 1912 年 4 月 10 日拍摄的纪实照片：「泰坦尼克号」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Titanic in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1912 by the attributed maker, Titanic in Southampton belongs to the visual tradition of Europe
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Titanic in Southampton (the attributed maker, 1912) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo taken on April 10, 1912: "Titanic" docked at Southampton Pier, recording the last moments
+  of this luxury cruise ship before its maiden voyage. Author unknown, source Wikimedia Commons, public domain. This photo
+  was taken on the same day as the "Leaving Southampton" series of photos from the same batch, and is a silver salt print
+  recorded on the dockside. Four days later, the ship hit an iceberg and sank on its maiden voyage. Only about 700 of the
+  more than 2,200 people on board were rescued. Therefore, these photos became one of the last images before she left the
+  UK. The p'
+why_here_zh: 《Titanic in Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Titanic in Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Titanic in Southampton，作者不详（源站未著录）
+- 年代/地区：1912，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Titanic in Southampton — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Titanic_in_Southampton.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-09be9e19-bdee9a1f.jpg)
@@ -87,6 +116,4 @@ why_here_en: In the Europe sequence, Titanic in Southampton (the attributed make
 
 ## English
 
-Created around 1912 by the attributed maker, Titanic in Southampton belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Titanic in Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on April 10, 1912: "Titanic" docked at Southampton Pier, recording the last moments of this luxury cruise ship before its maiden voyage. Author unknown, source Wikimedia Commons, public domain. This photo was taken on the same day as the "Leaving Southampton" series of photos from the same batch, and is a silver salt print recorded on the dockside. Four days later, the ship hit an iceberg and sank on its maiden voyage. Only about 700 of the more than 2,200 people on board were rescued. Therefore, these photos became one of the last images before she left the UK. The pier photos in the Titanic series were mostly recorded by photographers on the shore, people seeing off the ship, or nearby ships. The pictures often showed cables, gangplanks, and crowds of people gathering. This was a standard scene at a port in the era of ocean liner, and it was also the starting point for the shipwreck to be looked back on repeatedly. Looking at this photo, first look for the connection between the hull and the pier - the position of the cable and springboard hints at the state of the ship; then look at the direction of the smoke from the chimney, which often also hints at the state of the ship.

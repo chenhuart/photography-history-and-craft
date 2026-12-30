@@ -85,12 +85,42 @@ note: '一帧 2004 年 10 月的航天影像：卡西尼号土星轨道器拍摄
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Saturn from Cassini Orbiter (2004-10-06)》，作者或署名为NASA，年代著录为2004。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2004 and attributed to NASA, Saturn from Cassini Orbiter (2004-10-06) uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2004，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An October 2004 spaceflight image: The largest and most detailed natural-color global view of Saturn and
+  its rings, taken and synthesized by the Cassini Saturn orbiter. The source record states that it is composed of 126 frames
+  in a tiled manner, covering from one end of the rings to the other and the star itself. The record is signed JPL/Caltech/Space
+  Science Institute, public domain.
+
+  Stitching 126 frames into a "family portrait" is a typical task of planetary photography: a single frame cannot cover the
+  entire planet, so it is shot in pieces and then put together again. Natural color means t'
+why_here_zh: 《Saturn from Cassini Orbiter (2004-10-06)》（NASA，2004）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Saturn from Cassini Orbiter (2004-10-06)，NASA
+- 年代/地区：2004，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Saturn from Cassini Orbiter (2004-10-06) — NASA'
+- 'Date/region: 2004 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2004, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2004，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Saturn from Cassini Orbiter (2004-10-06)](https://photo21c.chenhua.net/photos/2000s/auto-6aa0b931-62cc432e.jpg)
@@ -105,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Saturn from Cassini Orbiter
 
 ## English
 
-Dated around 2004 and attributed to NASA, Saturn from Cassini Orbiter (2004-10-06) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Saturn from Cassini Orbiter (2004-10-06) (NASA, 2004) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An October 2004 spaceflight image: The largest and most detailed natural-color global view of Saturn and its rings, taken and synthesized by the Cassini Saturn orbiter. The source record states that it is composed of 126 frames in a tiled manner, covering from one end of the rings to the other and the star itself. The record is signed JPL/Caltech/Space Science Institute, public domain.
+Stitching 126 frames into a "family portrait" is a typical task of planetary photography: a single frame cannot cover the entire planet, so it is shot in pieces and then put together again. Natural color means that the color is restored according to the human eye without artistic enhancement - this image therefore became the "standard image" of Saturn: almost all popular science pictures about Saturn since then started from this one.
+This method of splicing global views with tiles has become a standard process for planetary science imaging - from Mars to Saturn, planetary surfaces that cannot be covered by a single frame are shot in blocks and then stitched together.
+When looking at this image, first look for the shadow of the ring: the dark band cast by the ring on the star is the only "three-dimensional" evidence in this image - the three-dimensional structure in the flat photo.

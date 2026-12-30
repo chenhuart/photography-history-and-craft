@@ -79,12 +79,42 @@ note: '一张约 1900 年的纪实照片：马达加斯加东部的安坦莫罗�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Madagascar-Groupe d'Antaimoro》，作者或署名为Paul Couadou，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Paul Couadou, Madagascar-Groupe d'Antaimoro uses photographic print to
-  address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Madagascar-Groupe d'Antaimoro (Paul Couadou, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph from around 1900: Portraits of the Antaimoro people in eastern Madagascar. Document
+  by Paul Couadou (1863–1929), a French colonial-era photographer. The image is in the Collection particulière and is in the
+  public domain via Wikimedia Commons.
+
+  The Antamoro are an ethnic group in eastern Madagascar, famous for their writing tradition ("soratra" manuscripts written
+  on fiber paper) and sailing culture. At the turn of the century, Madagascar had just been fully colonized by France (it
+  became a French colony in 1896), and the French photographer’s lens carried the standard'
+why_here_zh: 《Madagascar-Groupe d'Antaimoro》（Paul Couadou，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Madagascar-Groupe d'Antaimoro (Paul Couadou, 1900) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Madagascar-Groupe d'Antaimoro，Paul Couadou
+- 年代/地区：1900，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Madagascar-Groupe d''Antaimoro — Paul Couadou'
+- 'Date/region: 1900 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Madagascar-Groupe_d%27Antaimoro.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Madagascar-Groupe d'Antaimoro](https://photo20c.chenhua.net/photos/1900s/auto-2ccbed34-995d2a99.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the Sub-Saharan Africa sequence, Madagascar-Groupe d'Antaimoro (
 
 ## English
 
-Dated around 1900 and attributed to Paul Couadou, Madagascar-Groupe d'Antaimoro uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Sub-Saharan Africa sequence, Madagascar-Groupe d'Antaimoro (Paul Couadou, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph from around 1900: Portraits of the Antaimoro people in eastern Madagascar. Document by Paul Couadou (1863–1929), a French colonial-era photographer. The image is in the Collection particulière and is in the public domain via Wikimedia Commons.
+The Antamoro are an ethnic group in eastern Madagascar, famous for their writing tradition ("soratra" manuscripts written on fiber paper) and sailing culture. At the turn of the century, Madagascar had just been fully colonized by France (it became a French colony in 1896), and the French photographer’s lens carried the standard themes of the colonial era: ethnic groups, costumes, labor and rituals. Such images of Kuadu belong to the ethnographic record of "Oriental Strangers" - they preserve the appearance of Madagascar society and are also embedded in the framework of colonial viewing.
+When looking at this photo, first read about the clothing and posture: what meanings do the clothes, hairstyles and belongings of the Antamoro people carry? Then think about the position of the camera: between the colonists and the subjects, the order of the group photo itself is an expression of power.

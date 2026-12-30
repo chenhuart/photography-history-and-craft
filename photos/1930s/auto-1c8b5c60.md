@@ -84,13 +84,42 @@ note: '一张 1936 年 4 月的纪实照片：大尘暴时期俄克拉荷马州 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Oklahoman boy during the Dust Bowl era》，作者或署名为Arthur Rothstein，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1936 and attributed to Arthur Rothstein, Oklahoman boy during the Dust Bowl era uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Oklahoman boy during the Dust Bowl era (Arthur Rothstein, 1936) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An April 1936 documentary photo of a farm son in Cimarron County, Oklahoma, during the Dust Bowl. Photograph
+  by Arthur Rothstein, Farm Security Administration (FSA), image number fsa.8b38282, Library of Congress, Prints and Photographs
+  Division. Open domain via Wikimedia Commons.
+
+  The subject of the picture is people: a portrait of a peasant child in the Dust Bowl era; compared with Rothstein''s Dust
+  Bowl landscape photos, the portrait restores the disaster to the individual - the shooting logic of the FSA project is exactly
+  "people in disasters", so the photos have dual properties of records an'
+why_here_zh: 《Oklahoman boy during the Dust Bowl era》（Arthur Rothstein，1936）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Oklahoman boy during the Dust Bowl era (Arthur Rothstein, 1936) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Oklahoman boy during the Dust Bowl era，Arthur Rothstein
+- 年代/地区：1936，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Oklahoman boy during the Dust Bowl era — Arthur Rothstein'
+- 'Date/region: 1936 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Oklahoman_boy_during_the_Dust_Bowl_era.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Oklahoman boy during the Dust Bowl era](https://photo20c.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Oklahoman boy during the Du
 
 ## English
 
-Dated around 1936 and attributed to Arthur Rothstein, Oklahoman boy during the Dust Bowl era uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Oklahoman boy during the Dust Bowl era (Arthur Rothstein, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An April 1936 documentary photo of a farm son in Cimarron County, Oklahoma, during the Dust Bowl. Photograph by Arthur Rothstein, Farm Security Administration (FSA), image number fsa.8b38282, Library of Congress, Prints and Photographs Division. Open domain via Wikimedia Commons.
+The subject of the picture is people: a portrait of a peasant child in the Dust Bowl era; compared with Rothstein's Dust Bowl landscape photos, the portrait restores the disaster to the individual - the shooting logic of the FSA project is exactly "people in disasters", so the photos have dual properties of records and portraits.
+Cimarron County, Oklahoma, was the core area of ​​the Great Dust Bowl in 1936; the Farm Security Administration systematically photographed rural life from 1935 to 1940, and the images of crops and people by photographers such as Rothstein and Lang constitute a visual archive of the Great Depression. The ethical issues of photographing people (documentation or intervention) are still a research topic today.
+When looking at this photo, first look at the child's face and background - the disaster in the portrait is not in the picture, but outside the photo; the value of the FSA photo lies in its ability to make people the opposite of data.

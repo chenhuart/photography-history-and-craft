@@ -87,14 +87,42 @@ note: '一张约 1860 年代的照片：出自《苏伊士地峡相册》（Albu
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, p》，作者或署名为Cuvier，年代著录为1860s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1860 and attributed to Cuvier, Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux
-  (S&O) - Cuvier, photographe uses photographic print to address selected themes imagery in the visual culture of West Asia
-  and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O)
-  - Cuvier, p (Cuvier, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo circa 1860s: from the Album de l’Isthme de Suez (Album de l’Isthme de Suez), taken by Cuvier, a photographer
+  based in El-Guisr, Egypt, in the collection of the Bibliotheque Nationale de France, Wikimedia Commons, public domain. Topics
+  covered include canal design and construction, construction sites, earthmoving machinery, railway locomotives, the Suez
+  Canal, Port Said, Ismailia, and pre-1869 landscape and architecture.
+
+  Begun in 1859 and opened to navigation in 1869, the Suez Canal was one of the largest international projects of the 19th
+  century: the company of Ferdinand de Lesseps mo'
+why_here_zh: 《Album de l'Isthme de Suez - A. Couvreux entreprene》（Cuvier，1860s）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - (Cuvier, 1860s) adds a 纪实照片 sample to
+  the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Album de l'Isthme de Suez - A. Couvreux ，Cuvier
+- 年代/地区：1860s，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Album de l''Isthme de Suez - A. Couvreux entreprene — Cuvier'
+- 'Date/region: 1860s — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Album_de_l%27Isthme_de_Suez_-_A._Couvreux_entrepreneur_%C3%A0_Vigneux_%28S%26O%29_-_Cuvier%2C_photographe_%C3%A0_El-Guisr_%28Egypte%29_-_btv1b84514946_%2801_of_48%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe à El-Guisr (Egypte) - btv1b84514946 (01 of 48)](https://photo19c.chenhua.net/photos/1860s/auto-292f5bcc-d62c9e9d.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the West Asia and North Africa sequence, Album de l'Isthme de Su
 
 ## English
 
-Dated around 1860 and attributed to Cuvier, Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, photographe uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Album de l'Isthme de Suez - A. Couvreux entrepreneur à Vigneux (S&O) - Cuvier, p (Cuvier, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1860s: from the Album de l’Isthme de Suez (Album de l’Isthme de Suez), taken by Cuvier, a photographer based in El-Guisr, Egypt, in the collection of the Bibliotheque Nationale de France, Wikimedia Commons, public domain. Topics covered include canal design and construction, construction sites, earthmoving machinery, railway locomotives, the Suez Canal, Port Said, Ismailia, and pre-1869 landscape and architecture.
+Begun in 1859 and opened to navigation in 1869, the Suez Canal was one of the largest international projects of the 19th century: the company of Ferdinand de Lesseps mobilized tens of thousands of workers, mostly fellahs in forced labor, to carve an isthmus between desert and swamp. This set of photo albums records the project site: machinery, construction sites, settlements and scenery - the canal has not yet been opened to navigation, but the isthmus has been "opened". As a photographer based in Egypt, Cuvier’s work is a first-hand image archive of the history of engineering.
+When looking at this picture, first look at the machinery and manpower on the construction site: every meter of the Suez Canal was excavated with iron and flesh and blood - the meaning of the photo album is to leave "people" in the history of engineering.

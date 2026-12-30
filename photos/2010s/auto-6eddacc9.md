@@ -82,13 +82,42 @@ note: '一帧 2015 年 7 月的航天影像：国际空间站第 44 期长期考
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS-44 Night Earth Observation of an Aurora Australis》，作者或署名为NASA，年代著录为2015。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2015 by NASA, ISS-44 Night Earth Observation of an Aurora Australis belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2015，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, ISS-44 Night Earth Observation of an Aurora Australis (NASA, 2015) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image from July 2015: Nighttime Earth observation of the International Space Station''s Long-Term
+  Expedition 44 crew - Southern Hemisphere aurora, taken by NASA astronaut Scott Kelly, source station record capture date
+  July 13, 2015, record signed NASA/Scott Kelly, public domain.
+
+  Nighttime observation is the "overtime" of astronaut photography: the daytime orbit takes pictures of the earth''s surface,
+  and the nighttime orbit takes pictures of city lights, lightning, and aurora—Kelly''s frame captured the edge of the Southern
+  Hemisphere aurora on the night side. The night on the space stat'
+why_here_zh: 《ISS-44 Night Earth Observation of an Aurora Austra》（NASA，2015）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: ISS-44 Night Earth Observation of an Aurora Australis (NASA, 2015) adds a 航天影像 sample to the 太空 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ISS-44 Night Earth Observation of an Aur，NASA
+- 年代/地区：2015，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: ISS-44 Night Earth Observation of an Aurora Austra — NASA'
+- 'Date/region: 2015 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:ISS-44_Night_Earth_Observation_of_an_Aurora_Australis.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2015, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2015，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![ISS-44 Night Earth Observation of an A](https://photo21c.chenhua.net/photos/2010s/auto-6eddacc9-7994905d.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, ISS-44 Night Earth Observat
 
 ## English
 
-Created around 2015 by NASA, ISS-44 Night Earth Observation of an Aurora Australis belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, ISS-44 Night Earth Observation of an Aurora Australis (NASA, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from July 2015: Nighttime Earth observation of the International Space Station's Long-Term Expedition 44 crew - Southern Hemisphere aurora, taken by NASA astronaut Scott Kelly, source station record capture date July 13, 2015, record signed NASA/Scott Kelly, public domain.
+Nighttime observation is the "overtime" of astronaut photography: the daytime orbit takes pictures of the earth's surface, and the nighttime orbit takes pictures of city lights, lightning, and aurora—Kelly's frame captured the edge of the Southern Hemisphere aurora on the night side. The night on the space station is much shorter than the day, and the night segment of an orbit only lasts for tens of minutes. Whatever you take depends on luck and persistence; luck is a condition, persistence is a choice, and this photo captures both.
+When looking at this image, first look for the contrast between aurora and city light: one comes from the sun, and the other comes from humans - the earth on the night side. The two lights are in the same picture; the sun's light and the human's light are equal for the first time in orbit. The sun's light and the human's light were equal for the first time in orbit, and this image captured the equality.

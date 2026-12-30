@@ -72,13 +72,42 @@ note: '一张约 1880 年代末的美国风景照片「Hell’s Half Acre, Prism
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hell's Half Acre, Prismatic Springs》，作者或署名为Frank Jay Haynes，年代著录为c. late 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hell''s Half Acre, Prismatic Springs by Frank Jay Haynes (c. 1880) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. late 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, 1880) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An American landscape photo from around the late 1880s, “Hell’s Half Acre, Prismatic Springs”: Landscape
+  of “Hell’s Half Acre” and Prismatic Springs in the Yellowstone region. Attribution to Frank Jay Haynes (1853–1921), one
+  of America’s most famous national park photographers, now in the collection of the Cleveland Museum of Art (no. 1992.242),
+  open to CC0.
+
+  By the 1880s, Yellowstone was considered a national wonder, and Haynes operated a camera car and studio around the park,
+  selling landscape photos to tourists; he would later become the first officially licensed park photographer, and his i'
+why_here_zh: 《Hell's Half Acre, Prismatic Springs》（Frank Jay Haynes，c. late 1880s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, c. late 1880s) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hell's Half Acre, Prismatic Springs，Frank Jay Haynes
+- 年代/地区：c. late 1880s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Hell''s Half Acre, Prismatic Springs — Frank Jay Haynes'
+- 'Date/region: c. late 1880s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.242
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. late 1880s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. late 1880s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hell's Half Acre, Prismatic Springs](https://photo19c.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg)
@@ -89,6 +118,5 @@ why_here_en: In the transregional contexts sequence, Hell's Half Acre, Prismatic
 
 ## English
 
-Hell's Half Acre, Prismatic Springs by Frank Jay Haynes (c. 1880) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Hell's Half Acre, Prismatic Springs (Frank Jay Haynes, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An American landscape photo from around the late 1880s, “Hell’s Half Acre, Prismatic Springs”: Landscape of “Hell’s Half Acre” and Prismatic Springs in the Yellowstone region. Attribution to Frank Jay Haynes (1853–1921), one of America’s most famous national park photographers, now in the collection of the Cleveland Museum of Art (no. 1992.242), open to CC0.
+By the 1880s, Yellowstone was considered a national wonder, and Haynes operated a camera car and studio around the park, selling landscape photos to tourists; he would later become the first officially licensed park photographer, and his images would define Yellowstone in the public eye. Colorful Springs, a concentric ring of color caused by algae deposits, and Hell’s Half Acre, an area of ​​geyser slough—both were must-see spots in tourist brochures at the time. When looking at this photo, first look for the color ring and spring mouth on the ground: the moment the natural landscape is "authenticated" by the camera, the image history of American national parks truly begins - landscape photos shape people's imagination of nature. Landscape photographs shaped the public imagination of nature—Yellowstone’s color rings and sloughs became images ever since.

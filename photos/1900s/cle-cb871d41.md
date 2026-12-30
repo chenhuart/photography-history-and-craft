@@ -69,12 +69,40 @@ note: 一张 1904 年拍摄的纪实照片：法国凡尔赛的「凯旋法国�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Versailles, Fountain of Triumphant France》，作者或署名为Eugène Atget，年代著录为1904。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Versailles, Fountain of Triumphant France by Eugène Atget (c. 1904) is a photographic print work in the regional
-  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1904，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Versailles, Fountain of Triumphant France (Eugène Atget, 1904) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo taken in 1904: the "Triumph of France Fountain" in Versailles, France, recording a sculptural
+  landscape in the palace garden. The author is Eugène Atget, a pioneer of French documentary photography. He has systematically
+  photographed buildings, gardens and sculptures in Paris and surrounding areas since 1898, providing image archives for artists
+  and institutions; this photo is now in the Cleveland Museum of Art, collection number 1985.114, open under CC0. Atget''s
+  working method was to treat ancient monuments as objects of study and record them one by one - front views, deta'
+why_here_zh: 《Versailles, Fountain of Triumphant France》（Eugène Atget，1904）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Versailles, Fountain of Triumphant France (Eugène Atget, 1904) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Versailles, Fountain of Triumphant Franc，Eugène Atget
+- 年代/地区：1904，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Versailles, Fountain of Triumphant France — Eugène Atget'
+- 'Date/region: 1904 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1985.114
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1904, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1904，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Versailles, Fountain of Triumphant France](https://photo20c.chenhua.net/photos/1900s/cle-cb871d41-9812fcc1.jpg)
@@ -83,6 +111,4 @@ why_here_en: In the Europe sequence, Versailles, Fountain of Triumphant France (
 
 ## English
 
-Versailles, Fountain of Triumphant France by Eugène Atget (c. 1904) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Versailles, Fountain of Triumphant France (Eugène Atget, 1904) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken in 1904: the "Triumph of France Fountain" in Versailles, France, recording a sculptural landscape in the palace garden. The author is Eugène Atget, a pioneer of French documentary photography. He has systematically photographed buildings, gardens and sculptures in Paris and surrounding areas since 1898, providing image archives for artists and institutions; this photo is now in the Cleveland Museum of Art, collection number 1985.114, open under CC0. Atget's working method was to treat ancient monuments as objects of study and record them one by one - front views, details, different angles - these photos later became an important source of 20th-century photographic art and are regarded as pioneers by many modern photographers. The Fountain of Versailles is a sculptural landscape on the axis of the palace, carrying the symbol of royal power in the era of Louis XIV. When looking at this photo, let’s first look at the relationship between the fountain sculpture and the geometric order of the garden - the Versailles garden is a stage of artificial order, with sculptures standing on axes and symmetry. It is this carefully arranged landscape that Atget recorded.

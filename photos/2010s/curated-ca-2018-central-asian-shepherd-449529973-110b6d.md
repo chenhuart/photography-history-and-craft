@@ -139,6 +139,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Reba Spike
+  date_original: 2018-11-13 12:36
+  source_year: 2018
+  license: CC BY 2.0
+  object_name: Central Asian Shepherd (44952997385)
+  description: Alabai dog Central Asian shepherd pet photography Greensboro NC
 ---
 
 ## 中文

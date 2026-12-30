@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (》，作者或署名为Ed.
   Liesegang OHG，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.)  by Ed. Liesegang
-  OHG (c. 1890) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde
-  kat ( (Ed. Liesegang OHG, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A glass slide print (diapositief / glaspositief / toverlantaarnplaat) circa 1890-1930: Dutch subject "Puss
+  in Boots" (De gelaarsde kat) 4th Edition No. 3, Series No. 010.975. Attributed to Ed. Liesegang OHG (Photosensitive Materials
+  Factory, Düsseldorf, Germany). The original film is 8.5 cm high and 10 cm wide. From the museum collection. Opened via Wikimedia
+  Commons, CC0.
+
+  The magic lantern was the most important family entertainment in the early days of photography: a slide projector projected
+  a glass positive onto a white wall, and stories, scenery and jokes were magnified in the dark. At th'
+why_here_zh: 《Diapositief glaspositief toverlantaarnplaat – reek》（Ed. Liesegang OHG，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaa (Ed. Liesegang OHG, 1890) adds a 纪实照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Diapositief glaspositief toverlantaarnpl，Ed. Liesegang OHG
+- 年代/地区：1890，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Diapositief glaspositief toverlantaarnplaat – reek — Ed. Liesegang OHG'
+- 'Date/region: 1890 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.975_%E2%80%93_De_gelaarsde_kat_(4e_verz.)_%E2%80%93_nr._3,_asset_w1XfnRDcbR4lpZXdKBqY9AGZ.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Diapositief glaspositief toverlantaarn](https://photo19c.chenhua.net/photos/1890s/auto-11c9f4b2-8a846098.jpg)
@@ -109,6 +137,6 @@ why_here_en: In the transregional contexts sequence, Diapositief glaspositief to
 
 ## English
 
-Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat (4e verz.)  by Ed. Liesegang OHG (c. 1890) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Diapositief glaspositief toverlantaarnplaat – reeks 010.975 – De gelaarsde kat ( (Ed. Liesegang OHG, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass slide print (diapositief / glaspositief / toverlantaarnplaat) circa 1890-1930: Dutch subject "Puss in Boots" (De gelaarsde kat) 4th Edition No. 3, Series No. 010.975. Attributed to Ed. Liesegang OHG (Photosensitive Materials Factory, Düsseldorf, Germany). The original film is 8.5 cm high and 10 cm wide. From the museum collection. Opened via Wikimedia Commons, CC0.
+The magic lantern was the most important family entertainment in the early days of photography: a slide projector projected a glass positive onto a white wall, and stories, scenery and jokes were magnified in the dark. At the end of the 19th century, the magic lantern and photography matured almost at the same time, and the public ritual of "looking at photos" began with the magic lantern. Leizegang Company was the mass-produced slide show brand at that time, and it was numbered and sold in sets. "Puss in Boots" was taken from Perrault's fairy tale, indicating that this set of slides was aimed at children and family audiences.
+When looking at this slideshow, first imagine how it is used: loading the film, adjusting the focus, and projecting it onto a white wall—the living room of a family is a cinema. Look at the cardboard frame and number on the edge of the screen: evidence of the issuance of a set, and also an ID card for it as a commodity.

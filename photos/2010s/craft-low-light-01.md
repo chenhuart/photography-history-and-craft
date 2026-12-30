@@ -74,14 +74,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 769e806f944a9c30c6c62b3becd03aa8cbfd3a1d43e47ebcb4d6b7a540904364
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《国际空间站星轨》，作者或署名为NASA/Don Pettit，年代著录为2012-04-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2012 by NASA/Don Pettit, International Space Station star trails - JSC2012E039800.jpg belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为2012-04-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, International Space Station star trails - JSC2012E039800.jpg (NASA/Don
-  Pettit, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A star track photo taken from the International Space Station on April 5, 2012, NASA photo by Don Pettit,
+  public domain; source station number JSC2012E039800 is the NASA image file number.
+
+  The original note is positioned as "the ultimate case of dark-light photography": star trails taken from the space station
+  - long exposure stretches the movement of stars into arcs. The three-piece set for dark light photography is a tripod, long
+  exposure, and low sensitivity; star trails are its extreme form, and long exposure draws the trajectory of the stars into
+  an arc. Shooting on the space station is e'
+why_here_zh: 《国际空间站星轨》（NASA/Don Pettit，2012-04-05）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012-04-05) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：国际空间站星轨，NASA/Don Pettit
+- 年代/地区：2012-04-05，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: International Space Station star trails - JSC2012E — NASA/Don Pettit'
+- 'Date/region: 2012-04-05 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:International_Space_Station_star_trails_-_JSC2012E039800.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 2012-04-05, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -99,6 +125,8 @@ why_here_en: In the transregional contexts sequence, International Space Station
 
 ## English
 
-Created around 2012 by NASA/Don Pettit, International Space Station star trails - JSC2012E039800.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, International Space Station star trails - JSC2012E039800.jpg (NASA/Don Pettit, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A star track photo taken from the International Space Station on April 5, 2012, NASA photo by Don Pettit, public domain; source station number JSC2012E039800 is the NASA image file number.
+The original note is positioned as "the ultimate case of dark-light photography": star trails taken from the space station - long exposure stretches the movement of stars into arcs. The three-piece set for dark light photography is a tripod, long exposure, and low sensitivity; star trails are its extreme form, and long exposure draws the trajectory of the stars into an arc. Shooting on the space station is even more special: even the light from the earth cannot cover the dark parts of the star orbit, and it has to contend with the vibrations of the orbital environment.
+This photo moves "long exposure" from the ground to low-Earth orbit.
+When looking at this star trail, first look for the center of the circle: all arcs revolve around the celestial pole - the position of the center of the circle determines the exposure duration and tracking method. Star trails are the signature of the Earth's rotation.
+In the picture, the star trails unfold in concentric arcs, and a corner of the space station structure is in the frame. The star trails from the orbital perspective can even suppress the interference of the earth's reflection. It is the most direct example of the extreme case of low-light photography.

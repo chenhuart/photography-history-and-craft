@@ -75,12 +75,42 @@ note: '一张 1878–80 年间的蛋白印相照片：「罗伯茨将军与幕�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General Roberts and Staff》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: General Roberts and Staff (John Burke, c. 1878) is a albumen print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, General Roberts and Staff (John Burke, 1878) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: "General Roberts and Staff." Recorded signed as John Burke (Irish, 1845–1915),
+  from Cleveland Museum of Art, Collection No. 2024.6.c, open CC0 1.0. The source station is recorded in a simplified form,
+  and the pictures are described in accordance with the title and the conventions of this batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  General Roberts was the commander of the British army during the Second Anglo-Afghan War. The group photo of "general and
+  staff" is a standar'
+why_here_zh: 《General Roberts and Staff》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: General Roberts and Staff (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：General Roberts and Staff，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: General Roberts and Staff — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.c
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![General Roberts and Staff](https://photo19c.chenhua.net/photos/1870s/cle-52b9df46-358ae700.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, General Roberts and Staff (
 
 ## English
 
-General Roberts and Staff (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, General Roberts and Staff (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: "General Roberts and Staff." Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.c, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: General Roberts was the commander of the British army during the Second Anglo-Afghan War. The group photo of "general and staff" is a standard military group portrait: the general is in the center, and the staff are beside him. Military uniforms, swords and horses (if any) form a symbol system of identity. Such photos are both personal mementos and graphic records of military organization—who is behind whom, and their positions are the lists. Albumen printing was the mainstream photo reproduction process at that time: egg whites and salt-toned photosensitive paper were used for contact printing in separate plates, which was suitable for batch circulation. The picture showed a warm silver-brown tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first look for the center: the circular relationship between Roberts' position and the surrounding staff - the key point of military group portraits is the orderly composition; then look at the military rank logos and accessories, which are the only basis for judging the characters. Do not make up names for them.

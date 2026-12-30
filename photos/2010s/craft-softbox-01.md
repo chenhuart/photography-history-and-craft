@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ceb1396c67b2669e2162f3587f1ffb5416c733a4698d65df2fe599340c79e8f9
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《博维斯柔光箱影室灯》，作者或署名为Dmitry Makeev，年代著录为2019-04-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Softbox flash bowens.jpg (Dmitry Makeev, c. 2019) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-04-16，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Softbox flash bowens.jpg (Dmitry Makeev, 2019) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An equipment photo taken on April 16, 2019: a studio flash head equipped with a round softbox (bowens bayonet),
+  photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Softbox Flash".
+
+  The original note is read as "the principle of the softbox": turning the hard light of the flash into a large area of ​​soft
+  light - the larger the light source area, the softer the shadow; a round light-emitting surface forms a round eye light
+  in the eyes, and a square light-emitting surface forms a square eye light, which is the most commonly used modification
+  method for stu'
+why_here_zh: 《博维斯柔光箱影室灯》（Dmitry Makeev，2019-04-16）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Softbox flash bowens.jpg (Dmitry Makeev, 2019-04-16) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：博维斯柔光箱影室灯，Dmitry Makeev
+- 年代/地区：2019-04-16，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Softbox flash bowens.jpg — Dmitry Makeev'
+- 'Date/region: 2019-04-16 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Softbox_flash_bowens.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-04-16, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Softbox flash bowens.jpg (D
 
 ## English
 
-Softbox flash bowens.jpg (Dmitry Makeev, c. 2019) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Softbox flash bowens.jpg (Dmitry Makeev, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An equipment photo taken on April 16, 2019: a studio flash head equipped with a round softbox (bowens bayonet), photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Softbox Flash".
+The original note is read as "the principle of the softbox": turning the hard light of the flash into a large area of ​​soft light - the larger the light source area, the softer the shadow; a round light-emitting surface forms a round eye light in the eyes, and a square light-emitting surface forms a square eye light, which is the most commonly used modification method for studio portraits. The bowens bayonet is one of the standard interfaces for studio lamp heads. The soft box is hung on the lamp head through it. This connection method is still the common syntax for studio lighting. The combination of the lamp head and the box determines its scope of application.
+Looking at this equipment photo, you can first see the shape of the light surface: a round light-emitting surface with a round eye light - the face of the light is written in the subject's eyes, and the accessories determine the shape of the eyes.
+The round soft box is installed on the lamp head, and the connection structure between the box and the lamp head is clearly identifiable - the connection method of the bowens bayonet is directly recorded, and the universal syntax of accessory mounting is physically presented.

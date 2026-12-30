@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 29 February 2024, 17:41
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Cape Town (ZA), Waterfront, Kran -- 2024 -- 2907
+  description: Detail view of a (small) crane in the harbour, Waterfront , Cape Town , Western Cape , South Africa The V&A
+    Waterfront in Cape Town was built in the 19th century as a port facility. In 1860, Prince Alfred, son of Queen Victoria,
+    had the fir
 ---
 
 ## 中文

@@ -81,14 +81,42 @@ note: '一帧 1975 年 7 月的航天影像：阿波罗指令舱在中太平洋�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean》，作者或署名为NASA，年代著录为1975-07-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1975 by NASA, The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07-24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The ASTP Apollo Command Module nears a touchdown in the Central Pacific
-  Ocean (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A frame of aerospace images from July 1975: The Apollo command module is approaching the splashdown point
+  over the central Pacific Ocean. Inside the cabin are three American astronauts, Stafford, Brand, and Slaton. The mission
+  is a docking flight of the US-Soviet Apollo-Soyuz test program. The source station recorded splashdown time as 4:18 pm (Central
+  Daylight Time) on July 24, 1975, near the Hawaiian Islands. Record attribution NASA, public domain.
+
+  The return method in the Apollo era was sea splashdown: the command module decelerated and crashed into the sea with a parachute,
+  and the recover'
+why_here_zh: 《The ASTP Apollo Command Module nears a touchdown i》（NASA，1975-07-24）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The ASTP Apollo Command Module nears a touchdown in the Central Pacifi (NASA, 1975-07-24) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The ASTP Apollo Command Module nears a t，NASA
+- 年代/地区：1975-07-24，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The ASTP Apollo Command Module nears a touchdown i — NASA'
+- 'Date/region: 1975-07-24 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_ASTP_Apollo_Command_Module_nears_a_touchdown_in_the_Central_Pacific_Ocean.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07-24, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07-24，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean](https://photo20c.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the transregional contexts sequence, The ASTP Apollo Command Mod
 
 ## English
 
-Created around 1975 by NASA, The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace images from July 1975: The Apollo command module is approaching the splashdown point over the central Pacific Ocean. Inside the cabin are three American astronauts, Stafford, Brand, and Slaton. The mission is a docking flight of the US-Soviet Apollo-Soyuz test program. The source station recorded splashdown time as 4:18 pm (Central Daylight Time) on July 24, 1975, near the Hawaiian Islands. Record attribution NASA, public domain.
+The return method in the Apollo era was sea splashdown: the command module decelerated and crashed into the sea with a parachute, and the recovery fleet was immediately dispatched. This frame of image captures the last section before splashdown - the historical mission ended not by landing on the runway, but by transforming back into a ship. ASTP was the first joint mission between the United States and the Soviet Union, and its ending also had a diplomatic connotation: the spacecraft of the two systems ended in the same sea area.
+Looking at this image, first look for the parachute and tail flame under the cabin: the "last mile" of the spacecraft relies on the parachute technology made fifty years ago.

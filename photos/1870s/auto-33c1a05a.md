@@ -84,13 +84,42 @@ note: '一张约 1870 年的肖像照片：法国政治家 Louis-Antoine Garnier
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica》，作者或署名为Charles Reutlinger，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to Charles Reutlinger, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica (Charles Reutlinger,
-  1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A circa 1870 portrait of French statesman Louis-Antoine Garnier-Pagès (1803–1878). Record signed by Charles
+  Reutlinger Studio, now in the French National Library (Gallica), open via Wikimedia Commons, public domain.
+
+  The source station record states: Garnier-Pagès was a member of the Provisional Government in 1848, mayor of Paris, and
+  later a member of the Government of Defense (1870–1871); the photo was taken around 1870, taken by the Reutlinger Studio,
+  and belongs to the Image Archive of the National Library of France. In 1870, when the Second French Empire collapsed and
+  the Third French Repu'
+why_here_zh: 《Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gall》（Charles Reutlinger，1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica (Charles Reutlinger, 1870) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Garnier-Pages, Louis-Antoine, Reutlinger，Charles Reutlinger
+- 年代/地区：1870，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gall — Charles Reutlinger'
+- 'Date/region: 1870 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Garnier-Pages,_Louis-Antoine,_Reutlinger,_BNF_Gallica.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Garnier-Pages, Louis-Antoine, Reutling](https://photo19c.chenhua.net/photos/1870s/auto-33c1a05a-3ef6ce4b.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Garnier-Pages, Louis-Antoin
 
 ## English
 
-Dated around 1870 and attributed to Charles Reutlinger, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Garnier-Pages, Louis-Antoine, Reutlinger, BNF Gallica (Charles Reutlinger, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1870 portrait of French statesman Louis-Antoine Garnier-Pagès (1803–1878). Record signed by Charles Reutlinger Studio, now in the French National Library (Gallica), open via Wikimedia Commons, public domain.
+The source station record states: Garnier-Pagès was a member of the Provisional Government in 1848, mayor of Paris, and later a member of the Government of Defense (1870–1871); the photo was taken around 1870, taken by the Reutlinger Studio, and belongs to the Image Archive of the National Library of France. In 1870, when the Second French Empire collapsed and the Third French Republic was established, this portrait captured the pinnacle of an old man's political career: the Provisional Government, the Mayor of Paris, and the Government of National Defense. The three identities were connected to form the French political history from 1848 to 1871; this portrait captured the last few years of his political career. Reutlinger's portrait grammar was standard for the era: frontal, calm, evenly lit.
+When looking at this photo, first look at the face and posture: Garnier-Pagès was nearly seventy years old in 1870, and the photo records the face of a political elder; then look at the clothes and background - every element of the portrait is a statement of identity.

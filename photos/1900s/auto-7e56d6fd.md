@@ -83,13 +83,42 @@ note: '一张约 1900 年的照片：罗切斯特光学公司（Rochester Optica
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Camera Tripod by Rochester Optical Co》，作者或署名为Rochester Optical Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Camera Tripod by Rochester Optical Co (Rochester Optical Co, c. 1900) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph circa 1900 of a wooden camera tripod made by the Rochester Optical Co. Wooden body with metal
+  stand and felt-covered platform. From the collection of the Missouri History Museum. Public domain via Wikimedia Commons.
+  Rochester Optical Company is a long-established optical instrument manufacturer in Rochester, New York, directly related
+  to the rise of the American photographic equipment industry at the turn of the century.
+
+  A tripod was a standard feature of early photography: in the wet and dry plate eras, exposure times were long and handheld
+  shooting was almost impossible. The cam'
+why_here_zh: 《Camera Tripod by Rochester Optical Co》（Rochester Optical Co，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Camera Tripod by Rochester Optical Co，Rochester Optical Co
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Camera Tripod by Rochester Optical Co — Rochester Optical Co'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Camera_Tripod_by_Rochester_Optical_Co.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Camera Tripod by Rochester Optical Co](https://photo20c.chenhua.net/photos/1900s/auto-7e56d6fd-8e9e82b3.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Camera Tripod by Rochester 
 
 ## English
 
-Camera Tripod by Rochester Optical Co (Rochester Optical Co, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Camera Tripod by Rochester Optical Co (Rochester Optical Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1900 of a wooden camera tripod made by the Rochester Optical Co. Wooden body with metal stand and felt-covered platform. From the collection of the Missouri History Museum. Public domain via Wikimedia Commons. Rochester Optical Company is a long-established optical instrument manufacturer in Rochester, New York, directly related to the rise of the American photographic equipment industry at the turn of the century.
+A tripod was a standard feature of early photography: in the wet and dry plate eras, exposure times were long and handheld shooting was almost impossible. The camera had to be firmly mounted on a tripod; a felt-covered platform was used to support the camera body and adjust the angle. The object itself is physical evidence of the history of photography - a time before the lens, when photography was a craft that required a stand, a darkroom and patience.
+The Missouri Museum of History is known for its collection of local industrial and life history artifacts, and this tripod is included in the collection as an example of photographic equipment. Public domain means that the image can be freely cited.
+When looking at this photo, first look at the way the wooden legs are combined with the metal parts, and then think about the entire process chain behind an object: Rochester's optical industry started with this kind of basic equipment.

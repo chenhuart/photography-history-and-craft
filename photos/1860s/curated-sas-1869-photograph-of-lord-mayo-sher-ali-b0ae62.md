@@ -154,6 +154,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Unknown photographer
+  date_original: '1869-03-27'
+  source_year: 1869
+  license: Public domain
+  object_name: Photograph of Lord Mayo, Sher Ali Khan, Sikh rulers, and British colonial officials at the Umballa State Durbar,
+    March 1869
+  description: Photograph of Lord Mayo, Sher Ali Khan, Sikh rulers, and British colonial officials at the Umballa State Durbar
+    [Ambala Darbar], March 1869. Also photographed standing to the left are the rulers [Punjab chiefs] of Kalsia (?), Malerkotla,
+    Ka
 ---
 
 ## 中文

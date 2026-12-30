@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be》，作者或署名为Lewis
   Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1908 and attributed to Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where
-  will her good looks be in 10 yea uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good
-  looks be (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'Documentary photo of a spinner at the Vivian Cotton Mills in Cherryville, North Carolina, November 10, 1908,
+  Detroit Publishing Company Archives, National Archives, NARA 523111. Record attributed to Lewis Hine, image leader of the
+  U.S. child labor movement. Open domain via Wikimedia Commons.
+
+  The source website record retains the accompanying text: "She has been working for two years. Where will her beauty be in
+  ten years?" - Heine photographed child labor in factories for the National Committee on Child Labor, letting the camera
+  ask questions for the silent workers. At the turn of the century,'
+why_here_zh: 《Spinner in Vivian Cotton Mills. Been at it 2 years》（Lewis Hine，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her goo (Lewis Hine, 1908) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Spinner in Vivian Cotton Mills. Been at ，Lewis Hine
+- 年代/地区：1908，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Spinner in Vivian Cotton Mills. Been at it 2 years — Lewis Hine'
+- 'Date/region: 1908 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville,_N.C._-_NARA_-_523111.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Spinner in Vivian Cotton Mills. Been a](https://photo20c.chenhua.net/photos/1900s/auto-1ee48dde-05a2144d.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the transregional contexts sequence, Spinner in Vivian Cotton Mi
 
 ## English
 
-Dated around 1908 and attributed to Lewis Hine, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be in 10 yea uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Spinner in Vivian Cotton Mills. Been at it 2 years. Where will her good looks be (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Documentary photo of a spinner at the Vivian Cotton Mills in Cherryville, North Carolina, November 10, 1908, Detroit Publishing Company Archives, National Archives, NARA 523111. Record attributed to Lewis Hine, image leader of the U.S. child labor movement. Open domain via Wikimedia Commons.
+The source website record retains the accompanying text: "She has been working for two years. Where will her beauty be in ten years?" - Heine photographed child labor in factories for the National Committee on Child Labor, letting the camera ask questions for the silent workers. At the turn of the century, southern cotton mills employed a large number of young men and women as workers, and it was common to stand at the machines for long periods of time; Hine's images directly promoted relevant legislation. This photo therefore belongs to "evidence photography": the image is the means, and the change is the end.
+When looking at this photo, first look at the age and work position of the characters - the standing posture in front of the textile machine and the work on their hands; then think about the title and ask the question: Photography at that time was not an aesthetic, but a testimony.

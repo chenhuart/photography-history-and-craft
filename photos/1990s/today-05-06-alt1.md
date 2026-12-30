@@ -47,12 +47,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: f09db8e28a0f016608742fb0f1dbb6ee6923dbf6a30a34b2657e7b0a4b0cab11
 description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 1》，作者或署名为作者不详（源站未著录），年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1994 by the attributed maker, 英法海底隧道 · 影像 1 belongs to the visual tradition of the world and
-  is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-05-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 英法海底隧道 · 影像 1 (the attributed maker, 1994) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This is a historical image related to the theme of "Channel Tunnel" on May 6, 1994. The image itself predates the theme
+  by a hundred years: from the file name, it is inferred that it is a 19th-century "Channel Tunnel Coach Service" plan - the
+  author of the record is unknown (the source site is not recorded), the source is Wikimedia Commons, public domain.
+
+  The topic is about the Channel Tunnel, opened in 1994: 50.5 kilometers long, connecting Folkestone and Coquel'
+why_here_zh: 《英法海底隧道 · 影像 1》（作者不详（源站未著录），1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 英法海底隧道 · 影像 1 (作者不详（源站未著录）, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：英法海底隧道 · 影像 1，作者不详（源站未著录）
+- 年代/地区：1994-05-06，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 英法海底隧道 · 影像 1 — 作者不详（源站未著录）'
+- 'Date/region: 1994-05-06 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:AlbertMathieuFavierPlanOfCoachServiceThroughtTheChanneltunnel.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -65,6 +94,7 @@ why_here_en: In the the world sequence, 英法海底隧道 · 影像 1 (the attr
 
 ## English
 
-Created around 1994 by the attributed maker, 英法海底隧道 · 影像 1 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the the world sequence, 英法海底隧道 · 影像 1 (the attributed maker, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a historical image related to the theme of "Channel Tunnel" on May 6, 1994. The image itself predates the theme by a hundred years: from the file name, it is inferred that it is a 19th-century "Channel Tunnel Coach Service" plan - the author of the record is unknown (the source site is not recorded), the source is Wikimedia Commons, public domain.
+The topic is about the Channel Tunnel, opened in 1994: 50.5 kilometers long, connecting Folkestone and Coquelles. As early as the 19th century, engineers proposed the idea of ​​a tunnel across the English Channel. Judging from the file name, this plan drawing recorded the idea of ​​a "Channel Tunnel + Passenger Bus Service" at that time. Judging from the source file name, the main body of the picture is the layout and lines of the plan.
+The relationship between the two is "two eras of the same concept": the theme is the project completed in 1994, and the image is the envisioned drawings from a hundred years ago. When looking at this picture, first look for the line direction on the drawing, and then think about the numbers in the theme - there is an entire generation of engineering technology progress between the ideas of the 19th century and the reality of the late 20th century. (Record signatures and permissions are subject to the source website. There may be discrepancies between the image content and the inference. Please refer to the screen when viewing.)

@@ -88,14 +88,42 @@ note: '一张约 1900 年的纪实照片：洛杉矶 South Gate Masonic Temple �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Exterior view of the South Gate Masonic Temple building and the grocery store oc》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Exterior view of the South Gate Masonic Temple building and the grocery store occupying th (the attributed
-  maker, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Exterior view of the South Gate Masonic Temple building and the grocery store
-  oc (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1900, of the exterior of the South Gate Masonic Temple building in Los Angeles,
+  with a general store on the ground floor. Record attribution unknown, Source: Wikimedia Commons, Public Domain, accession
+  number CHS-5287.
+
+  The source station records explain the content: the appearance of the Masonic Temple building, with a grocery store on the
+  ground floor facing the street. This kind of architectural mixture of "upper-level societies and lower-level commerce" was
+  a common form in small American cities at the end of the 19th century: the Masons were an important fraterna'
+why_here_zh: 《Exterior view of the South Gate Masonic Temple bui》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Exterior view of the South Gate Masonic Temple building and the grocer (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Exterior view of the South Gate Masonic ，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Exterior view of the South Gate Masonic Temple bui — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_South_Gate_Masonic_Temple_building_and_the_grocery_store_occupying_the_bottom_floor,_Los_Angeles,_ca.1900_(CHS-5287).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Exterior view of the South Gate Masoni](https://photo20c.chenhua.net/photos/1900s/auto-b1ce93ca-79c2b133.jpg)
@@ -106,6 +134,5 @@ why_here_en: In the North America sequence, Exterior view of the South Gate Maso
 
 ## English
 
-Exterior view of the South Gate Masonic Temple building and the grocery store occupying th (the attributed maker, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Exterior view of the South Gate Masonic Temple building and the grocery store oc (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of the exterior of the South Gate Masonic Temple building in Los Angeles, with a general store on the ground floor. Record attribution unknown, Source: Wikimedia Commons, Public Domain, accession number CHS-5287.
+The source station records explain the content: the appearance of the Masonic Temple building, with a grocery store on the ground floor facing the street. This kind of architectural mixture of "upper-level societies and lower-level commerce" was a common form in small American cities at the end of the 19th century: the Masons were an important fraternal organization at the time, the temple building was the architectural expression of the society's image, and the lower-level commerce allowed the building to blend into street life. When looking at this photo, first look for the relationship between the building's facade and the shops on the ground floor, and then pay attention to the signboard and facade - the solemnity of the community and the pyrotechnics of business coexist in the same building. Masonic temples were important social and philanthropic centers in small-town America at the end of the 19th century, and renting out commercial space on the ground floor was a common financial arrangement. Such architectural images are daily materials for interpreting American corporate society and street economy. The general store on the ground floor of the building integrates this Masonic temple into the daily life of the street: upstairs is the solemn space of the society, and downstairs is the sound of buying and selling. This mixed use was the norm in the architectural economy of small-town America in the late 19th century, and the photograph leaves a frame of this norm.

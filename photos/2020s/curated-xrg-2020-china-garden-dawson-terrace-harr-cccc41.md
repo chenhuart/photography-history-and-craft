@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mtaylor848
+  date_original: '2020-02-15 14:09:17'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: China Garden, Dawson Terrace, Harrogate (15th February 2020)
+  description: China Garden, Dawson Terrace, Harrogate, North Yorkshire. Taken on the afternoon of Saturday the 15th of February
+    2020.
 ---
 
 ## 中文

@@ -67,14 +67,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a1fbed11daa51cf944d35e44e9dcfa732ccd57d70c8bfcf6b819b6c1ebd94e2c
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《萨蒂的手稿笔记》，作者或署名为Satie, Erik (1866-1925). Compositeur，年代著录为1924 date QS:P571,+1924-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg by Satie, Erik (1866-1925).
-  Compositeur (c. 1924) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1924 date QS:P571,+1924-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).j (Satie,
-  Erik (1866-1925). Compositeur, 1924) serves as a photography example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photograph of Erik Satie''s 1924 manuscript notes and plans for the play Relâche: signed Erik Satie (1866–1925),
+  in the Digital Collections of the Bibliotheque Nationale de France (btv1b108791600 Page 10 of 13), from Wikimedia Commons,
+  public domain. The screen shows a manuscript page: the juxtaposition of handwriting, annotations and plans - "Relâche" is
+  a Dada drama written by Satie and Jean Cocteau. The manuscript contains rehearsal arrangements, stage plans and modification
+  instructions; the composer''s rehearsal notes show that the recording method of review has existed since ancient time'
+why_here_zh: 《萨蒂的手稿笔记》（Satie, Erik (1866-1925). Com，1924 date QS:P571,+1924-00-00T00:00:00Z/9）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (1 (Satie, Erik (1866-1925). Compositeu,
+  1924 date QS:P571,+1924-00-00T00:00:00Z/9) adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：萨蒂的手稿笔记，Satie, Erik (1866-1925). Compo
+- 年代/地区：1924 date QS:P571,+1924-00-00T00:00:00Z/9，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Notes et plans pour Relâche (manuscrit autographe) — Satie, Erik (1866-1925). Compositeu'
+- 'Date/region: 1924 date QS:P571,+1924-00-00T00:00:00Z/9 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Notes_et_plans_pour_Rel%C3%A2che_(manuscrit_autographe)_-_btv1b108791600_(10_of_13).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1924 date QS:P571,+1924-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the Europe sequence, Notes et plans pour Relâche (manuscrit aut
 
 ## English
 
-Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).jpg by Satie, Erik (1866-1925). Compositeur (c. 1924) is a photography work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Notes et plans pour Relâche (manuscrit autographe) - btv1b108791600 (10 of 13).j (Satie, Erik (1866-1925). Compositeur, 1924) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Erik Satie's 1924 manuscript notes and plans for the play Relâche: signed Erik Satie (1866–1925), in the Digital Collections of the Bibliotheque Nationale de France (btv1b108791600 Page 10 of 13), from Wikimedia Commons, public domain. The screen shows a manuscript page: the juxtaposition of handwriting, annotations and plans - "Relâche" is a Dada drama written by Satie and Jean Cocteau. The manuscript contains rehearsal arrangements, stage plans and modification instructions; the composer's rehearsal notes show that the recording method of review has existed since ancient times: ideas are overturned, rewritten and overturned again on paper, and the manuscript is a live broadcast of thinking. Review is the ladder of progress: the corrections and annotations in the sketchbook, the planning and overturning in the manuscript are all records of "what was thought at the time" - the painter's notes and the composer's manuscript prove that creation is not formed in one go, but is the result of repeated revisions.
+First look for the corrections on this page of the manuscript: where has been crossed out and rewritten - the modifications are the nodes of thinking; then look at the annotations on the margin - planning and improvisation coexist.

@@ -48,6 +48,9 @@ chapters:
     caption: 达文特里 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 66
+quality_reviewed: '2026-12-30'
 ---
 
 达文特里（Daventry，/ˈdævəntri/）是位于英格兰北安普敦郡的一座城市。据2011年人口普查，达文特里有人口25,026人。整个达文特里区则有人口77,843人。 Greenall, R.L. (1999). Daventry Past. Chichester, West Sussex: Phillimore & Co. ISBN 1-86077-108-4.

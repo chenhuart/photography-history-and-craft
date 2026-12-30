@@ -83,13 +83,42 @@ note: '一帧 1961 年 9 月的航天影像：水星太空舱的水上离舱训�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256)》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) by NASA (c. 1961) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA, 1961) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A spaceflight image from September 1961: Mercury space capsule''s water evacuation training. The source record
+  attributes it to the water recovery process at the end of the "Mercury-Atlas 4" (MA-4) mission, number s61-03256, cataloged
+  by Johnson Space Center, NASA work, public domain.
+
+  The astronauts of the Mercury Project were mostly selected from naval pilots. Water splashdown and escape from the cabin
+  are therefore compulsory courses: the capsule floats on the water, and the astronauts have to untie the restraints, push
+  out the hatch, and complete the action of abandoning the ship. "Survival'
+why_here_zh: 《MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256》（NASA，1961）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA, 1961) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：MERCURY CAPSULE - WATER EGRESS TRAINING ，NASA
+- 年代/地区：1961，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256 — NASA'
+- 'Date/region: 1961 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_(s61-03256).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![MERCURY CAPSULE - WATER EGRESS TRAININ](https://photo20c.chenhua.net/photos/1960s/auto-f50ae1d5-f1daf1d5.jpg)
@@ -103,6 +132,7 @@ why_here_en: In the transregional contexts sequence, MERCURY CAPSULE - WATER EGR
 
 ## English
 
-MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) by NASA (c. 1961) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256) (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from September 1961: Mercury space capsule's water evacuation training. The source record attributes it to the water recovery process at the end of the "Mercury-Atlas 4" (MA-4) mission, number s61-03256, cataloged by Johnson Space Center, NASA work, public domain.
+The astronauts of the Mercury Project were mostly selected from naval pilots. Water splashdown and escape from the cabin are therefore compulsory courses: the capsule floats on the water, and the astronauts have to untie the restraints, push out the hatch, and complete the action of abandoning the ship. "Survival at sea" in the space age is not as romantic as in the movies, and it all relies on repeated rehearsals to become muscle memory. In the photo, you can also see the antenna protruding from the roof of the cabin, which is used to communicate with recovery ships and rescue forces.
+When looking at this image, first look for the antenna, and then think about what it is connected to: a communication link from the space capsule to the sea surface. In the early days of aerospace, photography and recycling were always a pair.
+Supplement: In the picture, the cabin is floating on the water, the astronauts are leaving the cabin, and the antenna on the roof of the cabin is extended; frame number s61-03256, from the Johnson Space Center archives.

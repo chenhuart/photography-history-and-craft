@@ -82,13 +82,42 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的彩色印刷文献《The theatre, interior, Monte Carlo, Riviera》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection,
-  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A Photochrom print circa 1890-1900: Interior of the Monte Carlo Theater. The record is from the Photochrom
+  print collection, collected by the Library of Congress, No. LCCN2001699315, open to the public domain through Wikimedia
+  Commons; the source site only contains this sentence, no further description.
+
+  Monte Carlo was transformed from a gambling waste city into the entertainment capital of the Southern French Riviera in
+  the 1860s by Prince Carlo III: the Opera House (Salle Garnier, designed by Garnier, completed in 1878) opened in 1879. The
+  Opera House, casinos and hotels formed the financial'
+why_here_zh: 《The theatre, interior, Monte Carlo, Riviera》（Photochrom Print Collection，1890）为跨地域序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The theatre, interior, Monte Carlo, Rivi，Photochrom Print Collection
+- 年代/地区：1890，跨地域
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The theatre, interior, Monte Carlo, Riviera — Photochrom Print Collection'
+- 'Date/region: 1890 — 跨地域'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_theatre,_interior,_Monte_Carlo,_Riviera-LCCN2001699315.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色印刷 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The theatre, interior, Monte Carlo, Ri](https://photo19c.chenhua.net/photos/1890s/auto-68a7e90a-c25a2fbf.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, The theatre, interior, Mont
 
 ## English
 
-Dated around 1890 and attributed to Photochrom Print Collection, The theatre, interior, Monte Carlo, Riviera uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, The theatre, interior, Monte Carlo, Riviera (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Photochrom print circa 1890-1900: Interior of the Monte Carlo Theater. The record is from the Photochrom print collection, collected by the Library of Congress, No. LCCN2001699315, open to the public domain through Wikimedia Commons; the source site only contains this sentence, no further description.
+Monte Carlo was transformed from a gambling waste city into the entertainment capital of the Southern French Riviera in the 1860s by Prince Carlo III: the Opera House (Salle Garnier, designed by Garnier, completed in 1878) opened in 1879. The Opera House, casinos and hotels formed the financial backbone of the principality - attracting European aristocrats with tax exemptions, and the entertainment industry became a national business. Photochrom marketed the interior of Monte Carlo's Opera House in color prints in the 1890s. The golden boxes, velvets and chandeliers were the specialty of overprinting; this frame is therefore an image archive of "luxury travel".
+When looking at this print, first look for the arrangement of the boxes: the level of the boxes in the opera house is the social level; then look at the color of the chandeliers and mirrors - whether the metallic color overprint of Photochrom is in place; finally, look for the audience or the empty venue - an empty theater tests the painter's sense of space, and also shows that this is a photo taken for "architecture" rather than "performance".

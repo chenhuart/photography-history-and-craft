@@ -55,12 +55,42 @@ event_group_size: 18
 event_audit_review_status: ai_heuristic
 image_sha256: a202375347b12b3c7af6811bb2bf7869130a22050a2699f7f57d27c6f0b5c553
 description_zh: 本页是一件收录于世界图像序列的摄影文献《得克萨斯农工大学 · 影像 5》，作者或署名为Agencia de Noticias ANDES，年代著录为1999-11-18。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1999 and attributed to Agencia de Noticias ANDES, 得克萨斯农工大学 · 影像 5 uses photography to address
-  selected themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its
-  composition and surface with related works from the same region and period.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1999-11-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999) serves as a photography example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to "Texas A&M University". Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This picture is not directly related to the theme of "Texas A&M University" on 1999-11-18: Judging from the file name, it
+  is a portrait of Martin Torrijos, President of Panama (b. 1949, in office from 2004 to 2009). Attribution of record to Agencia
+  de Noticias ANDES, sourced from Wikimedia Commons, licensed under CC BY-SA 2.0.
+
+  It belongs to the occasion image of Latin American politicians: follow-up affairs and regional diplomacy in promoting the
+  transfer of'
+why_here_zh: 《得克萨斯农工大学 · 影像 5》（Agencia de Noticias ANDES，1999-11-18）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999-11-18) adds a 摄影 sample to the 世界 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：得克萨斯农工大学 · 影像 5，Agencia de Noticias ANDES
+- 年代/地区：1999-11-18，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 得克萨斯农工大学 · 影像 5 — Agencia de Noticias ANDES'
+- 'Date/region: 1999-11-18 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Martín_Torrijos.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1999-11-18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -79,6 +109,11 @@ why_here_en: In the the world sequence, 得克萨斯农工大学 · 影像 5 (Ag
 
 ## English
 
-Dated around 1999 and attributed to Agencia de Noticias ANDES, 得克萨斯农工大学 · 影像 5 uses photography to address selected themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+Historical images related to "Texas A&M University". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This picture is not directly related to the theme of "Texas A&M University" on 1999-11-18: Judging from the file name, it is a portrait of Martin Torrijos, President of Panama (b. 1949, in office from 2004 to 2009). Attribution of record to Agencia de Noticias ANDES, sourced from Wikimedia Commons, licensed under CC BY-SA 2.0.
+It belongs to the occasion image of Latin American politicians: follow-up affairs and regional diplomacy in promoting the transfer of sovereignty of the Panama Canal during Torrijos's term. The relationship between the image and the subject can only be marked as "contemporaneous background image": the subject anchor is the event at Texas A&M University on November 18, 1999, and the image is a record of people in the political context of Latin America - both are in the world context at the turn of the century, but have no direct connection, and are presented as related background images retrieved.
+When looking at this picture, I first thought about the accident of searching: a portrait of a Panamanian president was classified as a theme of an agricultural and industrial university in the United States. Archives often have such juxtapositions. It is more honest to discern the context when reading the picture than to rush to establish a connection.
+This is a historical image related to the theme "Texas A&M University" on November 18, 1999. The image itself is not a campus photo from 1999, but a portrait: as the file name infers, it is of Martín Torrijos, the former president of Panama. Attribution of record Agencia de Noticias ANDES, source Wikimedia Commons, open under CC BY-SA 2.0.
+Torijos' relationship with Texas A&M University is "alumni": he studied at A&M University (agriculture or related fields); this portrait is a political record of A&M alumni. The relationship between the image and the theme is in "Alumni of the same university": the theme anchor records the agricultural and industrial theme of 1999-11-18. The image is the record of alumni (political figures) - the connection between the university and public affairs.
 
-In the the world sequence, 得克萨斯农工大学 · 影像 5 (Agencia de Noticias ANDES, 1999) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Looking at this picture, first look for the composition of the portrait: the formal image of the political figure; then think about the alumni network: the connection between A&M University education and Latin American politics.

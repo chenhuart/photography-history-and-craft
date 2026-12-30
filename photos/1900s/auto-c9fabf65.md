@@ -76,12 +76,42 @@ note: '一张 1900 年的纪实照片：圣彼得斯堡的 Sennaya 广场（Senn
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Sennaia-1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Sennaia-1900 belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sennaia-1900 (the attributed maker, 1900) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1900: Sennaya Square in St. Petersburg. Record attributed to unknown author, public
+  domain via Wikimedia Commons; taken in 1900.
+
+  The source station description is brief: Sennaya Square in St. Petersburg, 1900. Sennaya Square is one of the old city centers
+  of St. Petersburg. It was surrounded by Haymarket and densely populated areas at the end of the 19th century. Most of the
+  images of Russian cities at the turn of the century were taken by professional photographers and used for photo albums and
+  postcards. When looking at this photo, first notice the openness of the sq'
+why_here_zh: 《Sennaia-1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sennaia-1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sennaia-1900，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sennaia-1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sennaia-1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sennaia-1900](https://photo20c.chenhua.net/photos/1900s/auto-c9fabf65-87a4b84d.jpg)
@@ -92,6 +122,5 @@ why_here_en: In the transregional contexts sequence, Sennaia-1900 (the attribute
 
 ## English
 
-Created around 1900 by the attributed maker, Sennaia-1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Sennaia-1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Sennaya Square in St. Petersburg. Record attributed to unknown author, public domain via Wikimedia Commons; taken in 1900.
+The source station description is brief: Sennaya Square in St. Petersburg, 1900. Sennaya Square is one of the old city centers of St. Petersburg. It was surrounded by Haymarket and densely populated areas at the end of the 19th century. Most of the images of Russian cities at the turn of the century were taken by professional photographers and used for photo albums and postcards. When looking at this photo, first notice the openness of the square and the surrounding buildings, and then look for the distribution of pedestrians and carriages - the daily appearance of the central square of the imperial capital at the turn of the century. The area around Sennaya Square was a Haymarket and handicraft area at the end of the 19th century, with a mixed flow of people. Most of the images of St. Petersburg at the turn of the century were taken by professional photographers and used for albums and postcards. They are common materials for studying the appearance of the imperial capital. The central square of St. Petersburg was a showcase of imperial power at the turn of the century: building facades, square paving and people flow together formed the image of the capital. Such photos were distributed in albums and postcards and were commonly used images to study the appearance of cities in late Tsarist Russia.

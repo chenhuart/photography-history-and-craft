@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 15 February 2023, 15:04
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Dülmen, Jüdischer Friedhof -- 2023 -- 6451 (bw)
+  description: Jewish cemetery in Dülmen , North Rhine-Westphalia , Germany In Dülmen, the old Jewish cemetery was located
+    at Lüdinghausen Gate – a burial site that had been used by Jewish community members since the early 17th century and existed
+    until 1
 ---
 
 ## 中文

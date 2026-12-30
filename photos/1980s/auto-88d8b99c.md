@@ -81,12 +81,42 @@ note: '一帧 1981 年 4 月 12 日的航天影像：「哥伦比亚号」STS-1 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle Columbia launching edit》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1981 by NASA, Space Shuttle Columbia launching edit belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Space Shuttle Columbia launching edit (NASA, 1981) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image from April 12, 1981: a post-processed version of the Columbia STS-1 launch. The
+  source record states that this is a digital modification of the original image, with only noise reduction. The modifier
+  is Wikimedia Commons user Fir0002. The original image is also archived, NASA, and public domain.
+
+  The value of this image lies in the "archive chain": the agency''s original negative, the community scanned version, and
+  the volunteer noise-reduced version—a launch photo from 1981 has been organized layer by layer in the digital age. Noise
+  reduction is not tampering. The pre'
+why_here_zh: 《Space Shuttle Columbia launching edit》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Space Shuttle Columbia launching edit (NASA, 1981) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Space Shuttle Columbia launching edit，NASA
+- 年代/地区：1981，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Space Shuttle Columbia launching edit — NASA'
+- 'Date/region: 1981 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching_edit.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Space Shuttle Columbia launching edit](https://photo20c.chenhua.net/photos/1980s/auto-88d8b99c-8ebcccc7.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Space Shuttle Columbia laun
 
 ## English
 
-Created around 1981 by NASA, Space Shuttle Columbia launching edit belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Space Shuttle Columbia launching edit (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image from April 12, 1981: a post-processed version of the Columbia STS-1 launch. The source record states that this is a digital modification of the original image, with only noise reduction. The modifier is Wikimedia Commons user Fir0002. The original image is also archived, NASA, and public domain.
+The value of this image lies in the "archive chain": the agency's original negative, the community scanned version, and the volunteer noise-reduced version—a launch photo from 1981 has been organized layer by layer in the digital age. Noise reduction is not tampering. The premise is that the modification is public and the original can be checked. This is exactly the rule of the shared resource platform: each version is marked coming from where.
+When looking at this image, first think about the series of versions behind it: at the same moment, from film to pixels, it has been repeatedly retouched by generations of people - the second life of old photos often starts with "noise reduction."
+Supplement: The smoke and flames at the moment of launch are clear in the picture, which is a noise-reduced version of the original image. The original version is saved in the NASA archives. The two versions can be compared and viewed, and the modifications are open and transparent.

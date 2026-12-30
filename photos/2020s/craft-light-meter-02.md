@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f005479bda56ff99f40fe99314e52f547a65017390862df6f41738cfecf447f4
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《世光 Speedmaster L-858D》，作者或署名为DYVER，年代著录为2024-08-23 12:35:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2024 by DYVER, Sekonic Speedmaster L-858D.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-08-23 12:35:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sekonic Speedmaster L-858D.jpg (DYVER, 2024) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken at noon on August 23, 2024: Sekonic Speedmaster L-858D flagship light meter, recorded signed
+  DYVER, licensed under CC BY-SA 4.0; the title of the source site is "Sekonic Speedmaster L-858D".
+
+  The reading of the original note is "the reading center of studio lighting": the incident and reflection dual modes, spot
+  measurement and flash ratio are all covered by one table. The light meter is an external eye for exposure: the incident
+  type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot
+  measurement allows you to read'
+why_here_zh: 《世光 Speedmaster L-858D》（DYVER，2024-08-23 12:35:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sekonic Speedmaster L-858D.jpg (DYVER, 2024-08-23 12:35:02) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：世光 Speedmaster L-858D，DYVER
+- 年代/地区：2024-08-23 12:35:02，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sekonic Speedmaster L-858D.jpg — DYVER'
+- 'Date/region: 2024-08-23 12:35:02 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sekonic_Speedmaster_L-858D.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-08-23 12:35:02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Sekonic Speedmaster L-858D.
 
 ## English
 
-Created around 2024 by DYVER, Sekonic Speedmaster L-858D.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Sekonic Speedmaster L-858D.jpg (DYVER, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken at noon on August 23, 2024: Sekonic Speedmaster L-858D flagship light meter, recorded signed DYVER, licensed under CC BY-SA 4.0; the title of the source site is "Sekonic Speedmaster L-858D".
+The reading of the original note is "the reading center of studio lighting": the incident and reflection dual modes, spot measurement and flash ratio are all covered by one table. The light meter is an external eye for exposure: the incident type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot measurement allows you to read a small area of ​​the screen - in dark scenes and backlights, a light meter is more stable than body metering.
+When looking at this watch, we first divide it into incident reflection: the incident cover reads the light that shines on the subject, and the reflective window reads the light that bounces back from the subject—incident is used for dark scenes, and spot measurement is used for backlighting. One watch and two modes are its value; the flagship positioning of the Speedmaster series is to integrate the ratio of incident, reflection, spot measurement, and flash into one watch—the reading center of the studio lighting is supported by this all-round form.
+The front of the watch body faces the lens, and the white incident cover and watch body scales are clearly visible - the all-round form of the Speedmaster series flagship can be read from this watch body.

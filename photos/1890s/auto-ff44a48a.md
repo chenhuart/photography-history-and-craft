@@ -86,14 +86,42 @@ note: '一张约 1897 至 1900 年的纪实照片：「Cowboys on horseback at a
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20》，作者或署名为Clendenen，年代著录为1897。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1897 by Clendenen, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900
-  (CHS-2019) belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20
-  (Clendenen, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo from about 1897 to 1900: “Cowboys on horseback at a northern California cattle ranch.”
+  Record attributed Clendenen, available via Wikimedia Commons, in the public domain. The source record states: The picture
+  shows eleven cowboys on horses (two of them are not riding), with ranch buildings behind them, and a tall deciduous tree
+  facing two men riding with one of them; collection number CHS-2019.
+
+  At the end of the 19th century, California ranches operated both cattle and sheep. The daily routine of cowboys consisted
+  of grazing, driving and inspecting; group photos were a comm'
+why_here_zh: 《Cowboys on horseback at a northern California catt》（Clendenen，1897）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cowboys on horseback at a northern California cattle ranch, ca.1897-19 (Clendenen, 1897) adds a 纪实照片 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Cowboys on horseback at a northern Calif，Clendenen
+- 年代/地区：1897，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Cowboys on horseback at a northern California catt — Clendenen'
+- 'Date/region: 1897 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Cowboys_on_horseback_at_a_northern_California_cattle_ranch,_ca.1897-1900_(CHS-2019).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1897, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1897，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Cowboys on horseback at a northern Cal](https://photo19c.chenhua.net/photos/1890s/auto-ff44a48a-72d7d87f.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the North America sequence, Cowboys on horseback at a northern C
 
 ## English
 
-Created around 1897 by Clendenen, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-2019) belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Cowboys on horseback at a northern California cattle ranch, ca.1897-1900 (CHS-20 (Clendenen, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1897 to 1900: “Cowboys on horseback at a northern California cattle ranch.” Record attributed Clendenen, available via Wikimedia Commons, in the public domain. The source record states: The picture shows eleven cowboys on horses (two of them are not riding), with ranch buildings behind them, and a tall deciduous tree facing two men riding with one of them; collection number CHS-2019.
+At the end of the 19th century, California ranches operated both cattle and sheep. The daily routine of cowboys consisted of grazing, driving and inspecting; group photos were a common form of ranch images - people and horses were in the same frame, which was both a record and a team photo. Most of these photos come from local photographers or ranch-owned cameras and enter local historical collections (CHS number means local historical archives).
+When looking at this photo, first count the people and horses: how the eleven riders are grouped, where the trees are, and where the houses are - the position where the group photo is taken shows the order of the ranch organization; this photo is the image roster of that order. ——There is no text description in the group photo, but the picture itself has explained the number of people, horses and venue: this is the entire amount of information in the ranch team photo.

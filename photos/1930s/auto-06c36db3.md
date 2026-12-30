@@ -81,13 +81,43 @@ note: '一张 1933 年的纪实照片：金门大桥在 Fort Point 上空的早�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Early construction of the Golden Gate Bridge over Fort Point》，作者或署名为US Army，年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1933 by US Army, Early construction of the Golden Gate Bridge over Fort Point belongs to the
-  visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1933，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A 1933 documentary photo of early construction of the Golden Gate Bridge over Fort Point. The image is from
+  the U.S. Army records system and was recorded in San Francisco. Open domain via Wikimedia Commons.
+
+  The footage records the early stages of bridge construction: the bridge structure is in the same frame as Fort Point, and
+  the construction facilities and the bay constitute the scene; this perspective juxtaposes two projects - the Civil War-era
+  fort and the most avant-garde bridge project of the time, facing each other across the water in the camera.
+
+  In the early days of the bridge''s constr'
+why_here_zh: 《Early construction of the Golden Gate Bridge over 》（US Army，1933）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Early construction of the Golden Gate Br，US Army
+- 年代/地区：1933，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Early construction of the Golden Gate Bridge over  — US Army'
+- 'Date/region: 1933 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Early_construction_of_the_Golden_Gate_Bridge_over_Fort_Point.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1933, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1933，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Early construction of the Golden Gate Bridge over Fort Point](https://photo20c.chenhua.net/photos/1930s/auto-06c36db3-18a5138f.jpg)
@@ -102,6 +132,7 @@ why_here_en: In the North America sequence, Early construction of the Golden Gat
 
 ## English
 
-Created around 1933 by US Army, Early construction of the Golden Gate Bridge over Fort Point belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Early construction of the Golden Gate Bridge over Fort Point (US Army, 1933) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1933 documentary photo of early construction of the Golden Gate Bridge over Fort Point. The image is from the U.S. Army records system and was recorded in San Francisco. Open domain via Wikimedia Commons.
+The footage records the early stages of bridge construction: the bridge structure is in the same frame as Fort Point, and the construction facilities and the bay constitute the scene; this perspective juxtaposes two projects - the Civil War-era fort and the most avant-garde bridge project of the time, facing each other across the water in the camera.
+In the early days of the bridge's construction in 1933, construction progressed from both sides toward the center of the bay; Fort Point was the anti-blocking fortress of San Francisco Harbor, and its integrity was deliberately preserved as the bridge spanned it. The recording system of the military and engineering agencies gives this photo both engineering archival and location historical value.
+The picture also contains details of the water surface of the bay and the position of the construction ship: at the beginning of the construction in 1933, the work on the bridge tower foundation and steel cables had just begun, so the photo recorded the original form of the bridge. When looking at this photo, first look for the contrast between Fort Point’s vaults and bridge towers—the two engineering eras are juxtaposed in the same picture; the time difference in one photo is the most intuitive layer of the San Francisco Port.

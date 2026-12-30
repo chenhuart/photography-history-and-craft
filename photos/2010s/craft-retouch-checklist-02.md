@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 59f2b5a11c4e3d1148f2025e93573ed61a1b868c869553e10f37b104618b6a8e
 description_zh: '本页是一件收录于大洋洲图像序列的彩色照片文献《工作站前的研究员》，作者或署名为Flickr user ipasadelaide (artist: Jennie，年代著录为2013-11-04 15:25:48。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg by Flickr user ipasadelaide
-  (artist: Jennie Groom) (c. 2013) is a photographic print work in the regional visual tradition tradition of Oceania. The
-  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
-  the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件彩色照片样本，年代著录为2013-11-04 15:25:48，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Oceania sequence, Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation (Flickr
-  user ipasadelaide (artist: Jennie, 2013) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.'
+description_en: 'A photo of a researcher working at a Dell Precision T3500 workstation, taken on November 4, 2013, uploaded
+  by Flickr user ipasadelaide (artist Jennie Groom), licensed under CC BY 2.0.
+
+  The original note reads "process quality maintenance": a process where you stare at the screen for a long time and rely
+  on fixed sequences and lists to maintain quality. The researchers at the workstation are doing exactly this kind of long-term,
+  highly repetitive screen process - the same as quality inspection of image retouching: the order is fixed and the list is
+  passed item by item so that the quality will no'
+why_here_zh: 《工作站前的研究员》（Flickr user ipasadelaide (ar，2013-11-04 15:25:48）为大洋洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Scientist working with personal computer, 2013 (Dell Precision T3500 W (Flickr user ipasadelaide (artist: J,
+  2013-11-04 15:25:48) adds a 彩色照片 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：工作站前的研究员，Flickr user ipasadelaide (arti
+- 年代/地区：2013-11-04 15:25:48，大洋洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Scientist working with personal computer, 2013 (De — Flickr user ipasadelaide (artist: J'
+- 'Date/region: 2013-11-04 15:25:48 — 大洋洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Scientist_working_with_personal_computer,_2013_(Dell_Precision_T3500_Workstation).jpeg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 彩色照片 sample to the 大洋洲 sequence, dated 2013-11-04 15:25:48, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![工作站前的研究员](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg/1920px-Scientist_working_with_personal_computer%2C_2013_%28Dell_Precision_T3500_Workstation%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -94,6 +120,7 @@ why_here_en: 'In the Oceania sequence, Scientist working with personal computer,
 
 ## English
 
-Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation).jpeg by Flickr user ipasadelaide (artist: Jennie Groom) (c. 2013) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, Scientist working with personal computer, 2013 (Dell Precision T3500 Workstation (Flickr user ipasadelaide (artist: Jennie, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a researcher working at a Dell Precision T3500 workstation, taken on November 4, 2013, uploaded by Flickr user ipasadelaide (artist Jennie Groom), licensed under CC BY 2.0.
+The original note reads "process quality maintenance": a process where you stare at the screen for a long time and rely on fixed sequences and lists to maintain quality. The researchers at the workstation are doing exactly this kind of long-term, highly repetitive screen process - the same as quality inspection of image retouching: the order is fixed and the list is passed item by item so that the quality will not drift with fatigue. The Dell Precision T3500 recorded in the equipment was the mainstream workstation model at that time, and one could sit in front of the screen for several hours; this recorder comes from Oceania, which is where researchers work every day.
+Looking at this work photo, first look for evidence of "sequence": whether the operations on the screen follow fixed steps - the list is not a constraint, but changes quality from luck to process.
+The researcher stares at the screen with his hands resting on the input device. The body language of the long screen work is recorded, and the order and the discipline of the list have on-site correspondence.

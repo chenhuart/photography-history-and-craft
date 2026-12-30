@@ -81,13 +81,42 @@ note: '一张 1977 年的纪实照片：旅行者号金唱片的层压粘合工�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的纪实照片文献《Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o》，作者或署名为NASA，年代著录为1977。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o by NASA (c. 1977) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件纪实照片样本，年代著录为1977，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA,
-  1977) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1977 documentary photo of the laminating and bonding process for the Voyager Golden Record, dated August
+  31, 1977, from the Jet Propulsion Laboratory (JPL) Golden Record Production Archives, NASA Works, Public Domain.
+
+  The Golden Record is the "business card of humanity" that flew out of the solar system with the Voyager: a gold-plated copper
+  record that contains greetings, music and images from various earth cultures, and comes with a protective sleeve and playback
+  instructions. Laminating and bonding is a key process for laminating the record and the protective structure together -
+  the busi'
+why_here_zh: 《Voyager-golden-record-lamination-bonding-8-31-1977》（NASA，1977）为太空序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) adds a 纪实照片 sample to the 太空 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Voyager-golden-record-lamination-bonding，NASA
+- 年代/地区：1977，太空
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Voyager-golden-record-lamination-bonding-8-31-1977 — NASA'
+- 'Date/region: 1977 — 太空'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Voyager-golden-record-lamination-bonding-8-31-1977_30812615156_o.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 太空 sequence, dated 1977, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1977，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Voyager-golden-record-lamination-bondi](https://photo20c.chenhua.net/photos/1970s/auto-6cf249e6-75fbeff7.jpg)
@@ -101,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Voyager-golden-record-lamin
 
 ## English
 
-Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o by NASA (c. 1977) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Voyager-golden-record-lamination-bonding-8-31-1977 30812615156 o (NASA, 1977) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1977 documentary photo of the laminating and bonding process for the Voyager Golden Record, dated August 31, 1977, from the Jet Propulsion Laboratory (JPL) Golden Record Production Archives, NASA Works, Public Domain.
+The Golden Record is the "business card of humanity" that flew out of the solar system with the Voyager: a gold-plated copper record that contains greetings, music and images from various earth cultures, and comes with a protective sleeve and playback instructions. Laminating and bonding is a key process for laminating the record and the protective structure together - the business card must span the scale of 10,000 years, and the technology must first withstand the test of launch and deep space. These factory archival photos record how “tokens” are made.
+When looking at this photo, first look at the hands and equipment in the process: the furthest token of mankind begins with a bonding session in a workshop.
+Supplement: In the picture, the process table and equipment are surrounded, and hands are pressing the record and protective structure; the frame is from the JPL Golden Record Production Archives.

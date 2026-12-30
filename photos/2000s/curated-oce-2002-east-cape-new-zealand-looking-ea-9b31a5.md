@@ -140,6 +140,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: NASA
+  date_original: '2002-10-16 18:46:25'
+  source_year: 2002
+  license: Public domain
+  object_name: East Cape, New Zealand, looking east (STS112-E-5922)
+  description: View of the North Island of New Zealand from STS-112
 ---
 
 ## 中文

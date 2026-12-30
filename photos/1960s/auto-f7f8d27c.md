@@ -78,13 +78,42 @@ note: '一张 1960 年的纪实照片，源站著录只有一句「1960s Maranel
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1960s Maranello making cars》，作者或署名为作者不详（源站未著录），年代著录为1960。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 1960s Maranello making cars (the attributed maker, c. 1960) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1960，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 1960s Maranello making cars (the attributed maker, 1960) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1960, the source website records only one sentence: "1960s Maranello making cars":
+  the photo was taken of the Ferrari factory in Maranello, Italy, the production scene in the early 1960s. No author credited.
+  Source: Wikimedia Commons, public domain.
+
+  Maranello is where Ferrari is headquartered, and the 1960s were the decade when the brand moved from racing tracks to road
+  sports cars. These factory documentary photos do not have a grand composition, but show workshops, workstations and assembly
+  lines. Industrial history is rarely recorded through manifestos, but mostly a'
+why_here_zh: 《1960s Maranello making cars》（作者不详（源站未著录），1960）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1960s Maranello making cars (作者不详（源站未著录）, 1960) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1960s Maranello making cars，作者不详（源站未著录）
+- 年代/地区：1960，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1960s Maranello making cars — 作者不详（源站未著录）'
+- 'Date/region: 1960 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1960s_Maranello_making_cars.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1960, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1960，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1960s Maranello making cars](https://photo20c.chenhua.net/photos/1960s/auto-f7f8d27c-9f302524.jpg)
@@ -98,6 +127,7 @@ why_here_en: In the transregional contexts sequence, 1960s Maranello making cars
 
 ## English
 
-1960s Maranello making cars (the attributed maker, c. 1960) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 1960s Maranello making cars (the attributed maker, 1960) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1960, the source website records only one sentence: "1960s Maranello making cars": the photo was taken of the Ferrari factory in Maranello, Italy, the production scene in the early 1960s. No author credited. Source: Wikimedia Commons, public domain.
+Maranello is where Ferrari is headquartered, and the 1960s were the decade when the brand moved from racing tracks to road sports cars. These factory documentary photos do not have a grand composition, but show workshops, workstations and assembly lines. Industrial history is rarely recorded through manifestos, but mostly archived through unsigned everyday images. The value of archival photos with unknown authors lies in their "impersonality": they are not the work of a certain photographer, but a casual testimony of an era.
+When looking at this photo, let’s first look at the light and layout of the workshop: The lighting of the factory in the 1960s relied on skylights and natural light. The arrangement of workstations illustrates the way production was organized at that time - the assembly line was not yet taken over by robots as it is today.
+Supplement: In the picture, the workshop skylight is lit, the workstations and assembly lines are clearly arranged, and workers are working at each workstation; the frame is from the Wikimedia Commons archive image.

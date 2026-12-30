@@ -83,14 +83,42 @@ note: '一张约 1900 年的纪实照片：约翰·萨尔蒙（John Sulman）身
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《John Sulman on a horse in military uniform》，作者或署名为Charlemont and Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: John Sulman on a horse in military uniform (Charlemont and Co, c. 1900) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, John Sulman on a horse in military uniform (Charlemont and Co, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo, circa 1900, of John Sulman on horseback in military uniform. Record from Charlemont
+  and Co Photography, vintage print, State Library of New South Wales, accession number PXD 963, public domain via Wikimedia
+  Commons.
+
+  The source station record gives two pieces of information: the equestrian is signed by John Salmon; the image is a vintage
+  print (a later reprint of the photo), and the photographer of the original negative is unknown. The equestrian portrait
+  was a classic format for status images at the turn of the century—the horse, uniform, and posture all work together to d'
+why_here_zh: 《John Sulman on a horse in military uniform》（Charlemont and Co，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: John Sulman on a horse in military uniform (Charlemont and Co, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：John Sulman on a horse in military unifo，Charlemont and Co
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: John Sulman on a horse in military uniform — Charlemont and Co'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:John_Sulman_on_a_horse_in_military_uniform.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![John Sulman on a horse in military uni](https://photo20c.chenhua.net/photos/1900s/auto-3e0d07d8-dd267d9e.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, John Sulman on a horse in m
 
 ## English
 
-John Sulman on a horse in military uniform (Charlemont and Co, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, John Sulman on a horse in military uniform (Charlemont and Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of John Sulman on horseback in military uniform. Record from Charlemont and Co Photography, vintage print, State Library of New South Wales, accession number PXD 963, public domain via Wikimedia Commons.
+The source station record gives two pieces of information: the equestrian is signed by John Salmon; the image is a vintage print (a later reprint of the photo), and the photographer of the original negative is unknown. The equestrian portrait was a classic format for status images at the turn of the century—the horse, uniform, and posture all work together to declare a certain status or honor. Charlemont and Co is a commercial photography studio in Sydney whose archives contain a large number of images of Australian dignitaries and celebrities. There is no further explanation of Salmon's identity in the picture. The function of the image is commemorative: leaving a standard image for a (public) occasion or a social role.
+When looking at this photo, first read the details of the military uniform: cap badge, epaulettes and sword - the hierarchical language of the uniform; then look at the posture of the horse and the sitting posture of the person: the combination of riding skills and the camera, how to present the "respectability" of a portrait.

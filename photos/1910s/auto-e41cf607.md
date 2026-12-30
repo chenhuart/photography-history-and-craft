@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Association sportive française ((football) association) le 19-2-1910 (match de f》，作者或署名为Agence
   Rol. Agence photographique，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Association sportive française ((football) association) le 19-2-1910 (match de football) - by Agence Rol.
-  Agence photographique (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional
-  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Association sportive française ((football) association) le 19-2-1910
-  (match de f (Agence Rol. Agence photographique, 1910) serves as a photographic print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'A sports press photo from February 19, 1910: an Association sportive française football match. Record attribution
+  Agence Rol Press Photo Agency, collected by the French National Library (No. Rol, 8995), public domain; the source keywords
+  are football matches and French sports federation players.
+
+  Around 1910, French football clubs and sports associations were rapidly organized, and match photos became a regular supply
+  of newspaper sports pages; the records of the ROL Photo Agency left images of this match in February 1910 - French football
+  at the turn of the century was moving from a private cl'
+why_here_zh: 《Association sportive française ((football) associa》（Agence Rol. Agence photograp，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Association sportive française ((football) association) le 19-2-1910 ( (Agence Rol. Agence photographique, 1910)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Association sportive française ((footbal，Agence Rol. Agence photographi
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Association sportive française ((football) associa — Agence Rol. Agence photographique'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Association_sportive_fran%C3%A7aise_((football)_association)_le_19-2-1910_(match_de_football)_-_btv1b531107388.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Association sportive française ((football) association) le 19-2-1910 (match de football) - btv1b531107388](https://photo20c.chenhua.net/photos/1910s/auto-e41cf607-bc28a530.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Association sportive franç
 
 ## English
 
-Association sportive française ((football) association) le 19-2-1910 (match de football) - by Agence Rol. Agence photographique (c. 1910) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Association sportive française ((football) association) le 19-2-1910 (match de f (Agence Rol. Agence photographique, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A sports press photo from February 19, 1910: an Association sportive française football match. Record attribution Agence Rol Press Photo Agency, collected by the French National Library (No. Rol, 8995), public domain; the source keywords are football matches and French sports federation players.
+Around 1910, French football clubs and sports associations were rapidly organized, and match photos became a regular supply of newspaper sports pages; the records of the ROL Photo Agency left images of this match in February 1910 - French football at the turn of the century was moving from a private club league to a public competition with media participation, and the photos were witnesses of this transformation.
+Source Rol Image Archive of the Bibliotheque Nationale de France, public domain. When looking at this photo, first pay attention to the movements of the players and the environment of the field: early football photos were mostly static poses or moments of grabbing the ball, and running positions and tactical compositions had not yet appeared - the "chaos" in this photo is the natural state before the language of sports photography was formed; pay attention to the simplicity of the field boundaries and goals.

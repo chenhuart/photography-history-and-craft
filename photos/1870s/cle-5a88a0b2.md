@@ -75,13 +75,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido》，作者或署名为作者不详（源站未著录），年代著录为late
   1800s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido by the attributed maker (c. 1875) is a
-  photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为late 1800s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido (the attributed maker,
-  1875) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph from 1875 (the collection dates to the late 19th century): "Venice: Islands of San Giorgio,
+  San Lazaro Armeni and Lido". Record author unknown (original site not documented), source Cleveland Museum of Art, collection
+  number 1986.170, CC0 1.0 open. The source station is recorded in a simplified form, and the pictures are described in accordance
+  with the title and the conventions of this batch of photos.
+
+  The title strings together the names of three places off the coast of Venice: the island of San Giorgio Maggiore, San Lazzaro
+  degli Armeni (the monastery on the Armenian island) an'
+why_here_zh: 《Venice - Island of San Giorgio, San Lazzaro degli 》（作者不详（源站未著录），late 1800s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido (作者不详（源站未著录）, late 1800s) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Venice - Island of San Giorgio, San Lazz，作者不详（源站未著录）
+- 年代/地区：late 1800s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Venice - Island of San Giorgio, San Lazzaro degli  — 作者不详（源站未著录）'
+- 'Date/region: late 1800s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1986.170
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated late 1800s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为late 1800s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido](https://photo19c.chenhua.net/photos/1870s/cle-5a88a0b2-4cdf74d3.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the Europe sequence, Venice - Island of San Giorgio, San Lazzaro
 
 ## English
 
-Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido by the attributed maker (c. 1875) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Venice - Island of San Giorgio, San Lazzaro degli Armeni, the Lido (the attributed maker, 1875) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1875 (the collection dates to the late 19th century): "Venice: Islands of San Giorgio, San Lazaro Armeni and Lido". Record author unknown (original site not documented), source Cleveland Museum of Art, collection number 1986.170, CC0 1.0 open. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+The title strings together the names of three places off the coast of Venice: the island of San Giorgio Maggiore, San Lazzaro degli Armeni (the monastery on the Armenian island) and the Lido island. This perspective is often seen from the direction of the city of Venice looking towards the exit of the lagoon. It is a classic framing of the "Venice water color" type of image: the island, monastery and sandbar are lined up in the same line of sight. The author does not specify that the photo may be from a traveler's photo album collection. Most of the photos at that time were albumen prints: in silvery-brown tones, the reflections on the water and the outlines of the buildings were layered with tones, and the foggy feeling in the distant views was exactly the texture of this kind of water city image.
+When looking at this photo, first look for the location of the three place names: how the two islands and the sandbar are layered in the picture - the key point of this kind of panoramic waterscape is the depth of sight: the water in the foreground, the island in the middle ground, and the sky in the distant ground; then look at whether there are boats on the water. Boats are the details that determine the "vitality" of the picture.

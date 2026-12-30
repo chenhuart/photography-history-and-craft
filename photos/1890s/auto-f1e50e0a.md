@@ -84,14 +84,41 @@ note: '一张 1898 年 7 月的纪实照片：「Opening ceremony of the Salisbu
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July 1898》，作者或署名为作者不详（源站未著录），年代著录为1898。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July 1898 (the attributed maker, c. 1898)
-  is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of
-  selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1898，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July 1898
-  (the attributed maker, 1898) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo from July 1898: "Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya" -
+  the opening ceremony of the Salisbury Bridge on the Makupa Causeway in Kenya. Undocumented, public domain via Wikimedia
+  Commons. The source record states: Sikhs can be seen in the photo; another source states that the photo was taken in 1890,
+  but the bridge is recorded as being opened to traffic in July 1898, and the text is based on the year it was opened to traffic.
+
+  The Makupa Causeway connected present-day Mombasa and Mombasa Island and was a supporting project of the British East Africa'
+why_here_zh: 《Opening ceremony of the Salisbury Bridge, Makupa C》（作者不详（源站未著录），1898）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July (作者不详（源站未著录）, 1898) adds a 纪实照片 sample
+  to the 撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Opening ceremony of the Salisbury Bridge，作者不详（源站未著录）
+- 年代/地区：1898，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Opening ceremony of the Salisbury Bridge, Makupa C — 作者不详（源站未著录）'
+- 'Date/region: 1898 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Opening_ceremony_of_the_Salisbury_Bridge,_Makupa_Causeway,_Kenya,_July_1898.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1898, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1898，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Opening ceremony of the Salisbury Brid](https://photo19c.chenhua.net/photos/1890s/auto-f1e50e0a-8f26563d.jpg)
@@ -104,6 +131,6 @@ why_here_en: In the Sub-Saharan Africa sequence, Opening ceremony of the Salisbu
 
 ## English
 
-Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July 1898 (the attributed maker, c. 1898) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Sub-Saharan Africa sequence, Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya, July 1898 (the attributed maker, 1898) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from July 1898: "Opening ceremony of the Salisbury Bridge, Makupa Causeway, Kenya" - the opening ceremony of the Salisbury Bridge on the Makupa Causeway in Kenya. Undocumented, public domain via Wikimedia Commons. The source record states: Sikhs can be seen in the photo; another source states that the photo was taken in 1890, but the bridge is recorded as being opened to traffic in July 1898, and the text is based on the year it was opened to traffic.
+The Makupa Causeway connected present-day Mombasa and Mombasa Island and was a supporting project of the British East African railway system. At the end of the 19th century, Sikh soldiers from the British Indian Army were transferred to East Africa to participate in road construction and construction. This ceremonial photo therefore left one of the early images of the Sikhs in East Africa. Ceremony images belong to the commemorative photography of colonial projects: the bridge is the project, and the photos are the declaration—the opening ceremony was photographed to give the project an opening that can be circulated.
+When looking at this photo, first look for the crowd at the ceremony and the bridge: the location of the ceremony, the direction of the bridge and the extension of the causeway - the opening ceremony of a bridge is a miniature geopolitical performance.

@@ -83,12 +83,42 @@ note: '一张 1905 年的黑白纪实照片：卡迪夫海员医院的男病房�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Seamen's Hospital, Mens Ward, Cardiff》，作者或署名为National Library of Wales，年代著录为1905。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1905 and attributed to National Library of Wales, Seamen's Hospital, Mens Ward, Cardiff uses
-  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1905，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Seamen's Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1905 black and white documentary photograph of the men''s ward of the Mariners'' Hospital, Cardiff, from
+  the Martin Ridley Collection - Images of the towns and countryside of South Wales circa 1900-1910, British National Library,
+  public domain. The source site description gives the background of the series and suggests that the original image context
+  can be viewed in the catalog of the British National Library.
+
+  Cardiff was one of the world''s largest coal export ports at the turn of the century, and the Seamen''s Hospital was a facility
+  that served sailors and patients in this port city; ward im'
+why_here_zh: 《Seamen's Hospital, Mens Ward, Cardiff》（National Library of Wales，1905）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Seamen's Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) adds a 纪实照片 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Seamen's Hospital, Mens Ward, Cardiff，National Library of Wales
+- 年代/地区：1905，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Seamen''s Hospital, Mens Ward, Cardiff — National Library of Wales'
+- 'Date/region: 1905 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Seamen%27s_Hospital,_Mens_Ward,_Cardiff_(4641651).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1905, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1905，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Seamen's Hospital, Mens Ward, Cardiff](https://photo20c.chenhua.net/photos/1900s/auto-5a0de0be-ed054c49.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the Europe sequence, Seamen's Hospital, Mens Ward, Cardiff (Nati
 
 ## English
 
-Dated around 1905 and attributed to National Library of Wales, Seamen's Hospital, Mens Ward, Cardiff uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Seamen's Hospital, Mens Ward, Cardiff (National Library of Wales, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1905 black and white documentary photograph of the men's ward of the Mariners' Hospital, Cardiff, from the Martin Ridley Collection - Images of the towns and countryside of South Wales circa 1900-1910, British National Library, public domain. The source site description gives the background of the series and suggests that the original image context can be viewed in the catalog of the British National Library.
+Cardiff was one of the world's largest coal export ports at the turn of the century, and the Seamen's Hospital was a facility that served sailors and patients in this port city; ward images were a common type of institutional record—beds, windows, and nursing furnishings formed the standard picture of medical institutions at the turn of the century. This photograph is a page from the Martin Ridley Collection, famous for its portraits of industrial towns in South Wales, about public services in port cities. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the arrangement of the hospital beds and the position of the windows: the lighting and ventilation design of the wards at the turn of the century were sentences written in the space by the medical concepts of that era.

@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Scotch Mist
+  date_original: '2023-09-14 09:26:55'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Lidzbark Warmiński 2023 16 Grabowski Palace Castle
+  description: Grabowski Palace & Bishop's Castle, Lidzbark Warmiński. Lidzbark Warmiński , often shortened to ‘Lidzbark’,
+    is a historical town located within the Warmian-Masurian Voivodeship , in northern Poland. It is the capital of Lidzbark
+    County . Li
 ---
 
 ## 中文

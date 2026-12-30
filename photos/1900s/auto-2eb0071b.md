@@ -82,12 +82,42 @@ note: '一张约 1900 年的纪实照片：纽约州奥斯威戈（Oswego）的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lighthouse in Oswego2》，作者或署名为Detroit Publishing Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Lighthouse in Oswego2 by Detroit Publishing Co (c. 1900) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lighthouse in Oswego2 (Detroit Publishing Co, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1900, of the lighthouse and Fort Ontario in Oswego, New York. Record from Detroit
+  Publishing Co., Library of Congress, accession number det.4a07737, public domain via Wikimedia Commons.
+
+  The source''s standing recording points out a later date: the lighthouse was dismantled in 1929 - meaning this photo preserves
+  its original appearance. Oswego is located at the outlet of Lake Ontario and is a key port in the Lake Erie-Ontario water
+  system; the lighthouse and the fort are in the same frame because there are both waterways and military history: Fort Ontario
+  has been a fo'
+why_here_zh: 《Lighthouse in Oswego2》（Detroit Publishing Co，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lighthouse in Oswego2 (Detroit Publishing Co, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lighthouse in Oswego2，Detroit Publishing Co
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lighthouse in Oswego2 — Detroit Publishing Co'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lighthouse_in_Oswego2.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lighthouse in Oswego2](https://photo20c.chenhua.net/photos/1900s/auto-2eb0071b-68e6d0df.jpg)
@@ -100,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Lighthouse in Oswego2 (Detr
 
 ## English
 
-Lighthouse in Oswego2 by Detroit Publishing Co (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Lighthouse in Oswego2 (Detroit Publishing Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of the lighthouse and Fort Ontario in Oswego, New York. Record from Detroit Publishing Co., Library of Congress, accession number det.4a07737, public domain via Wikimedia Commons.
+The source's standing recording points out a later date: the lighthouse was dismantled in 1929 - meaning this photo preserves its original appearance. Oswego is located at the outlet of Lake Ontario and is a key port in the Lake Erie-Ontario water system; the lighthouse and the fort are in the same frame because there are both waterways and military history: Fort Ontario has been a fortress fought between France and Britain since the 17th century, and it was still part of the harbor defense at the turn of the century. The Detroit Publishing Company was one of the largest publishers of landscape pictures in the United States at the turn of the century, and its images of the Great Lakes sold port towns nationwide.
+Looking at this photo, first look for the positional relationship between the lighthouse and the fortress - who is on the shore and who is in the water; then think about the openness of the lake: the sense of security of a port town is tied to these two stone structures.

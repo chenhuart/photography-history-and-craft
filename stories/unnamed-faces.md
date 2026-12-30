@@ -41,6 +41,9 @@ chapters:
     caption: A.H. Fell，1880s–90s。两个男人，一个拿书，一个读报；题名只描述动作。
   - id: 1900-women
     caption: 作者不详，约 1900。两位没有留下姓名的女子；馆藏标题只写“two unidentified women”。
+quality_grade: C
+quality_score: 59
+quality_reviewed: '2026-12-30'
 ---
 
 历史习惯把名字留给重要的人。可照片里绝大多数人没有留下名字：他们只留下姿势、衣服、发型、怀里的孩子、身边的狗。

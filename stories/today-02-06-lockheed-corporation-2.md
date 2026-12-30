@@ -43,6 +43,9 @@ chapters:
     caption: 洛克希德公司 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 71
+quality_reviewed: '2026-12-30'
 ---
 
 洛克希德公司（英语：Lockheed Corporation）创立于1912年，是美国一家主要航天工业公司，1995年与马丁·玛丽埃塔共同合并为洛克希德·马丁。 1912年阿伦·洛克希德和马尔科姆·洛克希德兄弟在加利福尼亚州圣巴巴拉 (加利福尼亚州)创办了Alco水上飞机公司，后该公司更名为洛克希德飞行器制造公司（（Loughhead））。

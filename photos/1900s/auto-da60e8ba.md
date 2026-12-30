@@ -84,13 +84,42 @@ note: '一张约 1900 年的彩色立体照片印刷品：巴拿马科隆（Colo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的印刷品文献《Street vendor, Colon, Panama LCCN20026》，作者或署名为Library of Congress，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Street vendor, Colon, Panama LCCN20026 (Library of Congress, c. 1900) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件印刷品样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A color stereoscopic print of a street vendor in Colon, Panama, circa 1900. Record attributed Library of
+  Congress, Source: Wikimedia Commons, Public Domain; the source notes that this is a machine-engraved print on stereocard
+  using the halftone color stereographic process.
+
+  Halftone color stereography was an early form of commercialization of color imaging at the turn of the century: it was first
+  shot using stereoscopic photography, and then through mechanical plate making and color printing, the color image was copied
+  onto thousands of cards. Viewing with stereoscopic cards and stereoscopes wa'
+why_here_zh: 《Street vendor, Colon, Panama LCCN20026》（Library of Congress，1900）为中南美序列提供一件印刷品样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900) adds a 印刷品 sample to the 中南美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Street vendor, Colon, Panama LCCN20026，Library of Congress
+- 年代/地区：1900，中南美
+- 媒介/来源：印刷品，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Street vendor, Colon, Panama LCCN20026 — Library of Congress'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 印刷品 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Street_vendor,_Colon,_Panama_LCCN2002697902.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 印刷品 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件印刷品样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Street vendor, Colon, Panama LCCN20026](https://photo20c.chenhua.net/photos/1900s/auto-da60e8ba-28c117c0.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Street vendor, Colon, Panam
 
 ## English
 
-Street vendor, Colon, Panama LCCN20026 (Library of Congress, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Street vendor, Colon, Panama LCCN20026 (Library of Congress, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color stereoscopic print of a street vendor in Colon, Panama, circa 1900. Record attributed Library of Congress, Source: Wikimedia Commons, Public Domain; the source notes that this is a machine-engraved print on stereocard using the halftone color stereographic process.
+Halftone color stereography was an early form of commercialization of color imaging at the turn of the century: it was first shot using stereoscopic photography, and then through mechanical plate making and color printing, the color image was copied onto thousands of cards. Viewing with stereoscopic cards and stereoscopes was the mainstream way for families to "travel around the world" at that time. Colon is a key port city in the Panama Canal Zone, where construction of the canal (started in 1904) is transforming the city into one of the largest cosmopolitan cities in the tropics; street vendors are a standard feature of daily life in the port city. When looking at this print, look for the color first: the colors in the halftone process are composed of dots, which look like fine color dots up close.
+This card is in the public domain and is a color image documenting street life in Cologne during the canal era.
+When looking at this print, first look for the vendors' stalls and characters: the smallest units of the street economy; then look at the color levels - the half-tone color dots give the color stereoscopic photo a painterly texture.

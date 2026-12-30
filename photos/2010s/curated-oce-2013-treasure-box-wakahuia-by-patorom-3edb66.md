@@ -152,6 +152,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: '2013-11-05 17:07:34'
+  source_year: 2013
+  license: CC0
+  object_name: 'Treasure box (wakahuia) by Patoromu Tamatea (d. 1890), New Zealand, Maori people, Ngati Tamateautahi tribe,
+    late 19th century, wood and shell - De Young Museum '
+  description: Exhibit in the De Young Museum, San Francisco, California, USA. This artwork is in the public domain because
+    the artist died more than 70 years ago. Photography was permitted in the museum without restriction.
 ---
 
 ## 中文

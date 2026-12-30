@@ -83,13 +83,42 @@ note: '一张 1935 年 6 月 24 日的纪实照片：胡佛水坝进水塔（Int
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Intake Towers Hoover Dam Lake Mead 1935》，作者或署名为U.S. National Archives，年代著录为1935。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Intake Towers Hoover Dam Lake Mead 1935 by U.S. National Archives (c. 1935) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1935，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Intake Towers Hoover Dam Lake Mead 1935 (U.S. National Archives, 1935) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A June 24, 1935 documentary photo of the Hoover Dam Intake Towers and Lake Mead, taken downstream from the
+  Arizona side of Black Canyon, showing the reservoir water level at the base of the towers. Image from the U.S. National
+  Archives (No. 31-al21-260), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main body of the picture is the water inlet towers and the reservoir: the bottoms of the four water inlet towers, the
+  water surface and the canyon rock walls form the scene; the water level label (reservoir level) illustrates the engineering
+  monitoring func'
+why_here_zh: 《Intake Towers Hoover Dam Lake Mead 1935》（U.S. National Archives，1935）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Intake Towers Hoover Dam Lake Mead 1935 (U.S. National Archives, 1935) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Intake Towers Hoover Dam Lake Mead 1935，U.S. National Archives
+- 年代/地区：1935，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Intake Towers Hoover Dam Lake Mead 1935 — U.S. National Archives'
+- 'Date/region: 1935 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Intake_Towers_Hoover_Dam_Lake_Mead_1935.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1935, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1935，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Intake Towers Hoover Dam Lake Mead 1935](https://photo20c.chenhua.net/photos/1930s/auto-6450a0cf-f5c873ae.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the North America sequence, Intake Towers Hoover Dam Lake Mead 1
 
 ## English
 
-Intake Towers Hoover Dam Lake Mead 1935 by U.S. National Archives (c. 1935) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Intake Towers Hoover Dam Lake Mead 1935 (U.S. National Archives, 1935) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A June 24, 1935 documentary photo of the Hoover Dam Intake Towers and Lake Mead, taken downstream from the Arizona side of Black Canyon, showing the reservoir water level at the base of the towers. Image from the U.S. National Archives (No. 31-al21-260), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is the water inlet towers and the reservoir: the bottoms of the four water inlet towers, the water surface and the canyon rock walls form the scene; the water level label (reservoir level) illustrates the engineering monitoring function of the photo - it is a construction record and early data on the operation of the reservoir.
+Hoover Dam began to impound water in 1935, and the water intake tower is the core structure of the reservoir's water intake. A series of photos from the National Archives systematically records each node of the project with date and location. This photo of the water intake tower is a witness to the transition from construction to operation of the reservoir.
+When looking at this photo, first look for the water level line at the bottom of the water tower - the water level in a photo is the first record of the life of the reservoir; the accuracy of the engineering photo is hidden in the location and date labels.

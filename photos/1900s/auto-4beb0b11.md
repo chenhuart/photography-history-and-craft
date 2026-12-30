@@ -86,13 +86,42 @@ note: '一张约 1900 至 1930 年代斐济明信片：一名斐济青年肩扛�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的明信片文献《Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 by the attributed maker (c. 1900) is a
-  photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 (the attributed maker,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A postcard from Fiji, circa 1900-1930s, showing a young Fijian man carrying breadfruit on his shoulders,
+  unknown author, public domain. The source station record gives a bilingual text - "Breadfruit Picking - Fiji Islands" (French
+  and English); the postcard was issued by the French Catholic missionary organization "Missions des Pères Maristes" (Society
+  of the Sacred Heart of Mary); in the picture, a young man is carrying seven round breadfruits on his shoulders.
+
+  Breadfruit is the staple food crop in the South Pacific. One breadfruit tree can feed an adult. Villages in the Fiji Islands
+  use brea'
+why_here_zh: 《Young man carrying fruit of a breadfruit tree, Fij》（作者不详（源站未著录），1900）为大洋洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 (作者不详（源站未著录）, 1900) adds a 明信片 sample to the
+  大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Young man carrying fruit of a breadfruit，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Young man carrying fruit of a breadfruit tree, Fij — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Young_man_carrying_fruit_of_a_breadfruit_tree,_Fiji,_ca.1900-1930.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 明信片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Young man carrying fruit of a breadfru](https://photo20c.chenhua.net/photos/1900s/auto-4beb0b11-89b11ede.jpg)
@@ -105,6 +134,6 @@ why_here_en: In the Oceania sequence, Young man carrying fruit of a breadfruit t
 
 ## English
 
-Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, Young man carrying fruit of a breadfruit tree, Fiji, ca.1900-1930 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A postcard from Fiji, circa 1900-1930s, showing a young Fijian man carrying breadfruit on his shoulders, unknown author, public domain. The source station record gives a bilingual text - "Breadfruit Picking - Fiji Islands" (French and English); the postcard was issued by the French Catholic missionary organization "Missions des Pères Maristes" (Society of the Sacred Heart of Mary); in the picture, a young man is carrying seven round breadfruits on his shoulders.
+Breadfruit is the staple food crop in the South Pacific. One breadfruit tree can feed an adult. Villages in the Fiji Islands use breadfruit as the core of their daily diet. Picking, storage and transportation are routine parts of village labor. At the turn of the century, the Congregation of the Sacred Heart of Mary had a missionary base in Fiji. Such postcards are not only records of the missionary area, but also "evidence of the weather" for European publishers - the standard image of the South Pacific in colonial-era images, often provided by the lenses of missionaries and travelers. Photo is in the public domain via Wikimedia Commons.
+When looking at this postcard, first count the fruits on your shoulders: the weight and posture of the seven breadfruits are the most intuitive calling card for the diet and labor of this archipelago.

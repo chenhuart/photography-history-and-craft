@@ -78,12 +78,42 @@ note: '一帧约摄于 1860 年代初的巴黎建筑照片：巴黎圣母院（N
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Notre Dame de Paris》，作者或署名为Charles Soulier，年代著录为early 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1860 and attributed to Charles Soulier, Notre Dame de Paris uses photographic print to address
-  selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为early 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Notre Dame de Paris (Charles Soulier, 1860) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of Parisian architecture taken around the early 1860s: Notre Dame de Paris. The record is signed
+  by Charles Soulier (1840–1875, French). Currently in the collection of the Cleveland Museum of Art, accession number 1989.56,
+  available under CC0.
+
+  The source site does not include a separate description of the scene; from the title, we can tell that the scene is the
+  appearance of Notre Dame de Paris: the twin towers, rose windows and flying buttresses on the west facade constitute the
+  classic facade of Gothic architecture. In the 1860s, Notre Dame was undergoing major renovations led b'
+why_here_zh: 《Notre Dame de Paris》（Charles Soulier，early 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Notre Dame de Paris (Charles Soulier, early 1860s) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Notre Dame de Paris，Charles Soulier
+- 年代/地区：early 1860s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Notre Dame de Paris — Charles Soulier'
+- 'Date/region: early 1860s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1989.56
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated early 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为early 1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Notre Dame de Paris](https://photo19c.chenhua.net/photos/1860s/cle-a3bcd706-13b6dbbe.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the Europe sequence, Notre Dame de Paris (Charles Soulier, 1860)
 
 ## English
 
-Dated around 1860 and attributed to Charles Soulier, Notre Dame de Paris uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Notre Dame de Paris (Charles Soulier, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Parisian architecture taken around the early 1860s: Notre Dame de Paris. The record is signed by Charles Soulier (1840–1875, French). Currently in the collection of the Cleveland Museum of Art, accession number 1989.56, available under CC0.
+The source site does not include a separate description of the scene; from the title, we can tell that the scene is the appearance of Notre Dame de Paris: the twin towers, rose windows and flying buttresses on the west facade constitute the classic facade of Gothic architecture. In the 1860s, Notre Dame was undergoing major renovations led by Violet-le-Duc, and the photos record the state of the facade before and after the restoration. Judging from the age, this picture is mostly an albumen print.
+Notre Dame in the 1860s was both a center of faith and a national symbol; Victor Hugo's novel had just brought it back into the public eye, and photography had turned its facade into a replicable urban icon. CC0 means the photo can be freely downloaded and reused.
+Looking at this photo, first look for the three-story structure of the west facade: the horizontal layering of arcades, rose windows and rows of statues; then look at the top of the tower and the spire - the difference before and after the overhaul is the physical evidence of the Gothic Revival in the photo.

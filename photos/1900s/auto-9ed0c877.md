@@ -93,14 +93,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《View of E Street, N.W., North side, looking East from 13th Street with barber sh》，作者或署名为Library
   of Congress，年代著录为1901。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: View of E Street, N.W., North side, looking East from 13th Street with barber shop on the  (Library of Congress,
-  c. 1901) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1901，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, View of E Street, N.W., North side, looking East from 13th Street with
-  barber sh (Library of Congress, 1901) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1901 glass negative photo: The north side of E Street, N.W., Washington, D.C., looking east from 13th Street.
+  There is a barber shop and other shops on the corner. From the collection of the Library of Congress, No. LCCN2016646806.
+  The glass negative measures 13×18 cm (5×7 format). It is open to the public domain through Wikimedia Commons. The source
+  station is included in the "Miscellaneous Items in High Demand" collection.
+
+  During the urban expansion of Washington, D.C., at the turn of the century, the E Street area was a mixed residential and
+  commercial neighborhood; the corner barber shop'
+why_here_zh: 《View of E Street, N.W., North side, looking East f》（Library of Congress，1901）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of E Street, N.W., North side, looking East from 13th Street with (Library of Congress, 1901) adds a 纪实照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of E Street, N.W., North side, look，Library of Congress
+- 年代/地区：1901，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: View of E Street, N.W., North side, looking East f — Library of Congress'
+- 'Date/region: 1901 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:View_of_E_Street,_N.W.,_North_side,_looking_East_from_13th_Street_with_barber_shop_on_the_corner_with_other_nearby_businesses_LCCN2016646806.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1901, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of E Street, N.W., North side, lo](https://photo20c.chenhua.net/photos/1900s/auto-9ed0c877-1ca48897.jpg)
@@ -115,6 +143,7 @@ why_here_en: In the transregional contexts sequence, View of E Street, N.W., Nor
 
 ## English
 
-View of E Street, N.W., North side, looking East from 13th Street with barber shop on the  (Library of Congress, c. 1901) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, View of E Street, N.W., North side, looking East from 13th Street with barber sh (Library of Congress, 1901) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1901 glass negative photo: The north side of E Street, N.W., Washington, D.C., looking east from 13th Street. There is a barber shop and other shops on the corner. From the collection of the Library of Congress, No. LCCN2016646806. The glass negative measures 13×18 cm (5×7 format). It is open to the public domain through Wikimedia Commons. The source station is included in the "Miscellaneous Items in High Demand" collection.
+During the urban expansion of Washington, D.C., at the turn of the century, the E Street area was a mixed residential and commercial neighborhood; the corner barber shop recorded in the photo was a typical form of neighborhood business. In the early 20th century, the barber shop also engaged in shaving, shaving, and simple medical treatment (bloodletting, tooth extraction), and was a multi-functional place in the community. The 5×7 format of the glass negative is the standard size for professional photography, and the details of the negative are well preserved. This photo, along with the collection of street scenes of Washington, D.C., form an image archive of the District’s urban history.
+The Library of Congress collection makes it globally searchable. Public domain means free research.
+When looking at this photo, first look for the sign and facade of the corner barber shop, and then count the other shops on the same street - the commercial ecology of a street is hidden in the density of shop signs.

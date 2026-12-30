@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 60454b17f92da011bc638b75d50ddfb17a147a0c283169cc86c2ed9da4cee20c
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《持相机与三脚架的摄影师》，作者或署名为ShenandoahNPS，年代著录为Taken on 17 September 2014, 11:59:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2014 and attributed to ShenandoahNPS, Photographer with Camera and Tripod (51832409816).jpg uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 17 September 2014, 11:59:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS,
-  2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo taken on the morning of September 17, 2014: a photographer carrying a camera and tripod, taken by
+  ShenandoahNPS (US National Park Service), public domain; the title of the source site is "Photographer with Camera and Tripod".
+
+  The original note reads "The other side of support is carrying": For photographers carrying cameras and tripods - weight,
+  deployment speed and terrain adaptability are equally important. A tripod is the foundation for long exposures and time-lapses:
+  the damping of the head determines the accuracy of fine-tuning, and the central axis locking determines stability; t'
+why_here_zh: 《持相机与三脚架的摄影师》（ShenandoahNPS，Taken on 17 September 2014, 11:59:22）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS, Taken on 17 September 2014, 11:59:22) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：持相机与三脚架的摄影师，ShenandoahNPS
+- 年代/地区：Taken on 17 September 2014, 11:59:22，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photographer with Camera and Tripod (51832409816). — ShenandoahNPS'
+- 'Date/region: Taken on 17 September 2014, 11:59:22 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 17 September 2014, 11:59:22, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Photographer with Camera an
 
 ## English
 
-Dated around 2014 and attributed to ShenandoahNPS, Photographer with Camera and Tripod (51832409816).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Photographer with Camera and Tripod (51832409816).jpg (ShenandoahNPS, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the morning of September 17, 2014: a photographer carrying a camera and tripod, taken by ShenandoahNPS (US National Park Service), public domain; the title of the source site is "Photographer with Camera and Tripod".
+The original note reads "The other side of support is carrying": For photographers carrying cameras and tripods - weight, deployment speed and terrain adaptability are equally important. A tripod is the foundation for long exposures and time-lapses: the damping of the head determines the accuracy of fine-tuning, and the central axis locking determines stability; those who carry it out carry the entire support system - if the support is unstable, no matter how long the exposure is, it will be in vain. The trail scene in the national park is a realistic representation of "hiking with a support system on your back."
+When looking at this photo, first pay attention to how the tripod is carried: hung on the shoulder or held in the hand - the speed of expansion determines whether the photographer can catch the light, and the weight determines how far he is willing to go.
+The photographer's posture walking down the aisle with the camera and tripod is captured in the frame - the state of the support system being carried is directly recorded, and the discussion of weight and deployment speed has a picture carrier.

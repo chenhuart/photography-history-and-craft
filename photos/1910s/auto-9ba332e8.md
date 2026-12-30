@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《An incident in March soon after completion of the hut, Adelie Land Australasian 》，作者或署名为Australasian
   Antarctic Expedition，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic  by Australasian
-  Antarctic Expedition (c. 1911) is a photographic print work in the regional visual tradition tradition of transregional
-  contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, An incident in March soon after completion of the hut, Adelie Land Australasian  (Australasian
-  Antarctic Expedition, 1911) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo circa March 1912: Adélie Land, Antarctic continent, Australasian Antarctic Expedition (1911–1914)
+  An incident shortly after the hut was built: Hodgeman, the night watchman, pushes open the cloister door and returns through
+  a sharp accumulation of blowing snow. The records are from the expedition''s image collection and are in the public domain
+  via Wikimedia Commons; the identity of the characters is uncertain.
+
+  This expedition, led by Douglas Mawson, built the main hut in Adélie Land in 1912, and the team members maintained meteorological
+  and geomagnetic observations during polar nights'
+why_here_zh: 《An incident in March soon after completion of the 》（Australasian Antarctic Exped，1911）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: An incident in March soon after completion of the hut, Adelie Land Aus (Australasian Antarctic Expedition, 1911)
+  adds a 纪实照片 sample to the 极地 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：An incident in March soon after completi，Australasian Antarctic Expedit
+- 年代/地区：1911，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: An incident in March soon after completion of the  — Australasian Antarctic Expedition'
+- 'Date/region: 1911 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:An_incident_in_March_soon_after_completion_of_the_hut,_Adelie_Land_Australasian_Antarctic_Expedition,_1911-1914.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1911, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![An incident in March soon after comple](https://photo20c.chenhua.net/photos/1910s/auto-9ba332e8-0538c9c4.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the transregional contexts sequence, An incident in March soon a
 
 ## English
 
-An incident in March soon after completion of the hut, Adelie Land Australasian Antarctic  by Australasian Antarctic Expedition (c. 1911) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, An incident in March soon after completion of the hut, Adelie Land Australasian  (Australasian Antarctic Expedition, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa March 1912: Adélie Land, Antarctic continent, Australasian Antarctic Expedition (1911–1914) An incident shortly after the hut was built: Hodgeman, the night watchman, pushes open the cloister door and returns through a sharp accumulation of blowing snow. The records are from the expedition's image collection and are in the public domain via Wikimedia Commons; the identity of the characters is uncertain.
+This expedition, led by Douglas Mawson, built the main hut in Adélie Land in 1912, and the team members maintained meteorological and geomagnetic observations during polar nights and snowstorms; this photo records a daily routine in the first few weeks after the hut was built: blowing snow buried the cloister at a speed visible to the naked eye, and the night watchman had to push the door hard to enter. It is a rare "work record" among Antarctic expedition images rather than a landscape photo - the first theme of polar life is not conquest, but maintenance.
+Source is Wikimedia Commons, public domain. When looking at this photo, first look for the relationship between the snowdrift and the door frame: the snow is already higher than the steps of the cloister, and people have to "push" in - the photo does not exaggerate the danger, but allows the danger to reveal itself. This is its documentary power; pay attention to the light leaking from the crack in the door, which is the dividing line between the interior of the shed and the storm outside.

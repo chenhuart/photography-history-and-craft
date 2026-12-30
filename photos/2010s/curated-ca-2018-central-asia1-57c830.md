@@ -143,6 +143,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center
+  date_original: '2018-12-01'
+  source_year: 2018
+  license: Public domain
+  object_name: Central Asia1
+  description: برف و شن در آسیای مرکزی
 ---
 
 ## 中文

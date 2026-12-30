@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: e56019d0a4609a2378537923393e538a9629b55af466ad77caf231bbea0763fa
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《战地河水漂片》，作者或署名为US Army Signal Corps/ US Army Military H，年代著录为1951-04-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army Signal Corps/ US Army
-  Military History Ins, c. 1951) is a photographic print work from East Asia, placed within regional visual tradition and
-  centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then
-  return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1951-04-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army
-  Signal Corps/ US Army Military H, 1951) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A printed and washed photograph of the battlefield in Korea on April 18, 1951: Attributed to US Army Signal
+  Corps. U.S. Army Institute of Military History. Source: Wikimedia Commons, public domain. The picture shows a laboratory
+  technician of the 4th Signal Battalion using river water to rinse photos on the Korean battlefield - printing under wartime
+  conditions: without running water and darkroom equipment, the technicians used river water on the spot to rinse and fix
+  the photos. Insufficient rinsing after fixation will leave residual silver, which will turn the photo yellow in the future
+  - wa'
+why_here_zh: 《战地河水漂片》（US Army Signal Corps/ US Arm，1951-04-18）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Army lab tech washing prints in Korean river army.mil-2008-06-16-12023 (US Army Signal Corps/ US Army Milit,
+  1951-04-18) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：战地河水漂片，US Army Signal Corps/ US Army '
+- 年代/地区：1951-04-18，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Army lab tech washing prints in Korean river army. — US Army Signal Corps/ US Army Milit'
+- 'Date/region: 1951-04-18 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1951-04-18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![战地河水漂片](https://upload.wikimedia.org/wikipedia/commons/3/30/Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -88,6 +113,5 @@ why_here_en: In the East Asia sequence, Army lab tech washing prints in Korean r
 
 ## English
 
-Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army Signal Corps/ US Army Military History Ins, c. 1951) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Army lab tech washing prints in Korean river army.mil-2008-06-16-120235.jpg (US Army Signal Corps/ US Army Military H, 1951) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A printed and washed photograph of the battlefield in Korea on April 18, 1951: Attributed to US Army Signal Corps. U.S. Army Institute of Military History. Source: Wikimedia Commons, public domain. The picture shows a laboratory technician of the 4th Signal Battalion using river water to rinse photos on the Korean battlefield - printing under wartime conditions: without running water and darkroom equipment, the technicians used river water on the spot to rinse and fix the photos. Insufficient rinsing after fixation will leave residual silver, which will turn the photo yellow in the future - washing is the last step in printing, and it is also the step most easily sacrificed by battlefield conditions: the more fully rinsed in running water, the less residual silver, and the longer the life of the photo. The complete process of battlefield printing is: the negatives are developed in the field, the photos are printed in a temporary darkroom, and the water is washed close to the nearest water source; every picture is a compromise of "just use it."
+This photo first looks at the river water and container - all the limitations of battlefield conditions are inside; then looks at the technician's hands and photo paper - the rhythm of rinsing determines how long this photo can survive.

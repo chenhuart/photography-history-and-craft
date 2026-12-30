@@ -82,13 +82,42 @@ note: '一张约 1850 年的银版肖像，源站题名「Unidentified woman c18
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的银版文献《Unidentified woman c1850 daguerreotype》，作者或署名为Southworth & Hawes en，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Unidentified woman c1850 daguerreotype by Southworth & Hawes en (c. 1850) is a photographic print work in
-  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Unidentified woman c1850 daguerreotype (Southworth & Hawes en, 1850)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A circa 1850 daguerreotype, titled "Unidentified woman c1850 daguerreotype": an unidentified woman. The source
+  notes that the daguerreotype was retouched and was mistaken for Susan B. Anthony by the Metropolitan Museum of Art. Credited
+  to Southworth & Hawes, Metropolitan Museum of Art, public domain via Wikimedia Commons.
+
+  Southworth & Hawes was the most successful photography studio in Boston in the 1840s and 1850s. The daguerreotype portraits
+  of Albert Southworth and Joseph Hawes were renowned for their exquisiteness, and their clients were mostly prominent New
+  England families. This daguerre'
+why_here_zh: 《Unidentified woman c1850 daguerreotype》（Southworth & Hawes en，1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Unidentified woman c1850 daguerreotype (Southworth & Hawes en, 1850) adds a 银版 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- daguerreotype
+key_facts_zh:
+- 题名/署名：Unidentified woman c1850 daguerreotype，Southworth & Hawes en
+- 年代/地区：1850，跨地域
+- 媒介/来源：银版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Unidentified woman c1850 daguerreotype — Southworth & Hawes en'
+- 'Date/region: 1850 — 跨地域'
+- 'Medium/source: 银版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Unidentified_woman_c1850_daguerreotype_by_Southworth_%26_Hawes.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Unidentified woman c1850 daguerreotype](https://photo19c.chenhua.net/photos/1850s/auto-4c1be3bf-17696d02.jpg)
@@ -101,6 +130,6 @@ Southworth & Hawes 是 1840–50 年代波士顿最成功的摄影工作室，�
 
 ## English
 
-Unidentified woman c1850 daguerreotype by Southworth & Hawes en (c. 1850) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Unidentified woman c1850 daguerreotype (Southworth & Hawes en, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1850 daguerreotype, titled "Unidentified woman c1850 daguerreotype": an unidentified woman. The source notes that the daguerreotype was retouched and was mistaken for Susan B. Anthony by the Metropolitan Museum of Art. Credited to Southworth & Hawes, Metropolitan Museum of Art, public domain via Wikimedia Commons.
+Southworth & Hawes was the most successful photography studio in Boston in the 1840s and 1850s. The daguerreotype portraits of Albert Southworth and Joseph Hawes were renowned for their exquisiteness, and their clients were mostly prominent New England families. This daguerreotype of "Unknown Lady" reminds us that in 19th-century photography archives, a large number of portraits only have faces but no names. Identification is a matter of repeated scrutiny by future generations, and a single misidentification may be circulated for many years. The daguerreotype was the first commercial craft after its publication in 1839. Each copper plate is a solitary piece, and the picture is reversed according to the angle.
+When looking at this photo, first look for traces of retouching: retouched - retouched was common in the silver plate era, using a pen to lightly scratch the copper plate for repairs; look at the clothing and hairstyle, which contain more reliable information about the times than "Antony".

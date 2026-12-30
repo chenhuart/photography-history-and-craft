@@ -144,6 +144,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Frank Schulenburg
+  date_original: Taken on 18 August 2023, 03:25:38
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Boat passing under Elgin Bridge during blue hour (2023)-L1003785
+  description: The Elgin Bridge, a vehicular box girder bridge across the Singapore River, built between 1925 and 1929. The
+    bridge links the Downtown Core to the Singapore River Planning Area located within Singapore’s Central Area. The bridge
+    was named a
 ---
 
 ## 中文

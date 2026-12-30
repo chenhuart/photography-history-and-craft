@@ -76,12 +76,42 @@ note: '一张约 1880 年代的照片：题名「帕特农神庙景观」（View
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《View of the Parthenon》，作者或署名为Adolphe Braun & Co，年代著录为c. 1880s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: View of the Parthenon (Adolphe Braun & Co, c. 1880) is a photographic print work from Europe, placed within
-  regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1880s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, View of the Parthenon (Adolphe Braun & Co, 1880) serves as a photographic print example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from around the 1880s: titled "View of the Parthenon", a theme of classical ruins in Athens, Greece.
+  Record from Adolphe Braun & Co. (France 1845–1894), now in the collection of the Cleveland Museum of Art, No. 2021.61, open
+  under CC0; the source site is not attached, and the content of the picture is based on the title.
+
+  Braun was the largest photography publishing company in France in the second half of the 19th century: Alps, Greece, Egypt
+  and the ruins of the Near East were all photographed and sold in albumen format to European tourists and scholars on the
+  Grand Tour. The Parthenon'
+why_here_zh: 《View of the Parthenon》（Adolphe Braun & Co，c. 1880s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: View of the Parthenon (Adolphe Braun & Co, c. 1880s) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：View of the Parthenon，Adolphe Braun & Co
+- 年代/地区：c. 1880s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: View of the Parthenon — Adolphe Braun & Co'
+- 'Date/region: c. 1880s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.61
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1880s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1880s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![View of the Parthenon](https://photo19c.chenhua.net/photos/1880s/cle-fa8c5952-2bd4571a.jpg)
@@ -94,6 +124,6 @@ Braun 是 19 世纪下半叶法国最大的摄影出版企业：阿尔卑斯山�
 
 ## English
 
-View of the Parthenon (Adolphe Braun & Co, c. 1880) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, View of the Parthenon (Adolphe Braun & Co, 1880) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo from around the 1880s: titled "View of the Parthenon", a theme of classical ruins in Athens, Greece. Record from Adolphe Braun & Co. (France 1845–1894), now in the collection of the Cleveland Museum of Art, No. 2021.61, open under CC0; the source site is not attached, and the content of the picture is based on the title.
+Braun was the largest photography publishing company in France in the second half of the 19th century: Alps, Greece, Egypt and the ruins of the Near East were all photographed and sold in albumen format to European tourists and scholars on the Grand Tour. The Parthenon is the most enduring protagonist in this industrial chain—it is both a temple of classical civilization and the ruins of Athens under Ottoman rule. Venetian artillery blasted its center in 1687, and images from the 19th century record its romantic form as a "remnant." Most of Braun's photos are albumen prints from wet plate negatives, with delicate tones, specially designed for photo albums and picture frames.
+When looking at this photo, first look for the damage to the columns and scaffolding: the Parthenon in the 19th century has not yet undergone large-scale restoration in the 20th century, and the broken columns and gaps in the walls are the core of its "romantic ruin"; then look at the blank spaces in the sky and hills - Braun's compositions always have the breath of a landscape painting.

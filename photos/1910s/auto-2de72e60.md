@@ -78,13 +78,40 @@ note: 一张约 1900 至 1910 年代拍摄的摄影棚肖像：新娘与三位�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《StateLibQld 1 43355 Bride and bridesmaids, 1900-1910》，作者或署名为作者不详（源站未著录），年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1910 and attributed to the attributed maker, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 (the attributed
-  maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A studio portrait of a bride and three bridesmaids, circa 1900-1910, held in the John Oxley Library, State
+  Library of Queensland, accession number StateLibQld 1 43355, from Wikimedia Commons, public domain. The source station records
+  record the details of the costumes: the bride wore a high-collared dress, veil and headdress; the bridesmaids wore matching
+  dresses with sleeves ruffled at the shoulders and ruffles at the hem. Photography by Shaefer and Deazley Studios, Toowoomba.
+  This type of wedding image was a standard product of early 20th-century studios: the bride and bridesmaids lined up i'
+why_here_zh: 《StateLibQld 1 43355 Bride and bridesmaids, 1900-19》（作者不详（源站未著录），1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 (作者不详（源站未著录）, 1910) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 43355 Bride and bridesmaid，作者不详（源站未著录）
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 43355 Bride and bridesmaids, 1900-19 — 作者不详（源站未著录）'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_43355_Bride_and_bridesmaids,_1900-1910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 43355 Bride and bridesma](https://photo20c.chenhua.net/photos/1910s/auto-2de72e60-76b34ef5.jpg)
@@ -93,6 +120,4 @@ why_here_en: In the transregional contexts sequence, StateLibQld 1 43355 Bride a
 
 ## English
 
-Dated around 1910 and attributed to the attributed maker, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, StateLibQld 1 43355 Bride and bridesmaids, 1900-1910 (the attributed maker, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A studio portrait of a bride and three bridesmaids, circa 1900-1910, held in the John Oxley Library, State Library of Queensland, accession number StateLibQld 1 43355, from Wikimedia Commons, public domain. The source station records record the details of the costumes: the bride wore a high-collared dress, veil and headdress; the bridesmaids wore matching dresses with sleeves ruffled at the shoulders and ruffles at the hem. Photography by Shaefer and Deazley Studios, Toowoomba. This type of wedding image was a standard product of early 20th-century studios: the bride and bridesmaids lined up in a tight formation, facing the camera, against mostly hand-painted sets or plain curtains. The value of studio portraits is in documenting period styles of dress and posture—the details of the clothing in this photo are the accepted form of wedding photography of the era. When looking at this photo, first look for the differences in the attire of the bride and bridesmaids - the configuration of the high collar, veil and matching dresses, which is the identity language of the wedding image; then look at the arrangement of the background and poses.

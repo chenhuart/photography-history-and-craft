@@ -86,13 +86,42 @@ note: '一幅彩色石印（Photochrom）印刷品：《Lavanderas, Mexico City�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的彩色印刷文献《Lavanderas, Mexico City, ca. 1900》，作者或署名为William Henry Jackson，年代著录为1884。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, c. 1884) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件彩色印刷样本，年代著录为1884，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photochrom print: Lavanderas, Mexico City, attributed to William Henry Jackson, Library of Congress, Prints
+  and Photographs Division, cph.3g07193; Source: Wikimedia Commons, public domain.
+
+  The source station record explains the medium and era: the photo was taken around 1900 and was printed in color using the
+  Photochrom process - Photochrom was a color platemaking process popular from the 1880s to the 1900s. The black and white
+  photos were separated into color plates and then overprinted to create color images. Jackson was a landscape photographer
+  of the American West and a publisher of publ'
+why_here_zh: 《Lavanderas, Mexico City, ca. 1900》（William Henry Jackson，1884）为中南美序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) adds a 彩色印刷 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lavanderas, Mexico City, ca. 1900，William Henry Jackson
+- 年代/地区：1884，中南美
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lavanderas, Mexico City, ca. 1900 — William Henry Jackson'
+- 'Date/region: 1884 — 中南美'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lavanderas,_Mexico_City,_ca._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色印刷 sample to the 中南美 sequence, dated 1884, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件彩色印刷样本，年代著录为1884，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lavanderas, Mexico City, ca. 1900](https://photo19c.chenhua.net/photos/1880s/auto-f7762b5f-23896a3a.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Lavanderas, Mexico City, ca
 
 ## English
 
-Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, c. 1884) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Lavanderas, Mexico City, ca. 1900 (William Henry Jackson, 1884) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photochrom print: Lavanderas, Mexico City, attributed to William Henry Jackson, Library of Congress, Prints and Photographs Division, cph.3g07193; Source: Wikimedia Commons, public domain.
+The source station record explains the medium and era: the photo was taken around 1900 and was printed in color using the Photochrom process - Photochrom was a color platemaking process popular from the 1880s to the 1900s. The black and white photos were separated into color plates and then overprinted to create color images. Jackson was a landscape photographer of the American West and a publisher of published plates, and his works were distributed throughout the country. The picture records the scene of washerwomen (lavanderas) in Mexico City working by the river or in public laundry facilities. It belongs to a category of images of Mexican urban life at the end of the 19th century.
+Images of Mexico City around 1900 are mostly aimed at foreign viewers, and labor scenes are a common theme.
+When looking at this picture, first look at the posture of the characters and the utensils, and then look at the color layer of Photochrom - color printing allows documentary photos to "have color" for the first time. Photochrom's color separation plate making process allows documentary photos to "have color" for the first time.

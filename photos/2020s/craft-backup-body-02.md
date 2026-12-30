@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fb2bddd1a6c8831e234372f6016bc5af2ed24351faea3ae6462ee2038b97b7a7
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《索尼 A7R IV 机身》，作者或署名为Franz van Duns，年代著录为2021-02-19 14:50:19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2021 by Franz van Duns, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2021-02-19 14:50:19，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg
-  (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A fuselage photo taken on February 19, 2021: Sony A7R IV front of fuselage, sensor exposed - high-pixel full-frame
+  mirrorless, photographed by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site is "A7R IV front of
+  fuselage with elevated bird''s eye view, sensor exposed".
+
+  The original note is read as "the logic of backing up the camera": sensor cleaning and bayonet protection are the key points
+  when replacing a camera for backup. The backup camera is not a more expensive one, but one that is exactly the same: the
+  same bayonet, the same button layout, and the same menu logi'
+why_here_zh: 《索尼 A7R IV 机身》（Franz van Duns，2021-02-19 14:50:19）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sony Alpha 7R IV elevated front view of camera body with exposed senso (Franz van Duns, 2021-02-19 14:50:19)
+  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：索尼 A7R IV 机身，Franz van Duns
+- 年代/地区：2021-02-19 14:50:19，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sony Alpha 7R IV elevated front view of camera bod — Franz van Duns'
+- 'Date/region: 2021-02-19 14:50:19 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_elevated_front_view_of_camera_body_with_exposed_sensor.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-02-19 14:50:19, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Sony Alpha 7R IV elevated f
 
 ## English
 
-Created around 2021 by Franz van Duns, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Sony Alpha 7R IV elevated front view of camera body with exposed sensor.jpg (Franz van Duns, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A fuselage photo taken on February 19, 2021: Sony A7R IV front of fuselage, sensor exposed - high-pixel full-frame mirrorless, photographed by Franz van Duns, licensed under CC BY-SA 4.0; the title of the source site is "A7R IV front of fuselage with elevated bird's eye view, sensor exposed".
+The original note is read as "the logic of backing up the camera": sensor cleaning and bayonet protection are the key points when replacing a camera for backup. The backup camera is not a more expensive one, but one that is exactly the same: the same bayonet, the same button layout, and the same menu logic. You don’t have to learn it all over again when it breaks down. The reason why sports and news machines always have dual machines is because it keeps the "replacement cost" to a minimum - operating muscle memory is more important than parameters. The exposed screen of the sensor is the object of cleaning and maintenance.
+The "backup" of the backup camera is not that the parameters are higher, but that it is completely consistent - the same bayonet, the same button layout, the same menu logic, so you don't have to learn it again when it fails. This is why sports reporters always have two phones.
+Looking at this fuselage, look for the sensor first: the exposed photosensitive surface is the object of cleaning and bayonet protection - the logic of backup is not about high or low, but "you don't have to learn it again when you change it".

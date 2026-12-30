@@ -147,6 +147,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Photographer uncredited; possibly Dorothea Lange . See flickr.com/photos/photohistorytimeline/4675043768
+  date_original: between 1935 and 1942 date QS:P571,+1950-00-00T00:00:00Z/7,P1319,+1935-00-00T00:00:00Z/9,P1326,+1942-00-00T00:00:00Z/9
+  source_year: 1935
+  license: Public domain
+  object_name: Pare Lorentz.
+  description: United States . Farm Security Administration (sponsor). Title and date from typed caption on verso . Resettlement
+    Administration stamp, manuscript Resettlement Administration number, and typescript caption on verso. United States. Not
+    in th
 ---
 
 ## 中文

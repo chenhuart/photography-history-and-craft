@@ -85,13 +85,42 @@ note: '一张约 1911 至 1912 年的纪实照片：阿蒙森南极探险队在�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1912 and attributed to the attributed maker, Amundsen's expedition at the South Pole uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of Amundsen''s Antarctic expedition hunting seals in the Arctic, circa 1911-1912. Record
+  without author, Library of Congress Prints and Photographs Division (cph.3b17880), public domain; source listed as one of
+  the images of Captain Roald Amundsen and his crew from the Antarctic expedition of 1910–1911.
+
+  Amundsen was the first person to reach the South Pole (December 14, 1911); in order to maintain supplies for the long return
+  journey to the pole, the team members organized seal hunting in the Whale Bay area, and the prey provided both food and
+  oil. This batch of photos colle'
+why_here_zh: 《Amundsen's expedition at the South Pole》（作者不详（源站未著录），1912）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Amundsen's expedition at the South Pole (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 极地 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Amundsen's expedition at the South Pole，作者不详（源站未著录）
+- 年代/地区：1912，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Amundsen''s expedition at the South Pole — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17880u.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-7d232ee8-cd135134.jpg)
@@ -104,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Amundsen's expedition at th
 
 ## English
 
-Dated around 1912 and attributed to the attributed maker, Amundsen's expedition at the South Pole uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Amundsen's Antarctic expedition hunting seals in the Arctic, circa 1911-1912. Record without author, Library of Congress Prints and Photographs Division (cph.3b17880), public domain; source listed as one of the images of Captain Roald Amundsen and his crew from the Antarctic expedition of 1910–1911.
+Amundsen was the first person to reach the South Pole (December 14, 1911); in order to maintain supplies for the long return journey to the pole, the team members organized seal hunting in the Whale Bay area, and the prey provided both food and oil. This batch of photos collected by the Library of Congress is one of the images recorded along with the expedition, documenting the expedition’s daily contact with polar animal resources—behind the romantic narrative of polar exploration is such unromantic survival labor.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first look for the crowds of people and the prostrate seals on the snowfield: the photo does not beautify the labor, nor does it exaggerate the tragedy - this kind of calm on-site record is its documentary value; pay attention to the distance arrangement between the people and the prey, which is the sense of efficiency developed by long hours of work.

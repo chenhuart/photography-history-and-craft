@@ -79,12 +79,42 @@ note: '一张约 1920 年的照片：久邇宮邦彦王一家在久邇宮邸的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Kuni-no-miya Family》，作者或署名为投稿者がスキャン，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by the attributed maker, Kuni-no-miya Family belongs to the visual tradition of East
-  Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Kuni-no-miya Family (the attributed maker, 1920) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1920: Prince Kunihiko and his family at the Jiure Palace. The record comes from the memorial
+  temporary supplement "Her Majesty the Empress Dowager" of "Sunday Every Day". The scanned by an anonymous person, opened
+  through Wikimedia Commons, and is in the public domain; the source site records the list of members from the front row to
+  the back row: Queen Nobuko, Queen Xiangjun, King Bangjiu, King Bangying, King Chaorong, Concubine Haozi, King Kunihiko Kunihiko
+  and Queen Tomoko.
+
+  The Kuga family is an important branch of the Japanese royal family, and Empress Kojun (later Empress Sh'
+why_here_zh: 《Kuni-no-miya Family》（投稿者がスキャン，1920）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kuni-no-miya Family (投稿者がスキャン, 1920) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kuni-no-miya Family，投稿者がスキャン
+- 年代/地区：1920，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Kuni-no-miya Family — 投稿者がスキャン'
+- 'Date/region: 1920 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kuni-no-miya_Family.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kuni-no-miya Family](https://photo20c.chenhua.net/photos/1920s/auto-099e36ba-d3c8a4c3.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the East Asia sequence, Kuni-no-miya Family (the attributed make
 
 ## English
 
-Created around 1920 by the attributed maker, Kuni-no-miya Family belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, Kuni-no-miya Family (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1920: Prince Kunihiko and his family at the Jiure Palace. The record comes from the memorial temporary supplement "Her Majesty the Empress Dowager" of "Sunday Every Day". The scanned by an anonymous person, opened through Wikimedia Commons, and is in the public domain; the source site records the list of members from the front row to the back row: Queen Nobuko, Queen Xiangjun, King Bangjiu, King Bangying, King Chaorong, Concubine Haozi, King Kunihiko Kunihiko and Queen Tomoko.
+The Kuga family is an important branch of the Japanese royal family, and Empress Kojun (later Empress Showa) came from this family. This family portrait was published in the memorial supplement of the Showa era. It is the official archive of the royal family's image - a formal group photo arranged in a formation, recording the public image of the imperial family from Taisho to the early Showa era.
+Source is Wikimedia Commons, public domain. When looking at this photo, first find the positions of the people in the order of description: the arrangement of those sitting in the front row and those standing in the middle and back rows is the standard format for royal photos. The position of each person has a ritual meaning - the order of the photo is the order of the family.

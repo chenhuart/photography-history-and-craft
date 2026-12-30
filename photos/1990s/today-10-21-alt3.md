@@ -41,7 +41,7 @@ note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的
 
 
   看这幅图先找水的反光：莫奈用色块代替轮廓，总督宫的倒影在水里被拆成紫与绿的碎笔触——这就是印象派的看城方式。'
-record_class: artwork_reproduction
+record_class: photograph
 record_class_confidence: high
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 所羅門·古根漢美術館
@@ -49,12 +49,40 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 6abf32f7a65cc3eac0d61ae3510645a57a137676943a6667be6271e333c5244a
 description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 3》，作者或署名为Claude Monet，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '所羅門·古根漢美術館 · 影像 3 by Claude Monet (c. 1994) is a photography work in the regional visual tradition tradition
-  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself
+  does not belong to 1994: inferring from the file name, it is a photograph of Claude Monet''s 1908 work "Doge''s Palace,
+  View from San Giorgio Maggiore" - a depiction of the Doge''s Palace in Venice from the direction of San Giorgio Maggiore
+  during the painter''s second visit to Venice in his later years. Record attribution Claude Mone'
+why_here_zh: 《所羅門·古根漢美術館 · 影像 3》（Claude Monet，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：所羅門·古根漢美術館 · 影像 3，Claude Monet
+- 年代/地区：1994-10-21，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 所羅門·古根漢美術館 · 影像 3 — Claude Monet'
+- 'Date/region: 1994-10-21 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -73,6 +101,11 @@ why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 
 
 ## English
 
-所羅門·古根漢美術館 · 影像 3 by Claude Monet (c. 1994) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself does not belong to 1994: inferring from the file name, it is a photograph of Claude Monet's 1908 work "Doge's Palace, View from San Giorgio Maggiore" - a depiction of the Doge's Palace in Venice from the direction of San Giorgio Maggiore during the painter's second visit to Venice in his later years. Record attribution Claude Monet, Source Wikimedia Commons, Public Domain.
+Monet visited Venice many times throughout his life, and the Venice series from 1908 to 1912 is the most important group of paintings in his later years: the water vapor dissolves the buildings into tremors of light and color, and the Doge's Palace is almost a golden breath in the painting. The relationship between the image and the theme is at the "collection" level: the Solomon R. Guggenheim Museum is an important collection institution of Impressionism and modern art, and Monet's works belong to the same collection line as it; the theme anchor records the relevant events of the museum on October 21, 1994, and this image of the work in 1908 is a related historical image of the theme.
+When looking at this picture, first look for water and sky: Monet painted the Doge's Palace as if it was about to melt, and the building became a carrier of light - the most charming part of the Venice series lies in this dissolution.
+This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is not a museum building or a scene inside the museum, but a painting: Judging from the file name, it is Claude Monet's 1908 "The Palazzo Ducale, Seen from San Giorgio Maggiore" - one of Monet's "Venice Palaces" series in his later years. Record attribution Claude Monet, Source Wikimedia Commons, Public Domain.
 
-In the the world sequence, 所羅門·古根漢美術館 · 影像 3 (Claude Monet, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Monet visited Venice in 1908 and painted several paintings with the theme of the Doge's Palace - variations of the same building under different lights and seasons, which is a representative practice of the Impressionist "series of paintings"; this painting of the Doge's Palace seen from the island of San Giorgio Maggiore is one of the series. The relationship between the image and the theme is at the "collection" level: the Solomon R. Guggenheim Museum collects important Impressionist works, and Monet's Venice series belongs to the same collection line; the theme anchor records the events of October 21, 1994, and the image is a record of paintings from an earlier era.
+When looking at this picture, first look for the reflection of the water: Monet used blocks of color instead of outlines, and the reflection of the Doge's Palace was broken into broken strokes of purple and green in the water - this is the impressionist way of looking at the city.

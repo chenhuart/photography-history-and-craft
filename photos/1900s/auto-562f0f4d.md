@@ -86,13 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352)》，作者或署名为James, George
   Wharton，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to James, George Wharton, A crucifix at Mission Santa Cruz, New Mexico, ca.1900
-  (CHS-4352) uses photographic print to address selected themes imagery in the visual culture of North America. Read it as
-  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352) (James, George
-  Wharton, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A black and white documentary photo, circa 1900, of a cross at Mission Santa Cruz, New Mexico, serial number
+  CHS-4352. Record signed George Wharton James (1858–1923), public domain. The source station records say: A large cross is
+  leaning against the outer wall, as if it is tied with cloth; the cross stands on the wooden porch, and the wooden door and
+  stacked wood can be seen in the background.
+
+  The mission station was the religious and administrative stronghold of the Spanish Empire in the southwest of North America.
+  The Santa Cruz mission station is now in California, but the source station r'
+why_here_zh: 《A crucifix at Mission Santa Cruz, New Mexico, ca.1》（James, George Wharton，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352) (James, George Wharton, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A crucifix at Mission Santa Cruz, New Me，James, George Wharton
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A crucifix at Mission Santa Cruz, New Mexico, ca.1 — James, George Wharton'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_crucifix_at_Mission_Santa_Cruz,_New_Mexico,_ca.1900_(CHS-4352).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352)](https://photo20c.chenhua.net/photos/1900s/auto-562f0f4d-39d85a58.jpg)
@@ -105,6 +134,6 @@ why_here_en: In the North America sequence, A crucifix at Mission Santa Cruz, Ne
 
 ## English
 
-Dated around 1900 and attributed to James, George Wharton, A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352) uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, A crucifix at Mission Santa Cruz, New Mexico, ca.1900 (CHS-4352) (James, George Wharton, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photo, circa 1900, of a cross at Mission Santa Cruz, New Mexico, serial number CHS-4352. Record signed George Wharton James (1858–1923), public domain. The source station records say: A large cross is leaning against the outer wall, as if it is tied with cloth; the cross stands on the wooden porch, and the wooden door and stacked wood can be seen in the background.
+The mission station was the religious and administrative stronghold of the Spanish Empire in the southwest of North America. The Santa Cruz mission station is now in California, but the source station record is marked as New Mexico. This type of image collection published around 1900 often includes Spanish colonial sites in the southwest. George Wharton James was a prolific travel writer and photographer at the turn of the century, best known for documenting the Indian and Spanish colonial heritage of the American Southwest. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the tilt and tie of the cross: the position of a religious artifact in a secular environment often tells more about its age than its posture.

@@ -75,13 +75,42 @@ note: '一张约 1855 年的照片：题名「通往温泉镇之路，比利牛�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Road to Eaux-Chaudes, Pyrenees (recto)》，作者或署名为Farnham Maxwell Lyte，年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1855 and attributed to Farnham Maxwell Lyte, Road to Eaux-Chaudes, Pyrenees (recto) uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, 1855) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from about 1855: titled "Road to Eaux-Chaudes, Pyrenees, recto" (Road to Eaux-Chaudes, Pyrenees,
+  recto), the main subject of the picture is the road from the Pyrenees to the town of Spa. Recorded as Farnham Maxwell Lyte
+  (1828–1906), British photographer, now in the collection of the Cleveland Museum of Art, no. 1995.180.a, open to CC0; the
+  recto (front) in the title suggests that this may be the front of a double-sided photograph or albumen card, the reverse,
+  or otherwise recorded.
+
+  Lyte was a British photographer who had been active in the south of France for a long time. He captured t'
+why_here_zh: 《Road to Eaux-Chaudes, Pyrenees (recto)》（Farnham Maxwell Lyte，c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Road to Eaux-Chaudes, Pyrenees (recto)，Farnham Maxwell Lyte
+- 年代/地区：c. 1855，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Road to Eaux-Chaudes, Pyrenees (recto) — Farnham Maxwell Lyte'
+- 'Date/region: c. 1855 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1995.180.a
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Road to Eaux-Chaudes, Pyrenees (recto)](https://photo19c.chenhua.net/photos/1850s/cle-eca4adf6-88d757fa.jpg)
@@ -94,6 +123,6 @@ Lyte 是长期在法国南部活动的英国摄影师，比利牛斯山区的路
 
 ## English
 
-Dated around 1855 and attributed to Farnham Maxwell Lyte, Road to Eaux-Chaudes, Pyrenees (recto) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Road to Eaux-Chaudes, Pyrenees (recto) (Farnham Maxwell Lyte, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about 1855: titled "Road to Eaux-Chaudes, Pyrenees, recto" (Road to Eaux-Chaudes, Pyrenees, recto), the main subject of the picture is the road from the Pyrenees to the town of Spa. Recorded as Farnham Maxwell Lyte (1828–1906), British photographer, now in the collection of the Cleveland Museum of Art, no. 1995.180.a, open to CC0; the recto (front) in the title suggests that this may be the front of a double-sided photograph or albumen card, the reverse, or otherwise recorded.
+Lyte was a British photographer who had been active in the south of France for a long time. He captured the routes and hot spring resorts in the Pyrenees. In the 1850s, mountain photography mostly required carrying equipment on foot, and the framing itself was a physical narrative.
+Looking at this photo, first look for the vanishing point of the road: how the road leads to the mountain pass and the distant view - the composition of the mountain road always makes a fuss between "road" and "destination", and the contrast between recto and verso is a rare viewing game. The spa town was a health resort in the foothills of the Pyrenees in the mid-19th century, and the mountain road images therefore have a dual mood of geographical record and social scenery.

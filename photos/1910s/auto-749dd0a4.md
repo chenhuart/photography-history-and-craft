@@ -79,12 +79,42 @@ note: '一张约 1914 年的纪实照片：1911 年德里帝王典礼所用的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《The Delhi Darbar Thrones of 1911》，作者或署名为作者不详（源站未著录），年代著录为1914。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1914 by the attributed maker, The Delhi Darbar Thrones of 1911 belongs to the visual tradition
-  of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1914，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, The Delhi Darbar Thrones of 1911 (the attributed maker, 1914) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1914: the throne used for the Delhi Imperial Ceremony in 1911. Record without
+  author, sourced from the History of the Emperor''s Journey to India published by John Murray Publishing House in 1914 (in
+  the Internet Archive), open to the public domain via Wikimedia Commons.
+
+  At a ceremony in Delhi in December 1911, George V proclaimed his rule over India on a specially designed open-air throne
+  and announced the move of the capital at the same time; after the ceremony, these thrones specially made for the occasion
+  were preserved as ceremonial relics and became a materi'
+why_here_zh: 《The Delhi Darbar Thrones of 1911》（作者不详（源站未著录），1914）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Delhi Darbar Thrones of 1911 (作者不详（源站未著录）, 1914) adds a 纪实照片 sample to the 南亚 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Delhi Darbar Thrones of 1911，作者不详（源站未著录）
+- 年代/地区：1914，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Delhi Darbar Thrones of 1911 — 作者不详（源站未著录）'
+- 'Date/region: 1914 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Delhi_Darbar_Thrones_of_1911.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1914, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1914，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Delhi Darbar Thrones of 1911](https://photo20c.chenhua.net/photos/1910s/auto-749dd0a4-ca1be545.jpg)
@@ -97,6 +127,6 @@ why_here_en: In the South Asia sequence, The Delhi Darbar Thrones of 1911 (the a
 
 ## English
 
-Created around 1914 by the attributed maker, The Delhi Darbar Thrones of 1911 belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, The Delhi Darbar Thrones of 1911 (the attributed maker, 1914) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1914: the throne used for the Delhi Imperial Ceremony in 1911. Record without author, sourced from the History of the Emperor's Journey to India published by John Murray Publishing House in 1914 (in the Internet Archive), open to the public domain via Wikimedia Commons.
+At a ceremony in Delhi in December 1911, George V proclaimed his rule over India on a specially designed open-air throne and announced the move of the capital at the same time; after the ceremony, these thrones specially made for the occasion were preserved as ceremonial relics and became a material footnote to the memory of the British Empire's rule. This photo records the actual object of the ceremonial throne—a power prop stacked with gold plating, fabrics, and patterns. It is more silent and longer-lasting than the ceremony itself: the crowd disperses, but the objects remain.
+Source: Internet Archive digital scan, public domain, free to use. When looking at this photo, read the decorative language first: the heraldry on the throne, the mix of animal and oriental patterns, is exactly how the British Empire incorporated local symbols into its own narrative - a piece of furniture is an imperial statement; pay attention to its size and orientation, which are all subordinate to the sole function of "being seen".

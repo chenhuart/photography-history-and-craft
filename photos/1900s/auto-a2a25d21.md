@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony》，作者或署名为Kerry
   & Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Kerry & Co, SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony
-  belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony (Kerry & Co,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photograph of an Australian Aboriginal Bora ceremony, circa 1900-1927, from the series entitled
+  Warriors in Ambush, No. 49. Record signed Kerry & Co. From the joint collection of the National Library of Australia and
+  State Library NSW, available via Wikimedia Commons, Public Domain, no. SLNSW 75764.
+
+  Bora ceremonies were rites of passage and gatherings in New South Wales Aboriginal society involving circumcision, dance
+  and song, and anthropological images extensively documented such occasions in the late 19th and early 20th centuries. The
+  duality of such photos is worth noting: on'
+why_here_zh: 《SLNSW 75764 Warriors in Ambush series 49 Aborigina》（Kerry & Co，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremo (Kerry & Co, 1900) adds a 纪实照片 sample
+  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：SLNSW 75764 Warriors in Ambush series 49，Kerry & Co
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: SLNSW 75764 Warriors in Ambush series 49 Aborigina — Kerry & Co'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:SLNSW_75764_Warriors_in_Ambush_series_49_Aboriginal_Mystic_Bora_Ceremony.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony](https://photo20c.chenhua.net/photos/1900s/auto-a2a25d21-3546c44f.jpg)
@@ -100,6 +128,5 @@ Bora 仪式是新南威尔士原住民社会的成年礼与聚会仪式，涉及
 
 ## English
 
-Created around 1900 by Kerry & Co, SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Oceania sequence, SLNSW 75764 Warriors in Ambush series 49 Aboriginal Mystic Bora Ceremony (Kerry & Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of an Australian Aboriginal Bora ceremony, circa 1900-1927, from the series entitled Warriors in Ambush, No. 49. Record signed Kerry & Co. From the joint collection of the National Library of Australia and State Library NSW, available via Wikimedia Commons, Public Domain, no. SLNSW 75764.
+Bora ceremonies were rites of passage and gatherings in New South Wales Aboriginal society involving circumcision, dance and song, and anthropological images extensively documented such occasions in the late 19th and early 20th centuries. The duality of such photos is worth noting: on the one hand, they are precious ritual records, and on the other hand, the shooting context often has the color of exhibition or ethnographic investigation. When looking at this photo, first identify whether the figures in the picture are ritual participants or bystanders, and then pay attention to the details of clothing and body decoration - these are the main clues to interpret the content of the ritual. Such ritual photos were mostly taken by explorers, photographers or ethnographers around 1900, and were distributed through exhibitions, catalogs and commercial postcards. Looking back at such images today, it is important to regard them as records of the vitality of Aboriginal culture, rather than as specimens for others to hunt for novelties.

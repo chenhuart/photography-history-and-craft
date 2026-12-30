@@ -39,6 +39,9 @@ chapters:
     caption: NASA / ESA / CSA / STScI，2022。韦布第一张深场；数千个星系，光走了数十亿年。
   - id: 2026-earthset
     caption: NASA，2026。猎户座飞船掠过月球边缘，地球正在下沉；与 1968 年那张“地出”遥相呼应。
+quality_grade: C
+quality_score: 59
+quality_reviewed: '2026-12-30'
 ---
 
 太空影像最动人的地方，不是我们走得多远，而是我们第一次有机会回头看地球。

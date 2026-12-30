@@ -78,13 +78,42 @@ note: '一帧摄于 1863 至 1870 年间的印度城市照片：《勒克瑙。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lucknow. The Kaiser Pass and Southeast View》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Lucknow. The Kaiser Pass and Southeast View by Samuel Bourne (c. 1863) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of an Indian city taken between 1863 and 1870: Lucknow. The Kaiser Pass and Southeast View (Lucknow.
+  The Kaiser Pass and Southeast View). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection
+  of the Cleveland Museum of Art, accession number 2024.5.35, open under CC0.
+
+  The source site does not attach a separate description of the scene; from the title, we can know that the scene is Lucknow''s
+  Emperor''s Gate and its southeast-facing cityscape: the gatehouse, road and distant buildings constitute the city entrance
+  of Lucknow in the 19th century. Luckno'
+why_here_zh: 《Lucknow. The Kaiser Pass and Southeast View》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lucknow. The Kaiser Pass and Southeast V，Samuel Bourne
+- 年代/地区：1863–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Lucknow. The Kaiser Pass and Southeast View — Samuel Bourne'
+- 'Date/region: 1863–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.35
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lucknow. The Kaiser Pass and Southeast View](https://photo19c.chenhua.net/photos/1860s/cle-b1e29d75-43fe6521.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Lucknow. The Kaiser Pass an
 
 ## English
 
-Lucknow. The Kaiser Pass and Southeast View by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Lucknow. The Kaiser Pass and Southeast View (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of an Indian city taken between 1863 and 1870: Lucknow. The Kaiser Pass and Southeast View (Lucknow. The Kaiser Pass and Southeast View). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.35, open under CC0.
+The source site does not attach a separate description of the scene; from the title, we can know that the scene is Lucknow's Emperor's Gate and its southeast-facing cityscape: the gatehouse, road and distant buildings constitute the city entrance of Lucknow in the 19th century. Lucknow was devastated in the 1857 mutiny, and images from the post-war reconstruction period bear the dual traces of restoration and memory. Judging from the age, this picture is mostly an albumen print.
+Images of Lucknow in the 1860s revolve around palaces, mosques and city gates: the city was both the old Mughal capital and the scene of mutiny - the photographs were part of the "reconstruction narrative" of the colonial era. This photo can be used freely under a CC0 license.
+Looking at this photo, first look for the size of the gatehouse and the direction of the road: how the entrance organizes the city's sense of direction; then look at the outline of the building behind the gate - Lucknow behind the Emperor's Gate, in the photo, is a city of palaces and gardens.

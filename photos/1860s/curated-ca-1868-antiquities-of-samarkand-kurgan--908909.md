@@ -150,6 +150,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Bogaevskii, Nikolai V., 1843-1912
+  date_original: between 1868 and 1872 date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1868-00-00T00:00:00Z/9,P1326,+1872-00-00T00:00:00Z/9
+  source_year: 1868
+  license: Public domain
+  object_name: Antiquities of Samarkand. Kurgan in the Vicinity of Samarkand. Location of Kafir Muri
+  description: This photograph of the ruins of a fortress mound at Kafir Muri, near Samarkand (Uzbekistan), is from the archeological
+    part of Turkestan Album . The six-volume photographic survey was produced in 1871-72 under the patronage of General Konst
 ---
 
 ## 中文

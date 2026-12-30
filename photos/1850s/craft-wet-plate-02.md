@@ -70,14 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 80c1ea1763d026e12bc6dae7f56a31af5d852a0d1ba47f10a94c1ff92247d0f7
 description_zh: 本页是一件收录于西亚·北非图像序列的蛋白印相文献《卢克索 fallen statue（1857）》，作者或署名为Francis Frith (British, 1822–1898); Will，年代著录为1857。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Fallen Statue at the Ramesseum, Thebes by Francis Frith (British, 1822–1898); William Macken (c. 1857) is
-  a albumen print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件蛋白印相样本，年代著录为1857，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith (British, 1822–1898);
-  Will, 1857) serves as a albumen print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An 1857 photograph of the prostrate Colossus at Rameseum in Luxor, Egypt: Attribution to British photographers
+  Francis Frith (1822–1898) and William Mackenzie, wet plate negative albumen print, Cleveland Museum of Art (No. 1992.236),
+  available via Wikimedia Commons, CC0. The Colossus is a slumping statue of Ramses II in front of the temple. In the mid-19th
+  century, it was a subject that photographers who visited Egypt were eager to record. Wet plate collodion was the mainstream
+  process from the 1850s to the 1900s: from casting, sensitization to exposure and development, the entire process had'
+why_here_zh: 《卢克索 fallen statue（1857）》（Francis Frith (British, 1822，1857）为西亚·北非序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fallen Statue at the Ramesseum, Thebes (Francis Frith (British, 1822–1898);, 1857) adds a 蛋白印相 sample to the
+  西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：卢克索 fallen statue（1857），Francis Frith (British, 1822–1
+- 年代/地区：1857，西亚·北非
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Fallen Statue at the Ramesseum, Thebes — Francis Frith (British, 1822–1898);'
+- 'Date/region: 1857 — 西亚·北非'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1992.236
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 蛋白印相 sample to the 西亚·北非 sequence, dated 1857, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +113,5 @@ why_here_en: In the West Asia and North Africa sequence, Fallen Statue at the Ra
 
 ## English
 
-Fallen Statue at the Ramesseum, Thebes by Francis Frith (British, 1822–1898); William Macken (c. 1857) is a albumen print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, Fallen Statue at the Ramesseum, Thebes (Francis Frith (British, 1822–1898); Will, 1857) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1857 photograph of the prostrate Colossus at Rameseum in Luxor, Egypt: Attribution to British photographers Francis Frith (1822–1898) and William Mackenzie, wet plate negative albumen print, Cleveland Museum of Art (No. 1992.236), available via Wikimedia Commons, CC0. The Colossus is a slumping statue of Ramses II in front of the temple. In the mid-19th century, it was a subject that photographers who visited Egypt were eager to record. Wet plate collodion was the mainstream process from the 1850s to the 1900s: from casting, sensitization to exposure and development, the entire process had to be completed before the plate dried (about ten minutes), so it was called "wet plate"; the photographer had to set up a dark tent in the wild and complete the entire process on the spot. The glass dry plate is an improved version of the wet plate, but the tone and surface features still have traces of the wet plate.
+In this photo, we first look at the proportional relationship between the colossus and the background: the scale of the colossus requires a reference; then look at the tones of the sky and the sand - the grayscale of the wet plate negative is the texture signature of that era. Egyptian photography in the wet plate era was mostly completed by accompanying survey teams or merchant photographers, and the photos were shipped back to Europe by ship before being published.

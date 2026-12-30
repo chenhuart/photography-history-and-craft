@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e3》，作者或署名为U.S.
   Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1948 and attributed to U.S. Department of State, Corn Shipment) - (Corn Feed Imported Under the
-  Marshall Plan - DPLA - 2256fac5e306cf09debe uses photographic print to address selected themes imagery in the visual culture
-  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA -
-  2256fac5e3 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1948: Corn feed imports under the Marshall Plan - U.S. corn arriving in Europe as
+  aid. Record attributed to the U.S. Department of State, image transferred from the U.S. National Archives (digitized through
+  the Digital Public Library DPLA Collaboration), public domain via Wikimedia Commons.
+
+  In 1948, Europe faced severe food and feed shortages: the shortage of livestock meant the shortage of meat and dairy products,
+  which directly threatened people''s livelihood; the Marshall Plan listed food and feed as the focus of aid, and American
+  corn and wheat were imported to Euro'
+why_here_zh: 《Corn Shipment) - (Corn Feed Imported Under the Mar》（U.S. Department of State，1948）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA -  (U.S. Department of State, 1948) adds
+  a 航天影像 sample to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Corn Shipment) - (Corn Feed Imported Und，U.S. Department of State
+- 年代/地区：1948，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Corn Shipment) - (Corn Feed Imported Under the Mar — U.S. Department of State'
+- 'Date/region: 1948 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Corn_Shipment)_-_(Corn_Feed_Imported_Under_the_Marshall_Plan_-_DPLA_-_2256fac5e306cf09debe9667ce457298.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Corn Shipment) - (Corn Feed Imported U](https://photo20c.chenhua.net/photos/1940s/auto-a8e7b564-430e6a7a.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Corn Shipment) - (Corn Feed
 
 ## English
 
-Dated around 1948 and attributed to U.S. Department of State, Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e306cf09debe uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Corn Shipment) - (Corn Feed Imported Under the Marshall Plan - DPLA - 2256fac5e3 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1948: Corn feed imports under the Marshall Plan - U.S. corn arriving in Europe as aid. Record attributed to the U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration), public domain via Wikimedia Commons.
+In 1948, Europe faced severe food and feed shortages: the shortage of livestock meant the shortage of meat and dairy products, which directly threatened people's livelihood; the Marshall Plan listed food and feed as the focus of aid, and American corn and wheat were imported to Europe in the form of loans and grants. This batch of photos comes from the public image archives of the State Council and records the most basic link in the aid chain - the arrival of feed, which is the starting point for people's livelihood recovery - people eat first, livestock eat feed first, and a ship of food lasts a whole winter.
+When looking at this photo, let’s first look at the corn and loading and unloading scenes: the accumulation of bags of grain and the work at the dock—the weight of a boatload of corn is a winter’s ration.

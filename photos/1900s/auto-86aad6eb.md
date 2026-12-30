@@ -86,13 +86,42 @@ note: '一张 1900 年的里约热内卢商业区地图（Rio de Janeiro city - 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Rio de Janeiro city - Commercial Distric.》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Rio de Janeiro city - Commercial Distric. belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rio de Janeiro city - Commercial Distric. (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A 1900 map of Rio de Janeiro city - Commercial District, from the Library of Congress, No. 2012593123, unknown
+  author, available via Wikimedia Commons. Description of the source station: Points to the north and toward the lower right;
+  mounted on cloth, with the handwritten information and title on the back obscured by the cloth; attached is a building index
+  comparison table; the Library of Congress also provides a raster image.
+
+  This is a thematic map focusing on the city''s business district: unlike the panoramic city map, the business district map
+  is denser and comes with a comparison table of'
+why_here_zh: 《Rio de Janeiro city - Commercial Distric.》（作者不详（源站未著录），1900）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rio de Janeiro city - Commercial Distric. (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rio de Janeiro city - Commercial Distric，作者不详（源站未著录）
+- 年代/地区：1900，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Rio de Janeiro city - Commercial Distric. — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_city_-_Commercial_Distric._LOC_2012593123.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rio de Janeiro city - Commercial Distr](https://photo20c.chenhua.net/photos/1900s/auto-86aad6eb-6e22334b.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Rio de Janeiro city - Comme
 
 ## English
 
-Created around 1900 by the attributed maker, Rio de Janeiro city - Commercial Distric. belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Rio de Janeiro city - Commercial Distric. (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 map of Rio de Janeiro city - Commercial District, from the Library of Congress, No. 2012593123, unknown author, available via Wikimedia Commons. Description of the source station: Points to the north and toward the lower right; mounted on cloth, with the handwritten information and title on the back obscured by the cloth; attached is a building index comparison table; the Library of Congress also provides a raster image.
+This is a thematic map focusing on the city's business district: unlike the panoramic city map, the business district map is denser and comes with a comparison table of "index buildings" - that is, each building on the map has a number that can be checked. This is a typical feature of commercial maps, serving real estate, merchant positioning and urban planning. In 1900, Rio was the capital of Brazil, and its business districts were concentrated in the port and city center. This map records the spatial skeleton of the city's economic activities.
+The author is unknown, but the shape and age are clear. The cloth cover indicates that it was used for display or long-term review. Public domain means free research.
+When looking at this picture, first look for the correspondence between the index table and the numbers on the picture, and then compare it with the full pictures of adjacent cities - the same city, one to see the outline, and the other to see the business.

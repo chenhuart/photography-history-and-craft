@@ -146,6 +146,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Painting: 6th century painter, Kizil Photography: Undetermined'
+  date_original: '2020-12-27'
+  source_year: 2020
+  license: Public domain
+  object_name: Cave 188, lunette, with Central Asian foreigner at the left
+  description: Cave 188, lunette, with Central Asian foreigner at the left
 ---
 
 ## 中文

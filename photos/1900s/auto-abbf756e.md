@@ -82,14 +82,42 @@ note: '一张约 1900 年的纪实照片：工程师 Salvador Toscano 的肖像�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker, c. 1900) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo circa 1900: Portrait of engineer Salvador Toscano. The record is attributed to an unknown
+  author, released via Wikimedia Commons, and is in the public domain.
+
+  The source station records describe the characters: Toscano (1872–1947) was a Mexican film pioneer, born in Guadalajara,
+  Jalisco, who shot a large number of scenes in the early 20th century, including many segments of the Mexican Revolution.
+  This photo captures the early stages of his career. Images from the turn of the century were self-documents of emerging
+  professions: engineers, photographers, filmmakers, whose po'
+why_here_zh: 《Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Salvador Toscano, 22-3-1872 - 14-4-1947 ，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Salvador_Toscano,_22-3-1872_-_14-4-1947_(~1900).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900)](https://photo20c.chenhua.net/photos/1900s/auto-abbf756e-dfc9d2ce.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the transregional contexts sequence, Salvador Toscano, 22-3-1872
 
 ## English
 
-Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Salvador Toscano, 22-3-1872 - 14-4-1947 (~1900) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: Portrait of engineer Salvador Toscano. The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
+The source station records describe the characters: Toscano (1872–1947) was a Mexican film pioneer, born in Guadalajara, Jalisco, who shot a large number of scenes in the early 20th century, including many segments of the Mexican Revolution. This photo captures the early stages of his career. Images from the turn of the century were self-documents of emerging professions: engineers, photographers, filmmakers, whose portraits often bore traces of professional identity. When looking at this photo, first pay attention to the character's posture and clothing - that was the standard image of the Mexican intellectual elite in the 1900s; then think about his transformation from engineer to filmmaker, which is an important page in the history of early Latin American cinema. Toscano's transition from engineer to film is a classic path in the history of early Latin American cinema; the revolutionary footage he shot is now a core archive of Mexican revolutionary images. This portrait from about 1900 was on the eve of a turning point in his life.

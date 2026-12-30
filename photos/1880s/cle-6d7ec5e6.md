@@ -75,13 +75,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &》，作者或署名为Raja Deen
   Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & by Raja Deen Dayal (c. 1882) is a photographic
-  print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & (Raja Deen
-  Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A multi-frame photomontage circa 1882-1887: the front shows the Devonshire Regiment''s troops in Jhansi,
+  and the back shows images of Messrs. Glover''s staff. Record signed as Raja Deen Dayal (1844–1905), now in the collection
+  of the Cleveland Museum of Art (No. 2023.121.15), open to CC0.
+
+  In the British Indian garrison, British military groups such as the Devonshire Regiment changed defenses regularly, and
+  team photos were carried around with the officers. The studio also took orders from military groups and corporate employees,
+  and the two types of customers were juxtaposed on the page. Therefo'
+why_here_zh: 《B. c/o Devonshire Regiment, Jhansi (recto); Staff 》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：B. c/o Devonshire Regiment, Jhansi (rect，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: B. c/o Devonshire Regiment, Jhansi (recto); Staff  — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.15
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover &](https://photo19c.chenhua.net/photos/1880s/cle-6d7ec5e6-b676402f.jpg)
@@ -92,6 +121,5 @@ why_here_en: In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (rec
 
 ## English
 
-B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, B. c/o Devonshire Regiment, Jhansi (recto); Staff of Messrs. Glover & (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photomontage circa 1882-1887: the front shows the Devonshire Regiment's troops in Jhansi, and the back shows images of Messrs. Glover's staff. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.15), open to CC0.
+In the British Indian garrison, British military groups such as the Devonshire Regiment changed defenses regularly, and team photos were carried around with the officers. The studio also took orders from military groups and corporate employees, and the two types of customers were juxtaposed on the page. Therefore, the pages of an album often mixed different communities—soldiers, clerks, and engineering companies on the same page—which was a panoramic slice of the local society. To look at this photo, first compare the front and back frames: the queue of soldiers and the arrangement of clerks. The visual language of the two organizations runs parallel on the same page - the distance between the queues and the regularity of the sitting postures are all reflections of the disciplines of the respective organizations. This is a miniature specimen of the social structure of the station. On one page, the two organizations - the queues and the sitting postures - are the projection of their respective disciplines.

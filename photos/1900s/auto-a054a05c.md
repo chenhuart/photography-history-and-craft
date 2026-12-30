@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-》，作者或署名为Pierce,
   C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Pierce, C.C. , 1861-1946, Two monks working in the blacksmith shop at Mission Santa
-  Barbara, ca.1900 (CHS-4070) belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900
-  (CHS- (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900 of two Franciscan monks working in the blacksmith shop of the Convent of Santa
+  Barbara. Attribution of record to C.C. Pierce (1861–1946), from Wikimedia Commons, Public Domain, number CHS-4070.
+
+  The source station record gives a clear picture: both of them are wearing traditional Franciscan robes, and the one on the
+  left is holding a freshly forged small object with long tongs by the fireside. Handicrafts in monastery workshops are common
+  subjects of images from this period - blacksmith shops, weaving mills, mills. The recorders focused not on the rituals but
+  on t'
+why_here_zh: 《Two monks working in the blacksmith shop at Missio》（Pierce, C.C. , 1861-1946，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Two monks working in the blacksmith shop at Mission Santa Barbara, ca. (Pierce, C.C. , 1861-1946, 1900) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Two monks working in the blacksmith shop，Pierce, C.C. , 1861-1946
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Two monks working in the blacksmith shop at Missio — Pierce, C.C. , 1861-1946'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Two_monks_working_in_the_blacksmith_shop_at_Mission_Santa_Barbara,_ca.1900_(CHS-4070).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Two monks working in the blacksmith sh](https://photo20c.chenhua.net/photos/1900s/auto-a054a05c-cec5584f.jpg)
@@ -102,6 +130,5 @@ why_here_en: In the transregional contexts sequence, Two monks working in the bl
 
 ## English
 
-Created around 1900 by Pierce, C.C. , 1861-1946, Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS-4070) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Two monks working in the blacksmith shop at Mission Santa Barbara, ca.1900 (CHS- (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900 of two Franciscan monks working in the blacksmith shop of the Convent of Santa Barbara. Attribution of record to C.C. Pierce (1861–1946), from Wikimedia Commons, Public Domain, number CHS-4070.
+The source station record gives a clear picture: both of them are wearing traditional Franciscan robes, and the one on the left is holding a freshly forged small object with long tongs by the fireside. Handicrafts in monastery workshops are common subjects of images from this period - blacksmith shops, weaving mills, mills. The recorders focused not on the rituals but on the work itself. The monastic economy had its own handicraft system during the Spanish California period. The blacksmith shop made tools and utensils for the monks and the community. This photo left a trace of a daily scene that has almost disappeared. When looking at this photo, first look at the relationship between the furnace fire and the anvil: the monk's robes and the blacksmith's tools are in the same frame, and religious life and daily livelihood coexist in the same space. This is the most interesting part of this batch of photos. Pierce was active in California at the turn of the century, and many of his photos have been digitized into Commons by institutions such as the California Historic Library. The CHS series number is the collection identification. Scenes like the monastery's blacksmith shop are rarely seen again in later generations of renovations. Therefore, this photo has the dual value of both craft history and architectural history.

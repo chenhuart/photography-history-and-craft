@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Maksim Sokolov (Maxergon)
+  date_original: '2021-12-04 14:18:28'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Protester at Queen's Park in Toronto (December 4, 2021)
+  description: 'Protester at Queen''s Park in Toronto (December 4, 2021). This image is the work of photojournalism. In no
+    way the photographer''s views and opinions must be inferred from the image. The personality of the photographer must be
+    fully detached '
 ---
 
 ## 中文

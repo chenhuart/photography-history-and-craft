@@ -79,13 +79,42 @@ note: '一帧 1998 年 12 月的航天影像：俄罗斯制造的曙光号控制
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya and Unity mated in Endeavour cargo bay》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Zarya and Unity mated in Endeavour cargo bay by NASA (c. 1998) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Zarya and Unity mated in Endeavour cargo bay (NASA, 1998) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image from December 1998: The Russian-made Zarya control module and the American-made Unity connection
+  module are docked in the cargo bay of Endeavour, just a few feet away from the camera lens. STS-88 mission, record signed
+  NASA, public domain.
+
+  The two cabin segments were joined together in the orbiter''s cargo bay. It was the first "live wedding" on the International
+  Space Station: the cabins were less than a few meters apart, and the docking rings had just engaged. The close range of
+  this image was deliberate - the mission required recording every detail of the docking, and the camer'
+why_here_zh: 《Zarya and Unity mated in Endeavour cargo bay》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zarya and Unity mated in Endeavour cargo bay (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zarya and Unity mated in Endeavour cargo，NASA
+- 年代/地区：1998-12，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zarya and Unity mated in Endeavour cargo bay — NASA'
+- 'Date/region: 1998-12 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zarya_and_Unity_mated_in_Endeavour_cargo_bay.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zarya and Unity mated in Endeavour cargo bay](https://photo20c.chenhua.net/photos/1990s/auto-edefab1b-e4d9c54f.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Zarya and Unity mated in En
 
 ## English
 
-Zarya and Unity mated in Endeavour cargo bay by NASA (c. 1998) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Zarya and Unity mated in Endeavour cargo bay (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 1998: The Russian-made Zarya control module and the American-made Unity connection module are docked in the cargo bay of Endeavour, just a few feet away from the camera lens. STS-88 mission, record signed NASA, public domain.
+The two cabin segments were joined together in the orbiter's cargo bay. It was the first "live wedding" on the International Space Station: the cabins were less than a few meters apart, and the docking rings had just engaged. The close range of this image was deliberate - the mission required recording every detail of the docking, and the camera was placed as close to the metal as possible. The engineering traditions of the two countries made their first physical connection in these few feet.
+When looking at this image, first look for the seams: two different manufacturing processes are aligned on the same seam - neat seams mean neat cooperation.
+Supplement: In the picture, there is a close-up view of the joint between the two cabins' docking rings. The differences in surface craftsmanship of the cabins are visible. The background is the inner wall of the cargo cabin. The frame is from NASA archive images and was taken in the cargo cabin.

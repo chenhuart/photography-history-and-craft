@@ -87,14 +87,42 @@ note: '一张 1900 至 1910 年间的纪实照片：德国巴格达铁路（Germ
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679 (Matson Collection, c. 1900) is a photographic
-  print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679
-  (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo from 1900 to 1910 of Arab tents along the German Baghdad Railway. Recorded attribution
+  Matson Collection (Photography Collection by G. Eric and Edith Matson), source Wikimedia Commons, public domain, held by
+  the Library of Congress (no. matpc.04679).
+
+  The Baghdad Railway was a strategic project of the German Empire at the turn of the century: it extended from Anatolia through
+  Syria to the Persian Gulf, with plans to connect Berlin and Baghdad; the railway survey and construction teams moved along
+  the route and came into contact with local tribal communities. Matson''s collect'
+why_here_zh: 《German Baghdad Railway, 190 . Tents of the Arabs L》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679 (Matson Collection, 1900) adds a 纪实照片 sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：German Baghdad Railway, 190 . Tents of t，Matson Collection
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: German Baghdad Railway, 190 . Tents of the Arabs L — Matson Collection'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:German_Baghdad_Railway,_190_._Tents_of_the_Arabs_LOC_matpc.04679.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679](https://photo20c.chenhua.net/photos/1900s/auto-fb0c143b-69cd34ec.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway,
 
 ## English
 
-German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679 (Matson Collection, c. 1900) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Tents of the Arabs LOC matpc.04679 (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900 to 1910 of Arab tents along the German Baghdad Railway. Recorded attribution Matson Collection (Photography Collection by G. Eric and Edith Matson), source Wikimedia Commons, public domain, held by the Library of Congress (no. matpc.04679).
+The Baghdad Railway was a strategic project of the German Empire at the turn of the century: it extended from Anatolia through Syria to the Persian Gulf, with plans to connect Berlin and Baghdad; the railway survey and construction teams moved along the route and came into contact with local tribal communities. Matson's collection documents the landscapes and people of the Middle East, and this photograph captures an Arabian tent in the context of railway engineering. Looking at this photo, first look for the shape of the tent: the black wool tent is the iconic residence of the Arab nomadic community; then look at the combination of the tent and the surrounding environment - the camp, livestock and terrain.
+Mesopotamia around 1900 was being reshaped by the railway and pipeline projects of European powers; Matson's photographs are cataloged in the public domain by the Library of Congress.
+When looking at this photo, first look for the combination of tents and people: the living form of the nomadic community; then think about the context of the railway - the co-frame of tents and "modern engineering" is the encounter of two times.

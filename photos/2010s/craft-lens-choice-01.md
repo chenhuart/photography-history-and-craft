@@ -72,14 +72,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4f3cc54475f5914998a3bc75e6eb4da2ab7831086e00a848e74ded5a96922a85
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《镜头收藏》，作者或署名为John Brighenti from Rockville, MD, Unite，年代著录为2018-03-28 23:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, United States, c. 2018)
-  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2018-03-28 23:46，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, My growing lens collection. (40429205344).jpg (John Brighenti from Rockville,
-  MD, Unite, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An equipment photo taken late at night on March 28, 2018: a growing lens collection, taken by John Brighenti
+  from Rockville, Maryland, USA, licensed under CC BY 2.0; the title of the source site is "My Growing Lens Collection."
+
+  The original note reads this as the logic of lens selection: fixed focus and zoom each play a role - the essence of lens
+  selection is to use the scene to infer the focal length and aperture. Each lens is a way to see the world: telephoto compresses
+  space, wide-angle exaggerates perspective, and standard lenses are close to the naked eye. When choosing a lens, you should'
+why_here_zh: 《镜头收藏》（John Brighenti from Rockvill，2018-03-28 23:46）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, , 2018-03-28 23:46) adds a
+  彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：镜头收藏，John Brighenti from Rockville,
+- 年代/地区：2018-03-28 23:46，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: My growing lens collection. (40429205344).jpg — John Brighenti from Rockville, MD, '
+- 'Date/region: 2018-03-28 23:46 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:My_growing_lens_collection._(40429205344).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-03-28 23:46, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -97,6 +122,8 @@ why_here_en: In the transregional contexts sequence, My growing lens collection.
 
 ## English
 
-My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, United States, c. 2018) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, My growing lens collection. (40429205344).jpg (John Brighenti from Rockville, MD, Unite, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An equipment photo taken late at night on March 28, 2018: a growing lens collection, taken by John Brighenti from Rockville, Maryland, USA, licensed under CC BY 2.0; the title of the source site is "My Growing Lens Collection."
+The original note reads this as the logic of lens selection: fixed focus and zoom each play a role - the essence of lens selection is to use the scene to infer the focal length and aperture. Each lens is a way to see the world: telephoto compresses space, wide-angle exaggerates perspective, and standard lenses are close to the naked eye. When choosing a lens, you should first think about the sense of space you want, and then talk about focal length and aperture.
+The collection itself is also a selection archive: each lens corresponds to a shot of a scene.
+Looking at this lens wall, first divide it by focal length: wide-angle, standard, and telephoto. Then look at the ratio of fixed focus to zoom. The collector's preference is written in the layout.
+In the photo, the lenses are arranged according to size and focal length, and the difference between the diameter of the lens body and the diameter of the front end is visible to the naked eye - the physical layout of the collection itself is another way of writing the selection file.

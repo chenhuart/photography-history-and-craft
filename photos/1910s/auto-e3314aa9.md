@@ -84,13 +84,42 @@ note: '一张 1917 年 5 月 28 日的玻璃底片照片：摄影师 Sven Gustaf
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《056 glass plate photograph by Sven Gustaf Hellström》，作者或署名为Sven Gustaf Hellström，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '056 glass plate photograph by Sven Gustaf Hellström by Sven Gustaf Hellström (c. 1917) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström,
-  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A glass negative of May 28, 1917: Photographer Sven Gustaf Hellström with his fiancée Märta Bergvall in the
+  gardens of Villa Viking in Malmö. Record from Hellström''s collection of glass negatives, 9 × 12 cm, open via Wikimedia
+  Commons, public domain; source notes: The two were friends of Doris Pettersson and her fiancé Gustaf Lindahl, and were invited
+  to a garden party during Pentecost.
+
+  This batch of negatives is owned and preserved by Hellström himself, and records scenes of him and his fiancée attending
+  a friend''s party. In the era of glass dry plates, the photographer himself was also a con'
+why_here_zh: 《056 glass plate photograph by Sven Gustaf Hellströ》（Sven Gustaf Hellström，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：056 glass plate photograph by Sven Gusta，Sven Gustaf Hellström
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 056 glass plate photograph by Sven Gustaf Hellströ — Sven Gustaf Hellström'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:056_glass_plate_photograph_by_Sven_Gustaf_Hellstr%C3%B6m.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![056 glass plate photograph by Sven Gus](https://photo20c.chenhua.net/photos/1910s/auto-e3314aa9-cf1b8cdc.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, 056 glass plate photograph 
 
 ## English
 
-056 glass plate photograph by Sven Gustaf Hellström by Sven Gustaf Hellström (c. 1917) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, 056 glass plate photograph by Sven Gustaf Hellström (Sven Gustaf Hellström, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A glass negative of May 28, 1917: Photographer Sven Gustaf Hellström with his fiancée Märta Bergvall in the gardens of Villa Viking in Malmö. Record from Hellström's collection of glass negatives, 9 × 12 cm, open via Wikimedia Commons, public domain; source notes: The two were friends of Doris Pettersson and her fiancé Gustaf Lindahl, and were invited to a garden party during Pentecost.
+This batch of negatives is owned and preserved by Hellström himself, and records scenes of him and his fiancée attending a friend's party. In the era of glass dry plates, the photographer himself was also a consumer of family images. In the same batch of photos, there are both guests being photographed and photographers taking selfies. The two identities overlap on the same occasion: whoever has the camera has the right to narrate.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the composition of the small format of 9×12 cm: the small negative means close-up shooting and shallow depth of field, and the face of the person becomes the center of the picture - this "big face in the small negative" is the typical intimacy of private photos of that era; pay attention to the posture and expression of the fiancée, which is the natural state of the person being photographed.

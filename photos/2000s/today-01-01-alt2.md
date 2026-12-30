@@ -55,12 +55,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: cdd1b518bf77d32419c76be1681a6a3d3d018a31a9e700aac2b7e55530dc886b
 description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 2》，作者或署名为Aero Icarus from Zürich, Switzerland，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2007 by Aero Icarus from Zürich, Switzerland, 亞當航空574號班機空難 · 影像 2 belongs to the visual tradition
-  of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2007-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2007) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This picture is not directly related to the theme of the 2007-01-01 "Addam Air Flight 574 crash": Judging from the file
+  name, it is of a Yugoslavia Airlines (JAT) Boeing 737-400 - number YU-AOO - at Zurich Airport on September 14, 2003. Attribution
+  of record to Aero Icarus (from Zurich, Switzerland), from Wikimedia Commons, licensed under CC BY-SA 2.0.
+
+  The relationship between the image and the subject can only be marked as "contemporaneous background'
+why_here_zh: 《亞當航空574號班機空難 · 影像 2》（Aero Icarus from Zürich, Swi，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerlan, 2007-01-01) adds a 摄影 sample to the 世界 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：亞當航空574號班機空難 · 影像 2，Aero Icarus from Zürich, Switz
+- 年代/地区：2007-01-01，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 亞當航空574號班機空難 · 影像 2 — Aero Icarus from Zürich, Switzerlan'
+- 'Date/region: 2007-01-01 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:258bz_-_JAT_Yugoslav_Airlines_Boeing_737-400,_YU-AOO@ZRH,14.09.2003_-_Flickr_-_Aero_Icarus.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -79,6 +108,11 @@ why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像
 
 ## English
 
-Created around 2007 by Aero Icarus from Zürich, Switzerland, 亞當航空574號班機空難 · 影像 2 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This picture is not directly related to the theme of the 2007-01-01 "Addam Air Flight 574 crash": Judging from the file name, it is of a Yugoslavia Airlines (JAT) Boeing 737-400 - number YU-AOO - at Zurich Airport on September 14, 2003. Attribution of record to Aero Icarus (from Zurich, Switzerland), from Wikimedia Commons, licensed under CC BY-SA 2.0.
+The relationship between the image and the subject can only be marked as "contemporaneous background image": the subject anchor 2007-01-01 records the Adam Air Flight 574 crash - a Boeing 737-400 lost contact over Indonesia; the image is a record of a European airliner of the same model (Boeing 737-400) in Zurich. The two share the background of the aircraft model, but there is no direct connection between the airline, location and era, and are presented as retrieved background images of the same period.
+When looking at this picture, first think about the universality of the aircraft model: the same 737-400 fleet flies over Zurich and over Java - in the accident investigation, the aircraft model is the common coordinate, and the outcome depends on countless details such as maintenance, weather and operation; the same aircraft model does not mean the same fate.
+This is a historical image related to the theme of "Adam Air Flight 574 crash" on January 1, 2007. The image itself is not an air crash scene, but an aircraft photography: judging from the file name, it is a Boeing 737-400 of JAT Yugoslav Airlines, taken at Zurich Airport (YU-AOO@ZRH) on September 14, 2003. Attribution of record Aero Icarus, source Wikimedia Commons, open under CC BY-SA 2.0.
 
-In the the world sequence, 亞當航空574號班機空難 · 影像 2 (Aero Icarus from Zürich, Switzerland, 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+The relationship between this photo and the theme of Adam's Day can only be marked as "contemporaneous background image": both belong to the civil aviation context of the early 2000s - Adam's Day is the air crash in 2007, and this is the European flight record in 2003; as a background image of the same period of the theme, it presents the common form of the civil aviation fleet of that era.
+Looking at this picture, first look for the aircraft painting: the fuselage logo of JAT Airlines; then look at the tarmac environment of Zurich Airport - the European hub in 2003.

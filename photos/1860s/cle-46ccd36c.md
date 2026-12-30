@@ -78,13 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground》，作者或署名为Samuel
   Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground by Samuel Bourne (c. 1863) is
-  a photographic print work in the regional visual tradition tradition of China. The image opens a landscape theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground (Samuel Bourne,
-  1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photograph from 1863–70: Upper Himalayas: View near China Mountains, firs in foreground. Recorded as Samuel
+  Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.21), open CC0. There is no description attached to the source site,
+  and the picture is based on the title. The geographical field of the collection is labeled "China", which is probably due
+  to the automatic classification of the title "China Mountains". The image is actually a Himalayan mountain scene - the context
+  of the picture shall prevail here.
+
+  Born''s Himalayan travels covered the Punjab and Himalayan foothills from 1863 to 1'
+why_here_zh: 《The Upper Himmalayahs. View Near China Mountains. 》（Samuel Bourne，1863–70）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg (Samuel Bourne, 1863–70) adds a 纪实照片 sample
+  to the 中国 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Upper Himmalayahs. View Near China M，Samuel Bourne
+- 年代/地区：1863–70，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Upper Himmalayahs. View Near China Mountains.  — Samuel Bourne'
+- 'Date/region: 1863–70 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.21
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreg](https://photo19c.chenhua.net/photos/1860s/cle-46ccd36c-ab677e80.jpg)
@@ -98,6 +127,7 @@ why_here_en: In the China sequence, The Upper Himmalayahs. View Near China Mount
 
 ## English
 
-The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of China. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the China sequence, The Upper Himmalayahs. View Near China Mountains. Deoders in the Foreground (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1863–70: Upper Himalayas: View near China Mountains, firs in foreground. Recorded as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.21), open CC0. There is no description attached to the source site, and the picture is based on the title. The geographical field of the collection is labeled "China", which is probably due to the automatic classification of the title "China Mountains". The image is actually a Himalayan mountain scene - the context of the picture shall prevail here.
+Born's Himalayan travels covered the Punjab and Himalayan foothills from 1863 to 1870. "Foreground fir" (Deodar, Himalayan cedar) was a common close-up element in his mountain scenery: the tree serves as the frame and the mountain serves as the base, creating depth. This batch of photos is an early archive of Himalayan photography, and the images came into public view before map details.
+When looking at this photo, first look for the ratio between the foreground trees and the distant mountains: the tallness of the cedars and the majesty of the mountains complement each other - Born's mountain scene composition illustrates that the "discovery" of the 1860s relied on both foot power and the viewing frame.
+Supplement: The picture shows the landscape near China Mountain, with fir trees and mountain scenery in the foreground forming the main body. When viewing, first look for the location of the fir trees, and then look at the direction of the mountain.

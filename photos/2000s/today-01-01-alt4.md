@@ -55,12 +55,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: f1fec74237210b42096c680fd399fb86493e6721d9025c2675912b06dc5d4892
 description_zh: 本页是一件收录于世界图像序列的摄影文献《亞當航空574號班機空難 · 影像 4》，作者或署名为Pete Macklin，年代著录为2007-01-01。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2007 and attributed to Pete Macklin, 亞當航空574號班機空難 · 影像 4 uses photography to address selected
-  themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2007-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像 4 (Pete Macklin, 2007) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a related historical image on the subject of the "Adam Air Flight 574 crash" on January 1, 2007, but the image itself
+  has nothing to do with the air crash: inferring from the file name, it was of an Adam Air Boeing 737-400 - registration
+  number PK-KKW - in Jakarta (CGK) on March 23, 2006. Credited to Pete Macklin, sourced from Wikimedia Commons, licensed under
+  CC BY 2.0.
+
+  The relationship between the image and the theme is on the "Fleet and Regi'
+why_here_zh: 《亞當航空574號班機空難 · 影像 4》（Pete Macklin，2007-01-01）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 亞當航空574號班機空難 · 影像 4 (Pete Macklin, 2007-01-01) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：亞當航空574號班機空難 · 影像 4，Pete Macklin
+- 年代/地区：2007-01-01，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 亞當航空574號班機空難 · 影像 4 — Pete Macklin'
+- 'Date/region: 2007-01-01 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:23-3-06,_Boeing_737-400,_Adam_Air,_CGK_PK-KKW.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -79,6 +109,11 @@ why_here_en: In the the world sequence, 亞當航空574號班機空難 · 影像
 
 ## English
 
-Dated around 2007 and attributed to Pete Macklin, 亞當航空574號班機空難 · 影像 4 uses photography to address selected themes imagery in the visual culture of the world. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
+Historical images related to the Adam Air Flight 574 crash. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the subject of the "Adam Air Flight 574 crash" on January 1, 2007, but the image itself has nothing to do with the air crash: inferring from the file name, it was of an Adam Air Boeing 737-400 - registration number PK-KKW - in Jakarta (CGK) on March 23, 2006. Credited to Pete Macklin, sourced from Wikimedia Commons, licensed under CC BY 2.0.
+The relationship between the image and the theme is on the "Fleet and Registration Number" level: Theme Anchor 2007-01-01 records the crash of Flight 574 - a Boeing 737-400 lost after taking off from Surabaya; this PK-KKW shot in Jakarta in 2006 It is a passenger plane of the same model of the same airline - as a related historical image of the air crash theme, it records the daily status of the airline's fleet before the accident, and is a footnote to the image of "before the accident, everything was business as usual."
+Looking at this picture, first look for the registration number: PK-KKW, which belongs to the Adam Air 737-400 fleet as the accident plane - in the accident investigation, every aircraft in the fleet is a frame of reference, and daily flying is the background for understanding the accident; the aircraft in the photo does not know what will happen half a year later.
+This is a historical image related to the theme of "Adam Air Flight 574 crash" on January 1, 2007. The image itself is not an air crash scene, but an aircraft photography: as inferred from the file name, it is of an Adam Air Boeing 737-400 (PK-KKW) at Jakarta Airport (CGK) on March 23, 2006. Attribution of record to Pete Macklin, source Wikimedia Commons, open under CC BY 2.0.
 
-In the the world sequence, 亞當航空574號班機空難 · 影像 4 (Pete Macklin, 2007) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+This photo shows the same type of aircraft a year before the crash (March 2006): a Boeing 737-400, registration number PK-KKW - the same type as Flight 574. The relationship between the image and the theme is "the continuation of the same aircraft model and registration number": the theme anchor records the air crash theme of 2007-01-01, and the image is a record of the same type of aircraft one year before the crash - another frame of the fleet's history.
+Looking at this picture, first look for the fuselage registration number: the location of PK-KKW - the same type of fuselage mark as Flight 574; then look at the airport environment - the tarmac of Jakarta Airport; finally think about the time: there was only nine months between the photo in March 2006 and the air crash in January 2007.

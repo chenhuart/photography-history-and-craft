@@ -81,12 +81,41 @@ note: '一张约 1875 年的摄影影像，题名《Jewish Woman in Algeria》�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jewish Woman in Algeria》，作者或署名为Jean Geiser，年代著录为c. 1875。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1875 and attributed to Jean Geiser, Jewish Woman in Algeria uses photographic print to address
-  selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为c. 1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Jewish Woman in Algeria (Jean Geiser, 1875) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from about 1875 titled "Jewish Woman in Algeria" by the Swiss photographer Jean Geiser
+  (1848–1923, long active in Algeria); sourced from the Cleveland Museum of Art (Collection No. 2024.7), open to CC0 1.0.
+
+  The source website does not provide a description of the scene. The confirmable information comes from the title and author''s
+  background: In the second half of the 19th century, France gradually colonized Algeria starting in 1830. Photographers such
+  as Geisel stayed there to shoot local people, street scenes and life scenes. They were one of the pioneers of image record'
+why_here_zh: 《Jewish Woman in Algeria》（Jean Geiser，c. 1875）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jewish Woman in Algeria (Jean Geiser, c. 1875) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jewish Woman in Algeria，Jean Geiser
+- 年代/地区：c. 1875，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Jewish Woman in Algeria — Jean Geiser'
+- 'Date/region: c. 1875 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.7
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated c. 1875, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为c. 1875，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jewish Woman in Algeria](https://photo19c.chenhua.net/photos/1870s/cle-bddc3ff8-9907b960.jpg)
@@ -103,6 +132,8 @@ why_here_en: In the West Asia and North Africa sequence, Jewish Woman in Algeria
 
 ## English
 
-Dated around 1875 and attributed to Jean Geiser, Jewish Woman in Algeria uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Jewish Woman in Algeria (Jean Geiser, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from about 1875 titled "Jewish Woman in Algeria" by the Swiss photographer Jean Geiser (1848–1923, long active in Algeria); sourced from the Cleveland Museum of Art (Collection No. 2024.7), open to CC0 1.0.
+The source website does not provide a description of the scene. The confirmable information comes from the title and author's background: In the second half of the 19th century, France gradually colonized Algeria starting in 1830. Photographers such as Geisel stayed there to shoot local people, street scenes and life scenes. They were one of the pioneers of image recording in the Maghreb. Such photos are not only records of people, but also part of the "terroir collection" of the colonial era.
+Around 1875, Jewish communities continued throughout North Africa, and their clothing and identity were often documented by photographers at the time.
+This photo therefore carries a dual context: a personal portrait and an archive of the times.
+When looking at this photo, first look at the details of the clothing - headscarves, clothing materials and accessories often hint at identity and community; and then think about the power relationship between the photographer and the subject. This is an unavoidable layer in anthropological images of that era.

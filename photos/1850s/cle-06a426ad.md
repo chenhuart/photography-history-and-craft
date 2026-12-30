@@ -78,14 +78,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)》，作者或署名为Félix
   Teynard，年代著录为1851–52。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1851 by Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)
-  belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a
-  selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1851–52，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak
-  (Thebes) (Félix Teynard, 1851) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photograph from 1851–52, titled "Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)".
+  Recorded as Félix Teynard (French, 1817–1892), now in the collection of the Cleveland Museum of Art (No. 1992.331), open
+  to CC0.
+
+  Teynard completed his travels in Egypt and Nubia in 1851-52, leaving behind hundreds of salt paper photos. He was a representative
+  of early "archaeological photography": he was not hunting for curiosity, but recording ancient monuments for documents and
+  museums. The Sphinx Avenue at Karnak (sphinx with the head of a man and the body of a goat) is one of the'
+why_here_zh: 《Sphinxes with a Human Head and with a Ram Head at 》（Félix Teynard，1851–52）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (The (Félix Teynard, 1851–52) adds a 纪实照片 sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sphinxes with a Human Head and with a Ra，Félix Teynard
+- 年代/地区：1851–52，西亚·北非
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Sphinxes with a Human Head and with a Ram Head at  — Félix Teynard'
+- 'Date/region: 1851–52 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.331
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1851–52, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1851–52，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)](https://photo19c.chenhua.net/photos/1850s/cle-06a426ad-e302712e.jpg)
@@ -98,6 +126,6 @@ Teynard 在 1851–52 年完成埃及与努比亚的旅行拍摄，留下数百�
 
 ## English
 
-Created around 1851 by Félix Teynard, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes) belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes) (Félix Teynard, 1851) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1851–52, titled "Sphinxes with a Human Head and with a Ram Head at Point Y. Karnak (Thebes)". Recorded as Félix Teynard (French, 1817–1892), now in the collection of the Cleveland Museum of Art (No. 1992.331), open to CC0.
+Teynard completed his travels in Egypt and Nubia in 1851-52, leaving behind hundreds of salt paper photos. He was a representative of early "archaeological photography": he was not hunting for curiosity, but recording ancient monuments for documents and museums. The Sphinx Avenue at Karnak (sphinx with the head of a man and the body of a goat) is one of the most important relics in Thebes. It was still buried in the sand and ruins in the 1850s. Being able to be photographed is a record achievement in itself. The photos are documentary photos, and the specific printing process is not documented on the source site.
+Let’s look at this photo first of two arrangements of sphinxes: rows of stone beasts stretching out in the desert light - a photo that simultaneously records the archaeological site and the precision of photography. This is an early example of "photography for record" - the sphinxes have been waiting in the sand for thousands of years for the first people to take photos of them.

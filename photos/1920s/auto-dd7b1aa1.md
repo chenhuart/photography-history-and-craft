@@ -84,13 +84,42 @@ note: '一张 1923–1927 年间的挪威影像：《来自 Kongsvinger》（Fra
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445》，作者或署名为Ole Skarbø，年代著录为1923。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 by Ole Skarbø (c. 1923) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1923，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole
-  Skarbø, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A Norwegian image from 1923–1927: Fra Kongsvinger, associated with Ole Skarbø. The image comes from the National
+  Library of Norway''s picture collection (no. bldsa PK28445). The source title also contains the words "1910". There are
+  tensions in the chronological description. It is open to the public domain through Wikimedia Commons.
+
+  The picture is Kongsvinger’s townscape: buildings and streets form the main body; the inconsistency between the title and
+  the year of recording (1910 and 1923–1927) reminds us that the year of old photos is often inferred from later archiving,
+  and dating is a daily'
+why_here_zh: 《1910 Fra Kongsvinger - no-nb digifoto 20150803 002》（Ole Skarbø，1923）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø, 1923) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1910 Fra Kongsvinger - no-nb digifoto 20，Ole Skarbø
+- 年代/地区：1923，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1910 Fra Kongsvinger - no-nb digifoto 20150803 002 — Ole Skarbø'
+- 'Date/region: 1923 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1910_Fra_Kongsvinger_-_no-nb_digifoto_20150803_00232_bldsa_PK28445.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1923, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1923，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445](https://photo20c.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg)
@@ -105,6 +134,7 @@ Kongsvinger 是挪威东部的边境城镇；国家图书馆的系统收藏让�
 
 ## English
 
-1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 by Ole Skarbø (c. 1923) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, 1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445 (Ole Skarbø, 1923) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Norwegian image from 1923–1927: Fra Kongsvinger, associated with Ole Skarbø. The image comes from the National Library of Norway's picture collection (no. bldsa PK28445). The source title also contains the words "1910". There are tensions in the chronological description. It is open to the public domain through Wikimedia Commons.
+The picture is Kongsvinger’s townscape: buildings and streets form the main body; the inconsistency between the title and the year of recording (1910 and 1923–1927) reminds us that the year of old photos is often inferred from later archiving, and dating is a daily problem in archival work.
+Kongsvinger is a border town in eastern Norway; the National Library's systematic collection allows local images to be retrieved across generations, and each local photo serves both local and media history readings - it is both a landscape and a document.
+When looking at this image, first look at the architecture and clothing in the picture - it is more reliable to use picture elements to date yourself than to trust labels; this is the basic skill of reading archival images: labels may be wrong, but the picture will not, and architectural shapes and clothing styles will speak for the photo.

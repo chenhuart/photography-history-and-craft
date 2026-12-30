@@ -81,14 +81,42 @@ note: '一张 1895 年 6 月 19 日的工程纪实照片：图上题注为「Loc
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349 (the attributed maker,
-  c. 1895) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282 (the
-  attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo of the project on June 19, 1895: The caption on the picture is "Lock 2, Forming N. Wall"
+  - the No. 2 ship lock and the north wall are being constructed. Record from the National Archives and Archives of the United
+  States (NARA), accession number 282349, unknown author, open via Wikimedia Commons, public domain.
+
+  Combined with the photos of the second, third, and fifth locks in the same group, this is a set of project images archived
+  according to the lock number and construction location: lock wall masonry is the core process of the ship lock project.
+  The photos are named acc'
+why_here_zh: 《Photograph with caption "Lock 2, Forming N. Wall, 》（作者不详（源站未著录），1895）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). -  (作者不详（源站未著录）, 1895) adds a 纪实照片 sample
+  to the 中国 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph with caption "Lock 2, Forming，作者不详（源站未著录）
+- 年代/地区：1895，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph with caption "Lock 2, Forming N. Wall,  — 作者不详（源站未著录）'
+- 'Date/region: 1895 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_2,_Forming_N._Wall,_June_19,_(18)95)._-_NARA_-_282349.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph with caption "Lock 2, Formi](https://photo19c.chenhua.net/photos/1890s/auto-f25c017c-1ce68d53.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the China sequence, Photograph with caption "Lock 2, Forming N. 
 
 ## English
 
-Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349 (the attributed maker, c. 1895) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, Photograph with caption "Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282 (the attributed maker, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the project on June 19, 1895: The caption on the picture is "Lock 2, Forming N. Wall" - the No. 2 ship lock and the north wall are being constructed. Record from the National Archives and Archives of the United States (NARA), accession number 282349, unknown author, open via Wikimedia Commons, public domain.
+Combined with the photos of the second, third, and fifth locks in the same group, this is a set of project images archived according to the lock number and construction location: lock wall masonry is the core process of the ship lock project. The photos are named according to the date (June 19, 1895) and the location. They are standard project archival photography - each photo corresponds to a specific location on the construction site to provide evidence for acceptance and auditing. Need to explain: The geographical field of the record is marked as "China", which is inconsistent with the title information. The text is processed according to the title and collection description; the specific location of the project shall be based on the original records of the archives.
+When looking at this photo, first look for the masonry surface of the wall and the foundation pit, and then look at the camera position differences in the photos of adjacent gate numbers. In the same set of files, the camera position is the schedule, and the photo is the image version of the construction log.

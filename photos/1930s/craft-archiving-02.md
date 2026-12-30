@@ -68,14 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f2d11d5e85c2b5743c1dd48bc926e9ba71ee7e9dddf21d1bb7ffcc2101b39a95
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《档案文献与照片》，作者或署名为Unknown author Unknown author . Antonio ，年代著录为before 1938 date QS:P,+1938-00-00T00:00:。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1938 by Unknown author Unknown author . Antonio Gramsci, Antonio Gramsci - Archive documents
-  and photos.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为before 1938 date QS:P,+1938-00-00T00:00:，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Antonio Gramsci - Archive documents and photos.jpg (Unknown author Unknown author . Antonio
-  , 1938) serves as a photography example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An in-situ mix of archival documents and photographs of Antonio Gramsci, pre-1938: Record attributed by unknown
+  author, Source: Wikimedia Commons, Public Domain. The picture presents an archival state in which documents and photos are
+  juxtaposed - Gramsci was the founder of the Italian Communist Party and was imprisoned by the fascist regime in 1926. His
+  manuscripts and photos were lost in prison and during transfers. The survival of these archives is itself a part of history;
+  the coexistence of documents and photos in celebrity archives is the norm in institutional archives. Archive preservat'
+why_here_zh: 《档案文献与照片》（Unknown author Unknown autho，before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Antonio Gramsci - Archive documents and photos.jpg (Unknown author Unknown author . Ant, before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：档案文献与照片，Unknown author Unknown author '
+- 年代/地区：before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Antonio Gramsci - Archive documents and photos.jpg — Unknown author Unknown author . Ant'
+- 'Date/region: before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Archive_documents_and_photos.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +112,5 @@ why_here_en: In the Europe sequence, Antonio Gramsci - Archive documents and pho
 
 ## English
 
-Created around 1938 by Unknown author Unknown author . Antonio Gramsci, Antonio Gramsci - Archive documents and photos.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Antonio Gramsci - Archive documents and photos.jpg (Unknown author Unknown author . Antonio , 1938) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An in-situ mix of archival documents and photographs of Antonio Gramsci, pre-1938: Record attributed by unknown author, Source: Wikimedia Commons, Public Domain. The picture presents an archival state in which documents and photos are juxtaposed - Gramsci was the founder of the Italian Communist Party and was imprisoned by the fascist regime in 1926. His manuscripts and photos were lost in prison and during transfers. The survival of these archives is itself a part of history; the coexistence of documents and photos in celebrity archives is the norm in institutional archives. Archive preservation requires carrier classification and environmental control. Photo archives are also afraid of light, moisture, and acid. The core of archive preservation is the environment and system: temperature and humidity-controlled warehouses, light-proof and dust-proof cabinets, and a searchable numbering system. If any of the three are missing, the carrier will slowly deteriorate. Silver salt carriers such as photos are also afraid of acid and residual sulfur. Modern archives often use acid-free boxes and polyester sleeves.
+In this photo, first look at the rows of boxes and labels - order itself is part of preservation; then look at the division of documents and photos - the cost and necessity of mixed storage.

@@ -68,12 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ad7a7d71e638793b5002ea6109adfcc08fe60ae47d5a2caea7a5c1889c2f5fd3
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《潘通色卡样本册》，作者或署名为Unknown author，年代著录为2005-07-25 16:36:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2005 and attributed to Unknown author, Nuancier Pantone 2.jpg uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2005-07-25 16:36:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Nuancier Pantone 2.jpg (Unknown author, 2005) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a Pantone swatch book (nuancier) taken on July 25, 2005: Attribution unknown, sourced from Wikimedia
+  Commons, licensed under CC BY-SA 3.0. The sample book flattens the colors into a numbering system: each spot color has a
+  fixed number and formula, and the printing factory adjusts the ink according to the number, rather than based on feeling
+  - Pantone''s color card is the alphabet of the spot color system, and you can open it to the color catalog. This is the
+  infrastructure of modern color reproduction: RGB for screens, CMYK for printing, and spot colors such as Pantone bypass
+  mixing'
+why_here_zh: 《潘通色卡样本册》（Unknown author，2005-07-25 16:36:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nuancier Pantone 2.jpg (Unknown author, 2005-07-25 16:36:02) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：潘通色卡样本册，Unknown author
+- 年代/地区：2005-07-25 16:36:02，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Nuancier Pantone 2.jpg — Unknown author'
+- 'Date/region: 2005-07-25 16:36:02 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Nuancier_Pantone_2.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2005-07-25 16:36:02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Nuancier Pantone 2.jpg (Unk
 
 ## English
 
-Dated around 2005 and attributed to Unknown author, Nuancier Pantone 2.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Nuancier Pantone 2.jpg (Unknown author, 2005) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a Pantone swatch book (nuancier) taken on July 25, 2005: Attribution unknown, sourced from Wikimedia Commons, licensed under CC BY-SA 3.0. The sample book flattens the colors into a numbering system: each spot color has a fixed number and formula, and the printing factory adjusts the ink according to the number, rather than based on feeling - Pantone's color card is the alphabet of the spot color system, and you can open it to the color catalog. This is the infrastructure of modern color reproduction: RGB for screens, CMYK for printing, and spot colors such as Pantone bypass mixing and directly specify "this red is which red." The color gamut is the range of space that a color can cover: sRGB for the screen, CMYK for printing, and Pantone for spot colors. Each has a different color gamut; each spot color is a coordinate, and the color gamut is the space that these coordinates can cover. For colors that exceed the gamut, the device can only give up or approximate it.
+First turn over the target color number in the color card: the value of a spot color is to turn it into exactly the color - the number is the alphabet of the color card; then compare it with the printed matter - the difference between the color card and the finished product is the scene of the difference in color gamut.

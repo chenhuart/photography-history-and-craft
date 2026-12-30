@@ -142,6 +142,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 6 November 2019, 11:10
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: Singapore (SG), Marina Bay -- 2019 -- 4735-9
+  description: 'Marina Bay , Singapore Note: The photo was taken from the observation deck „ Marina Bay Sands SkyPark“ of
+    the Marina Bay Sands Hotel.'
 ---
 
 ## 中文

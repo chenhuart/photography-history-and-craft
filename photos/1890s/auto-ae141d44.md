@@ -81,12 +81,42 @@ note: '一张约 1890 年的照片：开罗的一处庭院与入口，门前坐�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Courtyard in Cairo by Lekegian》，作者或署名为G. Lekegian，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Courtyard in Cairo by Lekegian (G. Lekegian, c. 1890) is a photographic print work from West Asia and North
-  Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Courtyard in Cairo by Lekegian (G. Lekegian, 1890) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a courtyard and entrance in Cairo, circa 1890, with a man sitting in front of the door. The record
+  is from the photographer G. Lekegian (1853–1920), opened through Wikimedia Commons, and is in the public domain; the source
+  site also cites page 78 of "Focus on the East: Early Photography in the Near East 1839–1885" edited by Nissan N. Perez in
+  1988 as the source.
+
+  Lekagian was an Armenian photographer in Cairo in the second half of the 19th century. His studio and works occupied a place
+  in the early history of photography in the Near East. The photos recorded the courtyards and entran'
+why_here_zh: 《Courtyard in Cairo by Lekegian》（G. Lekegian，1890）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Courtyard in Cairo by Lekegian (G. Lekegian, 1890) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Courtyard in Cairo by Lekegian，G. Lekegian
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Courtyard in Cairo by Lekegian — G. Lekegian'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Courtyard_in_Cairo_by_Lekegian.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Courtyard in Cairo by Lekegian](https://photo19c.chenhua.net/photos/1890s/auto-ae141d44-661eb031.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the West Asia and North Africa sequence, Courtyard in Cairo by L
 
 ## English
 
-Courtyard in Cairo by Lekegian (G. Lekegian, c. 1890) is a photographic print work from West Asia and North Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the West Asia and North Africa sequence, Courtyard in Cairo by Lekegian (G. Lekegian, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a courtyard and entrance in Cairo, circa 1890, with a man sitting in front of the door. The record is from the photographer G. Lekegian (1853–1920), opened through Wikimedia Commons, and is in the public domain; the source site also cites page 78 of "Focus on the East: Early Photography in the Near East 1839–1885" edited by Nissan N. Perez in 1988 as the source.
+Lekagian was an Armenian photographer in Cairo in the second half of the 19th century. His studio and works occupied a place in the early history of photography in the Near East. The photos recorded the courtyards and entrances of traditional Cairo residences: porches, carvings, and men sitting in front of the doors constitute the standard image of "Oriental residences" - the courtyard is the core of living in Old Cairo, and the door is the interface between public and private spaces. This frame has been included in the study of the history of photography in the Near East, indicating that it is no longer just a landscape photo, but also graphic evidence of urban social history.
+When looking at this photo, first look for the level of the door and courtyard: the depth of the door opening, the threshold and the steps are clues to the level of the building; then look at the posture of the man in front of the door - the position and orientation of the person sitting suggest the boundary between the private domain and the street; finally, look at the wall decoration: plaster carvings or ceramic tiles, which are the craftsmanship fingerprints of Cairo residences.

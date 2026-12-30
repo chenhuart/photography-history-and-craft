@@ -75,12 +75,42 @@ note: '一张 1877 年的纪实照片：「Covent Garden Labourers」—— Cove
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Covent Garden Labourers》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1877 and attributed to John Thomson, Covent Garden Labourers uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1877，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Covent Garden Labourers (John Thomson, 1877) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph from 1877: "Covent Garden Laborers" - Laborers at Covent Garden. Record signed as
+  John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 2019.53, Open CC0 1.0. The source station
+  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
+  batch of photos.
+
+  Covent Garden is London''s flower, fruit and vegetable market. Workers unloading and moving goods gather here before dawn.
+  It is an iconic scene of lower-class labor in London during the Victorian era. Thomson took a series of ima'
+why_here_zh: 《Covent Garden Labourers》（John Thomson，1877）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Covent Garden Labourers (John Thomson, 1877) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Covent Garden Labourers，John Thomson
+- 年代/地区：1877，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Covent Garden Labourers — John Thomson'
+- 'Date/region: 1877 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2019.53
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1877, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Covent Garden Labourers](https://photo19c.chenhua.net/photos/1870s/cle-15d67eef-7796993a.jpg)
@@ -93,6 +123,6 @@ Covent Garden 是伦敦的花果与蔬菜市场，天未亮时卸货、搬运的
 
 ## English
 
-Dated around 1877 and attributed to John Thomson, Covent Garden Labourers uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Covent Garden Labourers (John Thomson, 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph from 1877: "Covent Garden Laborers" - Laborers at Covent Garden. Record signed as John Thomson (Scotland, 1837–1921), Source Cleveland Museum of Art, Collection No. 2019.53, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Covent Garden is London's flower, fruit and vegetable market. Workers unloading and moving goods gather here before dawn. It is an iconic scene of lower-class labor in London during the Victorian era. Thomson took a series of images of the lower classes on the streets in London around 1877 - porters, flower girls, vagrants - turning "urban poverty" into circulated images; these photos were not only social records, but also participated in the public discussion on the problems of the urban poor at that time. Most of the photos at that time were albumen prints: the silvery-brown tones, the graininess of the streets, and the density of the crowds were all sources of texture for this type of documentary imagery.
+When looking at this photo, first read about the crowds and goods: how the workers' postures, carrying tools and market stalls constitute the picture - Thomson's street scenes never pose the protagonist, the protagonist is the labor itself; then look at the morning light or fog in the background, which determines the mood of the picture.

@@ -75,13 +75,42 @@ note: '一张约 1917 年的肖像照片：女作家 Honoré Willsie Morrow。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Honoré Willsie Morrow》，作者或署名为Gertrude Käsebier，年代著录为c. 1917。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1917 by Gertrude Käsebier, Portrait of Honoré Willsie Morrow belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of Honoré Willsie Morrow (Gertrude Käsebier, 1917) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A portrait of author Honoré Willsie Morrow, circa 1917. The record is signed by Gertrude Käsebier (1852–1934,
+  a representative figure in American pictorial photography and a core member of the Photographic Secession). It is collected
+  by the Cleveland Museum of Art (No. 2022.115) and is open under CC0; the source website description does not provide a description
+  of the picture, so it is expanded here based on the title and craft category.
+
+  Käsebier was a core member of the American Photo-Secession, known for her soft-focus portraits. Most of her clients were
+  writers, actors and intellectuals. S'
+why_here_zh: 《Portrait of Honoré Willsie Morrow》（Gertrude Käsebier，c. 1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of Honoré Willsie Morrow (Gertrude Käsebier, c. 1917) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of Honoré Willsie Morrow，Gertrude Käsebier
+- 年代/地区：c. 1917，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of Honoré Willsie Morrow — Gertrude Käsebier'
+- 'Date/region: c. 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.115
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of Honoré Willsie Morrow](https://photo20c.chenhua.net/photos/1910s/cle-f9ffbdab-eac4ff7a.jpg)
@@ -94,6 +123,6 @@ Käsebier 是美国摄影分离派（Photo-Secession）的核心成员，以柔�
 
 ## English
 
-Created around 1917 by Gertrude Käsebier, Portrait of Honoré Willsie Morrow belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Portrait of Honoré Willsie Morrow (Gertrude Käsebier, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A portrait of author Honoré Willsie Morrow, circa 1917. The record is signed by Gertrude Käsebier (1852–1934, a representative figure in American pictorial photography and a core member of the Photographic Secession). It is collected by the Cleveland Museum of Art (No. 2022.115) and is open under CC0; the source website description does not provide a description of the picture, so it is expanded here based on the title and craft category.
+Käsebier was a core member of the American Photo-Secession, known for her soft-focus portraits. Most of her clients were writers, actors and intellectuals. She advocated photography as an independent art rather than a mechanical record; Morrow was an American writer of popular novels and western themes from the 1910s to the 1920s. This portrait was created by a famous artist and is a representative work of literary portrait photography at the turn of the century: two writers were recorded in the same medium.
+Source: Cleveland Museum of Art Open Data, CC0 1.0. When looking at this photo, first pay attention to the soft-focus lighting and background processing: Käsebier's portraits were drawn with a camera - the softness of the edges and the layers of light and shadow distinguish her from hard-key documentary photography; pay attention to the character's posture and the direction of the line of sight, which is where the psychological portrayal of the portrait lies.

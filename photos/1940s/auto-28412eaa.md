@@ -82,12 +82,42 @@ note: '一张 1945 年 8 月 4 日的东京空袭纪实照片：从八王子（H
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1》，作者或署名为Ishikawa Kōyō，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, c. 1945) is a photographic print work from East
-  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of the Tokyo air raid on August 4, 1945: Burnt ruins spread out from a tower in Hachiōji.
+  The record is signed by Ishikawa Kōyō, supervised by Katsumoto Saotome and edited by "The Definitive Edition of the Tokyo
+  Air Raid Photobook: The Record of the Murders of the Indiscriminate Explosions of Amara" (Micheng Publishing, 2015, ISBN
+  978-4585270195, p. 427) page), image is in the public domain via Wikimedia Commons.
+
+  The Tokyo air raid on March 10, 1945 used incendiary bombs to cause a large burned area, leaving hundreds of thousands of
+  people homeless; Hachioji, located in the'
+why_here_zh: 《Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1》（Ishikawa Kōyō，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) adds a 纪实照片 sample to the 东亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photo-TokyoAirRaids-1945-8-2-Hachiōji-Vi，Ishikawa Kōyō
+- 年代/地区：1945，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 — Ishikawa Kōyō'
+- 'Date/region: 1945 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photo-TokyoAirRaids-1945-8-2-Hachi%C5%8Dji-View-1.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photo-TokyoAirRaids-1945-8-2-Hachiōji-](https://photo20c.chenhua.net/photos/1940s/auto-28412eaa-53667caf.png)
@@ -100,6 +130,6 @@ why_here_en: In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-V
 
 ## English
 
-Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, c. 1945) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Photo-TokyoAirRaids-1945-8-2-Hachiōji-View-1 (Ishikawa Kōyō, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the Tokyo air raid on August 4, 1945: Burnt ruins spread out from a tower in Hachiōji. The record is signed by Ishikawa Kōyō, supervised by Katsumoto Saotome and edited by "The Definitive Edition of the Tokyo Air Raid Photobook: The Record of the Murders of the Indiscriminate Explosions of Amara" (Micheng Publishing, 2015, ISBN 978-4585270195, p. 427) page), image is in the public domain via Wikimedia Commons.
+The Tokyo air raid on March 10, 1945 used incendiary bombs to cause a large burned area, leaving hundreds of thousands of people homeless; Hachioji, located in the western suburbs of Tokyo, was also affected. This type of "vistas of ruins" is the standard perspective for air raid records: a bird's-eye view from a high altitude, encompassing vast areas of burned areas into one frame - a collection of photos that proves the extent of indiscriminate bombing. The photographer who climbed the tower to take the scene was a recorder of the disaster rather than a citizen who witnessed it. There was a tower height between the camera and the scene of the fire.
+When looking at this photo, first look at the boundaries of the burned area: the degree of continuation of black and gray, and where the roofs are still intact - only in this way can the extent of damage in a city be seen completely.

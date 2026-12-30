@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Captain Clarence Comyn Taylor (1830–1879)
+  date_original: '1869-03-27'
+  source_year: 1869
+  license: Public domain
+  object_name: Photograph of the main participants in the Umballah Durbar, including British officials, Sikh rulers, and Sher
+    Ali Khan, by Captain Clarence Comyn Taylor, Ambal
+  description: Photograph of the main participants in the Umballah Durbar, including British officials, Sikh rulers, and Sher
+    Ali Khan, by Captain Clarence Comyn Taylor, Ambala, Punjab, 27 March 1869. Albumen print, inscribed in pencil verso Umballa
+    Durba
 ---
 
 ## 中文

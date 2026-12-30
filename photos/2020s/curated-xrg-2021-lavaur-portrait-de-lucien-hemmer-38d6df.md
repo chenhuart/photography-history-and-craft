@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Didier Descouens
+  date_original: Taken on 12 August 2021
+  source_year: 2021
+  license: Public domain
+  object_name: (Lavaur) Portrait de Lucien Hemmer (1880) Henri Rachou
+  description: ''
 ---
 
 ## 中文

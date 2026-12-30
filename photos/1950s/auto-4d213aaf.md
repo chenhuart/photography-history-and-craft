@@ -79,13 +79,41 @@ note: '一张 1950 年 5 月 20 日的东京纪实照片：昭和天皇的皇女
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Takatsukasa Wedding 1950 5 20》，作者或署名为毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号，年代著录为1950。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Takatsukasa Wedding 1950 5 20 by the attributed maker (c. 1950) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1950，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Takatsukasa Wedding 1950 5 20 (the attributed maker, 1950) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo of Tokyo on May 20, 1950: the wedding of Emperor Showa''s imperial daughter and Prince
+  Kouchi - Empress Sadamei, Empress Kojun and Emperor Showa were present. The recording is from the June 10, 1950 issue of
+  the Mainichi Shimbun''s "Portrait of Japan" and "Mainichi Kaoru". The image is open to the public domain via Wikimedia Commons.
+
+  In 1950, Japan was in a period of post-war reconstruction, and royal ceremonies were important events in public life: Prince
+  Kazuchi''s wedding was photographed and reported by the Shimbun Shimbun Agency. "Portrait of Japan" and "Every Day''s Newsp'
+why_here_zh: 《Takatsukasa Wedding 1950 5 20》（毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月1，1950）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Takatsukasa Wedding 1950 5 20 (毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号, 1950) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Takatsukasa Wedding 1950 5 20，毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日
+- 年代/地区：1950，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Takatsukasa Wedding 1950 5 20 — 毎日新聞社「日本の肖像」・「毎日グラフ」1950年6月10日号'
+- 'Date/region: 1950 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Takatsukasa_Wedding_1950_5_20.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1950, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1950，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Takatsukasa Wedding 1950 5 20](https://photo20c.chenhua.net/photos/1950s/auto-4d213aaf-8f5f8ce8.jpg)
@@ -98,6 +126,6 @@ why_here_en: In the transregional contexts sequence, Takatsukasa Wedding 1950 5 
 
 ## English
 
-Takatsukasa Wedding 1950 5 20 by the attributed maker (c. 1950) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Takatsukasa Wedding 1950 5 20 (the attributed maker, 1950) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Tokyo on May 20, 1950: the wedding of Emperor Showa's imperial daughter and Prince Kouchi - Empress Sadamei, Empress Kojun and Emperor Showa were present. The recording is from the June 10, 1950 issue of the Mainichi Shimbun's "Portrait of Japan" and "Mainichi Kaoru". The image is open to the public domain via Wikimedia Commons.
+In 1950, Japan was in a period of post-war reconstruction, and royal ceremonies were important events in public life: Prince Kazuchi's wedding was photographed and reported by the Shimbun Shimbun Agency. "Portrait of Japan" and "Every Day's Newspaper" were influential photo-pictorials in post-war Japan, reporting social events with images. Photos recorded the ceremony and the royal members in attendance - photojournalism translated the public ceremony of the royal family into mass media images, and the pages of pictorials made the ceremony enter thousands of households.
+To look at this photo, let’s first look at the ceremony scene: the positions and attire of the attendees—a royal wedding in 1950 was the standard record of public ceremonies in postwar Japan. The camera captured both people and ceremonies. The royal wedding in 1950 was completely archived.

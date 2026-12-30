@@ -83,14 +83,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《On the balcony childrens' hospital Annedal, Gothenburg, Sweden》，作者或署名为Oscar Bernader
   Bengtsson，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: On the balcony childrens' hospital Annedal, Gothenburg, Sweden (Oscar Bernader Bengtsson, c. 1910) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, On the balcony childrens' hospital Annedal, Gothenburg, Sweden (Oscar Bernader Bengtsson,
-  1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo circa 1910: four ward children and two nurses on the balcony of the Annedal Children''s
+  Hospital in Gothenburg, Sweden. Record signed Oscar Bernader Bengtsson, Museum of Medical History, Gothenburg, public domain
+  via Wikimedia Commons.
+
+  Annedal is Gothenburg''s oldest pediatric medical institution; moving beds to the balcony was a common practice in European
+  hospitals at the turn of the century - fresh air treatment was considered a treatment for respiratory diseases and malnutrition.
+  This photo is an on-site record of this medical concept: disease, sunshine, and outdoors are'
+why_here_zh: 《On the balcony childrens' hospital Annedal, Gothen》（Oscar Bernader Bengtsson，1910）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: On the balcony childrens' hospital Annedal, Gothenburg, Sweden (Oscar Bernader Bengtsson, 1910) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：On the balcony childrens' hospital Anned，Oscar Bernader Bengtsson
+- 年代/地区：1910，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: On the balcony childrens'' hospital Annedal, Gothen — Oscar Bernader Bengtsson'
+- 'Date/region: 1910 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:On_the_balcony_childrens%27_hospital_Annedal,_Gothenburg,_Sweden.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![On the balcony childrens' hospital Ann](https://photo20c.chenhua.net/photos/1910s/auto-a623c3c1-152a7d48.jpg)
@@ -103,6 +131,6 @@ Annedal 是哥德堡历史悠久的儿科医疗机构；将病床搬到阳台，
 
 ## English
 
-On the balcony childrens' hospital Annedal, Gothenburg, Sweden (Oscar Bernader Bengtsson, c. 1910) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, On the balcony childrens' hospital Annedal, Gothenburg, Sweden (Oscar Bernader Bengtsson, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1910: four ward children and two nurses on the balcony of the Annedal Children's Hospital in Gothenburg, Sweden. Record signed Oscar Bernader Bengtsson, Museum of Medical History, Gothenburg, public domain via Wikimedia Commons.
+Annedal is Gothenburg's oldest pediatric medical institution; moving beds to the balcony was a common practice in European hospitals at the turn of the century - fresh air treatment was considered a treatment for respiratory diseases and malnutrition. This photo is an on-site record of this medical concept: disease, sunshine, and outdoors are painted in the same frame, and the conceptual changes in the history of medicine are within reach of the photo.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the arrangement of the hospital beds on the balcony and the position of the nurse: the bed is not in the ward but outdoors. This detail itself is physical evidence of the history of medicine - it shows that in the treatment concept of 1910, "air" was a medicine. Looking at the condition of the children, the hospital bed in the sun was the most progressive medical landscape of that era.

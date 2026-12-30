@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Chris Turner from London, UK
+  date_original: Taken in 1945
+  source_year: 1945
+  license: Public domain
+  object_name: Japanese Surrender in Burma (5315440621)
+  description: BURMA FIRST ORGANISED JAP PARTY SURRENDERS The first organised party of Japs - troops of the 53 Infantry Div.
+    - surrendered on Sept 24 to 1/10 Gurhka Rifles at Mokplain village in the Siitang bend. This Gurkha Battalion is a unit
+    of 17 Indi
 ---
 
 ## 中文

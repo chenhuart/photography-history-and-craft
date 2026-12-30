@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cd1038465c87350a9d5302d9bfd496ef5d21f5516481a955427e2fd45ddb12ba
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Olympus 11-22mm 广角变焦》，作者或署名为Kreuzschnabel，年代著录为2012-09-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Olympus lens EZ1122.jpg by Kreuzschnabel (c. 2012) is a photographic print work in the regional visual tradition
-  tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2012-09-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Olympus lens EZ1122.jpg (Kreuzschnabel, 2012) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of lens equipment taken on September 18, 2012: Olympus 11-22mm ultra-wide-angle zoom lens, signed
+  Kreuzschnabel, licensed under CC BY-SA 3.0; the title of the source site is "Olympus lens EZ1122".
+
+  The original note reads "super wide-angle equivalent viewing angle": this lens is equivalent to about 22-44mm on an APS-C
+  body. One zoom lens covers multiple focal lengths: 70-200mm f/2.8 is a universal focal length for sports and activities,
+  and the ultra-wide-angle zoom is an alternative for landscapes and architecture. The convenience of zoom is freedom of composition,
+  but the price is usu'
+why_here_zh: 《Olympus 11-22mm 广角变焦》（Kreuzschnabel，2012-09-18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Olympus lens EZ1122.jpg (Kreuzschnabel, 2012-09-18) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Olympus 11-22mm 广角变焦，Kreuzschnabel
+- 年代/地区：2012-09-18，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Olympus lens EZ1122.jpg — Kreuzschnabel'
+- 'Date/region: 2012-09-18 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Olympus_lens_EZ1122.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-09-18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Olympus lens EZ1122.jpg (Kr
 
 ## English
 
-Olympus lens EZ1122.jpg by Kreuzschnabel (c. 2012) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Olympus lens EZ1122.jpg (Kreuzschnabel, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of lens equipment taken on September 18, 2012: Olympus 11-22mm ultra-wide-angle zoom lens, signed Kreuzschnabel, licensed under CC BY-SA 3.0; the title of the source site is "Olympus lens EZ1122".
+The original note reads "super wide-angle equivalent viewing angle": this lens is equivalent to about 22-44mm on an APS-C body. One zoom lens covers multiple focal lengths: 70-200mm f/2.8 is a universal focal length for sports and activities, and the ultra-wide-angle zoom is an alternative for landscapes and architecture. The convenience of zoom is freedom of composition, but the price is usually a smaller aperture and a larger size. The 11-22mm ultra-wide-angle end falls exactly within the commonly used range for architecture and indoor photography on APS-C.
+When looking at this lens, first look for the zoom scale: the 11 to 22 mm stroke is the complete coverage of "ultra wide angle to wide angle" - the equivalent angle of view changes, and the viewing range also changes; the value of the ultra wide angle zoom is that it combines the exaggerated perspective of the 11mm end with the practical angle of view of the 22mm end on APS-C.
+The structure of the lens body and the aperture of the front group can be discerned in the picture - the configuration list of the zoom lens is the operating instructions, and this is where the physical value of this record lies.

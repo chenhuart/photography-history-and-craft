@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a1ab0188251c52e0952ad44ef966d33b928c51913a6a4d530fc2cc5e0c6ecd0
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《三点布光设置（正面视角）》，作者或署名为SweetCanadianMullet，年代著录为2020-01-23 12:43:06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Three point lighting front.jpg by SweetCanadianMullet (c. 2020) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Three point lighting front.jpg (SweetCanadianMullet, 2020) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of the lighting setup taken at noon on January 23, 2020: a front view of the same three-point lighting
+  setup, photographed by SweetCanadianMullet, licensed under CC BY-SA 4.0; the title of the source site is "Three-point lighting
+  front".
+
+  The reading of the original note is "the triangular relationship between the subject, the light position and the camera":
+  we can see the triangular relationship between the subject, the light position and the camera. Three-point lighting: main
+  light to set the tone, fill light to fill in the dark, and contour light to separate the background. The light'
+why_here_zh: 《三点布光设置（正面视角）》（SweetCanadianMullet，2020-01-23 12:43:06）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Three point lighting front.jpg (SweetCanadianMullet, 2020-01-23 12:43:06) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：三点布光设置（正面视角），SweetCanadianMullet
+- 年代/地区：2020-01-23 12:43:06，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Three point lighting front.jpg — SweetCanadianMullet'
+- 'Date/region: 2020-01-23 12:43:06 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Three_point_lighting_front.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23 12:43:06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Three point lighting front.
 
 ## English
 
-Three point lighting front.jpg by SweetCanadianMullet (c. 2020) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Three point lighting front.jpg (SweetCanadianMullet, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the lighting setup taken at noon on January 23, 2020: a front view of the same three-point lighting setup, photographed by SweetCanadianMullet, licensed under CC BY-SA 4.0; the title of the source site is "Three-point lighting front".
+The reading of the original note is "the triangular relationship between the subject, the light position and the camera": we can see the triangular relationship between the subject, the light position and the camera. Three-point lighting: main light to set the tone, fill light to fill in the dark, and contour light to separate the background. The light ratio between the main light and the fill light determines the contrast. The contour light lifts the subject out of the background. This is the smallest and complete solution for portrait lighting. The front view complements the subject and camera positions that cannot be seen from the back view.
+Looking at this front view, first find the positions of the subject and the camera: three lights form a triangle around the subject, and the camera is at the gap in the triangle - the relationship between the light positions is complete only when the two perspectives of the front and back are combined.
+The positional relationship between the subject and the camera is visible in the front view - the gaps that cannot be seen in the back view are filled in this one, and the two views combined are the complete light position map.

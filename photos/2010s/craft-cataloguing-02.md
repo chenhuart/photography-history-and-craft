@@ -68,14 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 7823fdbea239850b7f67c83dccbedda45098d6187f3df6b58a730f8b98d893eb
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《艺术摄影接触印相》，作者或署名为Alexandre Dulaunoy，年代著录为2018-07-21 15:16:46。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, c. 2018) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2018-07-21 15:16:46，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, 2018)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An art photography contact print by Alexandre Dulaunoy on July 21, 2018: Record source Wikimedia Commons,
+  licensed CC BY-SA 2.0. The picture shows a multi-frame contact printing page - the contact printing of contemporary art
+  photography: the arrangement of multiple frames in a page facilitates comparison and selection, and the edition and status
+  are recorded during cataloging. This logic is still used in the digital age; digital files can be copied infinitely, but
+  the action of "comparison and selection" has not changed - the grid is the eternal editing interface of photography. Contact
+  print'
+why_here_zh: 《艺术摄影接触印相》（Alexandre Dulaunoy，2018-07-21 15:16:46）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, 2018-07-21 15:16:46) adds a 彩色照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：艺术摄影接触印相，Alexandre Dulaunoy
+- 年代/地区：2018-07-21 15:16:46，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Namaka - Contact sheet art photography.jpg — Alexandre Dulaunoy'
+- 'Date/region: 2018-07-21 15:16:46 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Namaka_-_Contact_sheet_art_photography.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-07-21 15:16:46, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Namaka - Contact sheet art 
 
 ## English
 
-Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, c. 2018) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Namaka - Contact sheet art photography.jpg (Alexandre Dulaunoy, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An art photography contact print by Alexandre Dulaunoy on July 21, 2018: Record source Wikimedia Commons, licensed CC BY-SA 2.0. The picture shows a multi-frame contact printing page - the contact printing of contemporary art photography: the arrangement of multiple frames in a page facilitates comparison and selection, and the edition and status are recorded during cataloging. This logic is still used in the digital age; digital files can be copied infinitely, but the action of "comparison and selection" has not changed - the grid is the eternal editing interface of photography. Contact prints are the "catalog page" of negatives: thumbnails of multiple frames are arranged in a grid, and candidates and discards are clear at a glance. The discipline of cataloging is reflected in numbering and sorting: contact print albums in institutional collections are bound, paged and filed in order, and finding frames relies on numbers rather than memory; in the digital age, we have thumbnails and keywords, but the intuition for grid comparison has not changed - the eye is still the fastest search engine.
+For this page of contact printing, first practice grid scanning: scan the entire page at a glance, and the frame that is caught first is the candidate; then look at the number-the cataloged skeleton.

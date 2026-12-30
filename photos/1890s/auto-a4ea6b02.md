@@ -87,14 +87,42 @@ note: '一张约 1890 至 1920 年的照片：洛杉矶 A. C. 弗里曼宅（A. 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-565》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to the attributed maker, Exterior view of the A. C. Freeman residence, Los
-  Angeles, ca.1890-1920 (CHS-5658) uses photographic print to address landscape imagery in the visual culture of North America.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-565
-  (the attributed maker, 1890) serves as a photographic print example of landscape imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo of the exterior of the A. C. Freeman residence, Los Angeles, circa 1890-1920. Author of the record
+  unknown (undocumented on the source site), California Historical Society, number CHS-5658; another reference points to the
+  Title Insurance and Trust Company (Title and Trust Company) collection, open via Wikimedia Commons, public domain. The source
+  station description describes: a two-story house with a sloping shingle roof, a side porch on the right, multiple chimneys,
+  and flowers and plants planted in the window wells.
+
+  At the end of the 19th century, Los Angeles was experiencing its fir'
+why_here_zh: 《Exterior view of the A. C. Freeman residence, Los 》（作者不详（源站未著录），1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-192 (作者不详（源站未著录）, 1890) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Exterior view of the A. C. Freeman resid，作者不详（源站未著录）
+- 年代/地区：1890，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Exterior view of the A. C. Freeman residence, Los  — 作者不详（源站未著录）'
+- 'Date/region: 1890 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_A._C._Freeman_residence,_Los_Angeles,_ca.1890-1920_(CHS-5658).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Exterior view of the A. C. Freeman res](https://photo19c.chenhua.net/photos/1890s/auto-a4ea6b02-9335bce1.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the North America sequence, Exterior view of the A. C. Freeman r
 
 ## English
 
-Dated around 1890 and attributed to the attributed maker, Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-5658) uses photographic print to address landscape imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Exterior view of the A. C. Freeman residence, Los Angeles, ca.1890-1920 (CHS-565 (the attributed maker, 1890) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo of the exterior of the A. C. Freeman residence, Los Angeles, circa 1890-1920. Author of the record unknown (undocumented on the source site), California Historical Society, number CHS-5658; another reference points to the Title Insurance and Trust Company (Title and Trust Company) collection, open via Wikimedia Commons, public domain. The source station description describes: a two-story house with a sloping shingle roof, a side porch on the right, multiple chimneys, and flowers and plants planted in the window wells.
+At the end of the 19th century, Los Angeles was experiencing its first real estate boom: the arrival of the railroad in the 1880s, land speculation and the "inland port" narrative turned Southern California into a proving ground for builders - shingled roofs, side porches and window well flowers were an eclectic mix of "Queen Anne" and vernacular styles in the 1890s. The title and trust company's collection suggests that this photo is related to real estate records: residential photos were archives of titles and sales in the late 19th century, and the Freeman House is therefore both an architectural record and a graphic testimony to the urban history of Los Angeles.
+Looking at this photo, first look for the slope and shingle layer of the roof: the sloped roof is a practical choice for drainage and heat protection; then look at the flowers in the window wells - they are the "facade gardening" of the house, a decoration of middle-class life; finally, look for the location of the side porch and chimney: the functional layout is a map of lifestyle.

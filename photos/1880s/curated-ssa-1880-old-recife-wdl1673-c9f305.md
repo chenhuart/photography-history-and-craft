@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lamberg, Moritz
+  date_original: between 1880 and 1885 date QS:P571,+1880-00-00T00:00:00Z/8,P1319,+1880-00-00T00:00:00Z/9,P1326,+1885-00-00T00:00:00Z/9
+  source_year: 1880
+  license: Public domain
+  object_name: Old Recife
+  description: The Thereza Christina Maria collection is composed of 21,742 photos assembled by Emperor Pedro II (1825-91)
+    throughout his life and donated by him to the National Library of Brazil. The collection covers a wide variety of subjects.
+    It docum
 ---
 
 ## 中文

@@ -78,12 +78,42 @@ note: '一帧 2022 年 8 月的影像：阿尔忒弥斯 I 任务的飞行准备�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的航天影像文献《阿尔忒弥斯 I 飞行准备评审》，作者或署名为NASA，年代著录为2022-08-22。它来自NASA，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 阿尔忒弥斯 I 飞行准备评审 (NASA, c. 2022) is a photographic print work from North America, placed within regional visual
-  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
-  materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件航天影像样本，年代著录为2022-08-22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from August 2022: the flight preparation review site of the Artemis I mission. The record is signed
+  NASA, the source is also NASA, a U.S. government work, public domain.
+
+  Flight readiness review is a fixed part of aerospace missions: weeks to months before the mission, the team goes through
+  the process, nuclear status, and risk elimination one by one. The photos of the meeting record the "not yet flying" moment.
+  Artemis I was the first manned lunar mission to return to the moon, so the review site had a dual meaning: it was both a
+  regular meeting and the first "internal images" of the'
+why_here_zh: 《阿尔忒弥斯 I 飞行准备评审》（NASA，2022-08-22）为北美序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022-08-22) adds a 航天影像 sample to the 北美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：阿尔忒弥斯 I 飞行准备评审，NASA
+- 年代/地区：2022-08-22，北美
+- 媒介/来源：航天影像，NASA
+key_facts_en:
+- 'Title/creator: 阿尔忒弥斯 I 飞行准备评审 — NASA'
+- 'Date/region: 2022-08-22 — 北美'
+- 'Medium/source: 航天影像 — NASA'
+sources_extra:
+- title: NASA source page
+  url: https://images.nasa.gov/details/KSC-20220822-PH-KLS02_0031
+- title: License / rights reference
+  url: https://www.nasa.gov/nasa-brand-center/images-and-media/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 北美 sequence, dated 2022-08-22, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件航天影像样本，年代著录为2022-08-22，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![阿尔忒弥斯 I 飞行准备评审](https://photo21c.chenhua.net/photos/2020s/2022-artemis-a8586db0.jpg)
@@ -97,6 +127,7 @@ why_here_en: In the North America sequence, 阿尔忒弥斯 I 飞行准备评审
 
 ## English
 
-阿尔忒弥斯 I 飞行准备评审 (NASA, c. 2022) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, 阿尔忒弥斯 I 飞行准备评审 (NASA, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from August 2022: the flight preparation review site of the Artemis I mission. The record is signed NASA, the source is also NASA, a U.S. government work, public domain.
+Flight readiness review is a fixed part of aerospace missions: weeks to months before the mission, the team goes through the process, nuclear status, and risk elimination one by one. The photos of the meeting record the "not yet flying" moment. Artemis I was the first manned lunar mission to return to the moon, so the review site had a dual meaning: it was both a regular meeting and the first "internal images" of the new era. History not only happened at the moment of ignition, but also slowly took shape in countless photos of the conference room.
+When looking at this image, first look at the screen and materials: the shape of the conference table determines who is speaking - the composition of the review photo is the composition of task power.
+Supplement: The picture shows the flight preparation review site, with people and equipment forming the scene; when watching, first find the location of the review seat, and then look at the equipment screen.

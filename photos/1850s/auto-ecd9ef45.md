@@ -86,14 +86,42 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1850 by Rijksmuseum, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part
-  of Base belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base
-  (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An albumen print from around 1850–1900, with the Dutch title "Basis van Shwedagon stoepa in Yangon" - part
+  of the base of the Shwedagon Pagoda in Yangon. The author is unknown, the shooting location is not recorded, the collection
+  of the Rijksmuseum of the Netherlands (No. RP-F-F02367), open through Wikimedia Commons, CC0 1.0; the carrier is an albumen
+  print, mounted on paper and cardboard.
+
+  The Shwedagon Pagoda is the most important Buddhist holy site in Myanmar. Legend has it that the history of the pagoda can
+  be traced back to more than 2,000 years ago. After the British colonial forces ente'
+why_here_zh: 《Basis van Shwedagon stoepa in Yangon Rangoon-Shway》（Rijksmuseum，1850）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part o (Rijksmuseum, 1850) adds a 纪实照片 sample
+  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Basis van Shwedagon stoepa in Yangon Ran，Rijksmuseum
+- 年代/地区：1850，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Basis van Shwedagon stoepa in Yangon Rangoon-Shway — Rijksmuseum'
+- 'Date/region: 1850 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Basis_van_Shwedagon_stoepa_in_Yangon_Rangoon-Shway-Dagon_Pagoda-Part_of_Base_(titel_op_object),_RP-F-F02367.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Basis van Shwedagon stoepa in Yangon R](https://photo19c.chenhua.net/photos/1850s/auto-ecd9ef45-3bc43dd6.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the Southeast Asia sequence, Basis van Shwedagon stoepa in Yango
 
 ## English
 
-Created around 1850 by Rijksmuseum, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, Basis van Shwedagon stoepa in Yangon Rangoon-Shway-Dagon Pagoda-Part of Base (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from around 1850–1900, with the Dutch title "Basis van Shwedagon stoepa in Yangon" - part of the base of the Shwedagon Pagoda in Yangon. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02367), open through Wikimedia Commons, CC0 1.0; the carrier is an albumen print, mounted on paper and cardboard.
+The Shwedagon Pagoda is the most important Buddhist holy site in Myanmar. Legend has it that the history of the pagoda can be traced back to more than 2,000 years ago. After the British colonial forces entered Myanmar in the mid-to-late 19th century, the Shwedagon Pagoda began to be recorded by European photographers. Most of the Southeast Asian images in the Rijksmuseum of the Netherlands belong to the archives of the colonial period. The author is anonymous. The Shwedagon Pagoda's transformation from a "holy place" to a "photographed landscape" is an example of the shift in the way of viewing in that era.
+When looking at this photo, first look at the volume of the base and the texture of the gold foil: one photo shows the "base", but the complete image of the Shwedagon Pagoda is above it - this partial photo reminds us that 19th-century lenses preferred to capture the "accessible part" rather than the full picture.

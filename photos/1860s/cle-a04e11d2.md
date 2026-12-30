@@ -78,12 +78,42 @@ note: '一帧约 1860 年代欧洲的艺术摄影照片：那不勒斯博物馆�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Farnese Hercules, Museum of Naples, Italy》，作者或署名为Giorgio Sommer，年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Farnese Hercules, Museum of Naples, Italy by Giorgio Sommer (c. 1860) is a photographic print work in the
-  regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Farnese Hercules, Museum of Naples, Italy (Giorgio Sommer, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An art photograph from Europe circa 1860s: Farnese Hercules, Museum of Naples, Italy. Record signed Giorgio
+  Sommer (1834–1914, Italian)—one of the most important Italian photographers of the 19th century, known for his images of
+  archaeological sites, art collections, and landscapes. Currently in the collection of the Cleveland Museum of Art, accession
+  number 2018.436, available under CC0.
+
+  The source site does not attach a separate description of the picture; from the title, we can tell that the picture is a
+  sculpture in the museum: a statue of Hercules stands in the exhibition hall, and its vo'
+why_here_zh: 《Farnese Hercules, Museum of Naples, Italy》（Giorgio Sommer，c. 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Farnese Hercules, Museum of Naples, Italy (Giorgio Sommer, c. 1860s) adds a 纪实照片 sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Farnese Hercules, Museum of Naples, Ital，Giorgio Sommer
+- 年代/地区：c. 1860s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Farnese Hercules, Museum of Naples, Italy — Giorgio Sommer'
+- 'Date/region: c. 1860s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2018.436
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Farnese Hercules, Museum of Naples, Italy](https://photo19c.chenhua.net/photos/1860s/cle-a04e11d2-c26019c8.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the Europe sequence, Farnese Hercules, Museum of Naples, Italy (
 
 ## English
 
-Farnese Hercules, Museum of Naples, Italy by Giorgio Sommer (c. 1860) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Farnese Hercules, Museum of Naples, Italy (Giorgio Sommer, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An art photograph from Europe circa 1860s: Farnese Hercules, Museum of Naples, Italy. Record signed Giorgio Sommer (1834–1914, Italian)—one of the most important Italian photographers of the 19th century, known for his images of archaeological sites, art collections, and landscapes. Currently in the collection of the Cleveland Museum of Art, accession number 2018.436, available under CC0.
+The source site does not attach a separate description of the picture; from the title, we can tell that the picture is a sculpture in the museum: a statue of Hercules stands in the exhibition hall, and its volume and muscle lines constitute a classic theme of classical sculpture. Sommer took a large number of "art archive" photos of museums and sites in Italy. This type of work is an early practice in imaging cultural relics. Judging from the age, this picture is mostly an albumen print.
+The 1860s saw the rise of museum photography: sculptures were documented as humanity's common heritage, and photographs gave global visibility to immovable artifacts. Sommer's work is representative of this trend. This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the light and shadow of the sculpture: how the volume of the muscles is revealed by the side light; then look at the shooting angle and background - the composition of the museum photo itself is an interpretation of the work.

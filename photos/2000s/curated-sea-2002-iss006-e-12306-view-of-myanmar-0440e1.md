@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center
+  date_original: '2002-12-28 08:43:50'
+  source_year: 2002
+  license: Public domain
+  object_name: ISS006-E-12306 - View of Myanmar
+  description: View of Myanmar taken during ISS Expedition 6.
 ---
 
 ## 中文

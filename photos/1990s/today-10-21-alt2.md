@@ -41,7 +41,7 @@ note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的
 
 
   看这幅图先找那几根黑色的线与几块原色面：蒙德里安把整幅画减到不能再减，1929 年的这幅《构成》就是这场减法最干净的证据。'
-record_class: artwork_reproduction
+record_class: photograph
 record_class_confidence: high
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 所羅門·古根漢美術館
@@ -49,12 +49,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: c83b216c19e21493244c4db428004ff76a9712d657cb19447d56d521e9576505
 description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 2》，作者或署名为Piet Mondrian，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '所羅門·古根漢美術館 · 影像 2 by Piet Mondrian (c. 1994) is a photography work in the regional visual tradition tradition
-  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself
+  has nothing to do with 1994: judging from the file name, it is of Piet Mondrian''s 1929 "Composition" - an abstract painting
+  composed of horizontal and vertical lines and primary colors - taken inside the museum. Recorded as Piet Mondrian, Source
+  Wikimedia Commons, Public Domain.
+
+  Mondrian was a representative of the De Stijl moveme'
+why_here_zh: 《所羅門·古根漢美術館 · 影像 2》（Piet Mondrian，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：所羅門·古根漢美術館 · 影像 2，Piet Mondrian
+- 年代/地区：1994-10-21，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 所羅門·古根漢美術館 · 影像 2 — Piet Mondrian'
+- 'Date/region: 1994-10-21 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:'Composition'_by_Piet_Mondrian,_1929,_Solomon_R._Guggenheim_Museum.JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -73,6 +103,11 @@ why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 
 
 ## English
 
-所羅門·古根漢美術館 · 影像 2 by Piet Mondrian (c. 1994) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994, but the image itself has nothing to do with 1994: judging from the file name, it is of Piet Mondrian's 1929 "Composition" - an abstract painting composed of horizontal and vertical lines and primary colors - taken inside the museum. Recorded as Piet Mondrian, Source Wikimedia Commons, Public Domain.
+Mondrian was a representative of the De Stijl movement, which reduced painting to straight lines, right angles and primary colors, which he called "New Plasticism"; this 1929 "Composition" is a typical example of his mature period. Judging from the file name, the photo was taken at the Solomon R. Guggenheim Museum, an institution in New York established for its collection of modern art, including important works by Mondrian. The theme anchor "Solomon Guggenheim Museum" records the events on October 21, 1994, and the image is an image record of a representative collection in the museum: the theme of the museum and the image of the collection form the relationship between "museum" and "collection".
+When looking at this picture, first look for the few black lines and the primary color surfaces: Mondrian reduced the entire painting to the point where it could no longer be reduced. This 1929 painting "Composition" is evidence of this subtraction.
+This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is not a museum building or a scene inside the museum, but a painting: Judging from the file name, it is Piet Mondrian's 1929 "Composition" - an abstract painting composed of horizontal and vertical lines and three primary colors - taken inside the museum. Recorded as Piet Mondrian, Source Wikimedia Commons, Public Domain.
 
-In the the world sequence, 所羅門·古根漢美術館 · 影像 2 (Piet Mondrian, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Mondrian was a representative of the De Stijl movement, which reduced painting to straight lines, right angles and primary colors, which he called "New Plasticism"; this 1929 "Composition" is a typical example of his mature period. Judging from the file name, the photo was taken at the Solomon R. Guggenheim Museum, an institution in New York established for its collection of modern art, including important works by Mondrian. The theme anchor "Solomon Guggenheim Museum" records the events on October 21, 1994, and the image is an image record of a representative collection in the museum: the theme of the museum and the image of the collection form the relationship between "museum" and "collection".
+When looking at this picture, first look for the few black lines and the primary color surfaces: Mondrian reduced the entire painting to the point where it could no longer be reduced. This 1929 painting "Composition" is the cleanest evidence of this subtraction.

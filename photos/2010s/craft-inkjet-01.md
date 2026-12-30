@@ -76,14 +76,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cda9d3821f52f28c3aeabbb96ecde13e4ff50634ffa2802e1ef7f179eec1410f
 description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《颜料墨大幅面打印机》，作者或署名为Biswarup Ganguly，年代著录为2013-04-27 16:39:32。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex  by Biswarup Ganguly
-  (c. 2013) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为亚洲序列补充一件彩色照片样本，年代著录为2013-04-27 16:39:32，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013
-  - Milan Mel (Biswarup Ganguly, 2013) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo of the machine taken in Kolkata, India on April 27, 2013: Canon imagePROGRAF iPF8300 pigment ink
+  large-format printer at the MediaExpo, photographed by Biswarup Ganguly, licensed under CC BY 3.0; the title of the source
+  site fully records the model, pigment ink and exhibition information.
+
+  The positioning of the original note is "advertising-level output equipment, and pigment ink is its base color": iPF8300
+  is Canon''s model for the field of advertising logos and large-format output. Pigment ink is known for its light resistance
+  and water resistance, and is the standard configuration fo'
+why_here_zh: 《颜料墨大幅面打印机》（Biswarup Ganguly，2013-04-27 16:39:32）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - (Biswarup Ganguly, 2013-04-27 16:39:32)
+  adds a 彩色照片 sample to the 亚洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：颜料墨大幅面打印机，Biswarup Ganguly
+- 年代/地区：2013-04-27 16:39:32，亚洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Canon imagePROGRAF iPF8300 - Pigment Inkjet Printe — Biswarup Ganguly'
+- 'Date/region: 2013-04-27 16:39:32 — 亚洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/3.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2013-04-27 16:39:32, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![颜料墨大幅面打印机](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -100,6 +126,8 @@ why_here_en: In the transregional contexts sequence, Canon imagePROGRAF iPF8300 
 
 ## English
 
-Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mela Complex  by Biswarup Ganguly (c. 2013) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Canon imagePROGRAF iPF8300 - Pigment Inkjet Printer - MediaExpo 2013 - Milan Mel (Biswarup Ganguly, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the machine taken in Kolkata, India on April 27, 2013: Canon imagePROGRAF iPF8300 pigment ink large-format printer at the MediaExpo, photographed by Biswarup Ganguly, licensed under CC BY 3.0; the title of the source site fully records the model, pigment ink and exhibition information.
+The positioning of the original note is "advertising-level output equipment, and pigment ink is its base color": iPF8300 is Canon's model for the field of advertising logos and large-format output. Pigment ink is known for its light resistance and water resistance, and is the standard configuration for advertising-level output. The machine at the exhibition is precisely designed for output tasks such as posters and banners that are subject to sunlight and wind.
+The difference between this type of equipment and giclee is the ink: the pigment ink tube is durable, and the pigment ink plus art paper tube has high image quality.
+When looking at this machine, first look for the format and ink set: the paper path of the wide-format roll paper and the multi-color ink set are the physical form of the words "advertising grade".
+This machine was displayed in its complete form at the exhibition, and the positional relationship between the wide-format paper path and the multi-color ink set was clearly identifiable - the physical structure of the advertising-level large-format printer was presented in the most direct way in the equipment photo.

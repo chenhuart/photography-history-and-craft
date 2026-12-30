@@ -81,12 +81,42 @@ note: '一张约 1900 年的纪实照片：朱利安阿尔卑斯山脉（Julijsk
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Julijske alpe 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Julijske alpe 1900 belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Julijske alpe 1900 (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900: mountain scene in the Julian Alps (Julijske Alpe). The author of the record
+  is unknown, and the source is Wikimedia Commons, public domain; the source site description only contains the sentence "julijske
+  alpe" (Julian Alps), and a link to a Czech collection institution.
+
+  The Julian Alps are located between western Slovenia and northeastern Italy. They are the eastern branch of the Alps. Around
+  1900, the mountainous landscapes in this area were being documented by travelers, climbers and local photographers. This
+  photo belongs to the tradition of mountain images'
+why_here_zh: 《Julijske alpe 1900》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Julijske alpe 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Julijske alpe 1900，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Julijske alpe 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Julijske_alpe_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Julijske alpe 1900](https://photo20c.chenhua.net/photos/1900s/auto-daf4bac5-a4358df9.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the transregional contexts sequence, Julijske alpe 1900 (the att
 
 ## English
 
-Created around 1900 by the attributed maker, Julijske alpe 1900 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Julijske alpe 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: mountain scene in the Julian Alps (Julijske Alpe). The author of the record is unknown, and the source is Wikimedia Commons, public domain; the source site description only contains the sentence "julijske alpe" (Julian Alps), and a link to a Czech collection institution.
+The Julian Alps are located between western Slovenia and northeastern Italy. They are the eastern branch of the Alps. Around 1900, the mountainous landscapes in this area were being documented by travelers, climbers and local photographers. This photo belongs to the tradition of mountain images at the turn of the century: mountains, grassy slopes and sky form the main body of the picture, without people or buildings - the landscape itself is the protagonist. When looking at this photo, first look for the direction of the skyline and ridges: the stacked ridges are the visual features that identify the Julian Alps; then look at the light and cloud shadows - the mountain weather determines the level of the photo.
+The source site records very little information, and the content of the picture is based on "Alpine scenery around 1900", and the location details are not fictitious; this photo has been digitized by the collection institution and is open to the public domain.
+When looking at this photo, first look for the stacking of the ridge lines: the air perspective between the nearby mountains and the distant mountains is the depth of the scenery; then look at whether there are people - if not, the scenery is purely scenery.

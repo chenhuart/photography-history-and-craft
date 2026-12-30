@@ -73,14 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 0bd4aee6d46b43573df762848ac5fcd630a3ae40045ffd4060af209513890154
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《计划会桌面》，作者或署名为Shixart1985，年代著录为2019-09-13 09:54:20。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Working on a planning session with stationery items, notebook, and colorful pencils on a w by Shixart1985
-  (c. 2019) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-09-13 09:54:20，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Working on a planning session with stationery items, notebook, and colorful
-  penc (Shixart1985, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A desktop photo taken on September 13, 2019: Stationery, notebooks and colored pencils are spread out on
+  a wooden table. Photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Planning meeting
+  on wooden table with stationery, notebooks and colored pencils".
+
+  The original note reads "the predecessor of the shooting plan": the tabletop of a planning meeting - what to shoot, how
+  to shoot, and in what order, written down on paper before shooting. Notebooks, sticky notes and colored pens are all the
+  props for this scene, and they are also the minimum configuration fo'
+why_here_zh: 《计划会桌面》（Shixart1985，2019-09-13 09:54:20）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Working on a planning session with stationery items, notebook, and col (Shixart1985, 2019-09-13 09:54:20) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：计划会桌面，Shixart1985
+- 年代/地区：2019-09-13 09:54:20，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Working on a planning session with stationery item — Shixart1985'
+- 'Date/region: 2019-09-13 09:54:20 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Working_on_a_planning_session_with_stationery_items,_notebook,_and_colorful_pencils_on_a_wooden_desk.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-09-13 09:54:20, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -98,6 +124,8 @@ why_here_en: In the transregional contexts sequence, Working on a planning sessi
 
 ## English
 
-Working on a planning session with stationery items, notebook, and colorful pencils on a w by Shixart1985 (c. 2019) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Working on a planning session with stationery items, notebook, and colorful penc (Shixart1985, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A desktop photo taken on September 13, 2019: Stationery, notebooks and colored pencils are spread out on a wooden table. Photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "Planning meeting on wooden table with stationery, notebooks and colored pencils".
+The original note reads "the predecessor of the shooting plan": the tabletop of a planning meeting - what to shoot, how to shoot, and in what order, written down on paper before shooting. Notebooks, sticky notes and colored pens are all the props for this scene, and they are also the minimum configuration for all creative work: the shooting plan is written on this page and can also be handed over to others for execution.
+The hand-drawn storyboard is the visual version of the shooting list - upgrading the text plan into framed images, resulting in smaller errors during on-site execution.
+The shooting plan is written on this page and can also be handed over to others for execution - notebooks, sticky notes and colored pens are the minimum configuration for all creative work; the hand-drawn storyboard is the visual version of the shooting list.
+Looking at this desktop, first look for the "three elements of the plan": what to shoot (subject), how to shoot (method), and in what order (priority) - the notebooks and colored pens on the table are the physical forms of these three things.

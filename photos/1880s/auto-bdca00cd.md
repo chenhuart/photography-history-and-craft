@@ -83,12 +83,42 @@ note: '一张 1889 年 5 月 31 日拍摄的摄影影像（裁切版）：瑞典
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Sven Hedin on 31 May 1889 (cropped)》，作者或署名为Gösta Florman，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1880 and attributed to Gösta Florman, Sven Hedin on 31 May 1889 (cropped) uses photographic print
-  to address selected themes imagery in the visual culture of Central Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image (cropped) of Swedish explorer Sven Hedin, taken on 31 May 1889, documented by Gösta
+  Florman, Central Asia; source Wikimedia Commons, public domain, held at the National Library of Norway.
+
+  The source station records explain the characters and background: Hedin was a Swedish explorer who crossed the Pamir and
+  Taklamakan deserts, and crossed Asia from west to east from 1893 to 1897; the photo was taken on May 31, 1889, and is a
+  record of his early Central Asian journey. Compared with the full version in the collection, this is a "cropped" version
+  - a secondary version that on'
+why_here_zh: 《Sven Hedin on 31 May 1889 (cropped)》（Gösta Florman，1880）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) adds a 纪实照片 sample to the 中亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sven Hedin on 31 May 1889 (cropped)，Gösta Florman
+- 年代/地区：1880，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sven Hedin on 31 May 1889 (cropped) — Gösta Florman'
+- 'Date/region: 1880 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sven_Hedin_on_31_May_1889_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1880, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sven Hedin on 31 May 1889 (cropped)](https://photo19c.chenhua.net/photos/1880s/auto-bdca00cd-ca43bc79.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the Central Asia sequence, Sven Hedin on 31 May 1889 (cropped) (
 
 ## English
 
-Dated around 1880 and attributed to Gösta Florman, Sven Hedin on 31 May 1889 (cropped) uses photographic print to address selected themes imagery in the visual culture of Central Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Central Asia sequence, Sven Hedin on 31 May 1889 (cropped) (Gösta Florman, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image (cropped) of Swedish explorer Sven Hedin, taken on 31 May 1889, documented by Gösta Florman, Central Asia; source Wikimedia Commons, public domain, held at the National Library of Norway.
+The source station records explain the characters and background: Hedin was a Swedish explorer who crossed the Pamir and Taklamakan deserts, and crossed Asia from west to east from 1893 to 1897; the photo was taken on May 31, 1889, and is a record of his early Central Asian journey. Compared with the full version in the collection, this is a "cropped" version - a secondary version that only retains the main body and cuts off part of the background. It is common in archive circulation.
+Such images formed part of the archive of scientific expeditions in the late 1880s, when Hedin had just completed his first expedition into the interior of Asia.
+When looking at this photo, first look at the composition after cropping: the subject is enlarged and the background information is reduced - cropping changes the focus of viewing, which is an example of images being re-edited as they circulate. The cropped version is a re-editing of the archive in circulation, changing the viewing focus of the original work.

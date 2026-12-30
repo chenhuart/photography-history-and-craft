@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: King of Hearts
+  date_original: Taken on 11 September 2020, 19:38:17
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Lower Manhattan from Jersey City September 2020 panorama
+  description: Five-segment panorama of Tribute in Light , Lower Manhattan , New York City , as viewed from Exchange Place
+    , Jersey City , New Jersey .
 ---
 
 ## 中文

@@ -81,12 +81,40 @@ note: '一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Zarya Module - International Space Station》，作者或署名为NASA，年代著录为1998-12-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1998 and attributed to NASA, Zarya Module - International Space Station uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Zarya Module - International Space Station (NASA, 1998) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from December 6, 1998: A picture of the "Zarya" functional cargo module (FGB/Zarya), taken
+  by the STS-88 orbiter approaching the International Space Station. The source station record states: The STS-88 crew carried
+  the "Unity" module and connected the two modules together - this is the first step of on-orbit assembly in building the
+  International Space Station. Image number sts088-305-028, credited to NASA, no copyright restrictions.
+
+  Dawn entered orbit two weeks earlier than Unity, launched by a Russian Proton rocket; Unity was brought by Endeavor. The
+  first "fusion" of the two'
+why_here_zh: 《Zarya Module - International Space Station》（NASA，1998-12-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zarya Module - International Space Station (NASA, 1998-12-06) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zarya Module - International Space Stati，NASA
+- 年代/地区：1998-12-06，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zarya Module - International Space Station — NASA'
+- 'Date/region: 1998-12-06 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zarya_Module_-_International_Space_Station.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12-06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zarya Module - International Space Station](https://photo20c.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)
@@ -100,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Zarya Module - Internationa
 
 ## English
 
-Dated around 1998 and attributed to NASA, Zarya Module - International Space Station uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Zarya Module - International Space Station (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 6, 1998: A picture of the "Zarya" functional cargo module (FGB/Zarya), taken by the STS-88 orbiter approaching the International Space Station. The source station record states: The STS-88 crew carried the "Unity" module and connected the two modules together - this is the first step of on-orbit assembly in building the International Space Station. Image number sts088-305-028, credited to NASA, no copyright restrictions.
+Dawn entered orbit two weeks earlier than Unity, launched by a Russian Proton rocket; Unity was brought by Endeavor. The first "fusion" of the two in orbit twisted the two independently developed aerospace routes into one structure - this is the link that turned the International Space Station from a drawing into an object.
+Looking at this image, first look for the Russian logo and docking port on the surface of the capsule: the names of the two modules are different, and the number after docking is called "space station."
+Supplement: The Russian logo on the surface of the cabin in the picture is eye-catching, the docking port is facing forward, and the metal shell of the cabin is reflective; the frame number sts088-305-028 is from NASA image files and was taken during the rendezvous.

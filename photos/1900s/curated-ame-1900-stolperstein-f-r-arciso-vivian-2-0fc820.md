@@ -141,6 +141,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Christian Michelides
+  date_original: '2025-02-21'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Stolperstein für Arciso Vivian 2 (Favaro)
+  description: Stolperstein für Arciso Vivian
 ---
 
 ## 中文

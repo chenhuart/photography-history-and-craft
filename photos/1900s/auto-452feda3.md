@@ -81,13 +81,42 @@ note: '一张 1900 年的纪实照片：摩洛哥吉拉莱（Jilala）苏非教�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Musicians Jilala music in Morocco, 1900》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Musicians Jilala music in Morocco, 1900 uses photographic
-  print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Musicians Jilala music in Morocco, 1900 (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from 1900: musicians in the Sufi order of Jilala, Morocco. Documented by an unrecorded
+  photographer, the source site indicates that it is a French colonial image, open through Wikimedia Commons, and is in the
+  public domain.
+
+  The source station record explains a dual context: first, Jilala is a Sufi order in Morocco and North Africa. It participates
+  in religious rituals with music and dance, and drums, flutes, and chants form the core of its rituals; second, this photo
+  comes from French colonial images—Morocco around 1900 was in the period of penetration of French influence.'
+why_here_zh: 《Musicians Jilala music in Morocco, 1900》（作者不详（源站未著录），1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Musicians Jilala music in Morocco, 1900 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Musicians Jilala music in Morocco, 1900，作者不详（源站未著录）
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Musicians Jilala music in Morocco, 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Musicians_Jilala_music_in_Morocco,_1900.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Musicians Jilala music in Morocco, 1900](https://photo20c.chenhua.net/photos/1900s/auto-452feda3-1f8858af.png)
@@ -100,6 +129,6 @@ why_here_en: In the West Asia and North Africa sequence, Musicians Jilala music 
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Musicians Jilala music in Morocco, 1900 uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Musicians Jilala music in Morocco, 1900 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: musicians in the Sufi order of Jilala, Morocco. Documented by an unrecorded photographer, the source site indicates that it is a French colonial image, open through Wikimedia Commons, and is in the public domain.
+The source station record explains a dual context: first, Jilala is a Sufi order in Morocco and North Africa. It participates in religious rituals with music and dance, and drums, flutes, and chants form the core of its rituals; second, this photo comes from French colonial images—Morocco around 1900 was in the period of penetration of French influence. The colonial lens recorded the religious life in North Africa as an "ethnographic specimen." Such images preserve the material form of Sufi rituals and are also embedded in the framework of colonial viewing: the photographed person appears not as a subject but as an "object to be studied."
+Looking at this photo, first read the instruments and gestures: the shape of the drum, the mouth shape of the player, the rhythm of the body; then think about the space of the community: where the ceremony took place - a mosque, a zawiya, or the wilderness.

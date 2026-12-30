@@ -84,14 +84,42 @@ note: '一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年『基�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight》，作者或署名为John T. Daniels，年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1917 by John T. Daniels, Wright Brothers'' 1903 Aeroplane Kitty Hawk in First Flight belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels,
-  1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'An archival photo, circa 1917-1918: Reproduction of the Wright Brothers'' 1903 first flight of the Kitty
+  Hawk - Orville Wright at the controls, Wilbur Wright at right (12 seconds into first flight). Record signed John T. Daniels,
+  National Archives of the United States (NARA 7580929), public domain; source recording is a transcription of the original
+  description.
+
+  This photograph, a replica of a scene from the first flight in 1903, entered the National Archives system around 1917–1918—a
+  dramatic change in aviation technology during World War I, and the wood-and-cloth aircraft of fourteen years ea'
+why_here_zh: 《Wright Brothers' 1903 Aeroplane Kitty Hawk in Firs》（John T. Daniels，1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels, 1917) adds a 纪实照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wright Brothers' 1903 Aeroplane Kitty Ha，John T. Daniels
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wright Brothers'' 1903 Aeroplane Kitty Hawk in Firs — John T. Daniels'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wright_Brothers%27_1903_Aeroplane_Kitty_Hawk_in_First_Flight_-_NARA_-_7580929.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight](https://photo20c.chenhua.net/photos/1910s/auto-fa4d1be1-23ce0a14.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Wright Brothers' 1903 Aerop
 
 ## English
 
-Created around 1917 by John T. Daniels, Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Wright Brothers' 1903 Aeroplane Kitty Hawk in First Flight (John T. Daniels, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An archival photo, circa 1917-1918: Reproduction of the Wright Brothers' 1903 first flight of the Kitty Hawk - Orville Wright at the controls, Wilbur Wright at right (12 seconds into first flight). Record signed John T. Daniels, National Archives of the United States (NARA 7580929), public domain; source recording is a transcription of the original description.
+This photograph, a replica of a scene from the first flight in 1903, entered the National Archives system around 1917–1918—a dramatic change in aviation technology during World War I, and the wood-and-cloth aircraft of fourteen years earlier had been deemed a historical document in need of archiving. The circulation of replicated images illustrates how the first-flight scene has become a standard image in the nation's aviation narrative: Every emerging technology needs an origin myth.
+Sourced from the collection of the U.S. National Archives, public domain. When looking at this photo, first pay attention to its reproduction characteristics: the aircraft and the postures of the people in the picture are reproductions of historical images, rather than on-site shooting - the archiving of a reproduced photo is itself a process of "history becoming history"; pay attention to the grain and clarity of the photo, which are the limitations of early reproduction techniques.

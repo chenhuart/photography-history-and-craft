@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ac43e6ad0a4040c69fc011dfec5e6807d7f374c68839533530cbcd47727168c5
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《数据传输中的 SD 卡》，作者或署名为Magpieturtle，年代著录为2025-07-21 11:57:34。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg by Magpieturtle (c. 2025) is a
-  photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2025-07-21 11:57:34，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle,
-  2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo taken at noon on July 21, 2025: the SD card was taken out of the camera and was transferring data,
+  taken by Magpieturtle, licensed under CC BY 4.0; the title of the source site is "Nikon Coolpics camera 8GB SanDisk SD card
+  transferring data."
+
+  The original note reads "the first mile of the RAW process": don''t format the card before backing it up. This is an iron
+  rule. The first lesson of the RAW workflow is importing: memory card, card reader, computer interface. The bandwidth of
+  each link determines efficiency; RAW files are large, and importing is a frequent bottleneck - the frames in'
+why_here_zh: 《数据传输中的 SD 卡》（Magpieturtle，2025-07-21 11:57:34）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 8 gb sandisk SD card from a Nikon coolpics camera during data transfer (Magpieturtle, 2025-07-21 11:57:34) adds
+  a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：数据传输中的 SD 卡，Magpieturtle
+- 年代/地区：2025-07-21 11:57:34，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 8 gb sandisk SD card from a Nikon coolpics camera  — Magpieturtle'
+- 'Date/region: 2025-07-21 11:57:34 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2025-07-21 11:57:34, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +119,7 @@ SD 卡插入机身、传输指示灯的状态入镜——导入环节的第一�
 
 ## English
 
-8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg by Magpieturtle (c. 2025) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, 8 gb sandisk SD card from a Nikon coolpics camera during data transfer.jpg (Magpieturtle, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken at noon on July 21, 2025: the SD card was taken out of the camera and was transferring data, taken by Magpieturtle, licensed under CC BY 4.0; the title of the source site is "Nikon Coolpics camera 8GB SanDisk SD card transferring data."
+The original note reads "the first mile of the RAW process": don't format the card before backing it up. This is an iron rule. The first lesson of the RAW workflow is importing: memory card, card reader, computer interface. The bandwidth of each link determines efficiency; RAW files are large, and importing is a frequent bottleneck - the frames in the card cannot be deleted before the backup is completed.
+Looking at this photo, first look for the transfer status: the card is still in the machine and the data is being transferred - the first kilometer of the RAW workflow is the import. Before the backup is completed, no frame on the card can be deleted; the 8GB SD card in this record is the physical object of the "first kilometer" - the bandwidth of the import and the discipline of the backup determine whether the starting point of the RAW process is clean.
+The SD card is inserted into the fuselage and the status of the transmission indicator light is captured in the shot - the first kilometer of the import process is directly recorded, and the on-site footnote of the backup discipline is in this picture.

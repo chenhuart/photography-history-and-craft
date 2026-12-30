@@ -144,6 +144,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rijksmuseum
+  date_original: ca. 1900 - in of voor 1905
+  source_year: 1900
+  license: CC0
+  object_name: Portret van een onbekende vrouw, RP-F-2001-7-1668-41
+  description: 'Identificatie Titel(s): Portret van een onbekende vrouw Objecttype: fotomechanische afdruk bladzijde Objectnummer:
+    RP-F-2001-7-1668-41 Opschriften / Merken: opschrift, recto, gedrukt: ‘US. V.’, opschrift, recto, gedrukt: ‘La bella by
+    Eduard'
 ---
 
 ## 中文

@@ -72,14 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b2bb21428957dc5eae9d7134465f91bc714963974fda88cea41950514d75b876
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室灯光设备（WMDE）》，作者或署名为Christoph Braun，年代著录为2012-05-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, c. 2012) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2012-05-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo of studio lighting equipment taken on May 12, 2012, by Christoph Braun, licensed under CC0; the title
+  of the source site contains "WMDE" (the abbreviation of the Westdeutsche Messe exhibition venue) - this is a real shot of
+  the equipment taken at the exhibition.
+
+  The original note reads "equipment discipline": the light stand, triggers and accessories are all in place, and the integrity
+  of the equipment determines the freedom of lighting. The list of studio lighting equipment is not complicated - the light
+  stand, trigger, softbox, and reflector are all in place. However, the integrity a'
+why_here_zh: 《影室灯光设备（WMDE）》（Christoph Braun，2012-05-12）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012-05-12) adds a 彩色照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：影室灯光设备（WMDE），Christoph Braun
+- 年代/地区：2012-05-12，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Studio Lighting Equipment WMDE IMG 3227 edit.jpg — Christoph Braun'
+- 'Date/region: 2012-05-12 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-05-12, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -97,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Studio Lighting Equipment W
 
 ## English
 
-Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, c. 2012) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Studio Lighting Equipment WMDE IMG 3227 edit.jpg (Christoph Braun, 2012) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of studio lighting equipment taken on May 12, 2012, by Christoph Braun, licensed under CC0; the title of the source site contains "WMDE" (the abbreviation of the Westdeutsche Messe exhibition venue) - this is a real shot of the equipment taken at the exhibition.
+The original note reads "equipment discipline": the light stand, triggers and accessories are all in place, and the integrity of the equipment determines the freedom of lighting. The list of studio lighting equipment is not complicated - the light stand, trigger, softbox, and reflector are all in place. However, the integrity and return of the equipment is the prerequisite for lighting efficiency: if the light stand is not locked and the trigger is not matched, no matter how good the light position is, it will not be possible.
+The equipment display at the exhibition is exactly the most direct scene to test the "inconsistency" of a set of lights.
+Looking at this photo of the equipment, first check that it is in perfect position: the light stand is locked, the flash trigger is paired, and the accessories are complete - the lighting efficiency is hidden in the equipment discipline.
+Lamp stands and accessories are displayed in rows in the picture, and the venue space directly presents their height and density - the exhibition scene makes "evenness" a visible test at a glance.

@@ -82,12 +82,42 @@ note: '一帧 1981 年的航天影像：STS-1 任务中「哥伦比亚号」抛�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-1 Space Shuttle Columbia discarded》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1981 and attributed to NASA, STS-1 Space Shuttle Columbia discarded uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-1 Space Shuttle Columbia discarded (NASA, 1981) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame of aerospace image from 1981: Columbia jettisoned its external fuel tank during the STS-1 mission.
+  The source station record states: After the three main engines were shut down, the external tank separated from the orbiter.
+  The bottom of the external tank was photographed by a movie camera in the umbilical module. The crew was John Young and
+  Robert Crippen, NASA, public domain.
+
+  The external fuel tank is the only large "disposable" part of the space shuttle: it contains liquid hydrogen and liquid
+  oxygen for the seven main engines. After it is exhausted, it falls into the atmosphere and'
+why_here_zh: 《STS-1 Space Shuttle Columbia discarded》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-1 Space Shuttle Columbia discarded (NASA, 1981) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-1 Space Shuttle Columbia discarded，NASA
+- 年代/地区：1981，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-1 Space Shuttle Columbia discarded — NASA'
+- 'Date/region: 1981 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-1_Space_Shuttle_Columbia_discarded_external_tank.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-1 Space Shuttle Columbia discarded](https://photo20c.chenhua.net/photos/1980s/auto-539c5adb-bf06475c.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the transregional contexts sequence, STS-1 Space Shuttle Columbi
 
 ## English
 
-Dated around 1981 and attributed to NASA, STS-1 Space Shuttle Columbia discarded uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, STS-1 Space Shuttle Columbia discarded (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image from 1981: Columbia jettisoned its external fuel tank during the STS-1 mission. The source station record states: After the three main engines were shut down, the external tank separated from the orbiter. The bottom of the external tank was photographed by a movie camera in the umbilical module. The crew was John Young and Robert Crippen, NASA, public domain.
+The external fuel tank is the only large "disposable" part of the space shuttle: it contains liquid hydrogen and liquid oxygen for the seven main engines. After it is exhausted, it falls into the atmosphere and burns up. The moment of separation is recorded by the camera and is part of the safety inspection - the ground must confirm that the throwing attitude is normal. This image captures the underside of a plug-in box, a component that has never been seriously viewed as an "independent object."
+When looking at this image, first look for the orange coating and separation seam on the surface of the external storage box: the "disposable" and "repeatable" of the space shuttle are separated at this seam.
+Supplement: The bottom surface of the external hanging box and the separation seam are clear in the picture, and the coating color is orange; the frame is from NASA archives and was shot by the movie camera in the umbilical cord cabin.

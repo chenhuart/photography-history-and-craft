@@ -48,12 +48,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: df5e31bab631d29923594cfcbb15b780c03aaf214cd9d86aff4407b9e54c058e
 description_zh: 本页是一件收录于世界图像序列的摄影文献《纽约三角内衣工厂火灾 · 影像 4》，作者或署名为Brown Brothers，年代著录为1934-03-25。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '纽约三角内衣工厂火灾 · 影像 4 by Brown Brothers (c. 1934) is a photography work in the regional visual tradition tradition
-  of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1934-03-25，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second
+  theme: Another historical clue from the same day.
+
+  This is a related historical image on the theme of "New York''s Triangle Bra Factory Fire" on March 25, 1934. Judging from
+  the file name, it is a scene of the remains on the sidewalk after the Triangle Fire 25March1911 Bodies On Sidewalk on March
+  25, 1911; the record is signed Brown Brothers (Brown Brothers Gallery), sourced from Wikimedia Commons, public domain.
+
+  The image is directly related to the subject and has the same date: This photo r'
+why_here_zh: 《纽约三角内衣工厂火灾 · 影像 4》（Brown Brothers，1934-03-25）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934-03-25) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：纽约三角内衣工厂火灾 · 影像 4，Brown Brothers
+- 年代/地区：1934-03-25，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 纽约三角内衣工厂火灾 · 影像 4 — Brown Brothers'
+- 'Date/region: 1934-03-25 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:TriangleFire_25March1911_BodiesOnSidewalk.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1934-03-25, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「纽约三角内衣工厂火灾」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -78,6 +107,14 @@ why_here_en: In the the world sequence, 纽约三角内衣工厂火灾 · 影像
 
 ## English
 
-纽约三角内衣工厂火灾 · 影像 4 by Brown Brothers (c. 1934) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
+Historical images related to the "New York Triangle Bra Factory Fire". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is a scene of the remains on the sidewalk after the Triangle Fire 25March1911 Bodies On Sidewalk on March 25, 1911; the record is signed Brown Brothers (Brown Brothers Gallery), sourced from Wikimedia Commons, public domain.
+The image is directly related to the subject and has the same date: This photo records the scene where the bodies of the victims were placed on the sidewalk after the fire on March 25, 1911. This is one of the most famous images of the Triangle Fire and one of the most impactful photos in the history of American labor. It is the same date as the theme anchor and is the most "positive" photo in the entire set of records.
+When looking at the photo, first look for the arrangement of the bodies and the crowd of onlookers: the historical value of this photo lies in the fact that it forces the public to face the consequences of the disaster - it is this kind of image that promoted the subsequent reform of American labor safety laws; pay attention to its heaviness when viewing it, but do not avoid it - this photo caused a huge shock when it was published in 1911, directly promoting labor reform; its historical role is that the "unbearable" truth is seen by the public.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is a scene of the remains on the sidewalk after the Triangle Fire 25March1911 Bodies On Sidewalk on March 25, 1911; the record is signed Brown Brothers (Brown Brothers Gallery), sourced from Wikimedia Commons, public domain.
+The image is directly related to the subject and has the same date: This photo records the scene where the bodies of the victims were placed on the sidewalk after the fire on March 25, 1911. This is one of the most famous images of the Triangle Fire and one of the most impactful photos in the history of American labor. It is the same date as the theme anchor and is the most "positive" photo in the entire set of records.
 
-In the the world sequence, 纽约三角内衣工厂火灾 · 影像 4 (Brown Brothers, 1934) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+When looking at the photo, first look for the arrangement of the bodies and the crowd of onlookers: the historical value of this photo lies in the fact that it forces the public to face the consequences of the disaster - it is this kind of image that promoted the subsequent reform of American labor safety laws; pay attention to its heaviness when viewing it, but do not avoid it - this photo caused a huge shock when it was published in 1911, directly promoting labor reform; its historical role is that the "unbearable" truth is seen by the public.
+This is a related historical image on the theme of "New York's Triangle Bra Factory Fire" on March 25, 1934. Judging from the file name, it is a scene of the remains on the sidewalk after the Triangle Fire 25March1911 Bodies On Sidewalk on March 25, 1911; the record is signed Brown Brothers (Brown Brothers Gallery), sourced from Wikimedia Commons, public domain.
+The image is directly related to the subject and has the same date: This photo records the scene where the bodies of the victims were placed on the sidewalk after the fire on March 25, 1911. This is one of the most famous images of the Triangle Fire and one of the most impactful photos in the history of American labor. It is the same date as the theme anchor and is the most "positive" photo in the entire set of records.
+When looking at the photo, first look for the arrangement of the bodies and the crowd of onlookers: the historical value of this photo lies in the fact that it forces the public to face the consequences of the disaster - it is this kind of image that promoted the subsequent reform of American labor safety laws; pay attention to its heaviness when viewing it, but do not avoid it - this photo caused a huge shock when it was published in 1911, directly promoting labor reform; its historical role is that the "unbearable" truth is seen by the public.

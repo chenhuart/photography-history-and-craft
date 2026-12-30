@@ -75,12 +75,42 @@ note: '一张约 1853 年的照片：无题，馆藏题名「枫丹白露场景�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (Scene of Fontainebleau)》，作者或署名为André Giroux，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Untitled (Scene of Fontainebleau) by André Giroux (c. 1853) is a photographic print work in the regional
-  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Untitled (Scene of Fontainebleau) (André Giroux, 1853) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1853: Untitled, Scene of Fontainebleau. The main subject of the picture is the scenery of the
+  Fontainebleau forest southeast of Paris. Recorded as André Giroux (1801–1879), French photographer, now in the collection
+  of the Cleveland Museum of Art, numbered 1996.9, open under CC0; the source site is not attached.
+
+  Fontainebleau is the seat of the French royal family''s forest and palace. In the mid-19th century, it was already the back
+  garden of artists and Parisian citizens: the Barbizon School painted on the edge of the forest, and photography and painting
+  share the same "modern l'
+why_here_zh: 《Untitled (Scene of Fontainebleau)》（André Giroux，c. 1853）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Scene of Fontainebleau) (André Giroux, c. 1853) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (Scene of Fontainebleau)，André Giroux
+- 年代/地区：c. 1853，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Scene of Fontainebleau) — André Giroux'
+- 'Date/region: c. 1853 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.9
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1853, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1853，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Scene of Fontainebleau)](https://photo19c.chenhua.net/photos/1850s/cle-c9473bec-37dfb412.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the Europe sequence, Untitled (Scene of Fontainebleau) (André G
 
 ## English
 
-Untitled (Scene of Fontainebleau) by André Giroux (c. 1853) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Untitled (Scene of Fontainebleau) (André Giroux, 1853) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1853: Untitled, Scene of Fontainebleau. The main subject of the picture is the scenery of the Fontainebleau forest southeast of Paris. Recorded as André Giroux (1801–1879), French photographer, now in the collection of the Cleveland Museum of Art, numbered 1996.9, open under CC0; the source site is not attached.
+Fontainebleau is the seat of the French royal family's forest and palace. In the mid-19th century, it was already the back garden of artists and Parisian citizens: the Barbizon School painted on the edge of the forest, and photography and painting share the same "modern landscape." With a career spanning the first two decades of photography - from Daguerre to wet plates, Giroux was one of France's first professional photographers. The untitled description indicates that this photo may have been a sample or an uncirculated study at the time, but the archival value lies in the "scene" itself: a piece of land that has been viewed repeatedly and mechanically reproduced for the first time.
+When looking at this photo, first look for the trees and light: The highlight of Fontainebleau is the way light passes through the trees - if the photographer wanted to take a "picturesque" forest, his composition must have borrowed the power of painting.

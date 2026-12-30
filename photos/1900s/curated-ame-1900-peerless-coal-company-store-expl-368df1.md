@@ -146,6 +146,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: George Neat
+  date_original: Taken on 11 June 2026, 04:16
+  source_year: 2026
+  license: CC BY-SA 4.0
+  object_name: Peerless Coal Company Store (Explore) - Flickr - George Neat Road Trip Photography
+  description: 0529-845-26 Peerless Coal Company Store is a historic company store building located at Vivian, McDowell County,
+    West Virginia. It was designed by architect Alex B. Mahood and built in 1921, and the main block of the brick store building
+    is
 ---
 
 ## 中文

@@ -48,6 +48,9 @@ chapters:
     caption: 查尔斯·金斯福德·史密斯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 80
+quality_reviewed: '2026-12-30'
 ---
 
 查尔斯·爱德华·京士福特·史密斯爵士，MC，AFC（英语：Sir Charles Edward Kingsford Smith，1897年2月9日—1935年11月8日），常称作Sir Charles Kingsford-Smith，昵称Smithy。他是澳大利亚早期最有名的飞行员，第一位跨太平洋飞行者。 史密斯生于昆士兰布里斯班哈密尔顿市。16岁在悉尼技术学院毕业，成为电子工程师。

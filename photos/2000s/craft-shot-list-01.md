@@ -69,14 +69,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 96d8d09308ee0c84f2d1bff7ec9e9df3a69e8bea3b4766dc9cebd2b2416ef6f9
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《太空船发射前检查单》，作者或署名为Don Ramey Logan，年代著录为2004-10-04 05:35:19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2004 by Don Ramey Logan, Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight
-  17P photo Don Ramey L belongs to the visual tradition of North America and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2004-10-04 05:35:19，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo
-  D (Don Ramey Logan, 2004) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo of Brian Binnie performing the pre-launch checklist inside the cabin during SpaceShipOne Flight 17P,
+  taken by Don Ramey Logan on October 4, 2004: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The picture shows
+  the pilot checking the checklist in the cabin - Brian Binnie is a test pilot of SpaceShipOne. This photo shows him making
+  an item-by-item checklist before flying: The checklist is not a bureaucratic process, but a life-saving procedure in extreme
+  environments; every "confirmation" is an insurance, and there is no second chance for space flight. The origin of check'
+why_here_zh: 《太空船发射前检查单》（Don Ramey Logan，2004-10-04 05:35:19）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 1 (Don Ramey Logan, 2004-10-04 05:35:19)
+  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：太空船发射前检查单，Don Ramey Logan
+- 年代/地区：2004-10-04 05:35:19，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Brian Binnie runs his Prelaunch Checklist inside S — Don Ramey Logan'
+- 'Date/region: 2004-10-04 05:35:19 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2004-10-04 05:35:19, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![太空船发射前检查单](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -87,6 +111,5 @@ why_here_en: In the North America sequence, Brian Binnie runs his Prelaunch Chec
 
 ## English
 
-Created around 2004 by Don Ramey Logan, Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo Don Ramey L belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Brian Binnie runs his Prelaunch Checklist inside SpaceShipOne flight 17P photo D (Don Ramey Logan, 2004) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of Brian Binnie performing the pre-launch checklist inside the cabin during SpaceShipOne Flight 17P, taken by Don Ramey Logan on October 4, 2004: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The picture shows the pilot checking the checklist in the cabin - Brian Binnie is a test pilot of SpaceShipOne. This photo shows him making an item-by-item checklist before flying: The checklist is not a bureaucratic process, but a life-saving procedure in extreme environments; every "confirmation" is an insurance, and there is no second chance for space flight. The origin of checklist culture is in the aviation industry: The first flight of the Boeing B-17 failed in 1935 because the pilot could not remember hundreds of switches, so engineers created the first checklist. From then on, "man is not God" became an engineering hypothesis: no matter how skilled people are, they will make mistakes, and the checklist will take care of it for you.
+In this photo, first look at the checklist: each line of "item" and "confirmation" - the text form of life-saving procedures; then look at the cabin instruments - all the information for a single-person space flight is in front of you. SpaceShipOne is mankind's first private manned spacecraft. This flight in 2004 made it the first private spacecraft to enter space - thus giving the checklist culture a footnote in commercial spaceflight.

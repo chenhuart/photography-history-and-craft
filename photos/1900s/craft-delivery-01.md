@@ -67,12 +67,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dafc1178e6f2176b4c23cfc64cbcec58f80f0208965e77f30de2ced3d9264ee4
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《博尔若姆的包装车间》，作者或署名为Sergei Prokudin-Gorskii，年代著录为between 1905 and 1915 date QS:P,+1950-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, c. 1905) is a photography work from Europe, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为between 1905 and 1915 date QS:P,+1950-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, 1905) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of the Borjom packing house by Sergei Prokudin-Gorsky between 1905 and 1915: Record source Wikimedia
+  Commons, public domain. The picture shows the labor scene of workers packing and boxing - Borjom is an important industrial
+  town in the Caucasus. Prokudin-Gorsky shot tens of thousands of glass negatives across Russia to record factories, markets
+  and ethnographic scenes in the empire; packaging and shipping are the last mile of goods, and every box in the workshop
+  corresponds to transportation and receipt. The delivery link is often overlooked: packaging, shipping, and signing, eac'
+why_here_zh: 《博尔若姆的包装车间》（Sergei Prokudin-Gorskii，between 1905 and 1915 date QS:P,+1950-00-00T00:00:00Z/7,P131）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, between 1905 and 1915 date QS:P,+1950-00-00T00:00:00Z/7,P131)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：博尔若姆的包装车间，Sergei Prokudin-Gorskii
+- 年代/地区：between 1905 and 1915 date QS:P,+1950-00-00T00:00:00Z/7,P131，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Packaging department, Borzhom.jpg — Sergei Prokudin-Gorskii'
+- 'Date/region: between 1905 and 1915 date QS:P,+1950-00-00T00:00:00Z/7,P131 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Packaging_department,_Borzhom.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1905 and 1915 date QS:P,+1950-00-00T00:00:00Z/7,P131, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -84,6 +111,5 @@ why_here_en: In the Europe sequence, Packaging department, Borzhom.jpg (Sergei P
 
 ## English
 
-Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, c. 1905) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Packaging department, Borzhom.jpg (Sergei Prokudin-Gorskii, 1905) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the Borjom packing house by Sergei Prokudin-Gorsky between 1905 and 1915: Record source Wikimedia Commons, public domain. The picture shows the labor scene of workers packing and boxing - Borjom is an important industrial town in the Caucasus. Prokudin-Gorsky shot tens of thousands of glass negatives across Russia to record factories, markets and ethnographic scenes in the empire; packaging and shipping are the last mile of goods, and every box in the workshop corresponds to transportation and receipt. The delivery link is often overlooked: packaging, shipping, and signing, each step determines whether the work will arrive intact - the packaging of fragile items requires buffering and fixation, and glass negatives are even more afraid of shock and moisture; delivery is not a trivial matter after shooting, but a part of the life of the work.
+This photo first looks at the packaging process: the arrangement of boxing, capping and labeling - the rhythm of the industrial process is in the queue; and then looks at the hand movements of the workers - the quality of delivery is hidden in each pair of hands.

@@ -141,6 +141,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Piter329c
+  date_original: '2020-07-14 19:17:09'
+  source_year: 2020
+  license: CC BY 4.0
+  object_name: Zabytkowa cerkiew wpisana na listę UNESCO
+  description: St. Paraskevi Church, Kwiatoń.
 ---
 
 ## 中文

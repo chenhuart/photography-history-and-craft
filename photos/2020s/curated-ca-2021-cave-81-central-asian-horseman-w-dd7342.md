@@ -144,6 +144,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Painting: 6th century painter, Kizil Photography: Undetermined'
+  date_original: '2021-01-06'
+  source_year: 2021
+  license: Public domain
+  object_name: Cave 81, Central Asian horseman with elephant
+  description: Cave 81, Central Asian horseman with elephant
 ---
 
 ## 中文

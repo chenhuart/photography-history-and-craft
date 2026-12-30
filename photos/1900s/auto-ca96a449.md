@@ -83,13 +83,42 @@ note: '一张约 1900 年的纪实照片：佐治亚州一家杂货店的内部�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Interior view of grocery store in Georgia》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Interior view of grocery store in Georgia uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Interior view of grocery store in Georgia (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo, circa 1900, of the interior of a Georgia grocery store. Record from the Daniel Murray
+  Collection of the Library of Congress, No. LCCN90706967, part of the "Photographs of African Americans compiled for the
+  Paris Exposition of 1900" series, public domain; the source site notes that it is included in the album "Negro life in Georgia,
+  U.S.A." edited by W.E.B. Du Bois, Volume 3, No. 236.
+
+  The photographs are part of a visual archive compiled by Du Bois for the American Negro exhibit at the 1900 Paris Exposition:
+  the interior of a grocery store is a direct record of the commerci'
+why_here_zh: 《Interior view of grocery store in Georgia》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Interior view of grocery store in Georgia (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Interior view of grocery store in Georgi，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Interior view of grocery store in Georgia — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Interior_view_of_grocery_store_in_Georgia_LCCN90706967.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Interior view of grocery store in Geor](https://photo20c.chenhua.net/photos/1900s/auto-ca96a449-08c2c59f.jpg)
@@ -100,6 +129,5 @@ why_here_en: In the transregional contexts sequence, Interior view of grocery st
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Interior view of grocery store in Georgia uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Interior view of grocery store in Georgia (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of the interior of a Georgia grocery store. Record from the Daniel Murray Collection of the Library of Congress, No. LCCN90706967, part of the "Photographs of African Americans compiled for the Paris Exposition of 1900" series, public domain; the source site notes that it is included in the album "Negro life in Georgia, U.S.A." edited by W.E.B. Du Bois, Volume 3, No. 236.
+The photographs are part of a visual archive compiled by Du Bois for the American Negro exhibit at the 1900 Paris Exposition: the interior of a grocery store is a direct record of the commercial life of the African-American community. When looking at this photo, first pay attention to the arrangement of the shelves and products, and then think about the context of the album—Du Bois used photos to establish visual testimony for black life, and this small store is a page of the testimony. Daniel Murray was an African-American lawyer and collector whose collection provided the Library of Congress with a wealth of images of black life. The photo album edited by Du Bois organizes these photos into a visual sociology - the grocery store is the smallest unit of the community's economy. The way Du Bois organized his photo albums was a document in itself: he numbered the photos by subject and provided captions, using images to construct a complete narrative of black life. The grocery store's number and location in the album illustrate its role in the overall narrative.

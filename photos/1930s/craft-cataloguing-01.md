@@ -68,12 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: bc3bcf7380cc4734ee96c39f0c9f66023459ed09bd579efc14cba710eb29aa19
 description_zh: 本页是一件收录于大洋洲图像序列的摄影文献《接触印相样本册》，作者或署名为Marcia AM Clark，年代著录为circa 1939 date QS:P,+1939-00-00T00:00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1939 and attributed to Marcia AM Clark, Contact prints Marcia AM Clark slnsw.jpg uses photography
-  to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为大洋洲序列补充一件摄影样本，年代著录为circa 1939 date QS:P,+1939-00-00T00:00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, 1939) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A contact print album photograph by Marcia AM Clark circa 1939: State Library of Australia (no. slnsw), Wikimedia
+  Commons, public domain. The picture shows the contact print album of a professional photographer: the negatives are contacted,
+  printed, arranged and archived in sequence - contact printing is to directly paste the negatives on the photo paper and
+  expose them to obtain a true image that is the same size or smaller than the actual negative. The grid of multiple frames
+  in one version allows the photographer to quickly browse the entire picture; in the pre-digital era, this was the sta'
+why_here_zh: 《接触印相样本册》（Marcia AM Clark，circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902）为大洋洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902)
+  adds a 摄影 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：接触印相样本册，Marcia AM Clark
+- 年代/地区：circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902，大洋洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Contact prints Marcia AM Clark slnsw.jpg — Marcia AM Clark'
+- 'Date/region: circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902 — 大洋洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Contact_prints_Marcia_AM_Clark_slnsw.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 摄影 sample to the 大洋洲 sequence, dated circa 1939 date QS:P,+1939-00-00T00:00:00Z/9,P1480,Q5727902, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +112,5 @@ why_here_en: In the Oceania sequence, Contact prints Marcia AM Clark slnsw.jpg (
 
 ## English
 
-Dated around 1939 and attributed to Marcia AM Clark, Contact prints Marcia AM Clark slnsw.jpg uses photography to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Oceania sequence, Contact prints Marcia AM Clark slnsw.jpg (Marcia AM Clark, 1939) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A contact print album photograph by Marcia AM Clark circa 1939: State Library of Australia (no. slnsw), Wikimedia Commons, public domain. The picture shows the contact print album of a professional photographer: the negatives are contacted, printed, arranged and archived in sequence - contact printing is to directly paste the negatives on the photo paper and expose them to obtain a true image that is the same size or smaller than the actual negative. The grid of multiple frames in one version allows the photographer to quickly browse the entire picture; in the pre-digital era, this was the standard practice for cataloging photos. The discipline of cataloging is reflected in numbering and sorting: contact print albums in institutional collections are bound, paged and filed in order, and finding frames relies on numbers rather than memory. In the digital age, we have thumbnails and keywords, but the intuition of "one grid, one glance" has not changed.
+For this page of contact printing, first practice scanning for three seconds: scan the entire page grid at a glance, and the frame that is caught first is the candidate - this is the intuitive speed you practice when selecting films; then look at the page numbers and numbers - the skeleton of the catalog.

@@ -47,6 +47,9 @@ chapters:
     caption: 机车一号 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 67
+quality_reviewed: '2026-12-30'
 ---
 
 机车一号（英语：Locomotion No. 1，原名Active）是世界上第一个在公共铁路（即斯托克顿和达灵顿铁路）上载客的蒸汽机车 ，由乔治·史蒂芬生及其子罗伯特·史蒂芬生设计于1825年。时速24千米（15英里）。 1828年，机车一号的锅炉爆炸，导致司机约翰·克里（John Cree）死亡。

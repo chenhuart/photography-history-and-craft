@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4f626473c5af4e92c6b359f07ab8c4795439c1d50c72d36479a038bdaa4c8a06
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《卡纸装裱作品》，作者或署名为Kjetil Ree，年代著录为2013-04-21。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2013 by Kjetil Ree, Passe-Partout - 2013-04-21 at 15-52-17.jpg belongs to the visual tradition
-  of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2013-04-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a cardboard framed work taken on April 21, 2013, photographed by Kjetil Ree, licensed under CC
+  BY-SA 3.0; the title on the source site reads "Passe-Partout" (cardboard framed) in English.
+
+  The original note reads "The first layer of mounting is cardboard": a work mounted with cardboard - the window presses the
+  edge of the painting, leaving room for breath between the paper and the work. Cardboard mounting (passe-partout) is a way
+  for professional photographers to display finished products: cardboard determines the temperament of the work, and the color,
+  width, and material all speak'
+why_here_zh: 《卡纸装裱作品》（Kjetil Ree，2013-04-21）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013-04-21) adds a 彩色照片 sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：卡纸装裱作品，Kjetil Ree
+- 年代/地区：2013-04-21，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Passe-Partout - 2013-04-21 at 15-52-17.jpg — Kjetil Ree'
+- 'Date/region: 2013-04-21 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Passe-Partout_-_2013-04-21_at_15-52-17.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-04-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +123,8 @@ why_here_en: In the Europe sequence, Passe-Partout - 2013-04-21 at 15-52-17.jpg 
 
 ## English
 
-Created around 2013 by Kjetil Ree, Passe-Partout - 2013-04-21 at 15-52-17.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Passe-Partout - 2013-04-21 at 15-52-17.jpg (Kjetil Ree, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a cardboard framed work taken on April 21, 2013, photographed by Kjetil Ree, licensed under CC BY-SA 3.0; the title on the source site reads "Passe-Partout" (cardboard framed) in English.
+The original note reads "The first layer of mounting is cardboard": a work mounted with cardboard - the window presses the edge of the painting, leaving room for breath between the paper and the work. Cardboard mounting (passe-partout) is a way for professional photographers to display finished products: cardboard determines the temperament of the work, and the color, width, and material all speak for the work. Passe-partout is the first level of dialogue between the work and the audience. The window presses the edge of the painting, leaving room for breathing between the paper and the work - the blank space is not a waste of paper, but a buffer distance between the work and the audience.
+The size of the window and the width of the cardboard directly determine how far away the viewer stands to view the work.
+When looking at this framed work, read the cardboard first: Do the width of the window and the color of the cardboard speak for the work? Only when the cardboard is chosen correctly can the breath of the work be revealed.
+The layered relationship between the cardboard and the work is clearly discernible in the painting - the edge of the window, the texture of the paper and the proportion of white space are all in the picture at the same time, and the material form of framing as the "first layer of dialogue" is fully presented.

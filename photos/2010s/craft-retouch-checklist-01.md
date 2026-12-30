@@ -74,14 +74,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3c2f7475c959706885764c2a63d52c0cae1eeb192b60444b296779fd3de4ad34
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《修图前后对照》，作者或署名为Joe Mabel，年代著录为2014-04-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2014 by Joe Mabel, Before-and-after image of extensive photo retouche on picture of a DEC
-  PDP-10 (DECsystem 1 belongs to the visual tradition of North America and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2014-04-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Before-and-after image of extensive photo retouche on picture of a DEC PDP-10
-  (D (Joe Mabel, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A before-and-after photo taken on April 3, 2014, photographed by Joe Mabel, licensed under CC BY-SA 3.0;
+  the title of the source site is "Before and after large-scale retouching of DEC PDP-10 host photos."
+
+  The original note reads "the first step on the list": before and after retouching of the same photo - a large-scale retouch
+  of a PDP-10 computer photo in a museum collection. The first step in the list is always to see the differences. The PDP-10
+  is DEC''s classic minicomputer from the 1960s and has a place in computer history; the retouching of this archival photo
+  is part of routine maintena'
+why_here_zh: 《修图前后对照》（Joe Mabel，2014-04-03）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Before-and-after image of extensive photo retouche on picture of a DEC (Joe Mabel, 2014-04-03) adds a 彩色照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：修图前后对照，Joe Mabel
+- 年代/地区：2014-04-03，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Before-and-after image of extensive photo retouche — Joe Mabel'
+- 'Date/region: 2014-04-03 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_(DECsystem_10)_mainframe_computer_system.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2014-04-03, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![修图前后对照](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg/1920px-Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -96,6 +122,7 @@ why_here_en: In the North America sequence, Before-and-after image of extensive 
 
 ## English
 
-Created around 2014 by Joe Mabel, Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (DECsystem 1 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Before-and-after image of extensive photo retouche on picture of a DEC PDP-10 (D (Joe Mabel, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A before-and-after photo taken on April 3, 2014, photographed by Joe Mabel, licensed under CC BY-SA 3.0; the title of the source site is "Before and after large-scale retouching of DEC PDP-10 host photos."
+The original note reads "the first step on the list": before and after retouching of the same photo - a large-scale retouch of a PDP-10 computer photo in a museum collection. The first step in the list is always to see the differences. The PDP-10 is DEC's classic minicomputer from the 1960s and has a place in computer history; the retouching of this archival photo is part of routine maintenance of the agency's archives: removing film defects and unifying the tone while retaining traceability of the original information. Revision is not about erasing history, it is about sorting it out - but every modification step should be recorded.
+When looking at this comparison, first look for a list of differences: which areas have been moved and which areas have been deliberately left untouched. Only by seeing the differences clearly can we judge whether the revision has been excessive.
+Two versions of the same machine are juxtaposed, and the areas of difference are visible at a glance - the form of before-and-after comparison itself is the first step in the list, and the value of revision records is that the differences are visible.

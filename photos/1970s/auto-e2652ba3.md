@@ -85,12 +85,41 @@ note: '一帧 1975 年 7 月 17 日的航天影像：太空握手的原始记录
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Historic Handshake - GPN-2000-001052》，作者或署名为NASA，年代著录为1975-07-17。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1975 and attributed to NASA, Historic Handshake - GPN-2000-001052 uses photographic print to
-  address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1975-07-17，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Historic Handshake - GPN-2000-001052 (NASA, 1975) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A spaceflight image from July 17, 1975: Original record of a handshake in space - Apollo Commander Stafford
+  and Soyuz Commander Leonov shaking hands after the Universal Docking Adapter (UDA) hatch opens, No. GPN-2000-001052, NASA
+  work, public domain. The source station log states: Stafford was in the UDA and Leonov was in the Soyuz orbital module.
+
+  The moment the hatch opened, for the first time the Cold War technological competition gave way to a demonstration of cooperation:
+  the two countries'' hatches opened for each other, and the two men completed a handshake at an altitude of 300 kilometer'
+why_here_zh: 《Historic Handshake - GPN-2000-001052》（NASA，1975-07-17）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Historic Handshake - GPN-2000-001052 (NASA, 1975-07-17) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Historic Handshake - GPN-2000-001052，NASA
+- 年代/地区：1975-07-17，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Historic Handshake - GPN-2000-001052 — NASA'
+- 'Date/region: 1975-07-17 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Historic_Handshake_-_GPN-2000-001052.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1975-07-17, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07-17，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Historic Handshake - GPN-2000-001052](https://photo20c.chenhua.net/photos/1970s/auto-e2652ba3-c308ea90.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Historic Handshake - GPN-20
 
 ## English
 
-Dated around 1975 and attributed to NASA, Historic Handshake - GPN-2000-001052 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Historic Handshake - GPN-2000-001052 (NASA, 1975) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from July 17, 1975: Original record of a handshake in space - Apollo Commander Stafford and Soyuz Commander Leonov shaking hands after the Universal Docking Adapter (UDA) hatch opens, No. GPN-2000-001052, NASA work, public domain. The source station log states: Stafford was in the UDA and Leonov was in the Soyuz orbital module.
+The moment the hatch opened, for the first time the Cold War technological competition gave way to a demonstration of cooperation: the two countries' hatches opened for each other, and the two men completed a handshake at an altitude of 300 kilometers. This image was archived by NASA, indicating that it was treated as "history" from the first second it was taken - diplomatic history needs images, and so does space history.
+Looking at this image, first find the position of the two hands: the handshake occurs in the gap between the two hatches - the physical size of the peace is so narrow.
+Supplement: In the picture, the two hatches are open, the two people are shaking hands through the adapter hatch, and the equipment inside the cabin is visible; frame number GPN-2000-001052, from NASA archive images.

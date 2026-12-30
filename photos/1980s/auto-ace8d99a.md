@@ -80,12 +80,42 @@ note: '一帧 1986 年 1 月 28 日的航天影像：休斯敦任务控制室内
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L mcc 01》，作者或署名为NASA，年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1986 by NASA, STS-51-L mcc 01 belongs to the visual tradition of transregional contexts and
-  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-51-L mcc 01 (NASA, 1986) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A spaceflight image from January 28, 1986: Inside the mission control room in Houston during the launch of
+  STS-51-L, the source standing recorder names those present: Flight Director Jay Green, CAPCOM 2 Frederick Gregory, and CAPCOM
+  1 Richard Covey. Record attribution NASA, public domain.
+
+  The mission control room is the "second cockpit" of the space mission: the flight director is in charge, and the CAPCOM
+  (aerospace communication officer) is responsible for voice communication with the crew in orbit. The control room at the
+  moment of launch was tense and orderly - this image captures exactly'
+why_here_zh: 《STS-51-L mcc 01》（NASA，1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-51-L mcc 01 (NASA, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-51-L mcc 01，NASA
+- 年代/地区：1986-01-28，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-51-L mcc 01 — NASA'
+- 'Date/region: 1986-01-28 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-51-L_mcc_01.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-51-L mcc 01](https://photo20c.chenhua.net/photos/1980s/auto-ace8d99a-4b113d86.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the transregional contexts sequence, STS-51-L mcc 01 (NASA, 1986
 
 ## English
 
-Created around 1986 by NASA, STS-51-L mcc 01 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, STS-51-L mcc 01 (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from January 28, 1986: Inside the mission control room in Houston during the launch of STS-51-L, the source standing recorder names those present: Flight Director Jay Green, CAPCOM 2 Frederick Gregory, and CAPCOM 1 Richard Covey. Record attribution NASA, public domain.
+The mission control room is the "second cockpit" of the space mission: the flight director is in charge, and the CAPCOM (aerospace communication officer) is responsible for voice communication with the crew in orbit. The control room at the moment of launch was tense and orderly - this image captures exactly this order: screens, headphones, whiteboards, everything here was running as usual a few minutes before the disaster occurred. Later, every time I looked back at STS-51-L, the control room images were a footnote that "the ground didn't know it at the time."
+When looking at this image, first look for Green’s position: everyone’s seats face the same screen, and the direction is the direction of power and responsibility.
+Supplement: The control room screen and headphones are visible in the picture, and the personnel are facing the same direction; the frame is from NASA archives and was taken during the launch.

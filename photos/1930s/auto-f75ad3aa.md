@@ -87,12 +87,42 @@ note: '一张 1930 年的选美纪实照片：Universal 小姐 1930 获胜者。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Miss Universe 1930 Winners》，作者或署名为Joseph M. Maurer，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1930 by Joseph M. Maurer, Miss Universe 1930 Winners belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Miss Universe 1930 Winners (Joseph M. Maurer, 1930) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from the 1930 pageant: Miss Universal 1930 Winner. Photography by Joseph M. Maurer; Source
+  website description: The photo shows the crowned Miss Universal in the center standing on the steps, in the same frame with
+  the nine contestants (Miss Pittsburgh, Miss New York, Miss Detroit, Miss Russia, Miss Roumania, Miss New Jersey, Miss Kentucky,
+  Miss Brooklyn and Miss Pennsylvania); in the background is the silhouette of a large world map and clouds. Image taken in
+  1930 at the International Pageant of Pulchritude. Open domain via Wikimedia Commons.
+
+  The main theme of the picture'
+why_here_zh: 《Miss Universe 1930 Winners》（Joseph M. Maurer，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Miss Universe 1930 Winners (Joseph M. Maurer, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Miss Universe 1930 Winners，Joseph M. Maurer
+- 年代/地区：1930，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Miss Universe 1930 Winners — Joseph M. Maurer'
+- 'Date/region: 1930 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Miss_Universe_1930_Winners.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Miss Universe 1930 Winners](https://photo20c.chenhua.net/photos/1930s/auto-f75ad3aa-41ea40b2.jpg)
@@ -107,6 +137,7 @@ why_here_en: In the transregional contexts sequence, Miss Universe 1930 Winners 
 
 ## English
 
-Created around 1930 by Joseph M. Maurer, Miss Universe 1930 Winners belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Miss Universe 1930 Winners (Joseph M. Maurer, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from the 1930 pageant: Miss Universal 1930 Winner. Photography by Joseph M. Maurer; Source website description: The photo shows the crowned Miss Universal in the center standing on the steps, in the same frame with the nine contestants (Miss Pittsburgh, Miss New York, Miss Detroit, Miss Russia, Miss Roumania, Miss New Jersey, Miss Kentucky, Miss Brooklyn and Miss Pennsylvania); in the background is the silhouette of a large world map and clouds. Image taken in 1930 at the International Pageant of Pulchritude. Open domain via Wikimedia Commons.
+The main theme of the picture is the beauty queen and the beauties: the crown-wearing person is in the center, ten people are ranked, and the world map background constitutes the scene; the complete list and background description of the record restore this early international beauty pageant - the 1930 International Pageant of Pulchritude is the predecessor series of Miss Universe competitions.
+The 1930 beauty pageant was an emerging entertainment industry, and its international participation illustrated its early global ambitions; Joseph M. Maurer's photography documented the event; the photographs are thus an archive of the history of entertainment and gender—the birth of beauty pageants as popular culture.
+When looking at this photo, first look for the crown wearer and the ranking of the list - the hierarchical order of the beauty pageant; the stage in a photo is the birth certificate of the mass culture of the twentieth century, and the world map background is its declaration of globalization.

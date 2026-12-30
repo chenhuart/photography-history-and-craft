@@ -84,12 +84,42 @@ note: '一帧 1990 年 4 月 25 日的航天影像：哈勃空间望远镜的部
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Deployment of the Hubble Space Telescope》，作者或署名为NASA，年代著录为1990。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1990 by NASA, Deployment of the Hubble Space Telescope belongs to the visual tradition of
-  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Deployment of the Hubble Space Telescope (NASA, 1990) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A spaceflight image from April 25, 1990: the deployment of the Hubble Space Telescope. The source station
+  record states that it was taken by the IMAX Cargo Bay Camera (ICBC) installed in the container on the left side of the Discovery
+  payload bay. The record is signed by NASA and is in the public domain.
+
+  The IMAX cargo bay camera is the "official propaganda machine" of the space shuttle: large format, high resolution, designed
+  for critical moments and theatrical release. The Hubble release was the climax of STS-31. This frame of image came from
+  the same set of equipment as the release moment r'
+why_here_zh: 《Deployment of the Hubble Space Telescope》（NASA，1990）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Deployment of the Hubble Space Telescope (NASA, 1990) adds a 航天影像 sample to the 太空 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Deployment of the Hubble Space Telescope，NASA
+- 年代/地区：1990，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Deployment of the Hubble Space Telescope — NASA'
+- 'Date/region: 1990 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Deployment_of_the_Hubble_Space_Telescope_(28248653761).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Deployment of the Hubble Space Telesco](https://photo20c.chenhua.net/photos/1990s/auto-9faed094-99d496c1.jpg)
@@ -103,6 +133,7 @@ IMAX 货舱相机是航天飞机的「官方宣传机」：大画幅、高分辨
 
 ## English
 
-Created around 1990 by NASA, Deployment of the Hubble Space Telescope belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Deployment of the Hubble Space Telescope (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A spaceflight image from April 25, 1990: the deployment of the Hubble Space Telescope. The source station record states that it was taken by the IMAX Cargo Bay Camera (ICBC) installed in the container on the left side of the Discovery payload bay. The record is signed by NASA and is in the public domain.
+The IMAX cargo bay camera is the "official propaganda machine" of the space shuttle: large format, high resolution, designed for critical moments and theatrical release. The Hubble release was the climax of STS-31. This frame of image came from the same set of equipment as the release moment recorded on No. 8 - the same second was recorded by two channels, one into the archive and the other into the movie. The space mission has since had a "double life": the mission images are both in the NASA gallery and in the IMAX theater.
+When looking at this image, first look for the distance between the edge of the cargo bay and the telescope: the camera is only a few meters away from the target - the "sense of presence" is given by the location of the equipment.
+Supplement: The edge of the cargo bay in the picture is very close to the telescope, the main body of the telescope is clear, and the background is the structure inside the cabin; the frame is from NASA archives and was captured by the IMAX cargo bay camera on the day of deployment.

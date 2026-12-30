@@ -86,14 +86,42 @@ note: '一张 1969 年 7 月 20 日的航天影像：宇航员埃德温·奥尔�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-》，作者或署名为NASA，年代著录为1969。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902) (NASA, c. 1969) is a
-  photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of
-  selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1969，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module
-  (as11-40- (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'Astronaut Edwin E. Aldrin Jr. walks on the lunar surface, near the lunar module cradle, in this July 20,
+  1969, spacecraft image taken by Commander Neil A. Armstrong with the 70mm Lunar Surface Camera during the Apollo 11 extravehicular
+  activity (EVA). Image number AS11-40-5902, attribution NASA Johnson Space Center, public domain via Wikimedia Commons.
+
+  Apollo 11 walked on the lunar surface for about two hours. Aldrin and Armstrong collected samples, deployed instruments,
+  and took pictures. The bracket of the lunar module "Eagle" was the permanent coordinate for photos of the lunar surface.
+  Thi'
+why_here_zh: 《Astronaut Edwin Aldrin walks on lunar surface near》（NASA，1969）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (NASA, 1969) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Astronaut Edwin Aldrin walks on lunar su，NASA
+- 年代/地区：1969，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Astronaut Edwin Aldrin walks on lunar surface near — NASA'
+- 'Date/region: 1969 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Astronaut_Edwin_Aldrin_walks_on_lunar_surface_near_leg_of_Lunar_Module_(as11-40-5902).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1969, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)](https://photo20c.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the transregional contexts sequence, Astronaut Edwin Aldrin walk
 
 ## English
 
-Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902) (NASA, c. 1969) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40- (NASA, 1969) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Astronaut Edwin E. Aldrin Jr. walks on the lunar surface, near the lunar module cradle, in this July 20, 1969, spacecraft image taken by Commander Neil A. Armstrong with the 70mm Lunar Surface Camera during the Apollo 11 extravehicular activity (EVA). Image number AS11-40-5902, attribution NASA Johnson Space Center, public domain via Wikimedia Commons.
+Apollo 11 walked on the lunar surface for about two hours. Aldrin and Armstrong collected samples, deployed instruments, and took pictures. The bracket of the lunar module "Eagle" was the permanent coordinate for photos of the lunar surface. This AS11-40-5902 is the most famous frame among them. This photo is one of the most classic images next to the lunar module: the white of the extravehicular suit, the gray of the lunar soil and the metal of the bracket.
+When looking at this image, first look at the man and the lunar module: Aldrin's position, the proportions of the module legs - the on-site coordinates of the first lunar landing are all in this picture; the details of the 70mm camera make the wrinkles of the extravehicular suit clear, and the texture of the lunar landing image comes from film.

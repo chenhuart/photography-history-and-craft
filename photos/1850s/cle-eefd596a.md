@@ -75,12 +75,42 @@ note: '一张约 1850 年代的照片：题名「音乐教师」（The Music Tea
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Music Teacher》，作者或署名为作者不详（源站未著录），年代著录为c. 1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1850 and attributed to the attributed maker, The Music Teacher uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1850s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Music Teacher (the attributed maker, 1850) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from about the 1850s: titled "The Music Teacher", the subject of the picture is a music teacher.
+  Records without authorship, now in the collection of the Cleveland Museum of Art, no. 2002.37.a, open under CC0. There is
+  also a piece of "Music Teacher and His Wife" (No. 2002.37) with the same title in the collection, which is suspected to
+  be a group of negatives from the same shooting situation - one person per frame, or two consecutive shots in the studio.
+
+  The occupation title is the standard notation for "respectable citizens" in 19th-century archives: music teachers were a
+  cultural co'
+why_here_zh: 《The Music Teacher》（作者不详（源站未著录），c. 1850s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Music Teacher (作者不详（源站未著录）, c. 1850s) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Music Teacher，作者不详（源站未著录）
+- 年代/地区：c. 1850s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Music Teacher — 作者不详（源站未著录）'
+- 'Date/region: c. 1850s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.37.a
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1850s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1850s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Music Teacher](https://photo19c.chenhua.net/photos/1850s/cle-eefd596a-b9b59211.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, The Music Teacher (the attr
 
 ## English
 
-Dated around 1850 and attributed to the attributed maker, The Music Teacher uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, The Music Teacher (the attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about the 1850s: titled "The Music Teacher", the subject of the picture is a music teacher. Records without authorship, now in the collection of the Cleveland Museum of Art, no. 2002.37.a, open under CC0. There is also a piece of "Music Teacher and His Wife" (No. 2002.37) with the same title in the collection, which is suspected to be a group of negatives from the same shooting situation - one person per frame, or two consecutive shots in the studio.
+The occupation title is the standard notation for "respectable citizens" in 19th-century archives: music teachers were a cultural configuration of middle-class families at the time. The combination of the teacher and his wife in the same frame suggests that this was a planned group photo, not a street snapshot. Photography entered the home in the 1850s, and many of these images were albumen-printed, making them the most common content in family photo albums.
+When looking at this photo, first look for clothing and musical instruments: How teachers use clothes and props to define their professional identity - a photo is a small professional profile. The photo is anonymous, and the teacher himself is no longer known, but the title "Music Teacher" allows an unknown person to enter the file as a professional.

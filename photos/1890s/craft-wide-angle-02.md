@@ -76,14 +76,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 97e06c3c8881bb557d1fdcaf3521d892e625706f8c4a00d03355d2ab370950a7
 description_zh: 本页是一件收录于西亚·北非图像序列的彩色照片文献《Garizim 山全景彩色照》，作者或署名为Félix Bonfils，年代著录为1890-01-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Félix Bonfils, PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LATE 19TH
-  CENTURY BY FRENCH PHOTOGRAPHER, B uses photographic print to address landscape imagery in the visual culture of West Asia
-  and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works
-  from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件彩色照片样本，年代著录为1890-01-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY
-  BY FRENCH PHOTO (Félix Bonfils, 1890) serves as a photographic print example of landscape imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A panoramic color photograph of the Garizim Mountain in Palestine at the end of the 19th century: attributed
+  to French photographer Félix Bonfils. Source: Wikimedia Commons, public domain. The picture shows mountains and panoramic
+  composition - Garizim Mountain in present-day Palestine is a holy mountain of the Samaritans. It was recorded by European
+  photographers in color technology at the end of the 19th century. This type of panoramic color photos is an example of the
+  early combination of panoramic photography and color technology, turning distant holy places into images that can be posted,'
+why_here_zh: 《Garizim 山全景彩色照》（Félix Bonfils，1890-01-01）为西亚·北非序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY BY FR (Félix Bonfils, 1890-01-01) adds a 彩色照片
+  sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Garizim 山全景彩色照，Félix Bonfils
+- 年代/地区：1890-01-01，西亚·北非
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LAT — Félix Bonfils'
+- 'Date/region: 1890-01-01 — 西亚·北非'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:PALESTINIAN_PANORAMA._COLOR_PHOTO_TAKEN_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER,_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4%D7%AA%D7%99_%D7%91%D7%95%D7%A0%D7%A4%D7%99%D7%A1_%D7%90%D7%A9%D7%A8_%D7%AA%D7%A2%D7%93_%D7%91D311-044.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 彩色照片 sample to the 西亚·北非 sequence, dated 1890-01-01, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Garizim 山全景彩色照](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/PALESTINIAN_PANORAMA._COLOR_PHOTO_TAKEN_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER%2C_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4%D7%AA%D7%99_%D7%91%D7%95%D7%A0%D7%A4%D7%99%D7%A1_%D7%90%D7%A9%D7%A8_%D7%AA%D7%A2%D7%93_%D7%91D311-044.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -94,6 +118,5 @@ why_here_en: In the West Asia and North Africa sequence, PALESTINIAN PANORAMA. C
 
 ## English
 
-Dated around 1890 and attributed to Félix Bonfils, PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY BY FRENCH PHOTOGRAPHER, B uses photographic print to address landscape imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, PALESTINIAN PANORAMA. COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY BY FRENCH PHOTO (Félix Bonfils, 1890) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A panoramic color photograph of the Garizim Mountain in Palestine at the end of the 19th century: attributed to French photographer Félix Bonfils. Source: Wikimedia Commons, public domain. The picture shows mountains and panoramic composition - Garizim Mountain in present-day Palestine is a holy mountain of the Samaritans. It was recorded by European photographers in color technology at the end of the 19th century. This type of panoramic color photos is an example of the early combination of panoramic photography and color technology, turning distant holy places into images that can be posted, collected and sold. For the first time, "holy places" can be bought by the photo. Bonfield Studio was the largest photography company in the Levant in the 19th century. It was famous for its Orientalist-themed landscape and custom photos. The color version (such as the predecessor of autochrome) photos were treasures at the time. Most of the "Oriental" in European living rooms came from such photos.
+This photo first looks at the way the panorama unfolds: how the mountains extend according to the viewing angle; and then looks at the color - the saturation and faded traces of early color craftsmanship are themselves evidence of age.

@@ -82,14 +82,42 @@ note: '一幅约 1890 至 1900 年间的 Photochrom 彩色印刷：「Roman thea
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《Roman theatre, interior, Orange, Provence, France》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, c. 1890) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A Photochrom print from about 1890 to 1900: "Roman theatre, interior, Orange, Provence, France" - Interior
+  of the Roman theater in Orange, Provence, France. From the Photochrom Print Collection, Library of Congress, open via Wikimedia
+  Commons, public domain.
+
+  The Roman Theater in Orange is one of the best-preserved ancient Roman buildings in Gaul. It retains a magnificent stage
+  wall and a semicircular auditorium. The arches of the stage wall are stacked and can still be read. Since the 19th century,
+  it has been a filming location for artists and travelers. "Roman heritage" occupies a place in t'
+why_here_zh: 《Roman theatre, interior, Orange, Provence, France》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Roman theatre, interior, Orange, Provenc，Photochrom Print Collection
+- 年代/地区：1890，欧洲
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Roman theatre, interior, Orange, Provence, France — Photochrom Print Collection'
+- 'Date/region: 1890 — 欧洲'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Roman_theatre,_interior,_Orange,_Provence,_France-LCCN2001698596.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Roman theatre, interior, Orange, Prove](https://photo19c.chenhua.net/photos/1890s/auto-cb4e8993-fc5690db.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the Europe sequence, Roman theatre, interior, Orange, Provence, 
 
 ## English
 
-Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, c. 1890) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Roman theatre, interior, Orange, Provence, France (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Photochrom print from about 1890 to 1900: "Roman theatre, interior, Orange, Provence, France" - Interior of the Roman theater in Orange, Provence, France. From the Photochrom Print Collection, Library of Congress, open via Wikimedia Commons, public domain.
+The Roman Theater in Orange is one of the best-preserved ancient Roman buildings in Gaul. It retains a magnificent stage wall and a semicircular auditorium. The arches of the stage wall are stacked and can still be read. Since the 19th century, it has been a filming location for artists and travelers. "Roman heritage" occupies a place in the landscape tradition of southern France. The Photochrom process translates archaeological remains into color prints: the warm colors of the stone and the blue of the sky are overprinted in sections, which were the mainstream forms of color landscape reproduction in that era - and the ruins therefore entered the walls of ordinary homes.
+When looking at this print, first look for the fragments of the stage wall and the number of layers of arches, and then look at how much of the arc of the auditorium is left - the value of photos of the ruins is half to record the existing appearance, and half to let people imagine its complete scale.

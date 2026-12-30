@@ -87,12 +87,42 @@ note: '一张约 1900 至 1905 年的明信片：英国肯特郡伊斯特里（E
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的明信片文献《Butcher's shop at Eastry, Kent, England》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Butcher's shop at Eastry, Kent, England uses photographic
-  print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Butcher's shop at Eastry, Kent, England (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A postcard circa 1900-1905: A butcher''s shop at the southern end of the village of Eastry, Kent, England,
+  on Lower Road, close to the small village of Buttsole to the north. Record author unknown, source Wikimedia Commons, public
+  domain; source site description identifies the people in the photo as butcher shop owner Jesse Betts and his wife Minnie
+  Harriet (née Goldsack), the shop is now used by an alternative medicine practitioner.
+
+  This postcard is a typical record of English rural commerce: a butcher''s shop, a couple, a country road. In English villages
+  at the turn of the century, butcher sh'
+why_here_zh: 《Butcher's shop at Eastry, Kent, England》（作者不详（源站未著录），1900）为欧洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Butcher's shop at Eastry, Kent, England (作者不详（源站未著录）, 1900) adds a 明信片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Butcher's shop at Eastry, Kent, England，作者不详（源站未著录）
+- 年代/地区：1900，欧洲
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Butcher''s shop at Eastry, Kent, England — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Butcher%27s_shop_at_Eastry,_Kent,_England.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Butcher's shop at Eastry, Kent, Englan](https://photo20c.chenhua.net/photos/1900s/auto-d97ec2db-83469576.jpg)
@@ -107,6 +137,7 @@ why_here_en: In the Europe sequence, Butcher's shop at Eastry, Kent, England (th
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Butcher's shop at Eastry, Kent, England uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Butcher's shop at Eastry, Kent, England (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A postcard circa 1900-1905: A butcher's shop at the southern end of the village of Eastry, Kent, England, on Lower Road, close to the small village of Buttsole to the north. Record author unknown, source Wikimedia Commons, public domain; source site description identifies the people in the photo as butcher shop owner Jesse Betts and his wife Minnie Harriet (née Goldsack), the shop is now used by an alternative medicine practitioner.
+This postcard is a typical record of English rural commerce: a butcher's shop, a couple, a country road. In English villages at the turn of the century, butcher shops also served as nodes of community information and transactions—the butcher knew every household’s weddings and funerals. When looking at this postcard, first look for the shop door and signboard: the butcher shop’s facade is one of the few buildings with commercial signs in the rural street scene; then look at the couple’s position - the shop owner and his wife took a photo in front of the shop, which is equivalent to registering the business with an image.
+Postcards were the instant messaging of that era: printed landscapes and a few lines of handwritten text, sent from villages to towns. Eastleigh is in the hills of south Kent and this card preserves its appearance around 1900.
+When looking at this postcard, first read the names given in the directory: Jesse Betts and his wife - the people in the photo have names and surnames; then look at the relationship between the store buildings and the roads: rural businesses always unfold along the main roads.

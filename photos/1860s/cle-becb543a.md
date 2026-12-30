@@ -78,13 +78,42 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：《勒克瑙。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lucknow. The Great Emambara and Mosque》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1863 by Samuel Bourne, Lucknow. The Great Emambara and Mosque belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lucknow. The Great Emambara and Mosque (Samuel Bourne, 1863) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of Indian architecture taken between 1863 and 1870: Lucknow. The Great Emambara and Mosque (Lucknow.
+  The Great Emambara and Mosque). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection
+  of the Cleveland Museum of Art, accession number 2024.5.36, open under CC0.
+
+  The source site does not attach a separate description of the scene; from the title, it can be known that the scene is the
+  Imambara (Shia mourning gathering place) and the mosque complex in Lucknow: the dome, spire and courtyard constitute the
+  representative of Lucknow''s Islamic architectu'
+why_here_zh: 《Lucknow. The Great Emambara and Mosque》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lucknow. The Great Emambara and Mosque (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lucknow. The Great Emambara and Mosque，Samuel Bourne
+- 年代/地区：1863–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Lucknow. The Great Emambara and Mosque — Samuel Bourne'
+- 'Date/region: 1863–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.36
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lucknow. The Great Emambara and Mosque](https://photo19c.chenhua.net/photos/1860s/cle-becb543a-3dc36e81.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Lucknow. The Great Emambara
 
 ## English
 
-Created around 1863 by Samuel Bourne, Lucknow. The Great Emambara and Mosque belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Lucknow. The Great Emambara and Mosque (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Indian architecture taken between 1863 and 1870: Lucknow. The Great Emambara and Mosque (Lucknow. The Great Emambara and Mosque). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.36, open under CC0.
+The source site does not attach a separate description of the scene; from the title, it can be known that the scene is the Imambara (Shia mourning gathering place) and the mosque complex in Lucknow: the dome, spire and courtyard constitute the representative of Lucknow's Islamic architecture. Judging from the age, this picture is mostly an albumen print. Lucknow's Imambara and Mosque were the face of the Nawab dynasty in the 19th century and a symbol of post-mutiny reconstruction.
+Images of Lucknow in the 1860s carry political memories: the city was reshaped after 1857, and religious buildings were restored and photographed as evidence of a "return to normalcy." This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the outlines of the dome and spire: how the rhythm of Imam Bal's roof echoes that of the mosque; then look at the openness of the courtyard and the embellishment of figures - photos of religious buildings, the emptiness of the space itself is a sense of ritual.

@@ -76,12 +76,42 @@ note: '一张 1844 年之前的照片：源站题名「Westminster Abbey」—�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Westminster Abbey》，作者或署名为Nicholas Henneman，年代著录为before 1844。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1844 by Nicholas Henneman, Westminster Abbey belongs to the visual tradition of Europe and
-  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为before 1844，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Westminster Abbey (Nicholas Henneman, 1844) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from before 1844: The source title is "Westminster Abbey" - Westminster Abbey, London. Record signed
+  Nicholas Henneman (British, 1813–1898), now in the collection of the Cleveland Museum of Art (no. 1998.72), open to CC0.
+
+  Westminster Abbey is the coronation and burial place for British monarchs. In the mid-19th century, it was both a religious
+  center and a national "shrine of fame." Commemorative plaques of poets, scientists, and politicians from past generations
+  are embedded in the walls. In the early days of photography, this type of Gothic architecture was one of the most popular
+  su'
+why_here_zh: 《Westminster Abbey》（Nicholas Henneman，before 1844）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Westminster Abbey (Nicholas Henneman, before 1844) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Westminster Abbey，Nicholas Henneman
+- 年代/地区：before 1844，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Westminster Abbey — Nicholas Henneman'
+- 'Date/region: before 1844 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1998.72
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated before 1844, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为before 1844，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Westminster Abbey](https://photo19c.chenhua.net/photos/1840s/cle-bd9c5815-2e294009.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the Europe sequence, Westminster Abbey (Nicholas Henneman, 1844)
 
 ## English
 
-Created around 1844 by Nicholas Henneman, Westminster Abbey belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Westminster Abbey (Nicholas Henneman, 1844) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from before 1844: The source title is "Westminster Abbey" - Westminster Abbey, London. Record signed Nicholas Henneman (British, 1813–1898), now in the collection of the Cleveland Museum of Art (no. 1998.72), open to CC0.
+Westminster Abbey is the coronation and burial place for British monarchs. In the mid-19th century, it was both a religious center and a national "shrine of fame." Commemorative plaques of poets, scientists, and politicians from past generations are embedded in the walls. In the early days of photography, this type of Gothic architecture was one of the most popular subjects: the stone massing and detail were suitable for both recording and selling to the public. Henneman was one of the early British photographers. This image was one of the first attempts to turn "national treasure buildings" into photos. Together with the landscape photos and portraits of the same period, it constituted the first decade of photography. The photos are documentary photos, and the specific printing process is not documented on the source site.
+When looking at this photo, first look for the outline and facade details of the west tower: a plate presses the weight of the thousand-year-old building into a flat surface - the photo in 1844 is one of the earliest images of this church, and every time it is photographed thereafter, it adds a layer of deposition of time.

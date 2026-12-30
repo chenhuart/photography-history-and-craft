@@ -88,14 +88,42 @@ note: '一帧 1981 年的航天影像：STS-1 结束后，约翰·杨与罗伯�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are 》，作者或署名为NASA，年代著录为1981。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1981 by NASA, Space Shuttle astronauts John Young and Robert Crippen (in tan space suits)
-  are greeted by belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1981，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Space Shuttle astronauts John Young and Robert Crippen (in tan space
-  suits) are  (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A space image from 1981: After the end of STS-1, John Young and Robert Crippen stepped off the Columbia and
+  greeted members of the ground team. No. EC81-15177. The source station record is titled "Welcome Home". The record is signed
+  NASA Armstrong Flight Research Center. Public domain. The two were wearing tan spacesuits and had just completed mankind''s
+  first space shuttle flight.
+
+  "Welcome Home" is a rare spoken title in NASA archives: the history of spaceflight has been officially written for decades.
+  This frame focuses the camera on the dozens of minutes after landing - the heroes walked dow'
+why_here_zh: 《Space Shuttle astronauts John Young and Robert Cri》（NASA，1981）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Space Shuttle astronauts John Young and Robert Crippen (in tan space s (NASA, 1981) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Space Shuttle astronauts John Young and ，NASA
+- 年代/地区：1981，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Space Shuttle astronauts John Young and Robert Cri — NASA'
+- 'Date/region: 1981 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Space_Shuttle_astronauts_John_Young_and_Robert_Crippen_(in_tan_space_suits)_are_greeted_by_members_of_the_ground_crew_after_stepping_off_the_Space_Shuttle_Columbia_after_STS-1_(EC81-15177).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1981, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1981，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Space Shuttle astronauts John Young an](https://photo20c.chenhua.net/photos/1980s/auto-3129feb8-8ed281a2.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the transregional contexts sequence, Space Shuttle astronauts Jo
 
 ## English
 
-Created around 1981 by NASA, Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are greeted by belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Space Shuttle astronauts John Young and Robert Crippen (in tan space suits) are  (NASA, 1981) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from 1981: After the end of STS-1, John Young and Robert Crippen stepped off the Columbia and greeted members of the ground team. No. EC81-15177. The source station record is titled "Welcome Home". The record is signed NASA Armstrong Flight Research Center. Public domain. The two were wearing tan spacesuits and had just completed mankind's first space shuttle flight.
+"Welcome Home" is a rare spoken title in NASA archives: the history of spaceflight has been officially written for decades. This frame focuses the camera on the dozens of minutes after landing - the heroes walked down the gangway, and the first thing they encountered was their colleagues who picked them up. There was no celebratory pomp and circumstance on the first flight, only ramps, greetings and medical examination-style inquiries. This was the most real aspect of daily life in aerospace.
+When looking at this image, first look at the pace of the two people: How different is the walking style of a person who has just completed orbit from an ordinary person - this image gives the answer.
+Supplement: The picture shows two people wearing tan spacesuits walking side by side, with the ramp and ground team in the foreground; frame number EC81-15177, from NASA Armstrong archives.

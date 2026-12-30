@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 092618f684751d3b3912fd76f40826df813563f3f63c86ac11c12a21ddc5342a
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室闪光灯与反光罩》，作者或署名为Dmitry Makeev，年代著录为2019-04-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2019 and attributed to Dmitry Makeev, Photo studio equipment - flash and reflectors.jpg uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-04-16，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photo studio equipment - flash and reflectors.jpg (Dmitry Makeev, 2019)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo of studio equipment taken on April 16, 2019: flash head and metal reflector, photographed by Dmitry
+  Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Studio Equipment - Flash and Reflector".
+
+  The original note is read as "the most basic method": the flash head and metal reflector in the studio - bare lamp plus
+  standard cover is the most basic form of studio flash, with hard light and strong directionality. The studio flash (strobe)
+  instantly discharges and solidifies movement; the modeling light allows you to see the light effect in advance - the color
+  temperature of'
+why_here_zh: 《影室闪光灯与反光罩》（Dmitry Makeev，2019-04-16）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photo studio equipment - flash and reflectors.jpg (Dmitry Makeev, 2019-04-16) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：影室闪光灯与反光罩，Dmitry Makeev
+- 年代/地区：2019-04-16，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photo studio equipment - flash and reflectors.jpg — Dmitry Makeev'
+- 'Date/region: 2019-04-16 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photo_studio_equipment_-_flash_and_reflectors.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-04-16, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Photo studio equipment - fl
 
 ## English
 
-Dated around 2019 and attributed to Dmitry Makeev, Photo studio equipment - flash and reflectors.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Photo studio equipment - flash and reflectors.jpg (Dmitry Makeev, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of studio equipment taken on April 16, 2019: flash head and metal reflector, photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Studio Equipment - Flash and Reflector".
+The original note is read as "the most basic method": the flash head and metal reflector in the studio - bare lamp plus standard cover is the most basic form of studio flash, with hard light and strong directionality. The studio flash (strobe) instantly discharges and solidifies movement; the modeling light allows you to see the light effect in advance - the color temperature of the flash is stable and the brightness is controllable. It is the standard light source in the studio. The reflector concentrates the light into a highly directional hard light, which is exactly the opposite end of the spectrum from the soft light of the softbox.
+To look at this set of equipment, let’s first compare the two light effects: the hard light of the reflector has a clear edge, and the soft light of the soft box has a gradual shadow. With the same lamp head, changing accessories means changing the light.
+The lamp head and the metal reflector are displayed side by side, and the relationship between the volume and direction of the accessories can be seen - the two accessories are in the same frame, which is the physical starting point for the discussion of hard light and soft light.

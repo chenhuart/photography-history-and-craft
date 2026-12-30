@@ -71,13 +71,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a0355dd3fdad6d92dd87af764dfc121aa4c40e841f49af4335f3defffa771fc3
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《夜雾》，作者或署名为Tero Karppinen from Finland，年代著录为Taken on 16 June 2024, 02:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2024 by Tero Karppinen from Finland, (Night Fog) - Flickr - Tero Karppinen.jpg belongs to
-  the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为Taken on 16 June 2024, 02:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, 2024) serves
-  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A photo of night fog taken at 2:24 a.m. on June 16, 2024, taken by Tero Karppinen from Finland, licensed
+  under CC BY 2.0; the title of the source site is "Night Fog".
+
+  The reading of the original note is "Quiet Exam Questions of the Eyes of Black and White": Fog is a natural soft cover,
+  and black and white press the layers into gray scales - a tonal practice in the night fog. Fog turns the distant view into
+  gray and darkens the close-up view. What black and white photography compares is the gradation of gray scale: after the
+  color exits, the tones solo; there is almost no light pollution in the'
+why_here_zh: 《夜雾》（Tero Karppinen from Finland，Taken on 16 June 2024, 02:24）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, Taken on 16 June 2024, 02:24) adds a
+  摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：夜雾，Tero Karppinen from Finland
+- 年代/地区：Taken on 16 June 2024, 02:24，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: (Night Fog) - Flickr - Tero Karppinen.jpg — Tero Karppinen from Finland'
+- 'Date/region: Taken on 16 June 2024, 02:24 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:(Night_Fog)_-_Flickr_-_Tero_Karppinen.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 16 June 2024, 02:24, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +121,7 @@ why_here_en: In the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (
 
 ## English
 
-Created around 2024 by Tero Karppinen from Finland, (Night Fog) - Flickr - Tero Karppinen.jpg belongs to the visual tradition of Europe and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, (Night Fog) - Flickr - Tero Karppinen.jpg (Tero Karppinen from Finland, 2024) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of night fog taken at 2:24 a.m. on June 16, 2024, taken by Tero Karppinen from Finland, licensed under CC BY 2.0; the title of the source site is "Night Fog".
+The reading of the original note is "Quiet Exam Questions of the Eyes of Black and White": Fog is a natural soft cover, and black and white press the layers into gray scales - a tonal practice in the night fog. Fog turns the distant view into gray and darkens the close-up view. What black and white photography compares is the gradation of gray scale: after the color exits, the tones solo; there is almost no light pollution in the early morning night fog, which is the quietest exam site for tonal stratification. The fog at night is thicker than during the day, and the layers are scarcer. This photo is the question of "tone layering".
+There is almost no light pollution in the early morning night fog, which is the quietest test site for tonal layering. The fog at night is thicker than during the day, and the layers are scarcer. This photo is the test question for "tonal layered".
+When looking at this photo, first look for the tone layering: the fog suppresses the distant view into gray and the close-up view into darkness - black and white photography compares the grayscale level, and the tone solos after the color fades away. There is almost no light pollution in the early morning night fog, which is the quietest test site for tone layering.

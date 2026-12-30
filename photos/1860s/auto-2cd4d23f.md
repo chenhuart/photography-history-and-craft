@@ -80,14 +80,42 @@ note: '一张 1866 年的照片：出自《伦敦新闻画报》1866 年 11 月 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Taming of the Shrew》，作者或署名为William Luson Thomas / After Charles Rob，年代著录为1866。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1866 by William Luson Thomas / After Charles Robert Leslie, Taming of the Shrew belongs to
-  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Taming of the Shrew (William Luson Thomas / After Charles Rob, 1866)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An 1866 photograph: From the Illustrated London News, November 3, 1866 (page 429), showing a scene from C.
+  R. Leslie''s The Taming of the Shrew in the South Kensington Museum (now the Victoria and Albert Museum), photo credit:
+  William Luson Thomas. Source Wikimedia Commons, public domain.
+
+  This is the category of "reproduction of paintings through photography": in the mid-19th century, museums and galleries
+  began to systematically photograph their collections for purposes including catalog production, academic research, printmaking
+  and educational dissemination - the photos were "stand-ins" for'
+why_here_zh: 《Taming of the Shrew》（William Luson Thomas / After，1866）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Taming of the Shrew (William Luson Thomas / After Charle, 1866) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Taming of the Shrew，William Luson Thomas / After C
+- 年代/地区：1866，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Taming of the Shrew — William Luson Thomas / After Charle'
+- 'Date/region: 1866 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Taming_of_the_Shrew.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1866, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1866，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Taming of the Shrew](https://photo19c.chenhua.net/photos/1860s/auto-2cd4d23f-a2e47ab0.jpg)
@@ -100,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Taming of the Shrew (Willia
 
 ## English
 
-Created around 1866 by William Luson Thomas / After Charles Robert Leslie, Taming of the Shrew belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Taming of the Shrew (William Luson Thomas / After Charles Rob, 1866) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1866 photograph: From the Illustrated London News, November 3, 1866 (page 429), showing a scene from C. R. Leslie's The Taming of the Shrew in the South Kensington Museum (now the Victoria and Albert Museum), photo credit: William Luson Thomas. Source Wikimedia Commons, public domain.
+This is the category of "reproduction of paintings through photography": in the mid-19th century, museums and galleries began to systematically photograph their collections for purposes including catalog production, academic research, printmaking and educational dissemination - the photos were "stand-ins" for the paintings, allowing the public to view them without being present. "The Taming of the Shrew" is a comedy by Shakespeare. Leslie (1794–1859) was famous for his literary-themed paintings. His works were photographed and archived, which added another layer of "media longevity" to the paintings. This history of reproduction is a key part of understanding the spread of images.
+When looking at this photo, first look for the composition of the original painting: how photography flattens the brush strokes of the oil painting into shades - the more faithful the reproduction, the more it illustrates the museum's intention to "reproduce" the collection.

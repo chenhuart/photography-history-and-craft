@@ -71,14 +71,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cba6ca3dc2579963adae5f0eb8142abd915382e83dcc564c51b1e81a14d0427e
 description_zh: 本页是一件收录于北美图像序列的摄影文献《摄影分离派小画廊》，作者或署名为Miscellaneous Items in High Demand, PPOC，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-Janu by Miscellaneous
-  Items in High Demand, PPOC, Library  (c. 1906) is a photography work in the regional visual tradition tradition of North
-  America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, The Little Galleries of the Photo-Secession ... opening exhibition, November 24,
-  (Miscellaneous Items in High Demand, PPOC, 1906) serves as a photography example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A photograph of the 1906 opening exhibition at the Little Galleries of the Photo-Secession in New York: November
+  24, 1905 to January 5, 1906, Library of Congress (No. LCCN2003652522), public domain. The picture presents the gallery space
+  and the audience - the Photographic Secession was promoted by Alfred Stieglitz around 1905: he wanted to establish the highest
+  standard of pictorial photography in the United States. Small galleries were their exhibition halls, and later published
+  the publication "Camera Work"; Pictorialism was the counterpoint to pure photography that wanted to draw a clear l'
+why_here_zh: 《摄影分离派小画廊》（Miscellaneous Items in High ，1906）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Little Galleries of the Photo-Secession ... opening exhibition, No (Miscellaneous Items in High Demand,,
+  1906) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：摄影分离派小画廊，Miscellaneous Items in High De
+- 年代/地区：1906，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Little Galleries of the Photo-Secession ... op — Miscellaneous Items in High Demand,'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition,_November_24,_1905-January_5,_1906_LCCN2003652522.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![摄影分离派小画廊](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg/1920px-The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition%2C_November_24%2C_1905-January_5%2C_1906_LCCN2003652522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -89,6 +113,5 @@ why_here_en: In the North America sequence, The Little Galleries of the Photo-Se
 
 ## English
 
-The Little Galleries of the Photo-Secession ... opening exhibition, November 24, 1905-Janu by Miscellaneous Items in High Demand, PPOC, Library  (c. 1906) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, The Little Galleries of the Photo-Secession ... opening exhibition, November 24, (Miscellaneous Items in High Demand, PPOC, 1906) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the 1906 opening exhibition at the Little Galleries of the Photo-Secession in New York: November 24, 1905 to January 5, 1906, Library of Congress (No. LCCN2003652522), public domain. The picture presents the gallery space and the audience - the Photographic Secession was promoted by Alfred Stieglitz around 1905: he wanted to establish the highest standard of pictorial photography in the United States. Small galleries were their exhibition halls, and later published the publication "Camera Work"; Pictorialism was the counterpoint to pure photography that wanted to draw a clear line: soft focus and hand-printed prints on one side, sharpness and directness on the other - the debate on "whether photography is art" has since taken hold, with exhibitions, publications and the market being a trinity.
+This photo first looks at the exhibition wall and the audience: the display method of the Pictorialist exhibition - for the first time, photography works were hung on the wall like paintings; and then looks at the layout of the gallery - how a small space can carry a movement. The small gallery was later relocated and operated until 1917, where Stieglitz brought the standards of European pictorial photography into line with Native American practice.

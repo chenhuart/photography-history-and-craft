@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5e13c1d00da4c32cf70a1461a5c260b8be995af0027f06447d10fc7f4a791a40
 description_zh: 本页是一件收录于中亚图像序列的彩色照片文献《哈萨克族影室肖像》，作者或署名为Aktanbay，年代著录为2026-01-24 00:18:11。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Kazakh ethnic portrait studio 1.jpg by Aktanbay (c. 2026) is a photographic print work in the regional visual
-  tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how
-  space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中亚序列补充一件彩色照片样本，年代著录为2026-01-24 00:18:11，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A studio portrait photo taken in the early morning of January 24, 2026: Kazakh portrait in the studio, photographed
+  by Aktanbay, licensed under CC BY-SA 4.0; the title of the source site is "Kazakh National Studio Portrait 1".
+
+  The original note reads "the benchmark for skin color restoration": skin color restoration under a softbox relies on the
+  accurate judgment of the white balance benchmark and skin color patches. Skin color restoration relies on the accurate judgment
+  of white balance standards and skin color patches: the skin color under the soft box is closest to what is seen with the
+  nak'
+why_here_zh: 《哈萨克族影室肖像》（Aktanbay，2026-01-24 00:18:11）为中亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026-01-24 00:18:11) adds a 彩色照片 sample to the 中亚 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：哈萨克族影室肖像，Aktanbay
+- 年代/地区：2026-01-24 00:18:11，中亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Kazakh ethnic portrait studio 1.jpg — Aktanbay'
+- 'Date/region: 2026-01-24 00:18:11 — 中亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kazakh_ethnic_portrait_studio_1.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 彩色照片 sample to the 中亚 sequence, dated 2026-01-24 00:18:11, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +121,7 @@ why_here_en: In the Central Asia sequence, Kazakh ethnic portrait studio 1.jpg (
 
 ## English
 
-Kazakh ethnic portrait studio 1.jpg by Aktanbay (c. 2026) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Central Asia sequence, Kazakh ethnic portrait studio 1.jpg (Aktanbay, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A studio portrait photo taken in the early morning of January 24, 2026: Kazakh portrait in the studio, photographed by Aktanbay, licensed under CC BY-SA 4.0; the title of the source site is "Kazakh National Studio Portrait 1".
+The original note reads "the benchmark for skin color restoration": skin color restoration under a softbox relies on the accurate judgment of the white balance benchmark and skin color patches. Skin color restoration relies on the accurate judgment of white balance standards and skin color patches: the skin color under the soft box is closest to what is seen with the naked eye, and the gray scale of the color card is the reference; the hue range of different skin colors is very wide, and the "correct skin color" is not a certain value, but a reasonable range.
+When looking at this portrait, first look for a benchmark: the gray scale of the color card and the standard color block are the reference - the skin color under the soft box is closest to what the naked eye can see; the correct skin color is a reasonable range, not a value.
+The background of the studio is pure, and the light effect of the soft box makes the skin color show an even transition. With the standard configuration of the studio portrait, the benchmark discussion of skin color restoration has a specific picture carrier.

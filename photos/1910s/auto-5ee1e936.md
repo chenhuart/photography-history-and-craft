@@ -77,14 +77,41 @@ note: 一张 1912 年拍摄的新闻照片：1912 年奥运会的一百十米跨
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《110 metre race - Olympic Games - 1912 LCCN2014691330》，作者或署名为Bain News Service, publisher，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1912 by Bain News Service, publisher, 110 metre race - Olympic Games - 1912 LCCN2014691330
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service,
-  publisher, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A press photo taken in 1912: 100-meter hurdle race at the 1912 Olympic Games, glass dry plate negative, 5
+  × 7 inches or smaller, Published by Bain News Service, Source: Library of Congress, No. LCCN2014691330, Public Domain via
+  Wikimedia Commons. The 1912 Stockholm Olympics was the fifth modern Olympic Games, in which track and field was the core
+  event; the 100-meter hurdles was the sprint hurdle event at that time. Bain News Agency was a major news photo agency in
+  the early 20th century, supplying news photos to newspapers from various countries. International events such as the Olympic
+  Games'
+why_here_zh: 《110 metre race - Olympic Games - 1912 LCCN20146913》（Bain News Service, publisher，1912）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service, publisher, 1912) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：110 metre race - Olympic Games - 1912 LC，Bain News Service, publisher
+- 年代/地区：1912，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 110 metre race - Olympic Games - 1912 LCCN20146913 — Bain News Service, publisher'
+- 'Date/region: 1912 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:110_metre_race_-_Olympic_Games_-_1912_LCCN2014691330.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![110 metre race - Olympic Games - 1912 LCCN2014691330](https://photo20c.chenhua.net/photos/1910s/auto-5ee1e936-016608e6.jpg)
@@ -93,6 +120,4 @@ why_here_en: In the transregional contexts sequence, 110 metre race - Olympic Ga
 
 ## English
 
-Created around 1912 by Bain News Service, publisher, 110 metre race - Olympic Games - 1912 LCCN2014691330 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 110 metre race - Olympic Games - 1912 LCCN2014691330 (Bain News Service, publisher, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo taken in 1912: 100-meter hurdle race at the 1912 Olympic Games, glass dry plate negative, 5 × 7 inches or smaller, Published by Bain News Service, Source: Library of Congress, No. LCCN2014691330, Public Domain via Wikimedia Commons. The 1912 Stockholm Olympics was the fifth modern Olympic Games, in which track and field was the core event; the 100-meter hurdles was the sprint hurdle event at that time. Bain News Agency was a major news photo agency in the early 20th century, supplying news photos to newspapers from various countries. International events such as the Olympic Games were the focus of the news photo agency's collection. Such photos were quickly spread throughout the country through telegraphs and offset plates. When looking at this photo, first look for the layout of the track and hurdles, and then look at the running posture of the athletes - it is a record of the technical form of track and field in the early 20th century, and it is also one of the early moments when this sport was recorded by news photography; the graininess of the glass film actually strengthens the dynamic feeling of the scene.

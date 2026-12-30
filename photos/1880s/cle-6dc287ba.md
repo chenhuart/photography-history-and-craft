@@ -72,13 +72,42 @@ note: '一张 1887 年的纪实照片「Lord Dufferin and the Supreme Council of
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Lord Dufferin and the Supreme Council of Government of India》，作者或署名为Raja Deen Dayal，年代著录为1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1887 by Raja Deen Dayal, Lord Dufferin and the Supreme Council of Government of India belongs
-  to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An 1887 documentary photo "Lord Dufferin and the Supreme Council of Government of India": Lord Dufferin with
+  the Supreme Council of Government of India. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland
+  Museum of Art (no. 2016.266.3), open to CC0.
+
+  Lord Davlin served as the Lieutenant Governor of India from 1884 to 1888. This group photo records the official occasions
+  between him and the members of the Panchayat during his tenure. It forms an archive of the same political context as the
+  accompanying images from Simla in the same year. Deen Dayal''s undertaking of su'
+why_here_zh: 《Lord Dufferin and the Supreme Council of Governmen》（Raja Deen Dayal，1887）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887) adds a 纪实照片 sample to the
+  南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lord Dufferin and the Supreme Council of，Raja Deen Dayal
+- 年代/地区：1887，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Lord Dufferin and the Supreme Council of Governmen — Raja Deen Dayal'
+- 'Date/region: 1887 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2016.266.3
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1887, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1887，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lord Dufferin and the Supreme Council of Government of India](https://photo19c.chenhua.net/photos/1880s/cle-6dc287ba-d182afae.jpg)
@@ -89,6 +118,5 @@ why_here_en: In the South Asia sequence, Lord Dufferin and the Supreme Council o
 
 ## English
 
-Created around 1887 by Raja Deen Dayal, Lord Dufferin and the Supreme Council of Government of India belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Lord Dufferin and the Supreme Council of Government of India (Raja Deen Dayal, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1887 documentary photo "Lord Dufferin and the Supreme Council of Government of India": Lord Dufferin with the Supreme Council of Government of India. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (no. 2016.266.3), open to CC0.
+Lord Davlin served as the Lieutenant Governor of India from 1884 to 1888. This group photo records the official occasions between him and the members of the Panchayat during his tenure. It forms an archive of the same political context as the accompanying images from Simla in the same year. Deen Dayal's undertaking of such high-level official records shows that his studio has entered the imaging core of colonial power - being able to photograph the Governor and Council is itself a qualification. Looking at this photo, first look for the ranking: the seating and standing order in the group photo is a literal translation of the colonial power structure - whoever is next to the deputy governor is close to the decision-making center; the ranking list is more intuitive than any official document. The ranking list is more intuitive than any official document - the power structure is clearly visible in the group photo. Being able to photograph the Governor and Council is itself a qualification for the photographer's studio.

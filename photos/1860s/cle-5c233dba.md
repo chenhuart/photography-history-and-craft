@@ -78,13 +78,42 @@ note: '一帧摄于 1863 至 1870 年间的印度建筑照片：阿格拉附近�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Secundra Near Agra. The Mausoleum of the Emperor Akbar》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Secundra Near Agra. The Mausoleum of the Emperor Akbar by Samuel Bourne (c. 1863) is a photographic print
-  work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of Indian architecture taken between 1863 and 1870: the tomb of the Mughal Emperor Akbar at
+  Secundra (present-day Fatpur Sikri) near Agra. Record signed Samuel Bourne (1834–1912, British) - His ten years in India
+  are a biographical chapter in the history of photography. Together with his partners, he brought the wet plate process to
+  the Himalayas and the Ganges River Basin. Currently in the collection of the Cleveland Museum of Art, collection number
+  2024.5.45, open to CC0.
+
+  The source site does not attach a separate description of the picture; from the title, we can know that the'
+why_here_zh: 《Secundra Near Agra. The Mausoleum of the Emperor A》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Secundra Near Agra. The Mausoleum of the，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Secundra Near Agra. The Mausoleum of the Emperor A — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.45
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Secundra Near Agra. The Mausoleum of the Emperor Akbar](https://photo19c.chenhua.net/photos/1860s/cle-5c233dba-367a3a93.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the South Asia sequence, Secundra Near Agra. The Mausoleum of th
 
 ## English
 
-Secundra Near Agra. The Mausoleum of the Emperor Akbar by Samuel Bourne (c. 1863) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Secundra Near Agra. The Mausoleum of the Emperor Akbar (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Indian architecture taken between 1863 and 1870: the tomb of the Mughal Emperor Akbar at Secundra (present-day Fatpur Sikri) near Agra. Record signed Samuel Bourne (1834–1912, British) - His ten years in India are a biographical chapter in the history of photography. Together with his partners, he brought the wet plate process to the Himalayas and the Ganges River Basin. Currently in the collection of the Cleveland Museum of Art, collection number 2024.5.45, open to CC0.
+The source site does not attach a separate description of the picture; from the title, we can know that the main subject of the picture is Akbar's Mausoleum: This octagonal building is made of a mixture of red sandstone and white marble. The dome and porch bear traces of Persian and Hindu craftsmen. It is a specimen of the eclectic architecture of Akbar's era. Judging from the age, this is mostly an albumen print - most of the negatives that Bourne brought back to England were later printed and circulated as photographs.
+In the 1860s, a group of "travel photographers" emerged in the British photography world, and the trip to India by Bourne and his partners was the most influential: their photos became a primer for the Western world to understand Mughal architecture, and also brought Agra and Sikri into the public eye. CC0 means the photo can be freely downloaded, printed and reused.
+When looking at this photo, first look for the overall geometry of the building: the octagonal volume, the central dome and the layers of the door opening - then compare it with the actual scene today and pay attention to the changes in the surrounding landforms and vegetation over the past hundred years.

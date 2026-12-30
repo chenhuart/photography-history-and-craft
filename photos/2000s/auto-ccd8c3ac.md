@@ -87,13 +87,42 @@ note: '一帧 2001 年 9 月的航天影像：从空间站拍摄的红色极光�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Red Aurora as Seen from the Space Station》，作者或署名为作者不详（源站未著录），年代著录为2001。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2001 and attributed to the attributed maker, Red Aurora as Seen from the Space Station uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2001，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Red Aurora as Seen from the Space Station (the attributed maker, 2001)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A frame of a spaceflight image in September 2001: a red aurora captured from the space station, number ISS003-E-6816,
+  taken with a digital camera, provided by the Earth Science and Image Analysis Laboratory at Johnson Space Center, recorded
+  in a signed NASA-related archive, public domain. The source station record states: The red aurora is the result of high-energy
+  electrons falling from the magnetosphere and colliding with atoms. It occurs at an altitude of 200 to 500 kilometers and
+  emits light with a wavelength of 6300 angstroms from oxygen atoms.
+
+  The red aurora is much higher than the green'
+why_here_zh: 《Red Aurora as Seen from the Space Station》（作者不详（源站未著录），2001）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Red Aurora as Seen from the Space Station (作者不详（源站未著录）, 2001) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Red Aurora as Seen from the Space Statio，作者不详（源站未著录）
+- 年代/地区：2001，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Red Aurora as Seen from the Space Station — 作者不详（源站未著录）'
+- 'Date/region: 2001 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Red_Aurora_as_Seen_from_the_Space_Station_(1990).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2001, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2001，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Red Aurora as Seen from the Space Stat](https://photo21c.chenhua.net/photos/2000s/auto-ccd8c3ac-7df64a13.jpg)
@@ -108,6 +137,7 @@ why_here_en: In the transregional contexts sequence, Red Aurora as Seen from the
 
 ## English
 
-Dated around 2001 and attributed to the attributed maker, Red Aurora as Seen from the Space Station uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Red Aurora as Seen from the Space Station (the attributed maker, 2001) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of a spaceflight image in September 2001: a red aurora captured from the space station, number ISS003-E-6816, taken with a digital camera, provided by the Earth Science and Image Analysis Laboratory at Johnson Space Center, recorded in a signed NASA-related archive, public domain. The source station record states: The red aurora is the result of high-energy electrons falling from the magnetosphere and colliding with atoms. It occurs at an altitude of 200 to 500 kilometers and emits light with a wavelength of 6300 angstroms from oxygen atoms.
+The red aurora is much higher than the green aurora and is often invisible to the naked eye from the ground - only from orbit can its complete form be seen clearly. The value of this image lies in the "color layering": green at the bottom, red at the top, which are different heights of the same physical process - photography transforms the invisible "height" into visible "color".
+The 6300 Angstrom wavelength of the red aurora is the characteristic spectral line emitted by oxygen atoms when excited. This radiation is difficult to emit due to collision quenching in the lower atmosphere, and can only survive at altitudes above 200 kilometers - making an orbital perspective necessary.
+When looking at this image, first look for the boundary between red and green: the two colors in a light band are the dialogue between the two atmospheres.

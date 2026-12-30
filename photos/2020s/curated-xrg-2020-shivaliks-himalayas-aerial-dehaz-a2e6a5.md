@@ -149,6 +149,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author.
+    I would much appreciate if you send me an email '
+  date_original: '2020-02-16 10:30:37'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Shivaliks Himalayas Aerial Dehaze Himachal Feb20 R16 02827
+  description: Aerial view of the Shivaliks and the Middle Himalayas, looking east from near Shimla, Himachal Pradesh, India.
+    Some haze reduction gives a Roerich-like scene.
 ---
 
 ## 中文

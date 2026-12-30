@@ -81,13 +81,42 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《The Alps, Lucerne, Switzerland-LCCN200》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by Photochrom Print Collection, The Alps, Lucerne, Switzerland-LCCN200 belongs to the
-  visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A Photochrom print circa 1890-1900: Alpine scene from Lucerne, Switzerland. Record from the Photochrom Print
+  Collection, no. 16558, Library of Congress; cataloged 1905 by the Detroit Publishing Company, now in the public domain via
+  Wikimedia Commons.
+
+  Lucerne is a transportation and tourism hub in central Switzerland: Lake Lucerne, the Rigi and the Capel Bridge have been
+  classic stops on the "Grand Tour" since the 19th century. Railways and ships take tourists from the German-speaking area
+  directly to the lakeside. The Photochrom process allowed Lucerne''s landscapes to be widely circulated in t'
+why_here_zh: 《The Alps, Lucerne, Switzerland-LCCN200》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Alps, Lucerne, Switzerland-LCCN200，Photochrom Print Collection
+- 年代/地区：1890，欧洲
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Alps, Lucerne, Switzerland-LCCN200 — Photochrom Print Collection'
+- 'Date/region: 1890 — 欧洲'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Alps,_Lucerne,_Switzerland-LCCN2001703039.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Alps, Lucerne, Switzerland-LCCN200](https://photo19c.chenhua.net/photos/1890s/auto-1f9392dc-2f971bed.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the Europe sequence, The Alps, Lucerne, Switzerland-LCCN200 (Pho
 
 ## English
 
-Created around 1890 by Photochrom Print Collection, The Alps, Lucerne, Switzerland-LCCN200 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, The Alps, Lucerne, Switzerland-LCCN200 (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Photochrom print circa 1890-1900: Alpine scene from Lucerne, Switzerland. Record from the Photochrom Print Collection, no. 16558, Library of Congress; cataloged 1905 by the Detroit Publishing Company, now in the public domain via Wikimedia Commons.
+Lucerne is a transportation and tourism hub in central Switzerland: Lake Lucerne, the Rigi and the Capel Bridge have been classic stops on the "Grand Tour" since the 19th century. Railways and ships take tourists from the German-speaking area directly to the lakeside. The Photochrom process allowed Lucerne's landscapes to be widely circulated in the form of color prints - black and white negatives printed in separate colors for a few cents each for tourists to send home or put into photo albums. The frame's number and the Detroit catalog indicate that it was reprinted through the American publishing system, a record of the Swiss Lake Mountains entering American homes.
+When looking at this print, first look for the reflection relationship between the lake and the mountain: Photochrom's still water is often painted like a mirror; secondly, look at whether there are piers and boats on the lakeside - Lucerne's "accessibility" is its selling point; finally, look at the layering of colors, and the overprinted mesh is a fingerprint of craftsmanship.

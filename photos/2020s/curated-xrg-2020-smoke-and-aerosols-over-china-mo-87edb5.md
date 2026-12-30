@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 13 November 2020
+  source_year: 2020
+  license: Public domain
+  object_name: Smoke and Aerosols over China (MODIS 2020-11-14)
+  description: 'A blanket of light gray haze and aerosols hung over Eastern China near the Yellow Sea in mid-November 2020.
+    On November 13 the Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA''s Aqua satellite acquired a true-color
+    image '
 ---
 
 ## 中文

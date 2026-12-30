@@ -80,13 +80,42 @@ note: '一张 1870 年的影像：宪法站（Constitución）火车站的站台
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Constitucion train station 1900》，作者或署名为作者不详（源站未著录），年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to the attributed maker, Constitucion train station 1900 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Constitucion train station 1900 (the attributed maker, 1870) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image from 1870: the platform of the Constitución train station. The author is unknown (the source site
+  is not documented), the image is from the Archivo General de la Nación, Argentina, and is open to the public domain through
+  Wikimedia Commons.
+
+  The original station record states: The picture is of the Constitution Station platform, dated 1870. Constitution Station
+  is one of the earliest railways in Latin America - the railway built in the province of Buenos Aires in the 1860s leads
+  to the town of Constitution in the south. It is one of the starting points of Argentina''s railwayization, co'
+why_here_zh: 《Constitucion train station 1900》（作者不详（源站未著录），1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Constitucion train station 1900 (作者不详（源站未著录）, 1870) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Constitucion train station 1900，作者不详（源站未著录）
+- 年代/地区：1870，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Constitucion train station 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1870 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Constitucion_train_station_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Constitucion train station 1900](https://photo19c.chenhua.net/photos/1870s/auto-7b607fbc-6db68177.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Constitucion train station 
 
 ## English
 
-Dated around 1870 and attributed to the attributed maker, Constitucion train station 1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Constitucion train station 1900 (the attributed maker, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 1870: the platform of the Constitución train station. The author is unknown (the source site is not documented), the image is from the Archivo General de la Nación, Argentina, and is open to the public domain through Wikimedia Commons.
+The original station record states: The picture is of the Constitution Station platform, dated 1870. Constitution Station is one of the earliest railways in Latin America - the railway built in the province of Buenos Aires in the 1860s leads to the town of Constitution in the south. It is one of the starting points of Argentina's railwayization, connecting agricultural products and ports in the south; the photos of the train platform are therefore both traffic records and images of modern narratives: the rails, platforms and people waiting for the train constitute the 1870s The "modern" picture of Latin America in the 1960s - railways were the fastest modernity of that era and a tool for national integration; the value of the platform photos lies in preserving the scene of this integration.
+When looking at this photo, first look for the structure of the platform: the arrangement of the canopy, seats and tracks; then look for whether there is a train entering the station - the value of the photo of the platform lies in preserving the moment of "waiting for departure".

@@ -81,12 +81,42 @@ note: '一张约 1871 年的摄影影像，题名《Woman in Lorraine Dress》�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Woman in Lorraine Dress》，作者或署名为Adolphe Braun，年代著录为c. 1871。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Woman in Lorraine Dress (Adolphe Braun, c. 1871) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1871，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Woman in Lorraine Dress (Adolphe Braun, 1871) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image, circa 1871, titled Woman in Lorraine Dress, by the French photographer Adolphe Braun
+  (1812–1877); sourced from the Cleveland Museum of Art (Collection No. 1999.109), open to CC0 1.0.
+
+  The source website does not provide a description of the picture. The confirmable information comes from the title and author:
+  Brown is a textile manufacturer-turned-photographer born in Alsace. He is famous for his albums of landscapes, flowers,
+  and Alsatian customs. His studio produces a large number of art photos for the collection market. After the Franco-Prussian
+  War (1870–1871), the sit'
+why_here_zh: 《Woman in Lorraine Dress》（Adolphe Braun，c. 1871）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Woman in Lorraine Dress (Adolphe Braun, c. 1871) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Woman in Lorraine Dress，Adolphe Braun
+- 年代/地区：c. 1871，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Woman in Lorraine Dress — Adolphe Braun'
+- 'Date/region: c. 1871 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1999.109
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1871, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1871，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Woman in Lorraine Dress](https://photo19c.chenhua.net/photos/1870s/cle-d7ef4a0f-558692e8.jpg)
@@ -103,6 +133,8 @@ why_here_en: In the transregional contexts sequence, Woman in Lorraine Dress (Ad
 
 ## English
 
-Woman in Lorraine Dress (Adolphe Braun, c. 1871) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Woman in Lorraine Dress (Adolphe Braun, 1871) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image, circa 1871, titled Woman in Lorraine Dress, by the French photographer Adolphe Braun (1812–1877); sourced from the Cleveland Museum of Art (Collection No. 1999.109), open to CC0 1.0.
+The source website does not provide a description of the picture. The confirmable information comes from the title and author: Brown is a textile manufacturer-turned-photographer born in Alsace. He is famous for his albums of landscapes, flowers, and Alsatian customs. His studio produces a large number of art photos for the collection market. After the Franco-Prussian War (1870–1871), the situation in the Lorraine region was sensitive, and local costumes and customs images became part of the cultural record. This photo should belong to Brown's Landscape or Artistic Portraits series.
+In the early 1870s, French photography technology was dominated by albumen paper-based printing, and the tones of portraits were already quite delicate.
+The value of this photo lies in the pictorial record of clothing and identity.
+When looking at this photo, first look at the clothing materials, headwear and embroidery - Lorraine's clothing is mostly identifiable by the details; then think about the purpose of the photos: Brown's photos are both art and archives of local culture.

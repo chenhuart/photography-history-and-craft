@@ -46,6 +46,9 @@ chapters:
     caption: 路易·普林斯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 72
+quality_reviewed: '2026-12-30'
 ---
 
 路易·艾梅·奥古斯汀·雷·普林斯（法语：Louis Aimé Augustin Le Prince；1841年8月28日—1890年9月16日），使用单镜头相机拍摄电影的发明人，被称为“电影之父”。 他于1888年拍摄电影《郎德海花园场景》。其本人本应按计划在美国展示新发明电影，而后却在第戎的一辆火车上失踪。

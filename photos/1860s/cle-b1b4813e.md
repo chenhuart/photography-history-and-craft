@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou》，作者或署名为Édouard
   Baldus，年代著录为1861。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1861 and attributed to Édouard Baldus, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en
-  trois arches de 17m d'ouverture ch uses photographic print to address selected themes imagery in the visual culture of Europe.
-  Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region
-  and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1861，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou (Édouard
-  Baldus, 1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A French engineering photo taken in 1861: "Toulouse to Bayeux Railway, Pont Alain (three holes, each with
+  a span of 17 meters). Situation des travaux au 21 juillet 1861. The record is signed by Édouard Baldus (1813–1889, French).
+  Currently in the collection of the Cleveland Museum of Art, accession number 2021.55, available under CC0.
+
+  The source site does not attach a separate description of the scene; from the title, we know that the scene is a railway
+  bridge under construction: the three-hole stone arch of the Alang Bridge each spans 17 meters, and the photo records the
+  state of construction'
+why_here_zh: 《Chemin de fer de Toulouse à Bayonne. Pont de l'Ara》（Édouard Baldus，1861）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches d (Édouard Baldus, 1861) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Chemin de fer de Toulouse à Bayonne. Pon，Édouard Baldus
+- 年代/地区：1861，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Chemin de fer de Toulouse à Bayonne. Pont de l''Ara — Édouard Baldus'
+- 'Date/region: 1861 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.55
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1861, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1861，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture chacune). Situation des travaux au 21 juillet 1861](https://photo19c.chenhua.net/photos/1860s/cle-b1b4813e-fb0e7f55.jpg)
@@ -104,6 +132,7 @@ why_here_en: In the Europe sequence, Chemin de fer de Toulouse à Bayonne. Pont 
 
 ## English
 
-Dated around 1861 and attributed to Édouard Baldus, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ouverture ch uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Chemin de fer de Toulouse à Bayonne. Pont de l'Aran (en trois arches de 17m d'ou (Édouard Baldus, 1861) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A French engineering photo taken in 1861: "Toulouse to Bayeux Railway, Pont Alain (three holes, each with a span of 17 meters). Situation des travaux au 21 juillet 1861. The record is signed by Édouard Baldus (1813–1889, French). Currently in the collection of the Cleveland Museum of Art, accession number 2021.55, available under CC0.
+The source site does not attach a separate description of the scene; from the title, we know that the scene is a railway bridge under construction: the three-hole stone arch of the Alang Bridge each spans 17 meters, and the photo records the state of construction - the scaffolding, bridge piers and river valley constitute the project archives. Beginning in the 1850s, Baldos was commissioned by the French government to systematically document the country's projects: railways, canals and classical architecture were all documented through his lens. Judging from the age, this picture is mostly an albumen print.
+In France in the 1860s, railway bridges were symbols of modernity: these dated construction photos served as both a project management tool and a visual testament to “progress.” This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the pouring status of the bridge piers: which part has been completed and which part is still being erected; then look at the date of the title - July 21, 1861. A project is instantly fixed in the photo and archived.

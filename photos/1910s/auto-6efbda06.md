@@ -81,13 +81,42 @@ note: '一张 1915 年 2 月的新闻照片：落在丹麦 Fanø 岛上的齐柏
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Les bombes du zeppelin L-Z brûlé sur l》，作者或署名为Agence Rol，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, c. 1915) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A press photo from February 1915: Zeppelin bombs falling on the Danish island of Fanø. Record signed by Agence
+  Rol (France Press Photo Agency), collected by the French National Library, open through Wikimedia Commons, public domain;
+  the source site records it as part of the German armament images of World War I (1914–1918).
+
+  In the early days of the war, German Zeppelin airships began to launch air raids on the east coast of England; in February
+  1915, an airship numbered L-Z was hit by anti-aircraft fire on the northwest coast of England and crashed on the coast of
+  Fanø Island, Denmark. The bom'
+why_here_zh: 《Les bombes du zeppelin L-Z brûlé sur l》（Agence Rol，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Les bombes du zeppelin L-Z brûlé sur l，Agence Rol
+- 年代/地区：1915，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Les bombes du zeppelin L-Z brûlé sur l — Agence Rol'
+- 'Date/region: 1915 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Les_bombes_du_zeppelin_L-Z_br%C3%BBl%C3%A9_sur_l%27%C3%AEle_de_Fan%C3%B6%C3%A9_(Fan%C3%B8,_Danemark)_-_btv1b69335166.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Les bombes du zeppelin L-Z brûlé sur l](https://photo20c.chenhua.net/photos/1910s/auto-6efbda06-ca6768da.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Les bombes du zeppelin L-Z 
 
 ## English
 
-Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, c. 1915) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Les bombes du zeppelin L-Z brûlé sur l (Agence Rol, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from February 1915: Zeppelin bombs falling on the Danish island of Fanø. Record signed by Agence Rol (France Press Photo Agency), collected by the French National Library, open through Wikimedia Commons, public domain; the source site records it as part of the German armament images of World War I (1914–1918).
+In the early days of the war, German Zeppelin airships began to launch air raids on the east coast of England; in February 1915, an airship numbered L-Z was hit by anti-aircraft fire on the northwest coast of England and crashed on the coast of Fanø Island, Denmark. The bombs on board were left there. This photo records the scene where these bombs were picked up and displayed, and is a rare image of an airship crash in existence.
+The source is the Rol image archive (No. Rol, 44114) held by the National Library of France, public domain. When looking at this photo, first look at the shape of the bomb and the crowd of people watching around it: giant aerial bombs are spread out on the ground, indicating that this is not a tactical operation, but physical evidence that new weapons for air combat have fallen on neutral soil for the first time.

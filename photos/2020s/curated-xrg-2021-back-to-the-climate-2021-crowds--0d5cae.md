@@ -139,6 +139,15 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: DimiTalen
+  date_original: '2021-10-10 14:14:00'
+  source_year: 2021
+  license: CC0
+  object_name: Back to the Climate 2021 crowds (2)
+  description: Demonstrators during the 2021 Back to the Climate march, Brussels
 ---
 
 ## 中文

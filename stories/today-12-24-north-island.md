@@ -46,6 +46,9 @@ chapters:
     caption: 北岛 (纽西兰) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 74
+quality_reviewed: '2026-12-30'
 ---
 
 北岛（英语：North Island；毛利语：Te Ika-a-Māui）与南岛组成新西兰的主体，是世界第十四大岛屿。 76%的新西兰人口居住于北岛，而其中大半则居住在最大的城市奥克兰，及首都惠灵顿。中部山岭起伏，多火山，以鲁阿佩胡火山、埃格芒特火山和塔拉韦拉火山最有名，北岛亦是著名的旅游胜地，著名的旅游胜地包括岛湾，陶波湖和罗托鲁瓦等等。

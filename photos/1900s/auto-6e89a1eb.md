@@ -87,14 +87,42 @@ note: '一张约 1900 年代摄于加拿大安大略省的照片：罗克塞特�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900''s by the attributed maker (c. 1900)
-  is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes
-  theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (the attributed
-  maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo of an oatmeal mill in Wroxeter, Ontario, Canada, circa 1900s, with an old steel or iron bridge on
+  the right. Source records record a detail that later became legendary: "Toasted Wheat Flakes" was painted on the side of
+  the building, and the old bridge was washed away in the 1929 flood. Author unknown (original site undocumented), image available
+  via Wikimedia Commons, public domain.
+
+  The mill was the core facility of a North American agricultural town at the end of the 19th century: grains from the surrounding
+  countryside were processed here, and the mill building often doubled as a lan'
+why_here_zh: 《Photograph of the Oat Meal Mill in Wroxeter, Ontar》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900' (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of the Oat Meal Mill in Wroxe，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of the Oat Meal Mill in Wroxeter, Ontar — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_the_Oat_Meal_Mill_in_Wroxeter,_Ontario,_Canada,_ca.1900%27s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of the Oat Meal Mill in Wro](https://photo20c.chenhua.net/photos/1900s/auto-6e89a1eb-a1d411e3.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the North America sequence, Photograph of the Oat Meal Mill in W
 
 ## English
 
-Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's by the attributed maker (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Photograph of the Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of an oatmeal mill in Wroxeter, Ontario, Canada, circa 1900s, with an old steel or iron bridge on the right. Source records record a detail that later became legendary: "Toasted Wheat Flakes" was painted on the side of the building, and the old bridge was washed away in the 1929 flood. Author unknown (original site undocumented), image available via Wikimedia Commons, public domain.
+The mill was the core facility of a North American agricultural town at the end of the 19th century: grains from the surrounding countryside were processed here, and the mill building often doubled as a landmark of the town. The painted letters on the walls were a direct way for mill owners to solicit business. The iron bridge on the right is the channel that connects the town with the outside world. Its existence and disappearance are fixed by this photo.
+After the flood destroyed the bridge in 1929, only the image of the bridge was visible in the photos - this kind of record of "the building is gone but the photos remain" is the value of local archives. This photo was compiled and entered into the shared resource platform through the local history community (All Things Howick).
+When looking at this photo, first look at the painted advertisements on the wall and the steel structure of the bridge, and then think about the watershed of the flood in 1929: before the bridge and behind the bridge, the traffic history of the town was cut in two.

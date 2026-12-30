@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: NASA Johnson Space Center
+  date_original: Taken on 16 December 1973
+  source_year: 1973
+  license: Public domain
+  object_name: Island wake produced by Antipodes Islands south of New Zealand (sl4-137-3655)
+  description: SL4-137-3655 (16 Dec. 1973) --- An island wake produced by the Antipodes Islands in the ocean current south
+    of New Zealand is seen in this photograph taken from the Skylab space station in Earth orbit. A Skylab 4 crewmen took
+    the picture wi
 ---
 
 ## 中文

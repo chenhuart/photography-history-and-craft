@@ -153,6 +153,17 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Daderot
+  date_original: '2013-11-05 17:07:59'
+  source_year: 2013
+  license: CC0
+  object_name: Treasure box (wakahuia), New Zealand, Maori people, possibly Bay of Plenty area, town of Opotiki or Te Teko,
+    19th century, wood - De Young Museum - DSC01174
+  description: Exhibit in the De Young Museum, San Francisco, California, USA. This artwork is in the public domain because
+    the artist died more than 70 years ago. Photography was permitted in the museum without restriction.
 ---
 
 ## 中文

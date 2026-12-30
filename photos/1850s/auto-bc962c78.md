@@ -89,14 +89,42 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gum (Rijksmuseum, c.
-  1850) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of
-  landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from
-  (Rijksmuseum, 1850) serves as a photographic print example of landscape imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'An albumen print from around 1850–1900 with the Dutch title "Gezicht op de Taj Mahal in Agra, gezien vanaf
+  de Yamuna" - the Taj Mahal viewed from the direction of the Yamuna River. The author is unknown, the shooting location is
+  not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02431), open through Wikimedia Commons, CC0;
+  the carrier is an albumen print, mounted on paper and cardboard.
+
+  Looking at the Taj Mahal from the river is one of the classic angles: the white marble spreads out on the other side of
+  the river, and the reflection and the skyline form a "frame mad'
+why_here_zh: 《Gezicht op de Taj Mahal in Agra, gezien vanaf de Y》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal (Rijksmuseum, 1850) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gezicht op de Taj Mahal in Agra, gezien ，Rijksmuseum
+- 年代/地区：1850，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gezicht op de Taj Mahal in Agra, gezien vanaf de Y — Rijksmuseum'
+- 'Date/region: 1850 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Taj_Mahal_in_Agra,_gezien_vanaf_de_Yamuna_Agra-Taj-Mahal_seen_from_river_Gumna_(titel_op_object),_RP-F-F02431.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gezicht op de Taj Mahal in Agra, gezie](https://photo19c.chenhua.net/photos/1850s/auto-bc962c78-64cb587e.jpg)
@@ -109,6 +137,6 @@ why_here_en: In the South Asia sequence, Gezicht op de Taj Mahal in Agra, gezien
 
 ## English
 
-Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from river Gum (Rijksmuseum, c. 1850) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna Agra-Taj-Mahal seen from (Rijksmuseum, 1850) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from around 1850–1900 with the Dutch title "Gezicht op de Taj Mahal in Agra, gezien vanaf de Yamuna" - the Taj Mahal viewed from the direction of the Yamuna River. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02431), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
+Looking at the Taj Mahal from the river is one of the classic angles: the white marble spreads out on the other side of the river, and the reflection and the skyline form a "frame made of water." In the mid-to-late 19th century, this photo was a common shooting spot for tourists and travel photographers; these images of India in the Rijksmuseum belong to the archives of the British Raj, and the author is anonymous - each one is a formal record of a "visit here".
+When looking at this photo, first look for the boundary between the water surface and the building: the river cuts and sews the Taj Mahal, and the reflection makes the mausoleum appear wider than it actually is. The choice of angle for a good photo often determines its subsequent fate more than the shooting technique; seeing the Taj Mahal from the river is the first step for it to become a "world landscape."

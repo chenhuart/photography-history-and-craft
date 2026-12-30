@@ -73,13 +73,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: fcfb447c117598cba6a708e72da5c8c664c42f1d79bf2fa6aa7ec7fac302d52b
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《TX-5310 大幅面打印机》，作者或署名为Dinkun Chen，年代著录为2023-02-24 10:28:12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2023 and attributed to Dinkun Chen, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-02-24 10:28:12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo taken on the morning of February 24, 2023: Canon imagePROGRAF TX-5310 large-format printer, photographed
+  by Dinkun Chen, licensed under CC BY-SA 4.0; the title of the source site is "Canon imagePROGRAF TX-5310 large-format printer".
+
+  The original note reads "output main force": the main force in the production of drawings and posters. Multi-color ink sets
+  and roll paper output are its working methods. Large-format inkjet printers are the mainstay of giclée printing: pigment
+  inks have long light resistance, and the format determines the output size; color management before printing (ICC'
+why_here_zh: 《TX-5310 大幅面打印机》（Dinkun Chen，2023-02-24 10:28:12）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023-02-24 10:28:12) adds a 彩色照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：TX-5310 大幅面打印机，Dinkun Chen
+- 年代/地区：2023-02-24 10:28:12，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jp — Dinkun Chen'
+- 'Date/region: 2023-02-24 10:28:12 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-02-24 10:28:12, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -97,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Canon imagePROGRAF TX-5310 
 
 ## English
 
-Dated around 2023 and attributed to Dinkun Chen, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Canon imagePROGRAF TX-5310 LARGE FORMAT PRINTER.jpg (Dinkun Chen, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the morning of February 24, 2023: Canon imagePROGRAF TX-5310 large-format printer, photographed by Dinkun Chen, licensed under CC BY-SA 4.0; the title of the source site is "Canon imagePROGRAF TX-5310 large-format printer".
+The original note reads "output main force": the main force in the production of drawings and posters. Multi-color ink sets and roll paper output are its working methods. Large-format inkjet printers are the mainstay of giclée printing: pigment inks have long light resistance, and the format determines the output size; color management before printing (ICC plus soft proofing) determines the consistency between the finished product and the screen - printing is not about pressing the print button, but the acceptance of the entire link.
+When looking at this machine, first look for the roll paper and ink set: the paper path of the wide roll paper and the arrangement of the multi-color ink set are how it works - color management before printing, which determines whether the finished product is consistent with the screen.
+The whole body of the machine is in engineering white and dark gray colors, and the wide body takes up the entire screen - the TX series is positioned for drawing and poster production, which can be read from the volume and structure.
+The engineering white color scheme of the wide fuselage is consistent with the production positioning of the drawings - the appearance language of the equipment is its instruction manual. When looking at the machine, read its volume first.

@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 30 July 2021
+  source_year: 2021
+  license: Public domain
+  object_name: Fires in Central Africa (MODIS 2021-08-02)
+  description: Hundreds of fires light up Central Africa as a thick blanket of smoke shrouds the sky in late July 2021. The
+    Moderate Resolution Imaging Spectroradiometer (MODIS) on board NASA’s Aqua satellite acquired this true-color image on
+    July 30. Eac
 ---
 
 ## 中文

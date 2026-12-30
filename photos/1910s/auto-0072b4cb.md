@@ -77,13 +77,41 @@ note: 一张 1911 年 7 月 24 日拍摄的纪实照片：秘鲁马丘比丘的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Agustín Lizárraga signature on Temple》，作者或署名为Hiram Bingham III，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1911 by Hiram Bingham III, Agustín Lizárraga signature on Temple belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo taken on July 24, 1911: Inside the "Temple of Three Windows" in Machu Picchu, Peru, a
+  stone tablet with grooves carved into the top, apparently used to support wooden beams. Author: Hiram Bingham, leader of
+  the Yale University expedition. Source: Wikimedia Commons, public domain. The name of the document mentions that the name
+  of Agustín Lisaraga is engraved on the stone wall inside the temple. Bingham first arrived at the site along local mountain
+  trails in the spring of 1911 and brought the news back. In July of the same year, he led a team back. The photos were taken
+  dur'
+why_here_zh: 《Agustín Lizárraga signature on Temple》（Hiram Bingham III，1911）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) adds a 纪实照片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Agustín Lizárraga signature on Temple，Hiram Bingham III
+- 年代/地区：1911，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Agustín Lizárraga signature on Temple — Hiram Bingham III'
+- 'Date/region: 1911 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1911, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Agustín Lizárraga signature on Temple](https://photo20c.chenhua.net/photos/1910s/auto-0072b4cb-bc0e1302.jpg)
@@ -92,6 +120,4 @@ why_here_en: In the transregional contexts sequence, Agustín Lizárraga signatu
 
 ## English
 
-Created around 1911 by Hiram Bingham III, Agustín Lizárraga signature on Temple belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Agustín Lizárraga signature on Temple (Hiram Bingham III, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on July 24, 1911: Inside the "Temple of Three Windows" in Machu Picchu, Peru, a stone tablet with grooves carved into the top, apparently used to support wooden beams. Author: Hiram Bingham, leader of the Yale University expedition. Source: Wikimedia Commons, public domain. The name of the document mentions that the name of Agustín Lisaraga is engraved on the stone wall inside the temple. Bingham first arrived at the site along local mountain trails in the spring of 1911 and brought the news back. In July of the same year, he led a team back. The photos were taken during this expedition; several expeditions from 1911 to 1915 were funded by Yale University and the National Geographic Society. The photos and documents together constitute the earliest archive of Machu Picchu to the world. The Three Window Temple is a stone building with three windows. The grooved stone beams are a combination of Inca masonry and wooden structures - the grooves support the wooden beams, indicating that the roof has long since disappeared, and what remains is the stone skeleton. Looking at this photo, let’s first look at the internal structure of the Three Window Temple: the three window openings, the masonry method of the stone walls, and the construction details of the grooved stone beams on the top, which are physical evidence of Inca construction craftsmanship.

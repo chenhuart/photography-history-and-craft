@@ -81,13 +81,41 @@ note: '一张约 1850 年的银版肖像，源站题名「Lorichon Daguerreotype
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的银版文献《Lorichon Daguerreotype ca. 1850》，作者或署名为Enrique Lorichón，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1850 and attributed to Enrique Lorichón, Lorichon Daguerreotype ca. 1850 uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A daguerreotype portrait circa 1850, original title "Lorichon Daguerreotype ca. 1850": author unknown, subject
+  unknown; recorded as photographer Enrique Lorichón (real name Henri Lorichon Jompy, circa 1798–1861). Source cited and cited
+  in Publio López Mondéjar, 150 Years of Photography in Spain (1999, p. 25); image is in the public domain via Wikimedia Commons.
+
+  Lorichón was one of the names in early Spanish photography in the 19th century: after photography was introduced to Spain
+  in 1839, the first photography studios soon appeared in Madrid and Barcelona, ​​and Lorichón was one of its practi'
+why_here_zh: 《Lorichon Daguerreotype ca. 1850》（Enrique Lorichón，1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) adds a 银版 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- daguerreotype
+key_facts_zh:
+- 题名/署名：Lorichon Daguerreotype ca. 1850，Enrique Lorichón
+- 年代/地区：1850，跨地域
+- 媒介/来源：银版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Lorichon Daguerreotype ca. 1850 — Enrique Lorichón'
+- 'Date/region: 1850 — 跨地域'
+- 'Medium/source: 银版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Lorichon_Daguerreotype_ca._1850.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lorichon Daguerreotype ca. 1850](https://photo19c.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg)
@@ -100,6 +128,6 @@ Lorichón 是 19 世纪西班牙早期摄影界的名字之一：摄影术 1839 
 
 ## English
 
-Dated around 1850 and attributed to Enrique Lorichón, Lorichon Daguerreotype ca. 1850 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Lorichon Daguerreotype ca. 1850 (Enrique Lorichón, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A daguerreotype portrait circa 1850, original title "Lorichon Daguerreotype ca. 1850": author unknown, subject unknown; recorded as photographer Enrique Lorichón (real name Henri Lorichon Jompy, circa 1798–1861). Source cited and cited in Publio López Mondéjar, 150 Years of Photography in Spain (1999, p. 25); image is in the public domain via Wikimedia Commons.
+Lorichón was one of the names in early Spanish photography in the 19th century: after photography was introduced to Spain in 1839, the first photography studios soon appeared in Madrid and Barcelona, ​​and Lorichón was one of its practitioners. This daguerreotype from about 1850 therefore belongs to the earliest objects in the history of Spanish photography - the daguerreotype was the only commercial process at that time. Each copper plate is a unique product, and the picture is reversed according to the angle.
+When looking at this photo, first look for the era characteristics of the daguerreotype: copper plate, glass cover, and outer casing. A daguerreotype in Spain around 1850 is already a cultural relic in the "first echelon of the history of photography". It is no longer possible to determine who the person in the picture is, but the light on the plate is real, and so is the light in the studio. The people in the photo may be ordinary, but the person who can sit in the lens of the daguerreotype was no longer unusual in Spain in 1850.

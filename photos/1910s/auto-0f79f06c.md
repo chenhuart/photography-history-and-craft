@@ -77,13 +77,40 @@ note: 一张 1912 年拍摄的纪实照片：马丘比丘营地的主帐篷与�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Hiram Bingham 1912 at Machu Picchu (cropped)》，作者或署名为Ellwood C. Erdis，年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hiram Bingham 1912 at Machu Picchu (cropped) by Ellwood C. Erdis (c. 1912) is a photographic print work in
-  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A 1912 documentary photo of the main tent at Machu Picchu camp with expedition leader Hiram Bingham taking
+  a break at the end of the working season. Written by Elwood C. Erdis, Vice-Captain of the North American Scientific Expedition.
+  Source: Wikimedia Commons, public domain. The expedition was a joint Yale-National Geographic Society expedition organized
+  by Bingham in 1912, and the photos were later included in Bingham''s own account of the expedition. Machu Picchu Camp is
+  the temporary base set up by the expedition team on the ruins, and the main tent is the center of the work. Most of these'
+why_here_zh: 《Hiram Bingham 1912 at Machu Picchu (cropped)》（Ellwood C. Erdis，1912）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912) adds a 纪实照片 sample to the 中南美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hiram Bingham 1912 at Machu Picchu (crop，Ellwood C. Erdis
+- 年代/地区：1912，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hiram Bingham 1912 at Machu Picchu (cropped) — Ellwood C. Erdis'
+- 'Date/region: 1912 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hiram_Bingham_1912_at_Machu_Picchu_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hiram Bingham 1912 at Machu Picchu (cropped)](https://photo20c.chenhua.net/photos/1910s/auto-0f79f06c-01f0188b.jpg)
@@ -92,6 +119,4 @@ why_here_en: In the transregional contexts sequence, Hiram Bingham 1912 at Machu
 
 ## English
 
-Hiram Bingham 1912 at Machu Picchu (cropped) by Ellwood C. Erdis (c. 1912) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Hiram Bingham 1912 at Machu Picchu (cropped) (Ellwood C. Erdis, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1912 documentary photo of the main tent at Machu Picchu camp with expedition leader Hiram Bingham taking a break at the end of the working season. Written by Elwood C. Erdis, Vice-Captain of the North American Scientific Expedition. Source: Wikimedia Commons, public domain. The expedition was a joint Yale-National Geographic Society expedition organized by Bingham in 1912, and the photos were later included in Bingham's own account of the expedition. Machu Picchu Camp is the temporary base set up by the expedition team on the ruins, and the main tent is the center of the work. Most of these expedition photos were silver salt prints, which were the standard recording method for scientific expeditions at that time - team members, camps, and work scenes were all systematically recorded, becoming the image basis for subsequent research and public dissemination. Looking at this photo, first look for the layout of the main tent and camp, and then look at Bingham's position and posture - that is how the expedition leader recorded at the end of the working season, and it is also part of the early image history of Machu Picchu.

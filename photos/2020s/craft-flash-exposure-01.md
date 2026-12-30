@@ -72,14 +72,41 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 229d4b37f1b2d07e5daa873c0c3fa5bc72d9c4396dac8b8d9a98fb319c9daecf
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《外场闪光摄影训练》，作者或署名为U.S. Army Reserve photo by Spc. William ，年代著录为Taken on 26 September
   2023。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2023 by U.S. Army Reserve photo by Spc. William Kuang, Germany Squad 343rd MPAD practices
-  Flash Photography (8053054).jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can
-  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为Taken on 26 September 2023，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve
-  photo by Spc. William , 2023) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo taken on September 26, 2023: German Army Reserve Photographers practice field flash, photographed
+  by SpC. William Kuang, public domain; the source title is "Germany 343rd MPAD Team Practice Flash Photography".
+
+  The original note reads "flash exposure relies on measurement rather than estimation": the relative positions of the lamp
+  head, trigger and subject determine the success or failure of flash exposure, and the shutter only controls ambient light.
+  Flash exposure depends not on estimation but on measurement: the incident flash meter reads the amount of flash received
+  by the subject,'
+why_here_zh: 《外场闪光摄影训练》（U.S. Army Reserve photo by S，Taken on 26 September 2023）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve photo by Spc. Wil, Taken
+  on 26 September 2023) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：外场闪光摄影训练，U.S. Army Reserve photo by Spc
+- 年代/地区：Taken on 26 September 2023，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Germany Squad 343rd MPAD practices Flash Photograp — U.S. Army Reserve photo by Spc. Wil'
+- 'Date/region: Taken on 26 September 2023 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Germany_Squad_343rd_MPAD_practices_Flash_Photography_(8053054).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated Taken on 26 September 2023, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +122,7 @@ why_here_en: In the Europe sequence, Germany Squad 343rd MPAD practices Flash Ph
 
 ## English
 
-Created around 2023 by U.S. Army Reserve photo by Spc. William Kuang, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Germany Squad 343rd MPAD practices Flash Photography (8053054).jpg (U.S. Army Reserve photo by Spc. William , 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on September 26, 2023: German Army Reserve Photographers practice field flash, photographed by SpC. William Kuang, public domain; the source title is "Germany 343rd MPAD Team Practice Flash Photography".
+The original note reads "flash exposure relies on measurement rather than estimation": the relative positions of the lamp head, trigger and subject determine the success or failure of flash exposure, and the shutter only controls ambient light. Flash exposure depends not on estimation but on measurement: the incident flash meter reads the amount of flash received by the subject, regardless of distance and accessories. The core of field training and studio lighting are the same thing - making the amount of light controllable and reproducible.
+The core of field training and studio lighting are the same thing - making the amount of light controllable and reproducible; the relative positions of the lamp head, trigger and subject determine the success or failure of the flash exposure, and the shutter only controls the ambient light.
+Looking at this training photo, first look for the positional relationship: the relative positions of the lamp head, subject, and camera - the success or failure of flash exposure is written in the coordination of position and measurement.

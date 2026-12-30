@@ -83,12 +83,42 @@ note: '一张 1900 年前的影像记录：题为「Краузе Николай 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Краузе Николай Иеронимович !》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Краузе Николай Иеронимович ! (the attributed maker, c. 1900) is a photographic print work from Central Asia,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Краузе Николай Иеронимович ! (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image record from before 1900: the photo titled "Краузе Николай Иеронимович" - Nikolai Hieronimovich Krause.
+  The author of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description has only
+  one sentence: Из личной коллекции фотографий (from a private photo collection), and indicates that the date is earlier than
+  1900.
+
+  This photo belongs to a personal collection of portrait photos: the name given in the title shows that this is a portrait
+  of a person, and Krause’s surname and given name show his German background (Krause is a German surname). In Centra'
+why_here_zh: 《Краузе Николай Иеронимович !》（作者不详（源站未著录），1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Краузе Николай Иеронимович ! (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中亚 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Краузе Николай Иеронимович !，作者不详（源站未著录）
+- 年代/地区：1900，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Краузе Николай Иеронимович ! — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%83%D0%B7%D0%B5_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%98%D0%B5%D1%80%D0%BE%D0%BD%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87_!.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Краузе Николай Иеронимович !](https://photo20c.chenhua.net/photos/1900s/auto-eec891e0-b02c0030.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the Central Asia sequence, Краузе Николай Иеро�
 
 ## English
 
-Краузе Николай Иеронимович ! (the attributed maker, c. 1900) is a photographic print work from Central Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Central Asia sequence, Краузе Николай Иеронимович ! (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image record from before 1900: the photo titled "Краузе Николай Иеронимович" - Nikolai Hieronimovich Krause. The author of the record is unknown, sourced from Wikimedia Commons, public domain; the source site description has only one sentence: Из личной коллекции фотографий (from a private photo collection), and indicates that the date is earlier than 1900.
+This photo belongs to a personal collection of portrait photos: the name given in the title shows that this is a portrait of a person, and Krause’s surname and given name show his German background (Krause is a German surname). In Central Asia and Russia during the Tsarist Russia, the German community was one of the common diverse ethnic groups. There is very little information recorded on the source site - no photographer, no location; the main text is based on the title and collection source, and does not fictionalize the identity of the characters or the details of the pictures. When looking at this photo, first pay attention to the shape of the portrait: most private portraits at the turn of the century were busts or half-lengths with simple backgrounds.
+Before 1900, portrait photography came of age in Russia; this photo circulated in private collections and is now in the public domain.
+When looking at this photo, first look for the posture and clothing of the portrait: all the information other than the name is in the picture; then think about the source of the collection - a photo from a private collection is itself a physical object of family memory.

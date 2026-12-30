@@ -83,13 +83,42 @@ note: '一张约 1900 年的纪实照片：第比利斯（Tiflis，今格鲁吉�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Bazar of Tiflis - A 'lavash' bakery (de Baye)》，作者或署名为Joseph de Baye，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Bazar of Tiflis - A ''lavash'' bakery (de Baye) by Joseph de Baye (c. 1900) is a photographic print work
-  in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from about 1900: a lavash (a kind of bread baked against the wall) bakery in the market
+  of Tiflis (now Tbilisi, Georgia). Record by Joseph Berthelot, Baron de Baye (1853–1931), French officer and explorer; image
+  published in his book Tiflis: Souvenirs d’une mission, Revue de Géographie, 1900 8-10 Month number, stored in the Russian
+  State Library, made available via Wikimedia Commons, in the public domain.
+
+  de Baye''s Tbilisi was the hub of Tsarist Russia''s Caucasus governorate, and his images carry the dual perspectives of
+  mission and geographical investigation: markets, stre'
+why_here_zh: 《Bazar of Tiflis - A 'lavash' bakery (de Baye)》（Joseph de Baye，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bazar of Tiflis - A 'lavash' bakery (de ，Joseph de Baye
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bazar of Tiflis - A ''lavash'' bakery (de Baye) — Joseph de Baye'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bazar_of_Tiflis_-_A_%27lavash%27_bakery_(de_Baye).JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bazar of Tiflis - A 'lavash' bakery (de Baye)](https://photo20c.chenhua.net/photos/1900s/auto-20a84c8b-ad2f73f9.jpg)
@@ -102,6 +131,6 @@ de Baye 的第比利斯是沙俄高加索督抚区的枢纽，他的影像带着
 
 ## English
 
-Bazar of Tiflis - A 'lavash' bakery (de Baye) by Joseph de Baye (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, Bazar of Tiflis - A 'lavash' bakery (de Baye) (Joseph de Baye, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1900: a lavash (a kind of bread baked against the wall) bakery in the market of Tiflis (now Tbilisi, Georgia). Record by Joseph Berthelot, Baron de Baye (1853–1931), French officer and explorer; image published in his book Tiflis: Souvenirs d’une mission, Revue de Géographie, 1900 8-10 Month number, stored in the Russian State Library, made available via Wikimedia Commons, in the public domain.
+de Baye's Tbilisi was the hub of Tsarist Russia's Caucasus governorate, and his images carry the dual perspectives of mission and geographical investigation: markets, streets, and craftsmen are all "observed imperial borders." Lavash is a daily staple food in the Caucasus and West Asia, and ovens and pancakes are visual symbols of local food; this photo records an everyday food as an entry in a "local chronicle".
+When looking at this photo, we first look at the shape of the oven and the method of pasting the pancakes - lavash is baked on the wall of the oven; then look at the simplicity of the shop floor and the flow of people: a market pancake shop is the bottom of the city's food chain and the most stable link.

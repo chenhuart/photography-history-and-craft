@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 3 June 2021
+  source_year: 2021
+  license: Public domain
+  object_name: Dust off Nambia and South Africa (MODIS 2021-06-05)
+  description: Plumes of orange dust blew off the coast of southwestern Africa in early June 2021. The Moderate Resolution
+    Imaging Spectroradiometer (MODIS) on NASA’s Terra satellite acquired this true-color image on June 3. Two large parallel
+    plumes stre
 ---
 
 ## 中文

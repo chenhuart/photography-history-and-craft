@@ -144,6 +144,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Photographer unknown Production: Muir & Moodie studio (photography studio), Burton Brothers studio (photography
+    studio)'
+  date_original: '1880-01-01'
+  source_year: 1880
+  license: Public domain
+  object_name: Rimutaka Incline 1143450
+  description: Fell railway between Featherston and Cross Creek New Zealand
 ---
 
 ## 中文

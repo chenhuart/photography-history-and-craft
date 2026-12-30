@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 00100f612637f221c902d9446a4808f58911e2f1e96bcb64bcef9301163d4577
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《Hartblei TS-PC 移轴镜头》，作者或署名为Opiumus，年代著录为2015-05-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2015 by Opiumus, Hartblei .jpg belongs to the visual tradition of Europe and is rendered in
-  photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2015-05-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Hartblei .jpg (Opiumus, 2015) serves as a photographic print example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of lens equipment taken on May 18, 2015: Hartblei 80mm f/2.8 TS-PC Super-Rotator tilt-shift lens,
+  signed by Opiumus, licensed under CC BY-SA 4.0; the title of the source site is "Hartblei".
+
+  The original note reads "rotatable tilt-shift": This lens can rotate in the tilt/shift direction - the tilt and shift of
+  a conventional tilt-shift lens can only move along a fixed axis. The Super-Rotator makes the entire front group rotatable,
+  so that it is no longer tied horizontally and vertically when composing the picture. The division of labor of a tilt-shift
+  lens remains unchanged: shift contr'
+why_here_zh: 《Hartblei TS-PC 移轴镜头》（Opiumus，2015-05-18）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hartblei .jpg (Opiumus, 2015-05-18) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hartblei TS-PC 移轴镜头，Opiumus
+- 年代/地区：2015-05-18，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hartblei .jpg — Opiumus'
+- 'Date/region: 2015-05-18 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hartblei_.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2015-05-18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +121,7 @@ why_here_en: In the Europe sequence, Hartblei .jpg (Opiumus, 2015) serves as a p
 
 ## English
 
-Created around 2015 by Opiumus, Hartblei .jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Hartblei .jpg (Opiumus, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of lens equipment taken on May 18, 2015: Hartblei 80mm f/2.8 TS-PC Super-Rotator tilt-shift lens, signed by Opiumus, licensed under CC BY-SA 4.0; the title of the source site is "Hartblei".
+The original note reads "rotatable tilt-shift": This lens can rotate in the tilt/shift direction - the tilt and shift of a conventional tilt-shift lens can only move along a fixed axis. The Super-Rotator makes the entire front group rotatable, so that it is no longer tied horizontally and vertically when composing the picture. The division of labor of a tilt-shift lens remains unchanged: shift controls perspective (vertical lines do not converge), tilt controls focal plane (selective clarity) - upward shift is used for architectural photography to straighten vertical lines, tilt is used for macro photography to achieve Sham's law depth of field, and tilt-shift is an optical playground on the back of the camera. Hartblei is an old German factory. The Super-Rotator series is famous for its rotating front groups, and this 80mm f/2.8 is the representative model.
+When looking at this lens, first look for the rotating ring: the rotatable structure of the front group is the source of its name - the direction can be rotated, and the usage of the axis shift is complete.
+The structure of the mirror body and rotating ring is clearly identifiable in the picture - the mechanical design of the rotatable front group is directly recorded, and the origin of the name Super-Rotator is clear at a glance.

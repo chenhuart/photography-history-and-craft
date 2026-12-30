@@ -83,14 +83,42 @@ note: '一张 1900 年的纪实照片：1900 年巴黎世界博览会的业余�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu》，作者或署名为Anonyme，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230 (Anonyme, c. 1900)
-  is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu (Anonyme,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo from 1900: a frame from an amateur photography album of the 1900 Paris World''s Fair,
+  dedicated to Morocco. Record signed by Anonyme, collected by the Museum of Paris, France, No. 20230901200835, silver salt
+  print (gélatino-bromure d’argent) on paper, CC0 open.
+
+  The source station records explain the form: Album photographique, taken in 1900, at a location related to the World Expo.
+  Amateur photography at the World Expo is early evidence of the history of mass tourism: ordinary tourists used cameras to
+  record exhibits and buildings, and these images, together with the works o'
+why_here_zh: 《Album photographique amateur de l'Exposition Unive》（Anonyme，1900）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Album photographique amateur de l'Exposition Universelle de 1900 Maroc (Anonyme, 1900) adds a 纪实照片 sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Album photographique amateur de l'Exposi，Anonyme
+- 年代/地区：1900，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Album photographique amateur de l''Exposition Unive — Anonyme'
+- 'Date/region: 1900 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Album_photographique_amateur_de_l%27Exposition_Universelle_de_1900_Maroc,_Paris_Mus%C3%A9es_20230901200835.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Album photographique amateur de l'Expo](https://photo20c.chenhua.net/photos/1900s/auto-b9004b4c-606b8b21.jpg)
@@ -101,6 +129,5 @@ why_here_en: In the Europe sequence, Album photographique amateur de l'Expositio
 
 ## English
 
-Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Musées 20230 (Anonyme, c. 1900) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Album photographique amateur de l'Exposition Universelle de 1900 Maroc, Paris Mu (Anonyme, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: a frame from an amateur photography album of the 1900 Paris World's Fair, dedicated to Morocco. Record signed by Anonyme, collected by the Museum of Paris, France, No. 20230901200835, silver salt print (gélatino-bromure d’argent) on paper, CC0 open.
+The source station records explain the form: Album photographique, taken in 1900, at a location related to the World Expo. Amateur photography at the World Expo is early evidence of the history of mass tourism: ordinary tourists used cameras to record exhibits and buildings, and these images, together with the works of professional photographers, constitute the visual archive of the World Expo. When looking at this photo, first pay attention to the composition and clarity of the picture - the rawness of amateur photography is itself a characteristic of the times; then think about the Moroccan pavilion or the presentation of Moroccan elements in the World Expo. Amateur photography albums were a common form of souvenir during the 1900 World's Fair: visitors took dozens of photos between the venues, packed them back and took them back or mailed them. This batch of photo albums records the audience’s perspective at the World Expo—what they saw and how they took photos.

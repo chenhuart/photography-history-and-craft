@@ -75,12 +75,42 @@ note: '一张 1868 年的北美纪实照片：犹他州东洪堡山脉的风景�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《East Humboldt Mountains, Utah》，作者或署名为Timothy H. O'Sullivan，年代著录为1868。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: East Humboldt Mountains, Utah (Timothy H. O'Sullivan, c. 1868) is a photographic print work from North America,
-  placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1868，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1868 documentary photograph of North America: a view of Utah''s Eastern Humboldt Mountains. Attributed
+  to American photographer Timothy H. O Sullivan (1840–1882), now in the collection of the Cleveland Museum of Art (No. 1992.238),
+  open under CC0.
+
+  O''Sullivan was the chief photographer of the Western Geological Expedition: from 1867 to 1874, he entered the Western Territory
+  with Jinley and other expedition teams, photographed mountains, canyons and landforms with a large plate camera, leaving
+  the first systematic images for government reports. When Utah was territorial in 1868, photography wa'
+why_here_zh: 《East Humboldt Mountains, Utah》（Timothy H. O'Sullivan，1868）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：East Humboldt Mountains, Utah，Timothy H. O'Sullivan
+- 年代/地区：1868，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: East Humboldt Mountains, Utah — Timothy H. O''Sullivan'
+- 'Date/region: 1868 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.238
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1868, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1868，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![East Humboldt Mountains, Utah](https://photo19c.chenhua.net/photos/1860s/cle-e045b1b9-dac29f3e.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the North America sequence, East Humboldt Mountains, Utah (Timot
 
 ## English
 
-East Humboldt Mountains, Utah (Timothy H. O'Sullivan, c. 1868) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, East Humboldt Mountains, Utah (Timothy H. O'Sullivan, 1868) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1868 documentary photograph of North America: a view of Utah's Eastern Humboldt Mountains. Attributed to American photographer Timothy H. O Sullivan (1840–1882), now in the collection of the Cleveland Museum of Art (No. 1992.238), open under CC0.
+O'Sullivan was the chief photographer of the Western Geological Expedition: from 1867 to 1874, he entered the Western Territory with Jinley and other expedition teams, photographed mountains, canyons and landforms with a large plate camera, leaving the first systematic images for government reports. When Utah was territorial in 1868, photography was part of the survey—photographs served both to record and to persuade: to allow eastern readers to see the bulk of the west. The wet plate collodion process requires on-site plate making and on-site exposure. The technical difficulty of mountain photography is much higher than that in a studio - both tablets and negatives must be protected from freezing, and the cost of taking a photo is much higher than today.
+When looking at this photo, first look at the layers of the mountain: rocks in the close-up, ridges in the mid-range, and haze in the distance. The value of geological photos lies in converting "deep" into "far." Then look at whether there are people in the picture. The proportion of people is the scale of the landscape.

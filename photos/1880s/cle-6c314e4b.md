@@ -76,14 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto》，作者或署名为Raja
   Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1882 and attributed to Raja Deen Dayal, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli
-  Khan family, Rewa (recto, bottom) uses photographic print to address selected themes imagery in the visual culture of transregional
-  contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family,
-  Rewa (recto (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A multi-frame photograph circa 1882-1887: Ramkishore Singh of Rewa (top front) and Mowhri Rahman Alli Khan
+  family (bottom). Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No.
+  2023.121.2), open to CC0.
+
+  On the front of the same page are images of two different clients of Rewa - personal portraits and family photos are juxtaposed,
+  visually showing the studio''s clientele in the rural towns: there are both single frame orders and entire family files.
+  When looking at this photo, first compare the pomp and circumstance of the two frames: the backgr'
+why_here_zh: 《Ramkishore Singh, Rewa (recto, top); Mowhri Rahman》（Raja Deen Dayal，c. 1882–87）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
+  sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Ramkishore Singh, Rewa (recto, top); Mow，Raja Deen Dayal
+- 年代/地区：c. 1882–87，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Ramkishore Singh, Rewa (recto, top); Mowhri Rahman — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.2
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, R](https://photo19c.chenhua.net/photos/1880s/cle-6c314e4b-6bd64484.jpg)
@@ -94,6 +122,5 @@ why_here_en: In the transregional contexts sequence, Ramkishore Singh, Rewa (rec
 
 ## English
 
-Dated around 1882 and attributed to Raja Deen Dayal, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto, bottom) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Ramkishore Singh, Rewa (recto, top); Mowhri Rahman Alli Khan family, Rewa (recto (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photograph circa 1882-1887: Ramkishore Singh of Rewa (top front) and Mowhri Rahman Alli Khan family (bottom). Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.2), open to CC0.
+On the front of the same page are images of two different clients of Rewa - personal portraits and family photos are juxtaposed, visually showing the studio's clientele in the rural towns: there are both single frame orders and entire family files. When looking at this photo, first compare the pomp and circumstance of the two frames: the background of the single portrait is simpler, while the family photo uses more seats and props. The budget and the number of people determine the specifications of the image. This rule was generally applicable in studios in the 19th century. The coexistence of images of different communities on the same page also makes this album an intuitive specimen of the social structure of the feudal state. On one page is the social structure of the town - moments of different communities sharing the same frame, casually noted by the studio. The social structure of the town is spelled out on one page - and the meaning of the spelling is all there.

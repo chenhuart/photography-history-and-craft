@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 1f193bf5cce376a8b640cc37e937175b540d6710e8a344f77dea4904da18de4e
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影室闪光灯头》，作者或署名为Dmitry Makeev，年代著录为2019-02-12 18:47:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2019 by Dmitry Makeev, Digital studio flash. Energy 600 j.jpg belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-02-12 18:47:53，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Digital studio flash. Energy 600 j.jpg (Dmitry Makeev, 2019) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of the front of a studio flash head taken on the evening of February 12, 2019, photographed by Dmitry
+  Makeev, licensed under CC BY-SA 4.0; the title of the source site records "600J" - the energy level of this flash head.
+
+  The original note reads "the typical appearance of a studio strobe body": a large control panel and modeling light switch
+  are the typical form of a studio strobe body. Studio flash relies on instantaneous discharge to solidify movement: a bare
+  lamp with a standard cover is the most basic form, and a modeling lamp allows you to see the light effect in advance - the
+  col'
+why_here_zh: 《影室闪光灯头》（Dmitry Makeev，2019-02-12 18:47:53）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Digital studio flash. Energy 600 j.jpg (Dmitry Makeev, 2019-02-12 18:47:53) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：影室闪光灯头，Dmitry Makeev
+- 年代/地区：2019-02-12 18:47:53，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Digital studio flash. Energy 600 j.jpg — Dmitry Makeev'
+- 'Date/region: 2019-02-12 18:47:53 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Digital_studio_flash._Energy_600_j.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-02-12 18:47:53, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Digital studio flash. Energ
 
 ## English
 
-Created around 2019 by Dmitry Makeev, Digital studio flash. Energy 600 j.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Digital studio flash. Energy 600 j.jpg (Dmitry Makeev, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the front of a studio flash head taken on the evening of February 12, 2019, photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site records "600J" - the energy level of this flash head.
+The original note reads "the typical appearance of a studio strobe body": a large control panel and modeling light switch are the typical form of a studio strobe body. Studio flash relies on instantaneous discharge to solidify movement: a bare lamp with a standard cover is the most basic form, and a modeling lamp allows you to see the light effect in advance - the color temperature of the flash is stable and the brightness is controllable, making it the standard light source in the studio. The output gear and modeling light switch on the control panel are the entire operating interface of this light.
+When looking at this lamp head, first identify the panel: energy level, modeling light switch, and interface position - the energy of 600J is written in the source station record, and the scale on the panel is its output range.
+The control panel and modeling light switch layout on the front of the lamp head are clearly identifiable - the studio flash operation interface is directly recorded, and the relationship between the output gear and the switch position is clear at a glance.

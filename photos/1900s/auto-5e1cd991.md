@@ -88,14 +88,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Northampton General Hospital, Grafton Ward, Men's Surgical》，作者或署名为National Library
   of Medicine，年代著录为1905。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Northampton General Hospital, Grafton Ward, Men''s Surgical by National Library of Medicine (c. 1905) is
-  a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1905，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Northampton General Hospital, Grafton Ward, Men's Surgical (National
-  Library of Medicine, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A black and white documentary photograph of the Men''s Surgical Ward, Grafton Ward, Northampton General Hospital,
+  circa 1900-1910, from the U.S. National Library of Medicine''s Image Collection for the History of Medicine (IHM), from
+  the collection of Michael Zwerdling, published in the United Kingdom, publisher unknown, source statement "no known reproduction
+  restrictions."
+
+  The ward records of British general hospitals at the turn of the century are first-hand materials for the social history
+  of medicine: wards are divided by gender and department (this one is the "male surgery"). The beds, nur'
+why_here_zh: 《Northampton General Hospital, Grafton Ward, Men's 》（National Library of Medicine，1905）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Northampton General Hospital, Grafton Ward, Men's Surgical (National Library of Medicine, 1905) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Northampton General Hospital, Grafton Wa，National Library of Medicine
+- 年代/地区：1905，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Northampton General Hospital, Grafton Ward, Men''s  — National Library of Medicine'
+- 'Date/region: 1905 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Northampton_General_Hospital,_Grafton_Ward,_Men%27s_Surgical.jpg
+- title: License / rights reference
+  url: https://www.flickr.com/commons/usage/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1905, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Northampton General Hospital, Grafton Ward, Men's Surgical](https://photo20c.chenhua.net/photos/1900s/auto-5e1cd991-d41d8434.jpg)
@@ -108,6 +134,6 @@ why_here_en: In the transregional contexts sequence, Northampton General Hospita
 
 ## English
 
-Northampton General Hospital, Grafton Ward, Men's Surgical by National Library of Medicine (c. 1905) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Northampton General Hospital, Grafton Ward, Men's Surgical (National Library of Medicine, 1905) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph of the Men's Surgical Ward, Grafton Ward, Northampton General Hospital, circa 1900-1910, from the U.S. National Library of Medicine's Image Collection for the History of Medicine (IHM), from the collection of Michael Zwerdling, published in the United Kingdom, publisher unknown, source statement "no known reproduction restrictions."
+The ward records of British general hospitals at the turn of the century are first-hand materials for the social history of medicine: wards are divided by gender and department (this one is the "male surgery"). The beds, nursing stations and windows constitute the standard configuration of the ward; the images of nurses and patients appear in the picture, and the order of the ward is the visualization of the medical order. The IHM collection classifies this type of photos into the category of "hospital buildings, nurses, wards" and is a commonly used archive for medical history research - ward photography became popular with the reform of hospital architecture at the end of the 19th century, recording spatial evidence of "scientific medicine". Photo available via Wikimedia Commons.
+When looking at this photo, first look for the spacing between hospital beds and windows: the arrangement of wards at the turn of the century was not about aesthetics, but the hygienic concepts of ventilation and lighting - the medicine of that era was written in the space.

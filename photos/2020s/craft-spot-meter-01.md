@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b49888dd615b3e10ff71e5d3085c8067a9a55bf6d37da72b7fc27d6b4d36b95c
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《Gossen Sixtar 入射式测光表》，作者或署名为Raimond Spekking，年代著录为2020-01-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2020 and attributed to Raimond Spekking, Gossen Sixtar-7593.jpg uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2020-01-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gossen Sixtar-7593.jpg (Raimond Spekking, 2020) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a light meter taken on January 23, 2020: Gossen Sixtar light meter, photographed by Raimond Spekking,
+  licensed under CC BY-SA 4.0; the source site number contains "Sixtar-7593".
+
+  The original note reads "all-purpose form": a classic model from the 1960s, with an incident light mask and a reflective
+  metering window on the watch body. Spot metering allows you to read a small area of ​​the screen: 1% or 5% of the spot metering
+  area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light
+  mask and reflective metering window c'
+why_here_zh: 《Gossen Sixtar 入射式测光表》（Raimond Spekking，2020-01-23）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gossen Sixtar-7593.jpg (Raimond Spekking, 2020-01-23) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gossen Sixtar 入射式测光表，Raimond Spekking
+- 年代/地区：2020-01-23，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gossen Sixtar-7593.jpg — Raimond Spekking'
+- 'Date/region: 2020-01-23 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gossen_Sixtar-7593.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Gossen Sixtar-7593.jpg (Rai
 
 ## English
 
-Dated around 2020 and attributed to Raimond Spekking, Gossen Sixtar-7593.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Gossen Sixtar-7593.jpg (Raimond Spekking, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a light meter taken on January 23, 2020: Gossen Sixtar light meter, photographed by Raimond Spekking, licensed under CC BY-SA 4.0; the source site number contains "Sixtar-7593".
+The original note reads "all-purpose form": a classic model from the 1960s, with an incident light mask and a reflective metering window on the watch body. Spot metering allows you to read a small area of ​​the screen: 1% or 5% of the spot metering area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light mask and reflective metering window coexisting is the all-round form of the light meter - one meter can read "falling light" and "bounced light" at the same time.
+Determine which spot you want to read first in spot testing: 1% spot testing on faces, 5% spot testing on scenes - the accuracy of spot testing comes from how small you make the aperture. The coexistence of the incident cover and the reflective window is its omnipotence: the white dome reads the incident, the window reads the reflection, and one watch covers both readings - Sixtar, as a classic model in the 1960s, is the representative of this all-round form.
+The incident cover and reflective window of the watch body coexist and are clearly visible in the picture - a watch has an all-round form covering two reading methods, which can be directly confirmed from the equipment photo.

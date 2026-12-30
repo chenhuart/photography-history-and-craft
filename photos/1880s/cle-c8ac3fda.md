@@ -72,13 +72,42 @@ note: '一张约 1887 年的照片「Hong Lim Green, Singapore」：新加坡（
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Hong Lim Green, Singapore》，作者或署名为London Stereoscopic and Photographic Com，年代著录为c. 1887。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Hong Lim Green, Singapore by London Stereoscopic and Photographic Company (c. 1887) is a photographic print
-  work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为c. 1887，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Hong Lim Green, Singapore (London Stereoscopic and Photographic Com, 1887) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of Hong Lim Green, Singapore, circa 1887: a view of Telok Ayer (Hong Lim) green space in Singapore.
+  Attribution to London Stereoscopic and Photographic Company (active 1854–1922), Cleveland Museum of Art (No. 2022.340),
+  open to CC0.
+
+  In the late 19th century, Singapore was a trading hub for the Straits Settlements. The London Stereoscopic Company was the
+  largest publisher of stereoscopic photographs in the world at the time. It distributed landscape photos around the world
+  in the form of slides, visualizing "corners of the empire" and selling them in bulk to British families. This green'
+why_here_zh: 《Hong Lim Green, Singapore》（London Stereoscopic and Phot，c. 1887）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hong Lim Green, Singapore (London Stereoscopic and Photographi, c. 1887) adds a 纪实照片 sample to the 东南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hong Lim Green, Singapore，London Stereoscopic and Photog
+- 年代/地区：c. 1887，东南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Hong Lim Green, Singapore — London Stereoscopic and Photographi'
+- 'Date/region: c. 1887 — 东南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.340
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated c. 1887, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为c. 1887，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hong Lim Green, Singapore](https://photo19c.chenhua.net/photos/1880s/cle-c8ac3fda-ed6b07b3.jpg)
@@ -89,6 +118,5 @@ why_here_en: In the Southeast Asia sequence, Hong Lim Green, Singapore (London S
 
 ## English
 
-Hong Lim Green, Singapore by London Stereoscopic and Photographic Company (c. 1887) is a photographic print work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Southeast Asia sequence, Hong Lim Green, Singapore (London Stereoscopic and Photographic Com, 1887) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of Hong Lim Green, Singapore, circa 1887: a view of Telok Ayer (Hong Lim) green space in Singapore. Attribution to London Stereoscopic and Photographic Company (active 1854–1922), Cleveland Museum of Art (No. 2022.340), open to CC0.
+In the late 19th century, Singapore was a trading hub for the Straits Settlements. The London Stereoscopic Company was the largest publisher of stereoscopic photographs in the world at the time. It distributed landscape photos around the world in the form of slides, visualizing "corners of the empire" and selling them in bulk to British families. This green space image was the product of this publishing project. Looking at this photo, first look for the boundary between the green space and the surrounding buildings: the sense of planning of the colonial city is most obvious in the green space image - whose park belongs to whose park, the ownership of urban space is written in the layout; the green space is the living room of the empire, and the layout of the living room is never naturally formed. Green spaces are the living rooms of empires, and the layout of a living room is never natural—a sense of planning is belonging. Visualizing corners of the empire is the core business of the stereoscopic photo publishing project.

@@ -75,12 +75,42 @@ note: '一张约 1852 年的照片，源站题名「Doorway to Sèvres Factory�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Doorway to Sèvres Factory》，作者或署名为Louis-Rémy Robert，年代著录为c. 1852。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Doorway to Sèvres Factory (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1852，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Doorway to Sèvres Factory (Louis-Rémy Robert, 1852) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from around 1852, titled "Doorway to Sèvres Factory" - the entrance to the Sèvres porcelain
+  factory. Record signed Louis-Rémy Robert (French, 1811–1882), a photographer and lithographer in Paris who photographed
+  works of art for the Louvre and museums. Now in the collection of the Cleveland Museum of Art (No. 1991.37), open to CC0.
+
+  Sèvres is the French national porcelain factory. It was affiliated to the royal family and the government in the mid-19th
+  century and is a symbol of "national craftsmanship". Robert photographs artworks and workshop records for museums and public
+  instit'
+why_here_zh: 《Doorway to Sèvres Factory》（Louis-Rémy Robert，c. 1852）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Doorway to Sèvres Factory (Louis-Rémy Robert, c. 1852) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Doorway to Sèvres Factory，Louis-Rémy Robert
+- 年代/地区：c. 1852，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Doorway to Sèvres Factory — Louis-Rémy Robert'
+- 'Date/region: c. 1852 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1991.37
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1852, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1852，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Doorway to Sèvres Factory](https://photo19c.chenhua.net/photos/1850s/cle-50b4e27a-777b4e64.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Doorway to Sèvres Factory 
 
 ## English
 
-Doorway to Sèvres Factory (Louis-Rémy Robert, c. 1852) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Doorway to Sèvres Factory (Louis-Rémy Robert, 1852) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from around 1852, titled "Doorway to Sèvres Factory" - the entrance to the Sèvres porcelain factory. Record signed Louis-Rémy Robert (French, 1811–1882), a photographer and lithographer in Paris who photographed works of art for the Louvre and museums. Now in the collection of the Cleveland Museum of Art (No. 1991.37), open to CC0.
+Sèvres is the French national porcelain factory. It was affiliated to the royal family and the government in the mid-19th century and is a symbol of "national craftsmanship". Robert photographs artworks and workshop records for museums and public institutions. This photo of the factory entrance belongs to the "Industrial and Craft Archives": the doorway is the face of the workshop, and the photo turns the place of production into an object to be viewed. The photos are documentary photos, and the specific printing process is not documented on the source site.
+When looking at this photo, first look for the lintel and the logo of the workshop: the main entrance of a porcelain factory was photographed as a "building" - in the 1852 photo, industrial buildings also began to have their own portraits; this entrance photo is therefore one of the earliest images of the Sèvres factory, with a threshold separating the workshop inside from the world outside.

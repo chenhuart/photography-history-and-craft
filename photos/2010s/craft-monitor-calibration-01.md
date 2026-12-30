@@ -73,12 +73,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d79a16a5c8a0b87ea6b803db2ca8cf6fb08520e848ee9ca776b959e0ef2323e2
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《ColorHug2 校色仪》，作者或署名为MathieuMD，年代著录为2017-05-27 14:51。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: ColorHug2 - 03.jpg (MathieuMD, c. 2017) is a photographic print work from transregional contexts, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2017-05-27 14:51，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, ColorHug2 - 03.jpg (MathieuMD, 2017) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of the color calibration device taken on May 27, 2017: Actual photo of the ColorHug2 open source
+  color calibration device, photographed by MathieuMD, licensed under CC BY-SA 4.0; the title of the source site is "ColorHug2".
+
+  The reading of the original note is "the first step in color management": hang it on the screen to measure the color deviation
+  of the display, and then generate an ICC profile for correction. If the screen is not calibrated, the colors you see are
+  not the colors in the file - the first step in color management is always to calibrate the monitor; let the monitor "lie'
+why_here_zh: 《ColorHug2 校色仪》（MathieuMD，2017-05-27 14:51）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: ColorHug2 - 03.jpg (MathieuMD, 2017-05-27 14:51) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ColorHug2 校色仪，MathieuMD
+- 年代/地区：2017-05-27 14:51，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: ColorHug2 - 03.jpg — MathieuMD'
+- 'Date/region: 2017-05-27 14:51 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:ColorHug2_-_03.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-27 14:51, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, ColorHug2 - 03.jpg (Mathieu
 
 ## English
 
-ColorHug2 - 03.jpg (MathieuMD, c. 2017) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, ColorHug2 - 03.jpg (MathieuMD, 2017) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the color calibration device taken on May 27, 2017: Actual photo of the ColorHug2 open source color calibration device, photographed by MathieuMD, licensed under CC BY-SA 4.0; the title of the source site is "ColorHug2".
+The reading of the original note is "the first step in color management": hang it on the screen to measure the color deviation of the display, and then generate an ICC profile for correction. If the screen is not calibrated, the colors you see are not the colors in the file - the first step in color management is always to calibrate the monitor; let the monitor "lie the least" so that every subsequent step has a basis. ColorHug2 is an open source hardware color calibration instrument that can be used with open source software to generate monitor profiles.
+The color calibrator hanging on the screen and working is the most daily scene of color management.
+Looking at this photo, first look for the fitting position between the colorimeter and the screen - it measures screen luminescence, not ambient light; the generated ICC profile is the translator between the monitor and the file.
+The working status of the colorimeter adsorbed on the screen is directly recorded - the relationship between the equipment and the screen is clear at a glance, which is the most daily on-site evidence of color management.

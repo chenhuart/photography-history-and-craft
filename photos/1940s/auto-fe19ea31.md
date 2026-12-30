@@ -83,13 +83,42 @@ note: '一张 1945 年 7 月 16 日的柏林纪实照片：英国首相丘吉尔
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Prime Minister Tours Ruins of Berlin BU8953》，作者或署名为No 5 Army Film & Photographic Unit，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1945 and attributed to No 5 Army Film & Photographic Unit, Prime Minister Tours Ruins of Berlin
-  BU8953 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic Unit, 1945)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of Berlin on July 16, 1945: British Prime Minister Churchill and his entourage tour the
+  ruins of Hitler''s Chancellery. Recorded by the British Army''s 5th Army Film and Photography Unit. Image belongs to the
+  Imperial War Museum Collection (No. BU 8953) and is in the public domain via Wikimedia Commons.
+
+  During the Potsdam Conference in July 1945, Churchill visited the ruins of the Nazi power center in Berlin; the accompanying
+  army photography team took a series of photos of "The Prime Minister''s Inspection of the Ruins". The ruins of the Chancellery
+  are the most visual eviden'
+why_here_zh: 《Prime Minister Tours Ruins of Berlin BU8953》（No 5 Army Film & Photographi，1945）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic Unit, 1945) adds a 纪实照片 sample to
+  the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Prime Minister Tours Ruins of Berlin BU8，No 5 Army Film & Photographic '
+- 年代/地区：1945，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Prime Minister Tours Ruins of Berlin BU8953 — No 5 Army Film & Photographic Unit'
+- 'Date/region: 1945 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Prime_Minister_Tours_Ruins_of_Berlin_BU8953.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Prime Minister Tours Ruins of Berlin B](https://photo20c.chenhua.net/photos/1940s/auto-fe19ea31-50fba83d.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the Europe sequence, Prime Minister Tours Ruins of Berlin BU8953
 
 ## English
 
-Dated around 1945 and attributed to No 5 Army Film & Photographic Unit, Prime Minister Tours Ruins of Berlin BU8953 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Prime Minister Tours Ruins of Berlin BU8953 (No 5 Army Film & Photographic Unit, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Berlin on July 16, 1945: British Prime Minister Churchill and his entourage tour the ruins of Hitler's Chancellery. Recorded by the British Army's 5th Army Film and Photography Unit. Image belongs to the Imperial War Museum Collection (No. BU 8953) and is in the public domain via Wikimedia Commons.
+During the Potsdam Conference in July 1945, Churchill visited the ruins of the Nazi power center in Berlin; the accompanying army photography team took a series of photos of "The Prime Minister's Inspection of the Ruins". The ruins of the Chancellery are the most visual evidence of the fall of the Third Reich. The visit of the victors transforms the ruins into a political stage. The photos record not only the damage, but also the takeover of the space of failure by victory. Visiting the ruins is to announce the end of an era. When the Prime Minister walks into the ruins, victory has a specific address.
+When looking at this photo, first look at the relationship between the characters and the ruins: the positions of Churchill and his party, the scale of the ruins of the Prime Minister's Office - a tour is a declaration of victory.

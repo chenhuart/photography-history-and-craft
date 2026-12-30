@@ -86,14 +86,42 @@ note: '一张 1875 年的影像：好望角桌湾（Table Bay）干船坞中维�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG》，作者或署名为Rijksmuseum，年代著录为1875。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1875 and attributed to Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay,
-  Cape of Good Hope, NG-2005-26 uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan
-  Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the
-  same region and period.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope,
-  NG (Rijksmuseum, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'An 1875 image of the British battleship HMS Boadicea undergoing repairs in dry dock at Table Bay, Cape of
+  Good Hope. Record from the Rijksmuseum of the Netherlands (No. NG-2005-26), open under Wikimedia Commons, CC0 license.
+
+  The source record states: The handwritten inscription below the photo - "H.M.S. BOADICEA, 16-gun breech-loading iron-hulled
+  frigate, 4140 tons, under repair in dry dock at Table Bay, Cape of Good Hope." Boadicea is a frigate of the British Navy.
+  It was repaired at the Cape of Good Hope in the 1870s - Table Bay is an important supply point on the circumnavigation route,
+  and'
+why_here_zh: 《HMS Boadicea, under repair in the graving dock, Ta》（Rijksmuseum，1875）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Goo (Rijksmuseum, 1875) adds a 纪实照片 sample
+  to the 撒哈拉以南非洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：HMS Boadicea, under repair in the gravin，Rijksmuseum
+- 年代/地区：1875，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: HMS Boadicea, under repair in the graving dock, Ta — Rijksmuseum'
+- 'Date/region: 1875 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:HMS_Boadicea,_under_repair_in_the_graving_dock,_Table_Bay,_Cape_of_Good_Hope,_NG-2005-26.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1875, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![HMS Boadicea, under repair in the grav](https://photo19c.chenhua.net/photos/1870s/auto-77deb069-97e035d2.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the Sub-Saharan Africa sequence, HMS Boadicea, under repair in t
 
 ## English
 
-Dated around 1875 and attributed to Rijksmuseum, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG-2005-26 uses photographic print to address selected themes imagery in the visual culture of Sub-Saharan Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Sub-Saharan Africa sequence, HMS Boadicea, under repair in the graving dock, Table Bay, Cape of Good Hope, NG (Rijksmuseum, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1875 image of the British battleship HMS Boadicea undergoing repairs in dry dock at Table Bay, Cape of Good Hope. Record from the Rijksmuseum of the Netherlands (No. NG-2005-26), open under Wikimedia Commons, CC0 license.
+The source record states: The handwritten inscription below the photo - "H.M.S. BOADICEA, 16-gun breech-loading iron-hulled frigate, 4140 tons, under repair in dry dock at Table Bay, Cape of Good Hope." Boadicea is a frigate of the British Navy. It was repaired at the Cape of Good Hope in the 1870s - Table Bay is an important supply point on the circumnavigation route, and the overhaul of warships here is a daily routine for the Imperial Navy - supply, repair and replacement determine how far a fleet can go. The value of such photos lies in the "industrial details": the structure of the dry dock, the height of the ship's hull and the specifications of the inscription, together constitute an image archive of naval logistics in the 19th century - a photo records the ship, dock and text at the same time, and is the intersection of naval history and photography history.
+Looking at this photo, first look for the structure of the dry dock: the relationship between the dock wall, the gate and the hull; then read the inscription - 16 guns, 4140 tons, the number refers to the entrance of a battleship.

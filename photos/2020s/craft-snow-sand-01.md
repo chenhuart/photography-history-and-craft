@@ -71,12 +71,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: cc74e64a022e1b2b4fad1fb2fe4138d34682fe16cb871bfda4e4e352764ae6a9
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《塔特拉山冬景》，作者或署名为Radek Kucharski，年代著录为Taken on 15 January 2026, 09:47:22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2026 and attributed to Radek Kucharski, Winter in Tatry Mountains - Poland.jpg uses photographic
-  print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 15 January 2026, 09:47:22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, 2026) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on the morning of January 15, 2026: Winter scenery in the Tatra Mountains of Poland, photographed
+  by Radek Kucharski, licensed under CC BY 4.0; the title of the source site is "Winter in the Tatra Mountains of Poland".
+
+  The original note reads "Snow Exposure Compensation": The large area of ​​reflection tricks the light meter into "middle
+  gray", so exposure compensation must be added when shooting in snow. Large areas of reflection will trick the light meter
+  into "middle gray": the reflectivity of snow and beach is much higher than that of medium gray, and the camera''s metering
+  wi'
+why_here_zh: 《塔特拉山冬景》（Radek Kucharski，Taken on 15 January 2026, 09:47:22）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, Taken on 15 January 2026, 09:47:22) adds a 彩色照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：塔特拉山冬景，Radek Kucharski
+- 年代/地区：Taken on 15 January 2026, 09:47:22，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Winter in Tatry Mountains - Poland.jpg — Radek Kucharski'
+- 'Date/region: Taken on 15 January 2026, 09:47:22 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Winter_in_Tatry_Mountains_-_Poland.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 15 January 2026, 09:47:22, for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +121,7 @@ why_here_en: In the Europe sequence, Winter in Tatry Mountains - Poland.jpg (Rad
 
 ## English
 
-Dated around 2026 and attributed to Radek Kucharski, Winter in Tatry Mountains - Poland.jpg uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Winter in Tatry Mountains - Poland.jpg (Radek Kucharski, 2026) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the morning of January 15, 2026: Winter scenery in the Tatra Mountains of Poland, photographed by Radek Kucharski, licensed under CC BY 4.0; the title of the source site is "Winter in the Tatra Mountains of Poland".
+The original note reads "Snow Exposure Compensation": The large area of ​​reflection tricks the light meter into "middle gray", so exposure compensation must be added when shooting in snow. Large areas of reflection will trick the light meter into "middle gray": the reflectivity of snow and beach is much higher than that of medium gray, and the camera's metering will underexpose; when shooting in the snow, you must add exposure compensation (+1 to +2 stops), or use incident metering - white does not mean wrong exposure.
+When looking at this winter scene, first think about the pitfalls of metering: the snow pushes the reflectivity to "middle gray", and the camera body will be underexposed - white does not mean wrong exposure, and compensation is a required course in snow; the winter scene in the Tatra Mountains brings extreme cases of snow reflection into the picture - in the face of a large area of ​​white, the "middle gray" assumption of body metering will inevitably fail, and compensation is the only correction.
+The mountains are covered with snow, the sky is clear, and the brightness reflected by the snow dominates the main body of the picture. In front of a large area of ​​white, the test of the "middle gray" assumption of the light meter is directly placed in the picture.

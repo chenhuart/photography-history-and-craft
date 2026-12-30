@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Martin Falbisoner
+  date_original: '2021-06-16 17:58:20'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Neues Schloss Bensberg, June 2021
+  description: Neues Schloss Bensberg , Bergisch Gladbach , NRW, Germany, built from 1703–1711, now a palace hotel.
 ---
 
 ## 中文

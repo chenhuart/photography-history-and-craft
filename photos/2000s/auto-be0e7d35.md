@@ -81,14 +81,42 @@ note: '一帧 2000 年 11 月的航天影像：国际空间站第 1 期长期考
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《ISS001-E-5011 - First Image of Earth from the International Space Station》，作者或署名为作者不详（源站未著录），年代著录为2000。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'ISS001-E-5011 - First Image of Earth from the International Space Station by the attributed maker (c. 2000)
-  is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2000，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, ISS001-E-5011 - First Image of Earth from the International Space Station
-  (the attributed maker, 2000) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A space image from November 2000: an image of the Earth taken during the first long-term expedition of the
+  International Space Station, numbered ISS001-E-5011. The source station record indicates that the image is a scene in the
+  United States. It was provided by the Earth Science and Remote Sensing Unit of the Johnson Space Center. The record is signed
+  NASA-related files and is in the public domain.
+
+  The ISS001 number means that this is the first batch of images of the Earth after the operation of the space station: In
+  November 2000, the first batch of astronauts arrived, and the camera immedia'
+why_here_zh: 《ISS001-E-5011 - First Image of Earth from the Inte》（作者不详（源站未著录），2000）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: ISS001-E-5011 - First Image of Earth from the International Space Stat (作者不详（源站未著录）, 2000) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ISS001-E-5011 - First Image of Earth fro，作者不详（源站未著录）
+- 年代/地区：2000，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: ISS001-E-5011 - First Image of Earth from the Inte — 作者不详（源站未著录）'
+- 'Date/region: 2000 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:ISS001-E-5011_-_First_Image_of_Earth_from_the_International_Space_Station_(972).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2000, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2000，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![ISS001-E-5011 - First Image of Earth f](https://photo21c.chenhua.net/photos/2000s/auto-be0e7d35-9e0b9152.jpg)
@@ -101,6 +129,6 @@ ISS001 编号意味着这是空间站运营后第一批地球影像：2000 年 1
 
 ## English
 
-ISS001-E-5011 - First Image of Earth from the International Space Station by the attributed maker (c. 2000) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, ISS001-E-5011 - First Image of Earth from the International Space Station (the attributed maker, 2000) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from November 2000: an image of the Earth taken during the first long-term expedition of the International Space Station, numbered ISS001-E-5011. The source station record indicates that the image is a scene in the United States. It was provided by the Earth Science and Remote Sensing Unit of the Johnson Space Center. The record is signed NASA-related files and is in the public domain.
+The ISS001 number means that this is the first batch of images of the Earth after the operation of the space station: In November 2000, the first batch of astronauts arrived, and the camera immediately started working - "seeing the Earth from the space station" became routine from this number. The numbering system itself is a concept of archives: each image has an identity, so the history of images can be traced; the ability to trace makes there no boundary between "casual shooting" and "official archives".
+When looking at this image, first look for the serial sense of the number: ISS001 is the "first batch" - the sense of history is sometimes hidden in a number; the number is the heartbeat of the file, and every beat counts. The number is the heartbeat of the archive, every beat counts, ISS001 is the first.

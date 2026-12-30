@@ -69,14 +69,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 487502d970ff646d3d3fe580bcbd1a98efce471ef374a4f0114c15564d6c93f3
 description_zh: 本页是一件收录于北美图像序列的摄影文献《明信片印刷机》，作者或署名为Harris & Ewing Collection，年代著录为between 1905 and 1945 date QS:P,+1950-00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1905 and attributed to Harris & Ewing Collection, Gov't. Printing Office, postal card printing
-  machine LOC hec.14451.jpg uses photography to address selected themes imagery in the visual culture of North America. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为between 1905 and 1945 date QS:P,+1950-00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg (Harris
-  & Ewing Collection, 1905) serves as a photography example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photograph of the work of the Government Printing Office postcard printing press, 1905-1915: Harris & Ewing
+  Photography Collection, Library of Congress (LOC hec. 14451), public domain. The picture shows the scene of the assembly
+  line operation of the printing press - the Government Printing Bureau is responsible for official printing of stamps, banknotes
+  and postcards. Postcards are one of the earliest popular printed products; the machine prints the finished product at an
+  astonishing speed, and the printing speed and accuracy are pushed to the limit at the same time on the assembly line. Th'
+why_here_zh: 《明信片印刷机》（Harris & Ewing Collection，between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg (Harris & Ewing Collection, between 1905
+  and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131) adds a 摄影 sample to the 北美 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：明信片印刷机，Harris & Ewing Collection
+- 年代/地区：between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gov''t. Printing Office, postal card printing machi — Harris & Ewing Collection'
+- 'Date/region: between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gov%27t._Printing_Office,_postal_card_printing_machine_LOC_hec.14451.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the North America sequence, Gov't. Printing Office, postal card 
 
 ## English
 
-Dated around 1905 and attributed to Harris & Ewing Collection, Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Gov't. Printing Office, postal card printing machine LOC hec.14451.jpg (Harris & Ewing Collection, 1905) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the work of the Government Printing Office postcard printing press, 1905-1915: Harris & Ewing Photography Collection, Library of Congress (LOC hec. 14451), public domain. The picture shows the scene of the assembly line operation of the printing press - the Government Printing Bureau is responsible for official printing of stamps, banknotes and postcards. Postcards are one of the earliest popular printed products; the machine prints the finished product at an astonishing speed, and the printing speed and accuracy are pushed to the limit at the same time on the assembly line. The output resolution determines the level of detail of the finished product: in the era of postcard printing machines, the resolution was limited, and the density of dots and lines was the "pixel" at that time; in the digital era, 300dpi is the bottom line, but resolution is not the only one - photo paper, ink, and viewing distance all determine "whether it is clear enough."
+In this photo, we first look at the printing machine and paper tape: the speed of the machine and the flow of paper - the rhythm of industrial printing; then look at the position of the workers - the cooperation between man and machine was the efficiency science of the time. The speed and accuracy of a printing press are intertwined: the faster it prints, the more difficult it is to control registration and ink volume - the history of industrial printing is a history of "precision at speed".

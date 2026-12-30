@@ -75,12 +75,42 @@ note: '一张约 1865 年的北美纪实照片：从马里波萨步道（Maripos
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Yosemite Valley from Mariposa Trail》，作者或署名为Charles Leander Weed，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Yosemite Valley from Mariposa Trail by Charles Leander Weed (c. 1865) is a photographic print work in the
-  regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Yosemite Valley from Mariposa Trail (Charles Leander Weed, 1865) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of North America, circa 1865: View of Yosemite Valley from the Mariposa Trail. Attributed
+  to American photographer Charles Leander Weed (1824–1903), now in the collection of the Cleveland Museum of Art (No. 2002.43),
+  available under CC0.
+
+  Weed was one of the first photographers to enter Yosemite: in the 1860s, he entered California with the wave of western
+  exploration and reporting, and took photos of Yosemite''s waterfalls, granite cliffs, and giant trees. These images corroborated
+  with the paintings of painter Moran, and jointly promoted Yosemite to the status of a "na'
+why_here_zh: 《Yosemite Valley from Mariposa Trail》（Charles Leander Weed，c. 1865）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Yosemite Valley from Mariposa Trail (Charles Leander Weed, c. 1865) adds a 纪实照片 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Yosemite Valley from Mariposa Trail，Charles Leander Weed
+- 年代/地区：c. 1865，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Yosemite Valley from Mariposa Trail — Charles Leander Weed'
+- 'Date/region: c. 1865 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.43
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1865, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1865，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Yosemite Valley from Mariposa Trail](https://photo19c.chenhua.net/photos/1860s/cle-f6b7c787-7aff5074.jpg)
@@ -93,6 +123,6 @@ Weed 是第一批进入约塞米蒂的摄影家之一：1860 年代他随西部�
 
 ## English
 
-Yosemite Valley from Mariposa Trail by Charles Leander Weed (c. 1865) is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Yosemite Valley from Mariposa Trail (Charles Leander Weed, 1865) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of North America, circa 1865: View of Yosemite Valley from the Mariposa Trail. Attributed to American photographer Charles Leander Weed (1824–1903), now in the collection of the Cleveland Museum of Art (No. 2002.43), available under CC0.
+Weed was one of the first photographers to enter Yosemite: in the 1860s, he entered California with the wave of western exploration and reporting, and took photos of Yosemite's waterfalls, granite cliffs, and giant trees. These images corroborated with the paintings of painter Moran, and jointly promoted Yosemite to the status of a "national wonder" and a World Heritage Site. Taking the view from the Mariposa Trail was a classic perspective at the time: the trail was the gateway into the valley, and the photo was therefore both a landscape and a record of "arrival" - there were often traces of the trail in the photo, reminding the viewer that this was an arrival with a route.
+When looking at this photo, first look for the outline of the valley: the relationship between the cliffs, waterfalls and clouds; then look at the people or traces in the direction of the trail - "seeing" itself is the theme of this type of photo.

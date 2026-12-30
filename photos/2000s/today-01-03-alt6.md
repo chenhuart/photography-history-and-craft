@@ -55,13 +55,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 4ddf3d2f99d044f4f0a8be3b9823852d2066d1c59369e066e779ec4c6b27f7ad
 description_zh: 本页是一件收录于世界图像序列的摄影文献《Flash Airlines Flight 604 · 影像 6》，作者或署名为From a variety of images credited above，年代著录为2004-01-03。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2004 by From a variety of images credited above, Flash Airlines Flight 604 · 影像 6 belongs
-  to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为2004-01-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004) serves
-  as a photography example of selected themes imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'Historical images related to "Flash Airlines Flight 604". Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This picture is not directly related to the theme of "Flash Airlines Flight 604" on 2004-01-03: Judging from the file name,
+  it is a multi-picture mosaic of "2004 events" (16-frame version) - bringing together important events of that year in one
+  picture. Attribution is recorded to multiple co-authors of the recorded image, sourced from Wikimedia Commons, licensed
+  under CC BY 4.0.
+
+  The theme anchor records the aviation accident on January 3, 2004 - Flash A'
+why_here_zh: 《Flash Airlines Flight 604 · 影像 6》（From a variety of images cre，2004-01-03）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flash Airlines Flight 604 · 影像 6 (From a variety of images credited a, 2004-01-03) adds a 摄影 sample to the 世界
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Flash Airlines Flight 604 · 影像 6，From a variety of images credi
+- 年代/地区：2004-01-03，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flash Airlines Flight 604 · 影像 6 — From a variety of images credited a'
+- 'Date/region: 2004-01-03 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:2004_Events_montage_16-grid_version.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2004-01-03, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -80,6 +109,11 @@ why_here_en: In the the world sequence, Flash Airlines Flight 604 · 影像 6 (F
 
 ## English
 
-Created around 2004 by From a variety of images credited above, Flash Airlines Flight 604 · 影像 6 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
+Historical images related to "Flash Airlines Flight 604". Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This picture is not directly related to the theme of "Flash Airlines Flight 604" on 2004-01-03: Judging from the file name, it is a multi-picture mosaic of "2004 events" (16-frame version) - bringing together important events of that year in one picture. Attribution is recorded to multiple co-authors of the recorded image, sourced from Wikimedia Commons, licensed under CC BY 4.0.
+The theme anchor records the aviation accident on January 3, 2004 - Flash Airlines Flight 604 crashed into the sea after taking off from Sharm el-Sheikh, Egypt; the image is a mosaic of annual events, juxtaposing multiple moments from 2004 in the same frame. The relationship between the image and the subject can only be marked as "related background image": a certain frame in the mosaic may be in the same year as the event, but its direct content cannot be judged from the file name - there is no definite direct connection between the two, and it is presented as the relevant background image retrieved. When reading the image, the source description shall prevail.
+When looking at this picture, we first think about the logic of assembling: each frame of history is included in the same picture - the value of the annual assembly is the "cross-section of time", and the misalignment of the search also reminds us: there may not be a line of confirmation between the image and the theme.
+This is a historical image related to the theme "Flash Airlines Flight 604" on January 3, 2004. The image itself is not a single photo, but a collage: as the file name infers, it is the 2004 Events montage 16-grid version—a grid of the major events of 2004. The author of record is found in the source above, sourced from Wikimedia Commons, open under CC BY 4.0.
 
-In the the world sequence, Flash Airlines Flight 604 · 影像 6 (From a variety of images credited above, 2004) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+The Flash 604 plane crash of January 3, 2004 was one of the events of that year; this sixteen-panel puzzle juxtaposes multiple events from 2004 - with the crash as one of the panels. The relationship between the image and the theme is in "events of the same year": the theme anchor records the flight theme of 2004-01-03, and the image is a summary of the events of the same year - the position of the event in the context of the year.
+When looking at this picture, first look for the grid where the 604 air crash is located: the composition is juxtaposed with other events; then think about the logic of the puzzle: in a grid, the volumes of different events are pressed into equal grids.

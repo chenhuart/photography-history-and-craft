@@ -41,7 +41,7 @@ note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的
 
 
   看这幅画先找桥塔的几何分解：格莱兹用块面把钢铁大桥画成抽象结构——1915 年的纽约与巴黎，在同一个立方体里相遇。'
-record_class: artwork_reproduction
+record_class: photograph
 record_class_confidence: high
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 所羅門·古根漢美術館
@@ -49,12 +49,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: c2c9f5ac0185ccb72c6dc716fdbfddfcf7874cdc2874c1d59aed91fc117aaf89
 description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 6》，作者或署名为Albert Gleizes，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, c. 1994) is a photography work from the world, placed within regional visual
-  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
-  materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, 1994) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself has
+  nothing to do with 1994: from the file name, it can be inferred that it is of Albert Glaze''s 1915 "Brooklyn Bridge" - an
+  oil painting on canvas with gouache, measuring 102×102 cm, which is stored in the Solomon Guggenheim Museum in New York.
+  Recorded as Albert Gleizes, source Wikimedia Commons, public domain.
+
+  Glaize was one of the'
+why_here_zh: 《所羅門·古根漢美術館 · 影像 6》（Albert Gleizes，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：所羅門·古根漢美術館 · 影像 6，Albert Gleizes
+- 年代/地区：1994-10-21，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 所羅門·古根漢美術館 · 影像 6 — Albert Gleizes'
+- 'Date/region: 1994-10-21 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1915,_Brooklyn_Bridge,_oil_and_gouache_on_canvas,_102_x_102_cm,_Solomon_R._Guggenheim_Museum,_New_York.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -73,6 +103,11 @@ why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 
 
 ## English
 
-所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, c. 1994) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image of the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself has nothing to do with 1994: from the file name, it can be inferred that it is of Albert Glaze's 1915 "Brooklyn Bridge" - an oil painting on canvas with gouache, measuring 102×102 cm, which is stored in the Solomon Guggenheim Museum in New York. Recorded as Albert Gleizes, source Wikimedia Commons, public domain.
+Glaize was one of the representative figures of Cubism, and co-wrote theoretical articles on Cubism with Mekinger; this painting "Brooklyn Bridge" was painted in 1915 - while he was living in New York, he painted the bridge into an abstract picture of intertwined structure and light, and the steel frame of the bridge became the material of Cubism. The relationship between the image and the subject is most direct: the work is housed in the Guggenheim Museum, and the file name suggests that the photo was taken there. The theme anchor "Solomon Guggenheim Museum" records the events on October 21, 1994. The image of this collection and the theme of the museum form a correspondence between "museum" and "collection".
+To look at this painting, first look for the skeleton of the bridge: Glaize disassembled the bridge into interlaced planes and blocks of color—the steely New York became a three-dimensional poem on the 1915 canvas.
+This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is not a museum building or a scene inside the museum, but a painting: Judging from the file name, it is Albert Glaze's 1915 "Brooklyn Bridge" (Brooklyn Bridge), oil and gouache on canvas, 102 × 102 cm - stored in the Solomon R. Guggenheim Museum in New York. Recorded as Albert Gleizes, source Wikimedia Commons, public domain.
 
-In the the world sequence, 所羅門·古根漢美術館 · 影像 6 (Albert Gleizes, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Glaize was a Cubist painter, and his 1915 "Brooklyn Bridge" used geometric blocks to decompose the bridge structure - painting New York landmarks into a Cubist composition, which is a combination of "American themes × European avant-garde"; the painting itself is in the collection of the Guggenheim Museum. The relationship between image and theme lies in the "museum" and "collection": the theme anchor records the events of October 21, 1994. The image is a video record of a representative collection in the museum - an American landmark in the eyes of Cubism.
+When looking at this painting, first look for the geometric decomposition of the bridge tower: Glaize used blocks to paint the steel bridge into an abstract structure - New York and Paris in 1915 met in the same cube.

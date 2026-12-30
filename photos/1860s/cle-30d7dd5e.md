@@ -74,13 +74,42 @@ note: '一张 1863–70 年间的照片：《德里：库特卜高塔与旧德�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1863 by Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi belongs
-  to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne,
-  1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph from 1863–70: Delhi: Qutb Minar and the ruins of Old Delhi. Recorded as Samuel Bourne (1834–1912),
+  Cleveland Museum of Art (No. 2024.5.31), open CC0. There is no description attached to the source site, and the picture
+  is based on the title.
+
+  Built in the early 12th century, the Qutub Minar is the tallest Islamic monument in Delhi; when British troops fought in
+  Old Delhi after the 1857 mutiny, the Minar area became a reference point for military operations and was later included
+  in the archaeological clearance. Born''s images of the tower belong to the same "old Delhi archive" as Ro'
+why_here_zh: 《Delhi. The Kootub Minar or Tower in the Ruined Cit》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863–70) adds a 纪实照片 sample
+  to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Delhi. The Kootub Minar or Tower in the ，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Delhi. The Kootub Minar or Tower in the Ruined Cit — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.31
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi](https://photo19c.chenhua.net/photos/1860s/cle-30d7dd5e-797f96e5.jpg)
@@ -94,6 +123,7 @@ why_here_en: In the South Asia sequence, Delhi. The Kootub Minar or Tower in the
 
 ## English
 
-Created around 1863 by Samuel Bourne, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Delhi. The Kootub Minar or Tower in the Ruined City of Old Delhi (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1863–70: Delhi: Qutb Minar and the ruins of Old Delhi. Recorded as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.31), open CC0. There is no description attached to the source site, and the picture is based on the title.
+Built in the early 12th century, the Qutub Minar is the tallest Islamic monument in Delhi; when British troops fought in Old Delhi after the 1857 mutiny, the Minar area became a reference point for military operations and was later included in the archaeological clearance. Born's images of the tower belong to the same "old Delhi archive" as Rousseau Ray's photo album: the tower changed from a minaret of the Sultanate to a monument of British India, and the images record this transformation of identity.
+When looking at this photo, first measure the ratio between the tower and the ruins: the slenderness of the tower contrasts with the low profile of the surrounding abandoned city. "Abandoned City" is the name of the winner - the narrative position is also buried in the viewfinder of the photo.
+Supplement: The picture shows the Qutb Tower in Delhi and the ruined city of Old Delhi. The tower and ruins form the main body. When viewing, first look for the size of the tower, and then look at the distribution of the ruined city.

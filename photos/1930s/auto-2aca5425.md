@@ -82,14 +82,42 @@ note: '一张 1933 年的纪实照片：胡佛水坝（当时称 Boulder Dam）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883》，作者或署名为作者不详（源站未著录），年代著录为1933。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883 (the attributed maker, c.
-  1933) is a photographic print work from North America, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1933，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883
-  (the attributed maker, 1933) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1933 documentary photo of the first eight cubic yards of concrete poured at Hoover Dam (then known as Boulder
+  Dam). Image from the U.S. National Archives (NARA 293883), volume two in a series documenting dam construction in Boulder
+  City, Nevada. Unattributed record, released via Wikimedia Commons, public domain.
+
+  The picture records the moment of pouring: the concrete equipment and the construction site constitute the scene; the title
+  "First Eight Cubic Yards" illustrates the commemorative nature of the photo - a ceremonial record of project milestones,
+  which is a common archival practice for'
+why_here_zh: 《First 8-cubic yard batch of concrete being placed 》（作者不详（源站未著录），1933）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: First 8-cubic yard batch of concrete being placed in Boulder Dam - NAR (作者不详（源站未著录）, 1933) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：First 8-cubic yard batch of concrete bei，作者不详（源站未著录）
+- 年代/地区：1933，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: First 8-cubic yard batch of concrete being placed  — 作者不详（源站未著录）'
+- 'Date/region: 1933 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:First_8-cubic_yard_batch_of_concrete_being_placed_in_Boulder_Dam_-_NARA_-_293883.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1933, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1933，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883](https://photo20c.chenhua.net/photos/1930s/auto-2aca5425-2f9d3b9a.jpg)
@@ -104,6 +132,7 @@ why_here_en: In the North America sequence, First 8-cubic yard batch of concrete
 
 ## English
 
-First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883 (the attributed maker, c. 1933) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, First 8-cubic yard batch of concrete being placed in Boulder Dam - NARA - 293883 (the attributed maker, 1933) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1933 documentary photo of the first eight cubic yards of concrete poured at Hoover Dam (then known as Boulder Dam). Image from the U.S. National Archives (NARA 293883), volume two in a series documenting dam construction in Boulder City, Nevada. Unattributed record, released via Wikimedia Commons, public domain.
+The picture records the moment of pouring: the concrete equipment and the construction site constitute the scene; the title "First Eight Cubic Yards" illustrates the commemorative nature of the photo - a ceremonial record of project milestones, which is a common archival practice for large-scale public projects.
+Construction of the Hoover Dam began in 1933, one of the largest public projects during the Great Depression; the National Archives' photo album system systematically records the entire construction process. This batch of photos is both a project archive and a visual history of the New Deal - the scale of the work-for-relief program can be seen in cubic meters of concrete.
+Looking at this photo, first look for the location of the pouring equipment and the first batch of concrete - a way to record a milestone photo; the first batch of concrete is the physical evidence of the country's capabilities in that era.

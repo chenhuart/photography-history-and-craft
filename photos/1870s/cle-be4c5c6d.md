@@ -80,14 +80,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son》，作者或署名为Bourne & Shepherd，年代著录为c.
   1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by Bourne & Shepherd, Three of Sri Tung Bahadur''s Favorite Wives and His Youngest Son
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son (Bourne
-  & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photographic image circa 1870, titled "Three of Sri Tung Bahadur Favorite Wives and His Youngest Son" (Three
+  of Sri Tung Bahadur Favorite Wives and His Youngest Son), by the Indian photography family Bourne & Shepherd (British, active
+  in India since 1868); source is the Cleveland Museum of Art (collection number 2024.8), CC0 1.0 open.
+
+  The source site does not provide a description of the scene. The confirmable information comes from the title and studio
+  background: Bowen-Shepard was the most famous photography agency in India in the second half of the 19th century. It set
+  up studios in Bomba'
+why_here_zh: 《Three of Sri Tung Bahadur's Favorite Wives and His》（Bourne & Shepherd，c. 1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son (Bourne & Shepherd, c. 1870) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Three of Sri Tung Bahadur's Favorite Wiv，Bourne & Shepherd
+- 年代/地区：c. 1870，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Three of Sri Tung Bahadur''s Favorite Wives and His — Bourne & Shepherd'
+- 'Date/region: c. 1870 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.8
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son](https://photo19c.chenhua.net/photos/1870s/cle-be4c5c6d-313de02e.jpg)
@@ -102,6 +130,7 @@ why_here_en: In the transregional contexts sequence, Three of Sri Tung Bahadur's
 
 ## English
 
-Created around 1870 by Bourne & Shepherd, Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Three of Sri Tung Bahadur's Favorite Wives and His Youngest Son (Bourne & Shepherd, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image circa 1870, titled "Three of Sri Tung Bahadur Favorite Wives and His Youngest Son" (Three of Sri Tung Bahadur Favorite Wives and His Youngest Son), by the Indian photography family Bourne & Shepherd (British, active in India since 1868); source is the Cleveland Museum of Art (collection number 2024.8), CC0 1.0 open.
+The source site does not provide a description of the scene. The confirmable information comes from the title and studio background: Bowen-Shepard was the most famous photography agency in India in the second half of the 19th century. It set up studios in Bombay, Calcutta and other places to shoot portraits and landscapes for the palace, businessmen, officials and tourists. The client list included princes and dignitaries. This photo belongs to his profile: the Sri Tung Bahadur in the title is supposed to be a titled client.
+In India around 1870, studio studios and court portraits existed side by side, and family photos were an important form of social record.
+When looking at this photo, first look at the clothing materials, jewelry, and seating arrangements—the relationships and identities of the characters are mostly written in the details; and then think about how the lens of this studio serves both the colonial era and the local society.

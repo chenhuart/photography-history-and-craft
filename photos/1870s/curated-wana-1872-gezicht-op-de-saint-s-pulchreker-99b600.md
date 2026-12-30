@@ -154,6 +154,18 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rijksmuseum
+  date_original: circa 1872 date QS:P,+1872-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1872
+  license: CC0
+  object_name: Gezicht op de Saint Sépulchrekerk in Jeruzalem (PalestineSaint-Sépulchre - Jérusalem) Architecture antique
+    Égypte, Grèce, Asie Mineure album de photographies (s
+  description: 'Identificatie Titel(s): Gezicht op de Saint Sépulchrekerk in Jeruzalem (Palestine/Saint-Sépulchre - Jérusalem).
+    Architecture antique : Égypte, Grèce, Asie Mineure : album de photographies (serietitel) Objecttype: foto Objectnummer:
+    BI-F-B-S'
 ---
 
 ## 中文

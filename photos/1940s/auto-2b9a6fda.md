@@ -84,13 +84,41 @@ note: '一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Women factory workers attending mass 8d28313v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Women factory workers attending mass 8d28313v by Marjory Collins (c. 1943) is a photographic print work in
-  the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Women factory workers attending mass 8d28313v (Marjory Collins, 1943)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A 1943 documentary photo of female factory workers attending mass at 9 a.m. in Buffalo, New York - they had
+  just come off their third night shift and entered the church. The record is signed by Marjory Collins and belongs to the
+  U.S. Farm Security Administration (FSA) Documentary Photography Project. The image is collected by the Prints and Photographs
+  Division of the Library of Congress (digit number fsa.8d28313) and is open to the public domain through Wikimedia Commons.
+
+  After Pearl Harbor, the U.S. wartime industry was operating at full speed. Most military factories implemented a three-shi'
+why_here_zh: 《Women factory workers attending mass 8d28313v》（Marjory Collins，1943）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Women factory workers attending mass 8d28313v (Marjory Collins, 1943) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Women factory workers attending mass 8d2，Marjory Collins
+- 年代/地区：1943，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Women factory workers attending mass 8d28313v — Marjory Collins'
+- 'Date/region: 1943 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Women_factory_workers_attending_mass_8d28313v.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1943, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-2b9a6fda-4caeced8.jpg)
@@ -103,6 +131,6 @@ why_here_en: In the transregional contexts sequence, Women factory workers atten
 
 ## English
 
-Women factory workers attending mass 8d28313v by Marjory Collins (c. 1943) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Women factory workers attending mass 8d28313v (Marjory Collins, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1943 documentary photo of female factory workers attending mass at 9 a.m. in Buffalo, New York - they had just come off their third night shift and entered the church. The record is signed by Marjory Collins and belongs to the U.S. Farm Security Administration (FSA) Documentary Photography Project. The image is collected by the Prints and Photographs Division of the Library of Congress (digit number fsa.8d28313) and is open to the public domain through Wikimedia Commons.
+After Pearl Harbor, the U.S. wartime industry was operating at full speed. Most military factories implemented a three-shift system, and a large number of women entered the workshops. In this scene recorded by Collins, the female workers went directly to church after the night shift—work, worship, and sleep were compressed into the same time period by the war. Compared with other frames in the series, this frame belongs to a continuous shooting of the same event: FSA photographers are accustomed to taking multiple photos around a scene, recording the same group from different angles, forming a complete set of social records.
+When looking at this photo, first look for the differences from the previous frame: any changes in the camera position and the arrangement of the characters - the continuous shooting gives an ordinary mass the texture of wartime sociology.

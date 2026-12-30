@@ -73,14 +73,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 684a5df8aeb08e0b232e8f7caf51a82a9eb683b611c580e532af625255f8b82b
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机顶部的控制轮盘》，作者或署名为ML5 at English Wikipedia，年代著录为30 October 2008 (original upload date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes for standard by ML5 at English
-  Wikipedia (c. 2008) is a photographic print work in the regional visual tradition tradition of transregional contexts. The
-  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
-  the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为30 October 2008 (original upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic
-  modes fo (ML5 at English Wikipedia, 2008) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A photo of the Canon EOS 100 SLR camera top control wheel taken by ML5 on October 30, 2008: Record from English
+  Wikipedia, source Wikimedia Commons, public domain. The screen shows the control wheel on the top left of the camera: five-speed
+  fully automatic mode (compare with the pictogram icon) and Av, Tv, P, M and depth of field preview - the three corners of
+  the exposure triangle are arranged in a circle on the top of the camera: shutter, aperture, and exposure compensation each
+  occupy a position. Every time the wheel moves one frame, the other two corners follow; in fully automatic mode, th'
+why_here_zh: 《相机顶部的控制轮盘》（ML5 at English Wikipedia，30 October 2008 (original upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Canon EOS 100 SLR camera top left control wheel, with 5 fully automati (ML5 at English Wikipedia, 30 October
+  2008 (original upload date)) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：相机顶部的控制轮盘，ML5 at English Wikipedia
+- 年代/地区：30 October 2008 (original upload date)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Canon EOS 100 SLR camera top left control wheel, w — ML5 at English Wikipedia'
+- 'Date/region: 30 October 2008 (original upload date) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Canon_EOS_100_SLR_camera_top_left_control_wheel,_with_5_fully_automatic_modes_for_standard_situations_(cf._pictograms),_and_Av_-_Tv_-_P_-_M_-_Depth_of_Field.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 30 October 2008 (original upload date), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![相机顶部的控制轮盘](https://upload.wikimedia.org/wikipedia/commons/6/6b/Canon_EOS_100_SLR_camera_top_left_control_wheel%2C_with_5_fully_automatic_modes_for_standard_situations_%28cf._pictograms%29%2C_and_Av_-_Tv_-_P_-_M_-_Depth_of_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -91,6 +116,5 @@ why_here_en: In the transregional contexts sequence, Canon EOS 100 SLR camera to
 
 ## English
 
-Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes for standard by ML5 at English Wikipedia (c. 2008) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Canon EOS 100 SLR camera top left control wheel, with 5 fully automatic modes fo (ML5 at English Wikipedia, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Canon EOS 100 SLR camera top control wheel taken by ML5 on October 30, 2008: Record from English Wikipedia, source Wikimedia Commons, public domain. The screen shows the control wheel on the top left of the camera: five-speed fully automatic mode (compare with the pictogram icon) and Av, Tv, P, M and depth of field preview - the three corners of the exposure triangle are arranged in a circle on the top of the camera: shutter, aperture, and exposure compensation each occupy a position. Every time the wheel moves one frame, the other two corners follow; in fully automatic mode, the camera makes decisions for you, while in manual mode, the decision-making power is taken back, and the wheel is the distributor of power. Exposure triangle: Shutter, aperture, and sensitivity are linked. Move one corner and the other two will pay for you. The turntable layout on the top cover of the fuselage is the physical mapping of these three elements. Being familiar with the layout is equivalent to having the exposure logic in your hand.
+First look for the three-element dials on the top cover of the fuselage: shutter, aperture, and exposure compensation each occupy a position - the layout is logical, and you can adjust it with your eyes closed once you are familiar with it; then look at the five-speed automatic pictograms - the modes that the camera decides for you.

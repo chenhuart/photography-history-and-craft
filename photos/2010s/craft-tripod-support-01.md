@@ -70,12 +70,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6620ff7e6bbe55776cd4555563f278d585b6f3876785960aeb189c58056bee73
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机与三脚架》，作者或署名为Bert_Niehaus，年代著录为25 April 2018 (according to Exif data)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2018 by Bert_Niehaus, Tripod with Camera.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为25 April 2018 (according to Exif data)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Tripod with Camera.jpg (Bert_Niehaus, 2018) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An equipment photo taken on April 25, 2018 (recorded according to EXIF ​​data): the camera is mounted on
+  a tripod, photographed by Bert_Niehaus, licensed under CC BY-SA 3.0; the title of the source site is "Tripod and Camera".
+
+  The original note reads "the foundation of the support system": the camera is mounted on a tripod - the foundation for long
+  exposure and time-lapse. The platform''s damping and central axis locking determine the accuracy of the composition. A tripod
+  is the foundation for long exposures and time-lapses: the damping of the head determines the accuracy of fine-tuning, and
+  th'
+why_here_zh: 《相机与三脚架》（Bert_Niehaus，25 April 2018 (according to Exif data)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Tripod with Camera.jpg (Bert_Niehaus, 25 April 2018 (according to Exif data)) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：相机与三脚架，Bert_Niehaus
+- 年代/地区：25 April 2018 (according to Exif data)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Tripod with Camera.jpg — Bert_Niehaus'
+- 'Date/region: 25 April 2018 (according to Exif data) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Tripod_with_Camera.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 25 April 2018 (according to Exif data), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Tripod with Camera.jpg (Ber
 
 ## English
 
-Created around 2018 by Bert_Niehaus, Tripod with Camera.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Tripod with Camera.jpg (Bert_Niehaus, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An equipment photo taken on April 25, 2018 (recorded according to EXIF ​​data): the camera is mounted on a tripod, photographed by Bert_Niehaus, licensed under CC BY-SA 3.0; the title of the source site is "Tripod and Camera".
+The original note reads "the foundation of the support system": the camera is mounted on a tripod - the foundation for long exposure and time-lapse. The platform's damping and central axis locking determine the accuracy of the composition. A tripod is the foundation for long exposures and time-lapses: the damping of the head determines the accuracy of fine-tuning, and the central axis locking determines stability; photographers carrying cameras and tripods carry a complete support system - if the support is unstable, no matter how long the exposure is, it will be in vain. The tripod and head together form a complete support system: if any link is loose, the screen will take care of it for you.
+When looking at this photo, first check the locking: gimbal damping, central axis locking, leg angle - the support is unstable, long exposure will result in blurred exposure, and every lock of the tripod is the insurance of the picture.
+The combination of camera and tripod is directly recorded - the foundation properties of the support system are clearly visible in this equipment photo, and the details of the locking structure are visible.

@@ -50,6 +50,9 @@ chapters:
     caption: 军械库展览会 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 军械库展览会（Armory Show），即国际现代艺术展（International Exhibition of Modern Art）是1913年美国画家与雕刻家协会组织的一场大型艺术展，是美国史上第一场大型现代艺术展。这场艺术展共于三座美国城市举行，第一场在纽约的第69兵团军械库（2月17日至3月15日），之后是芝加哥的芝加哥艺术学院和波士顿的科普利艺术学会（Copley Society of Art），最后一场由于展位短缺，所有美国艺术家的作品都未能得到展出。这场展会在美国艺术史上有着重要的地位，新兴的野兽派、立体派和未来派艺术给予了习惯了现实主义画作的美国民众以极大的震撼。美国的艺术发展在此之后也开始更加独立起来。 The Armory Show at 100: Modern Art and Revolution, The New-York Historical Society （页面存档备份，存于互联网档案馆）

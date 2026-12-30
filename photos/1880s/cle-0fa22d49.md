@@ -72,13 +72,42 @@ note: '一张约 1882 至 1887 年间的多帧拼页相片：内穆奇（Neemuch
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Col. Carpendale and family, Neemuch (recto, bottom)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1882 and attributed to Raja Deen Dayal, Col. Carpendale and family, Neemuch (recto, bottom) uses
-  photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, 1882) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A multi-frame photomontage of Col. Carpendale and his family at Neemuch, circa 1882-1887, bottom front. Record
+  signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.3.2), open to
+  CC0.
+
+  Neimuchi is located in present-day Madhya Pradesh. It was one of the garrison points in British India in the 19th century.
+  Officers were stationed with their families, and photographers took family photos at the request of customers. This was
+  a normal business at the garrison at that time. This type of family images are mostly done with studio backgrounds, with'
+why_here_zh: 《Col. Carpendale and family, Neemuch (recto, bottom》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Col. Carpendale and family, Neemuch (rec，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Col. Carpendale and family, Neemuch (recto, bottom — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.3.2
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Col. Carpendale and family, Neemuch (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0fa22d49-aa77bab6.jpg)
@@ -89,6 +118,5 @@ why_here_en: In the South Asia sequence, Col. Carpendale and family, Neemuch (re
 
 ## English
 
-Dated around 1882 and attributed to Raja Deen Dayal, Col. Carpendale and family, Neemuch (recto, bottom) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Col. Carpendale and family, Neemuch (recto, bottom) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photomontage of Col. Carpendale and his family at Neemuch, circa 1882-1887, bottom front. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.3.2), open to CC0.
+Neimuchi is located in present-day Madhya Pradesh. It was one of the garrison points in British India in the 19th century. Officers were stationed with their families, and photographers took family photos at the request of customers. This was a normal business at the garrison at that time. This type of family images are mostly done with studio backgrounds, with the characters sitting upright, but the positions and physical distance between relatives still reveal the true relationship - the evidence that photography has entered the local family life is in this kind of "group photo that doesn't look like a group photo." When looking at this photo, first look for the lines of sight and positions between the characters: who is placed in the center, and where are the children? The value of family images lies in these casual arrangements, which are more intuitive than any genealogy description. The preciousness of family images lies precisely in their looseness: the position and line of sight hide a intimacy that cannot be written in written genealogies.

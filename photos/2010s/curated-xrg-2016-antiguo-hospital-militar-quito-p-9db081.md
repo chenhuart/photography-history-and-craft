@@ -143,6 +143,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: David Adam Kess
+  date_original: '2016-01-18 11:15:32'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Antiguo Hospital Militar, Quito pic 002
+  description: Contemporary Art Center Centro Histórico, Quito Centro de Arte Contemporáneo, Quito (exterior photograph) The
+    Historic Center of Quito (Quito Colonial Center) is the best-preserved, least altered historic centre in Latin America
+    . An area t
 ---
 
 ## 中文

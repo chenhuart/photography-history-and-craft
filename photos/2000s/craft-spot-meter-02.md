@@ -70,13 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d419b44e2a0f5c81c95a6e752d4cbdfcb80fbf5c1665b7f5149ec7c7c7230cb2
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《Weston Master V 测光表》，作者或署名为George Rex from London, England，年代著录为2009-09-12 12:44。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'My Weston Master V (3912298288).jpg by George Rex from London, England (c. 2009) is a photographic print
-  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2009-09-12 12:44，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, My Weston Master V (3912298288).jpg (George Rex from London, England, 2009) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of the Sangamo Weston Master V light meter taken by George Rex from London on 12 September 2009:
+  Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Weston Master V light meter - powered
+  by a selenium photovoltaic cell, it can work without batteries. It is a classic tool in the film era. The selenium photovoltaic
+  cell converts light energy directly into current and does not rely on batteries. Its disadvantage is that it has limited
+  response to low light, but "never runs out of power" is its selling point. The light meter losing its chain at critical
+  mome'
+why_here_zh: 《Weston Master V 测光表》（George Rex from London, Engl，2009-09-12 12:44）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: My Weston Master V (3912298288).jpg (George Rex from London, England, 2009-09-12 12:44) adds a 彩色照片 sample to
+  the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Weston Master V 测光表，George Rex from London, Englan
+- 年代/地区：2009-09-12 12:44，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: My Weston Master V (3912298288).jpg — George Rex from London, England'
+- 'Date/region: 2009-09-12 12:44 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:My_Weston_Master_V_(3912298288).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2009-09-12 12:44, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the North America sequence, My Weston Master V (3912298288).jpg 
 
 ## English
 
-My Weston Master V (3912298288).jpg by George Rex from London, England (c. 2009) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, My Weston Master V (3912298288).jpg (George Rex from London, England, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Sangamo Weston Master V light meter taken by George Rex from London on 12 September 2009: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Weston Master V light meter - powered by a selenium photovoltaic cell, it can work without batteries. It is a classic tool in the film era. The selenium photovoltaic cell converts light energy directly into current and does not rely on batteries. Its disadvantage is that it has limited response to low light, but "never runs out of power" is its selling point. The light meter losing its chain at critical moments is the photographer's deepest fear. Spot metering allows you to read a small area of ​​the picture: 1% or 5% of the spot metering area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light mask and reflective metering window coexisting is the all-round form of the light meter - one meter tube allows two reading methods, an all-round tool in the film era.
+Which part do you want to read first in spot testing: 1% spot testing on faces, 5% spot testing on scenes - the accuracy of spot testing depends on how small you make the aperture; then look at the selenium photovoltaic window - a feature of the era without battery power supply. The dial of Weston Master V is printed with the dual standards of ASA and DIN. The sensitivity conversion in the film era relied on it - the "omnipotence" of the tool is a product of the times.

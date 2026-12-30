@@ -83,12 +83,42 @@ note: '一张 1930 年 11 月 10 日的新闻照片：Maria Rasputin 接受采�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maria Rasputin 1930》，作者或署名为Agence de presse Meurisse，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Maria Rasputin 1930 (Agence de presse Meurisse, c. 1930) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Maria Rasputin 1930 (Agence de presse Meurisse, 1930) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A press photo from November 10, 1930: Maria Rasputin being interviewed. The image was taken by the French
+  Mcurisse News Agency (Agence de presse Meurisse); source station records: Maria Rasputin (1898–1977), the daughter of Grigory
+  Rasputin, was interviewed by a reporter from the Spanish magazine "Estampa". Image from circulation in the Bibliothèque
+  Nationale de France. Open domain via Wikimedia Commons.
+
+  The main part of the picture is an interview scene: Maria Rasputin''s conversation with the reporter constitutes the scene;
+  her identity (the daughter of Rasputin, the monstrous monk of Tsarist'
+why_here_zh: 《Maria Rasputin 1930》（Agence de presse Meurisse，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maria Rasputin 1930 (Agence de presse Meurisse, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maria Rasputin 1930，Agence de presse Meurisse
+- 年代/地区：1930，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Maria Rasputin 1930 — Agence de presse Meurisse'
+- 'Date/region: 1930 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Maria_Rasputin_1930.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maria Rasputin 1930](https://photo20c.chenhua.net/photos/1930s/auto-b0dfe8e2-7deb3985.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Maria Rasputin 1930 (Agence
 
 ## English
 
-Maria Rasputin 1930 (Agence de presse Meurisse, c. 1930) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Maria Rasputin 1930 (Agence de presse Meurisse, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from November 10, 1930: Maria Rasputin being interviewed. The image was taken by the French Mcurisse News Agency (Agence de presse Meurisse); source station records: Maria Rasputin (1898–1977), the daughter of Grigory Rasputin, was interviewed by a reporter from the Spanish magazine "Estampa". Image from circulation in the Bibliothèque Nationale de France. Open domain via Wikimedia Commons.
+The main part of the picture is an interview scene: Maria Rasputin's conversation with the reporter constitutes the scene; her identity (the daughter of Rasputin, the monstrous monk of Tsarist Russia) makes this photo both news and historical figure archival value - the media image management of exiles.
+Maria Rasputin was in exile in Europe in 1930, making a living by writing and making public appearances; an interview with the Spanish magazine Estampa shows that she was still a topical figure; the photo is therefore an archive at the intersection of the history of exile and the history of media - how the remnants of the old world are consumed in the new.
+When looking at this photo, first look for the scene setting of the interview—the positions of the reporter and the interviewee; the interview in a photo is an image project of a historical figure in exile.

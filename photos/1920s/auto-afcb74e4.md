@@ -90,14 +90,43 @@ note: '一张约 1920 年的银盐肖像照片：电气工程师 Charles Proteus
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver pri》，作者或署名为作者不详（源站未著录），年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by the attributed maker, Charles Proteus Steinmetz by an unidentified artist, c. 1920,
-  gelatin silver print, from t belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin
-  silver pri (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A circa 1920 silver portrait of electrical engineer Charles Proteus Steinmetz, author unknown. Image held
+  by the National Portrait Gallery (no. NPG-NPG 95 88), which released this digital image under CC0 through Wikimedia Commons.
+
+  The picture is a standard scholar-style portrait: the person is front-facing or slightly sideways, wearing formal attire,
+  with a calm posture; the tone of the silver salt photo is plain, the background does not steal the show, and all the attention
+  is focused on the face of the subject - this is a common format for portraits of technology celebrities.
+
+  Steinmetz was a'
+why_here_zh: 《Charles Proteus Steinmetz by an unidentified artis》（作者不详（源站未著录），1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin  (作者不详（源站未著录）, 1920) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Charles Proteus Steinmetz by an unidenti，作者不详（源站未著录）
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Charles Proteus Steinmetz by an unidentified artis — 作者不详（源站未著录）'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Charles_Proteus_Steinmetz_by_an_unidentified_artist,_c._1920,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_88Steinmetz-000001.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Charles Proteus Steinmetz by an uniden](https://photo20c.chenhua.net/photos/1920s/auto-afcb74e4-bdb4e8d5.jpg)
@@ -112,6 +141,7 @@ Steinmetz 是通用电气公司的传奇工程师，以交流电理论计算闻�
 
 ## English
 
-Created around 1920 by the attributed maker, Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver print, from t belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Charles Proteus Steinmetz by an unidentified artist, c. 1920, gelatin silver pri (the attributed maker, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1920 silver portrait of electrical engineer Charles Proteus Steinmetz, author unknown. Image held by the National Portrait Gallery (no. NPG-NPG 95 88), which released this digital image under CC0 through Wikimedia Commons.
+The picture is a standard scholar-style portrait: the person is front-facing or slightly sideways, wearing formal attire, with a calm posture; the tone of the silver salt photo is plain, the background does not steal the show, and all the attention is focused on the face of the subject - this is a common format for portraits of technology celebrities.
+Steinmetz was a legendary engineer at General Electric who was famous for his theoretical calculations of alternating current. His image frequently appeared in newspapers and patent documents at the time. This portrait in the gallery is part of the image archive of technological celebrities. The function of the portrait is to establish a public image rather than record private moments.
+When looking at this photo, first look at the figure's posture and face - glasses, suit and calm expression. They are stereotypes of the public image of a "scientist"; the photo does not explain achievement, but it defines what achievement should look like.

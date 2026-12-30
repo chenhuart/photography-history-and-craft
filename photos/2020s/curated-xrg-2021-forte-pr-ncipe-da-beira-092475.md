@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Israelvalejr
+  date_original: '2021-12-09'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Forte Príncipe da Beira
+  description: The Real Forte Príncipe da Beira. Municipality of Costa Marques, Rondônia, Brazil. The fort was built in April
+    1775 to defend the country from the Spanish offensive.
 ---
 
 ## 中文

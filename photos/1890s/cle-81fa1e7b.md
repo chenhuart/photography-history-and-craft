@@ -74,12 +74,42 @@ note: '一张 1897 年的照片：「Young Woman Holding Roses」——手持玫
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Young Woman Holding Roses》，作者或署名为James Arthur，年代著录为1897。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1897 by James Arthur, Young Woman Holding Roses belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1897，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Young Woman Holding Roses (James Arthur, 1897) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1897 photo: "Young Woman Holding Roses." Record signed James Arthur, Cleveland Museum of Art, accession
+  2022.15, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance
+  with the title and the conventions of this batch of images.
+
+  Arthur was a Canadian-American photographer who ran a photo studio in New York at the end of the 19th century. He was famous
+  for his painterly portraits and photos of celebrities. His works are often found in collections. The "flower-holding portrait"
+  at the end of the century is a common style of portrait phot'
+why_here_zh: 《Young Woman Holding Roses》（James Arthur，1897）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Young Woman Holding Roses (James Arthur, 1897) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Young Woman Holding Roses，James Arthur
+- 年代/地区：1897，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Young Woman Holding Roses — James Arthur'
+- 'Date/region: 1897 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.15
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1897, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1897，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Young Woman Holding Roses](https://photo19c.chenhua.net/photos/1890s/cle-81fa1e7b-e3166dce.jpg)
@@ -92,6 +122,6 @@ why_here_en: In the transregional contexts sequence, Young Woman Holding Roses (
 
 ## English
 
-Created around 1897 by James Arthur, Young Woman Holding Roses belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Young Woman Holding Roses (James Arthur, 1897) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1897 photo: "Young Woman Holding Roses." Record signed James Arthur, Cleveland Museum of Art, accession 2022.15, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Arthur was a Canadian-American photographer who ran a photo studio in New York at the end of the 19th century. He was famous for his painterly portraits and photos of celebrities. His works are often found in collections. The "flower-holding portrait" at the end of the century is a common style of portrait photography: flowers are props and figures of speech, softening the posture of the characters and enriching the layers of the picture. Most of these photos are tonal reproductions of albumen prints or dichromate processes. The images have a warm silvery-brown tone, which was the standard look of fin-de-siècle salon photography.
+When looking at this photo, first pay attention to the posture of the flower and the direction of the person's gaze: the hand holding the flower is lowered and the head of the flower is facing outward. This is the standard posture for a portrait - the position of the props determines how the person is viewed; the highlight of this photo is the coordination between the props and the person.

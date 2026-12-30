@@ -83,14 +83,41 @@ note: '一张约 1900 年的黑白纪实照片：加拿大安大略州 Wroxeter 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.19》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (the attributed maker,
-  c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.19
-  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A circa 1900 black and white documentary photo of the Old Bridge and Oat Meal Mill in Wroxeter, Ontario,
+  Canada, unknown author, quoted from the local Facebook page "All Things Howick - Wroxeter, Gorrie, Fordwich & More", public
+  domain. The source station record states: The old bridge was a steel/iron structure and was destroyed in the 1929 flood.
+
+  Wroxeter is a small town in Huron County, Ontario, Canada. The old bridge and flour mill are the core landmarks of the town:
+  the iron bridge spans the river, and the oat flour mill is built along the river. In rural Ontario at the turn of the century'
+why_here_zh: 《Photograph of the Old Bridge & Oat Meal Mill in Wr》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Can (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of the Old Bridge & Oat Meal ，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of the Old Bridge & Oat Meal Mill in Wr — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_the_Old_Bridge_%26_Oat_Meal_Mill_in_Wroxeter,_Ontario,_Canada,_ca.1900%27s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of the Old Bridge & Oat Mea](https://photo20c.chenhua.net/photos/1900s/auto-6b2fdf14-0f58b273.jpg)
@@ -103,6 +130,6 @@ Wroxeter 是加拿大安大略省休伦郡的小镇，旧桥与面粉厂是小�
 
 ## English
 
-Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.1900's (the attributed maker, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Photograph of the Old Bridge & Oat Meal Mill in Wroxeter, Ontario, Canada, ca.19 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1900 black and white documentary photo of the Old Bridge and Oat Meal Mill in Wroxeter, Ontario, Canada, unknown author, quoted from the local Facebook page "All Things Howick - Wroxeter, Gorrie, Fordwich & More", public domain. The source station record states: The old bridge was a steel/iron structure and was destroyed in the 1929 flood.
+Wroxeter is a small town in Huron County, Ontario, Canada. The old bridge and flour mill are the core landmarks of the town: the iron bridge spans the river, and the oat flour mill is built along the river. In rural Ontario at the turn of the century, mills and bridges were the backbone of settlements. The mills supplied wheat by river and railway, and the bridges connected the farms on both sides into markets. Records of the 1929 flood that destroyed the bridge indicate that the bridge's life ended in a flood, and this photo therefore becomes a piece of evidence of the town's infrastructure history and flood memory. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the relationship between the bridge and the mill: the lifeline of a rural mill is the bridge over the river - where water and land meet.

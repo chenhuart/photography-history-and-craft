@@ -70,14 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 31e2aa6b22f8c0be3aa1d12a1207f1c81ca36580d66843d72c2ffb4cf409a9a4
 description_zh: 本页是一件收录于北美图像序列的蛋白印相文献《优胜美地 Cathedral Rocks（1864）》，作者或署名为Charles Leander Weed (American, 1824–190，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), c. 1864) is a albumen
-  print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为北美序列补充一件蛋白印相样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–190,
-  1864) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same
-  region and across regions.
+description_en: 'An 1864 photograph of Yosemite''s Cathedral Rocks with reflection in water: attributed to Charles Leander
+  Weed (1824–1903), wet plate negative albumen print, Cleveland Museum of Art (No. 1995.78), CC0. The picture shows a symmetrical
+  structure of granite boulders and reflections in still water - Weed was one of the first photographers to take pictures
+  in Yosemite in the 1860s. These landscape photos pushed the "discovered" Yosemite to the horizons of the East and even the
+  world. The process chain is a typical wet plate combination: the glass wet plate negative is photographed in the field (cast'
+why_here_zh: 《优胜美地 Cathedral Rocks（1864）》（Charles Leander Weed (Americ，1864）为北美序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 182, 1864) adds a 蛋白印相 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：优胜美地 Cathedral Rocks（1864），Charles Leander Weed (American
+- 年代/地区：1864，北美
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Cathedral Rocks and Reflections, Yosemite — Charles Leander Weed (American, 182'
+- 'Date/region: 1864 — 北美'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://clevelandart.org/art/1995.78
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +113,5 @@ why_here_en: In the North America sequence, Cathedral Rocks and Reflections, Yos
 
 ## English
 
-Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–1903), c. 1864) is a albumen print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Cathedral Rocks and Reflections, Yosemite (Charles Leander Weed (American, 1824–190, 1864) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1864 photograph of Yosemite's Cathedral Rocks with reflection in water: attributed to Charles Leander Weed (1824–1903), wet plate negative albumen print, Cleveland Museum of Art (No. 1995.78), CC0. The picture shows a symmetrical structure of granite boulders and reflections in still water - Weed was one of the first photographers to take pictures in Yosemite in the 1860s. These landscape photos pushed the "discovered" Yosemite to the horizons of the East and even the world. The process chain is a typical wet plate combination: the glass wet plate negative is photographed in the field (casting, exposure, and development take about ten minutes), and then returned to the darkroom to enlarge with albumen printing - albumen is made of egg whites and salts, with fine tones and clear highlights, which was the standard for high-end printing in that era.
+In this photo, first look at the reflection: the water surface completely replicates the rock wall, and the symmetrical composition makes the granite appear more solemn; then look at the transition between light and dark between the sky and the rock surface - the compression of the highlights by the wet plate makes the volume of the rock fully supported by the medium gray layer. The high-gloss clarity of the albumen print, paired with the rich grayscale of the wet plate negative, was the ultimate combination for landscape photography in the 1860s and the textural standard for early Yosemite images.

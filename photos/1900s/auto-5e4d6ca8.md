@@ -81,14 +81,42 @@ note: '一张约 1900 至 1927 年的明信片：澳大利亚新南威尔士州�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的明信片文献《SLNSW 796827 Post and Telegraph Office》，作者或署名为Broadhurst, William Henry, 1855-1927，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, c. 1900) is a photographic print
-  work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A postcard circa 1900-1927: Post and Telegraph Office, Rylstone, New South Wales, Australia, No. SLNSW 796827,
+  recorded as Broadhurst, William Henry (1855–1927, Broadhurst Postcard Publishing Co., Sydney), now in the State Library
+  of New South Wales, public domain. The source site description gives three search links for item, album and collection of
+  the library.
+
+  Railstone is a small town in central New South Wales. The Post and Telegraph Office was the most important public institution
+  in a rural town at the turn of the century - letters, telegraphs and telephone calls were handled in the sam'
+why_here_zh: 《SLNSW 796827 Post and Telegraph Office》（Broadhurst, William Henry, 1，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-192, 1900) adds a 明信片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：SLNSW 796827 Post and Telegraph Office，Broadhurst, William Henry, 185
+- 年代/地区：1900，跨地域
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: SLNSW 796827 Post and Telegraph Office — Broadhurst, William Henry, 1855-192'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:SLNSW_796827_Post_and_Telegraph_Office_Rylstone.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![SLNSW 796827 Post and Telegraph Office](https://photo20c.chenhua.net/photos/1900s/auto-5e4d6ca8-6a9d14e1.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the transregional contexts sequence, SLNSW 796827 Post and Teleg
 
 ## English
 
-SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, SLNSW 796827 Post and Telegraph Office (Broadhurst, William Henry, 1855-1927, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A postcard circa 1900-1927: Post and Telegraph Office, Rylstone, New South Wales, Australia, No. SLNSW 796827, recorded as Broadhurst, William Henry (1855–1927, Broadhurst Postcard Publishing Co., Sydney), now in the State Library of New South Wales, public domain. The source site description gives three search links for item, album and collection of the library.
+Railstone is a small town in central New South Wales. The Post and Telegraph Office was the most important public institution in a rural town at the turn of the century - letters, telegraphs and telephone calls were handled in the same institution, and it was the only interface between the town and the outside world. The Broadhurst Postcard Company is one of Sydney's earliest publishers of local landscape postcards. Its photo albums record street scenes and public buildings in rural New South Wales and are among the pioneers of local image archives. Photo is in the public domain via Wikimedia Commons.
+When looking at this postcard, first look for the facade and flagpole of the office: the post and telegraph office of a small town is its entire interface with the outside world.

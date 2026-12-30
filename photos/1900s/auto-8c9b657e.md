@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Wright Brothers; first powered flight HU98267》，作者或署名为Daniels John T, Kill Devil
   Hills Life Sa，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Life Saving Stati, c.
-  1903) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the
-  theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill
-  Devil Hills Life Sa, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo taken on December 17, 1903: Over the Kill Devil Hills in Kitty Hawk, North Carolina,
+  USA, the Wright Brothers'' Wright Flyer was making mankind''s first powered, controllable, sustained flight - Orville Wright
+  served as the pilot, and Wilbur Wright followed on the ground. Photograph from the collection of Daniels John T. and Kill
+  Devil Hills Life Saving Station, no. HU98267, now in the Imperial War Museums, public domain via Wikimedia Commons.
+
+  The flight, which lasted about 12 seconds and covered a distance of about 36 meters, was the starting point of aviation
+  history. The p'
+why_here_zh: 《The Wright Brothers; first powered flight HU98267》（Daniels John T, Kill Devil H，1903）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Li, 1903) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Wright Brothers; first powered fligh，Daniels John T, Kill Devil Hil
+- 年代/地区：1903，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Wright Brothers; first powered flight HU98267 — Daniels John T, Kill Devil Hills Li'
+- 'Date/region: 1903 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Wright_Brothers;_first_powered_flight_HU98267.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1903, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Wright Brothers; first powered fli](https://photo20c.chenhua.net/photos/1900s/auto-8c9b657e-6811f97b.jpg)
@@ -111,6 +139,7 @@ why_here_en: In the transregional contexts sequence, The Wright Brothers; first 
 
 ## English
 
-The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Life Saving Stati, c. 1903) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, The Wright Brothers; first powered flight HU98267 (Daniels John T, Kill Devil Hills Life Sa, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken on December 17, 1903: Over the Kill Devil Hills in Kitty Hawk, North Carolina, USA, the Wright Brothers' Wright Flyer was making mankind's first powered, controllable, sustained flight - Orville Wright served as the pilot, and Wilbur Wright followed on the ground. Photograph from the collection of Daniels John T. and Kill Devil Hills Life Saving Station, no. HU98267, now in the Imperial War Museums, public domain via Wikimedia Commons.
+The flight, which lasted about 12 seconds and covered a distance of about 36 meters, was the starting point of aviation history. The photo taken by Daniels, the local lifeguard station manager who collaborated with the Wright brothers, is one of the few images of the first flight recorded by those present - the brothers took turns at the wheel, and Wilbur completed the second flight, which lasted 59 seconds. However, the image of the first flight is the most widely circulated because of this photo.
+The Imperial War Museum's collections make it a globally searchable archive of aviation history. Public domain means free to quote.
+When looking at this photo, first look for the relative positions of the flyer and the runner on the ground, and then think about those 12 seconds: the first step of a human being leaving the ground was clicked by a lifeguard station commander.

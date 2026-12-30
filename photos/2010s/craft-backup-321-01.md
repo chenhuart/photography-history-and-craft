@@ -69,12 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4a1a8b44734d6d03b17fd654a971fdce77c79bbb6c17fcd2e20e2b7eaa852faa
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《外接机械硬盘》，作者或署名为Evan-Amos，年代著录为2010-10-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'USB-Hard-Drive.jpg by Evan-Amos (c. 2010) is a photographic print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2010-10-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, USB-Hard-Drive.jpg (Evan-Amos, 2010) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of an external USB mechanical hard drive taken by Evan-Amos on October 29, 2010: Record from English
+  Wikipedia, source Wikimedia Commons, public domain. The screen shows an external USB mechanical hard drive - a local copy
+  according to the 3-2-1 backup principle: large capacity and low price, but it must be resistant to drops and moisture, so
+  it cannot be used as permanent insurance. The cheap and large size of a mechanical hard drive makes it the main choice for
+  local copies, but it is afraid of falling, moisture, and being without power for a long time - the aging and vibration of
+  th'
+why_here_zh: 《外接机械硬盘》（Evan-Amos，2010-10-29）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: USB-Hard-Drive.jpg (Evan-Amos, 2010-10-29) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：外接机械硬盘，Evan-Amos
+- 年代/地区：2010-10-29，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: USB-Hard-Drive.jpg — Evan-Amos'
+- 'Date/region: 2010-10-29 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:USB-Hard-Drive.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-10-29, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +113,5 @@ why_here_en: In the transregional contexts sequence, USB-Hard-Drive.jpg (Evan-Am
 
 ## English
 
-USB-Hard-Drive.jpg by Evan-Amos (c. 2010) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, USB-Hard-Drive.jpg (Evan-Amos, 2010) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of an external USB mechanical hard drive taken by Evan-Amos on October 29, 2010: Record from English Wikipedia, source Wikimedia Commons, public domain. The screen shows an external USB mechanical hard drive - a local copy according to the 3-2-1 backup principle: large capacity and low price, but it must be resistant to drops and moisture, so it cannot be used as permanent insurance. The cheap and large size of a mechanical hard drive makes it the main choice for local copies, but it is afraid of falling, moisture, and being without power for a long time - the aging and vibration of the mechanical structure are risks, and "putting it in a drawer" does not mean "safe". 3-2-1 Backup principle: three copies, two media, and one off-site; mechanical hard disks are cheap and large, but they are afraid of falling and dampness, NAS multi-disk backup can be remotely accessed, and the cloud can solve off-site problems; any single medium is not insurance - the meaning of a copy is that only one copy will be lost in any accident.
+Think of this hard drive's location first: the first layer of the local copy, not the safe; then look at the interface - USB is its speed and dependency. The "fear of falling" of mechanical hard drives is not an exaggeration: the distance between the magnetic head and the disk during reading and writing is only nanometers, and a drop will cause physical scratches - the copy must be placed in the "safe zone".

@@ -68,12 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9ec40096297da4abd2d075c92e84f96d15710d76a6e6ddc2d74d028d35a3779b
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《相机内胆包》，作者或署名为Dmitry Makeev，年代著录为2019-05-02 09:07:24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2019 by Dmitry Makeev, Camera FKD 13x30. Bag.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2019-05-02 09:07:24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Camera FKD 13x30. Bag.jpg (Dmitry Makeev, 2019) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a camera sleeve (FKD 13x30) taken by Dmitry Makeev on May 2, 2019: Record source Wikimedia Commons,
+  licensed under CC BY-SA 4.0. The picture shows a camera insert - a bag in a soft bag, which separates the body from the
+  lens. The FKD 13x30 is a classic model of a Russian camera bag. The insert is the "bag within a bag" in a large bag. It
+  divides equipment into compartments and maintains the order in a large bag. A bag without an insert is a pocket, while a
+  bag with an insert is a system. The carrying system of the camera bag determines the feel of the day''s shooting: the center
+  of g'
+why_here_zh: 《相机内胆包》（Dmitry Makeev，2019-05-02 09:07:24）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Camera FKD 13x30. Bag.jpg (Dmitry Makeev, 2019-05-02 09:07:24) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：相机内胆包，Dmitry Makeev
+- 年代/地区：2019-05-02 09:07:24，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Camera FKD 13x30. Bag.jpg — Dmitry Makeev'
+- 'Date/region: 2019-05-02 09:07:24 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Camera_FKD_13x30._Bag.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-05-02 09:07:24, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Camera FKD 13x30. Bag.jpg (
 
 ## English
 
-Created around 2019 by Dmitry Makeev, Camera FKD 13x30. Bag.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Camera FKD 13x30. Bag.jpg (Dmitry Makeev, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a camera sleeve (FKD 13x30) taken by Dmitry Makeev on May 2, 2019: Record source Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows a camera insert - a bag in a soft bag, which separates the body from the lens. The FKD 13x30 is a classic model of a Russian camera bag. The insert is the "bag within a bag" in a large bag. It divides equipment into compartments and maintains the order in a large bag. A bag without an insert is a pocket, while a bag with an insert is a system. The carrying system of the camera bag determines the feel of the day's shooting: the center of gravity is close to the back, easy to pick up and place, and the compartments are cushioned; the weight of the dual cameras, dual mirrors, lights, and computer are all placed on the shoulder straps. Good distribution allows the weight to fall on the hips instead of the shoulders. Comfortable carrying is the prerequisite for long-term shooting. People with shoulder pain cannot take good photos. The liner bag is the bag in the bag. It separates the camera body and the lens and maintains the order in the big bag. When you get to the hotel, you can take out the entire liner bag and the equipment will be in place at once.
+For this liner bag, first look at the arrangement of the compartments: the separation position between the body and the lens - the order of picking and placing is the compartment design; then look at the buffer material - the lifespan of the equipment is hidden in the buffer.

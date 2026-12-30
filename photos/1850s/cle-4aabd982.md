@@ -75,13 +75,42 @@ note: '一张约 1855 年的照片，源站题名「Artist with His Palette and 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Artist with His Palette and Brushes》，作者或署名为作者不详（源站未著录），年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Artist with His Palette and Brushes by the attributed maker (c. 1855) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Artist with His Palette and Brushes (the attributed maker, 1855) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from about 1855, titled "Artist with His Palette and Brushes" on the source site. Author unknown,
+  now in the collection of the Cleveland Museum of Art (No. 2002.36), open to CC0.
+
+  "Artist portraits" in the 1850s often used tools to identify themselves: palettes, brushes, and easels were the painter''s
+  "professional business cards"—the artist in the photo was not the person being painted, but the "person painting." This
+  subject appeared after the popularization of photography, which itself shows that photography entered the art circle: photographers
+  and painters captured each other and re'
+why_here_zh: 《Artist with His Palette and Brushes》（作者不详（源站未著录），c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Artist with His Palette and Brushes (作者不详（源站未著录）, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Artist with His Palette and Brushes，作者不详（源站未著录）
+- 年代/地区：c. 1855，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Artist with His Palette and Brushes — 作者不详（源站未著录）'
+- 'Date/region: c. 1855 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.36
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Artist with His Palette and Brushes](https://photo19c.chenhua.net/photos/1850s/cle-4aabd982-b96a68ea.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Artist with His Palette and
 
 ## English
 
-Artist with His Palette and Brushes by the attributed maker (c. 1855) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Artist with His Palette and Brushes (the attributed maker, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about 1855, titled "Artist with His Palette and Brushes" on the source site. Author unknown, now in the collection of the Cleveland Museum of Art (No. 2002.36), open to CC0.
+"Artist portraits" in the 1850s often used tools to identify themselves: palettes, brushes, and easels were the painter's "professional business cards"—the artist in the photo was not the person being painted, but the "person painting." This subject appeared after the popularization of photography, which itself shows that photography entered the art circle: photographers and painters captured each other and recorded each other. The author is unknown, and the photos are documentary photos. The specific printing process is not recorded in the source site. In the mid-1850s, most of the photos were collodion wet plates or albumen prints.
+When looking at this photo, first look for the colors on the palette and the way the brush is held: the focus of an "artist" photo is not on the face, but on the hands and tools. Photography in 1855 already understood that props are the footnotes of identity; the palette and brushes in the mirror are equivalent to the artist writing a resume for himself in the photo.

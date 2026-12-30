@@ -141,6 +141,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jakob (TheLoyalOrder)
+  date_original: Taken on 16 May 2025, 08:48:43
+  source_year: 2025
+  license: CC BY 4.0
+  object_name: Air New Zealand ZK-MVE at Hawke's Bay Airport 2025
+  description: Air New Zealand ZK-MVE at Hawke's Bay Aiport 2025
 ---
 
 ## 中文

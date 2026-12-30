@@ -74,12 +74,41 @@ note: '一张约 1865 年的纪实照片：一位来自广州的女性肖像。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Woman from Guanzhou》，作者或署名为William Thomas Saunders，年代著录为c. 1865。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1865 and attributed to William Thomas Saunders, Portrait of a Woman from Guanzhou uses photographic
-  print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1865，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Portrait of a Woman from Guanzhou (William Thomas Saunders, 1865) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1865: Portrait of a woman from Canton. Attribution to British photographer William
+  Thomas Saunders (1832–1892), now in the collection of the Cleveland Museum of Art (No. 2026.70), available under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. In the 1860s, Guangzhou
+  was a treaty port, and foreign photographers had frequent daily contact with local residents. Female portraits and street
+  scenes were the two most common subjects of such images. Due to restrictions in etiquette and concepts, far fewer Chinese'
+why_here_zh: 《Portrait of a Woman from Guanzhou》（William Thomas Saunders，c. 1865）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Woman from Guanzhou (William Thomas Saunders, c. 1865) adds a 纪实照片 sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of a Woman from Guanzhou，William Thomas Saunders
+- 年代/地区：c. 1865，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of a Woman from Guanzhou — William Thomas Saunders'
+- 'Date/region: c. 1865 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.70
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1865, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1865，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of a Woman from Guanzhou](https://photo19c.chenhua.net/photos/1860s/cle-cb0abc08-f9b1ac54.jpg)
@@ -92,6 +121,6 @@ why_here_en: In the China sequence, Portrait of a Woman from Guanzhou (William T
 
 ## English
 
-Dated around 1865 and attributed to William Thomas Saunders, Portrait of a Woman from Guanzhou uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Portrait of a Woman from Guanzhou (William Thomas Saunders, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1865: Portrait of a woman from Canton. Attribution to British photographer William Thomas Saunders (1832–1892), now in the collection of the Cleveland Museum of Art (No. 2026.70), available under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. In the 1860s, Guangzhou was a treaty port, and foreign photographers had frequent daily contact with local residents. Female portraits and street scenes were the two most common subjects of such images. Due to restrictions in etiquette and concepts, far fewer Chinese women left images than men at that time, which makes this photo even more noteworthy. Saunders is a British photographer active in China. Most of his works are aimed at foreign audiences and are part of the early commercial circulation of images in China - who takes the photos and for whom they are taken is also part of the history of images.
+When looking at this photo, first look at the clothing and hairstyle: clothing materials, jewelry, and hairstyle are clues to determine identity and region; then look at the background and light position—indoor or outdoor, natural light or artificial light, are all specific entrances to reading a photo from the 1860s.

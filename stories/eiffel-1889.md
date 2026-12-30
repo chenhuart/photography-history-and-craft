@@ -46,6 +46,9 @@ chapters:
     caption: 1889 年世界博览会期间的埃菲尔铁塔。
   - id: auto-283d03c3
     caption: 1889 年，夜景中的埃菲尔铁塔与博览会建筑。
+quality_grade: C
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 1889 年 3 月 31 日，埃菲尔铁塔主体结构完成。它为新一届世界博览会而建，也在争议中被巴黎接受，后来成为这座城市最容易被认出的轮廓。

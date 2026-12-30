@@ -71,13 +71,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b9cd5f67311720ceed1db1e30da81d4ddb9b9f63df24c7e78a04b3bc0e8bd4c2
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《冰岛 Dyrhólaey 全景》，作者或署名为Diego Delso，年代著录为Taken on 17 August 2014, 18:07:50。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2014 and attributed to Diego Delso, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG
-  uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 17 August 2014, 18:07:50，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego Delso, 2014) serves
-  as a photographic print example of landscape imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A panoramic photo taken on the evening of August 17, 2014: a spliced ​​panorama of the Dyrhólaey sea arch
+  in Iceland, photographed by Diego Delso, licensed under CC BY-SA 4.0; the source site number contains "PAN" - that is, a
+  panoramic splice.
+
+  The original note is read as "the difficulty of joining the film": multiple frames are combined and perspective correction
+  is performed, so that the curvature of the coastline can be seen at a glance. Panoramic splicing uses multiple frames to
+  create a wide picture. The difficulty lies in the alignment of the overlapping area to be consistent with the p'
+why_here_zh: 《冰岛 Dyrhólaey 全景》（Diego Delso，Taken on 17 August 2014, 18:07:50）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego Delso, Taken on 17 August 2014, 18:07:50)
+  adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：冰岛 Dyrhólaey 全景，Diego Delso
+- 年代/地区：Taken on 17 August 2014, 18:07:50，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149 — Diego Delso'
+- 'Date/region: Taken on 17 August 2014, 18:07:50 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Dyrh%C3%B3laey,_Su%C3%B0urland,_Islandia,_2014-08-17,_DD_149-151_PAN.JPG
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 17 August 2014, 18:07:50, for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +121,7 @@ why_here_en: In the Europe sequence, Dyrhólaey, Suðurland, Islandia, 2014-08-1
 
 ## English
 
-Dated around 2014 and attributed to Diego Delso, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG uses photographic print to address landscape imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Dyrhólaey, Suðurland, Islandia, 2014-08-17, DD 149-151 PAN.JPG (Diego Delso, 2014) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A panoramic photo taken on the evening of August 17, 2014: a spliced ​​panorama of the Dyrhólaey sea arch in Iceland, photographed by Diego Delso, licensed under CC BY-SA 4.0; the source site number contains "PAN" - that is, a panoramic splice.
+The original note is read as "the difficulty of joining the film": multiple frames are combined and perspective correction is performed, so that the curvature of the coastline can be seen at a glance. Panoramic splicing uses multiple frames to create a wide picture. The difficulty lies in the alignment of the overlapping area to be consistent with the perspective - the node rotation is not adjusted properly, and the resulting horizon is a broken horizon. Dyrhólaey on the south coast of Iceland is famous for its sea arches, and the ultra-wide angle of view is the right way to open it: the curvature of the coastline can only be unfolded by a banner, and a single frame cannot fit it.
+When looking at this panoramic view, first check the horizon: whether the arch and the coastline are connected - the seam is hidden in the overlapping area, and the quality of the joint is on this line; then check whether the perspective is consistent. If the perspective is correct, the arc will be round.
+The sea-eroded arch occupies one side of the picture in the banner, and the coastline extends in a complete arc—a scene that cannot fit in a single frame is spread out in the joint. The continuity between the arch and the coast is the yardstick for testing the quality of the joints.

@@ -76,12 +76,42 @@ note: '一张 1850 年代的蛋白印相照片，源站题名「Untitled (Farm A
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Untitled (Farm Animals)》，作者或署名为Adolphe Braun，年代著录为1850s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1850 and attributed to Adolphe Braun, Untitled (Farm Animals) uses albumen print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1850s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (Farm Animals) (Adolphe Braun, 1850) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from the 1850s, titled "Untitled (Farm Animals)" on the source site. Attributed to Adolphe
+  Braun (French, 1812–1877), an Alsace-based textile designer who later became famous for his large-scale photographic publications.
+  Cleveland Museum of Art (No. 1991.162), open to CC0.
+
+  Braun''s photography career began in the 1850s: he ran a textile printing factory with his cousins, picked up a camera to
+  record patterns and products, and later expanded photography into a large-scale publishing project of landscapes, animals
+  and artistic reproductions. Farm animals were a common subject in'
+why_here_zh: 《Untitled (Farm Animals)》（Adolphe Braun，1850s）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Farm Animals) (Adolphe Braun, 1850s) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Untitled (Farm Animals)，Adolphe Braun
+- 年代/地区：1850s，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Farm Animals) — Adolphe Braun'
+- 'Date/region: 1850s — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1991.162
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1850s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1850s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Farm Animals)](https://photo19c.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg)
@@ -94,6 +124,6 @@ Braun 的摄影事业从 1850 年代开始：他与表兄弟经营织物印花�
 
 ## English
 
-Dated around 1850 and attributed to Adolphe Braun, Untitled (Farm Animals) uses albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Untitled (Farm Animals) (Adolphe Braun, 1850) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from the 1850s, titled "Untitled (Farm Animals)" on the source site. Attributed to Adolphe Braun (French, 1812–1877), an Alsace-based textile designer who later became famous for his large-scale photographic publications. Cleveland Museum of Art (No. 1991.162), open to CC0.
+Braun's photography career began in the 1850s: he ran a textile printing factory with his cousins, picked up a camera to record patterns and products, and later expanded photography into a large-scale publishing project of landscapes, animals and artistic reproductions. Farm animals were a common subject in 19th-century European photography—cows, horses, sheep, and chickens were photographed as “country archives,” both as records and as an elegy for the impending industrialization of agriculture. Albumen printing was the mainstream process in the 1850s: egg white sensitization, paper-based printing, the image is delicate but easy to fade.
+When looking at this photo, first look at the posture of the animals and the light in the barn: an untitled photo of farm animals, with no protagonist and no story - this is exactly its value: the daily life of the countryside in the 1850s, preserved on albumen paper.

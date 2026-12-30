@@ -72,13 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 31c9434b25eececcaf662d75af2c3e19c31c6739ad8629a9b98e697077a80f2e
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《蛾鳞微距》，作者或署名为Maximilian Schönherr，年代著录为2013-12-08。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2013 by Maximilian Schönherr, Scales of a moth - Macro photography.jpg belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2013-12-08，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A macro photo of moth wing scales taken on December 8, 2013, by Maximilian Schönherr, licensed under CC BY-SA
+  3.0; the title of the source site is "Moth Scales - Macro Photography".
+
+  The metaphor of the original note is very accurate: a scale is a row of fine tiles. The surface of moth wings is covered
+  with rows of tiny scales, layered on top of each other like roof tiles - only the color is visible to the naked eye, but
+  the structure is visible only at a close distance: each scale is a parallel arrangement of filaments. The value of this
+  type of photos lies in magnifying the order that is igno'
+why_here_zh: 《蛾鳞微距》（Maximilian Schönherr，2013-12-08）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013-12-08) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：蛾鳞微距，Maximilian Schönherr
+- 年代/地区：2013-12-08，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Scales of a moth - Macro photography.jpg — Maximilian Schönherr'
+- 'Date/region: 2013-12-08 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Scales_of_a_moth_-_Macro_photography.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-12-08, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +123,8 @@ why_here_en: In the transregional contexts sequence, Scales of a moth - Macro ph
 
 ## English
 
-Created around 2013 by Maximilian Schönherr, Scales of a moth - Macro photography.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Scales of a moth - Macro photography.jpg (Maximilian Schönherr, 2013) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A macro photo of moth wing scales taken on December 8, 2013, by Maximilian Schönherr, licensed under CC BY-SA 3.0; the title of the source site is "Moth Scales - Macro Photography".
+The metaphor of the original note is very accurate: a scale is a row of fine tiles. The surface of moth wings is covered with rows of tiny scales, layered on top of each other like roof tiles - only the color is visible to the naked eye, but the structure is visible only at a close distance: each scale is a parallel arrangement of filaments. The value of this type of photos lies in magnifying the order that is ignored by the naked eye into the protagonist. It belongs to the same "macro detail practice" textbook as the compound eye grid.
+Insect wings are a classic subject of macro photography: the scales both reflect and block light. If the focal plane is slightly shifted, the entire arrangement of the scales will be blurred - the test of sharpness is not about whether you can capture the image, but how clearly you can capture it.
+Looking at this photo, first look for the arrangement direction and overlapping order of the scales, and then look for which row the focal plane falls on - only if you can count the edges of each tile can you pass the macro sharpness test.
+The sharpness of macro photography is based on the countable edge of the tile - this is a double test of lens and focus patience, and it is also the most honest exercise besides equipment.

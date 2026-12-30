@@ -79,13 +79,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Facade of the Jummah Musjid, Delhi》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
   published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1865 and attributed to Louis-Théophile Marie Rousselet, Facade of the Jummah Musjid, Delhi uses
-  photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of Indian architecture taken between 1865 and 1868 and published in 1869 and 1870: the facade
+  of the Jummah Musjid in Delhi. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently in the
+  collection of the Cleveland Museum of Art, accession number 2022.58.14, open under CC0.
+
+  The source site does not attach a separate description of the scene; from the title, we know that the scene is the front
+  of the Jama Masjid: the huge arch, courtyard and facade constitute one of the largest mosques in Delhi - the mosque next
+  to the Red Fort in Delhi today. Rousseau'''
+why_here_zh: 《Facade of the Jummah Musjid, Delhi》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Facade of the Jummah Musjid, Delhi，Louis-Théophile Marie Roussele
+- 年代/地区：1865–68, published 1869–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Facade of the Jummah Musjid, Delhi — Louis-Théophile Marie Rousselet'
+- 'Date/region: 1865–68, published 1869–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.58.14
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1865–68, published 1869–70, for comparison with related works across
+  periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Facade of the Jummah Musjid, Delhi](https://photo19c.chenhua.net/photos/1860s/cle-78ca80a4-84315bb0.jpg)
@@ -100,6 +130,7 @@ why_here_en: In the South Asia sequence, Facade of the Jummah Musjid, Delhi (Lou
 
 ## English
 
-Dated around 1865 and attributed to Louis-Théophile Marie Rousselet, Facade of the Jummah Musjid, Delhi uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Facade of the Jummah Musjid, Delhi (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Indian architecture taken between 1865 and 1868 and published in 1869 and 1870: the facade of the Jummah Musjid in Delhi. The record is signed Louis-Théophile Marie Rousselet (1845–1929, French). Currently in the collection of the Cleveland Museum of Art, accession number 2022.58.14, open under CC0.
+The source site does not attach a separate description of the scene; from the title, we know that the scene is the front of the Jama Masjid: the huge arch, courtyard and facade constitute one of the largest mosques in Delhi - the mosque next to the Red Fort in Delhi today. Rousseau's architectural albums in North India are famous for their systematic numbering and description, and this is one of the pages. Judging from the age, this picture is mostly an albumen print.
+In the 1860s, the Mughal architecture in Old Delhi was being documented and restored under colonial administration; the photos were both travel books and early evidence of "heritage consciousness." CC0 means the photo can be freely downloaded and reused.
+When looking at this photo, first look for the axis of symmetry of the facade: the relationship between the central arch and the bays on both sides; then look at the floor of the courtyard and the embellishment of people - the sense of scale in the photos of the mosque often comes from the people in the courtyard.

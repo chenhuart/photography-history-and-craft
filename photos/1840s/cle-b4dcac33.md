@@ -76,13 +76,42 @@ note: '一张约 1848 年的照片：源站题名「Portrait of a Young Boy」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of a Young Boy》，作者或署名为Louis-Adolphe Humbert de Molard，年代著录为c. 1848。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Portrait of a Young Boy by Louis-Adolphe Humbert de Molard (c. 1848) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1848，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, 1848) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from about 1848: The source title is "Portrait of a Young Boy" - a portrait of a boy. The record
+  is signed Louis-Adolphe Humbert de Molard (French, 1800–1874). He was one of the pioneers of early photography in France.
+  He started with lithography and painting in his early years and later devoted himself to photography. It is now in the collection
+  of the Cleveland Museum of Art (No. 1998.9), open to CC0.
+
+  1848 was the year of the French February Revolution and the popularization of photography: daguerreotype portraits were
+  no longer a rarity in Paris, and middle-class families began taki'
+why_here_zh: 《Portrait of a Young Boy》（Louis-Adolphe Humbert de Mol，c. 1848）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, c. 1848) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of a Young Boy，Louis-Adolphe Humbert de Molar
+- 年代/地区：c. 1848，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of a Young Boy — Louis-Adolphe Humbert de Molard'
+- 'Date/region: c. 1848 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1998.9
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1848, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1848，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of a Young Boy](https://photo19c.chenhua.net/photos/1840s/cle-b4dcac33-bfae5522.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Portrait of a Young Boy (Lo
 
 ## English
 
-Portrait of a Young Boy by Louis-Adolphe Humbert de Molard (c. 1848) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Portrait of a Young Boy (Louis-Adolphe Humbert de Molard, 1848) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about 1848: The source title is "Portrait of a Young Boy" - a portrait of a boy. The record is signed Louis-Adolphe Humbert de Molard (French, 1800–1874). He was one of the pioneers of early photography in France. He started with lithography and painting in his early years and later devoted himself to photography. It is now in the collection of the Cleveland Museum of Art (No. 1998.9), open to CC0.
+1848 was the year of the French February Revolution and the popularization of photography: daguerreotype portraits were no longer a rarity in Paris, and middle-class families began taking pictures of their children. This portrait of a young boy belongs to the group of portrait works at that time: exposed for tens of seconds, the child must remain extremely still in front of the camera, so "non-cooperation" is suppressed into a kind of silence beyond his age. The photos are documentary photos. Most of the French portraits in the late 1840s were daguerreotypes or wax paper prints. The source site did not indicate the specific process.
+When looking at this photo, first look for the boy’s expression: this was generally the case with children’s portraits of that era. The children in front of the camera had learned the composure of big men in advance—this composure is not a personality, but a product of craftsmanship requirements.

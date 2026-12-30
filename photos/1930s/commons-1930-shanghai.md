@@ -81,12 +81,42 @@ note: '一张 1930 年代上海南京路的街景照片：招牌、电车与行�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《南京路，1930 年代》，作者或署名为作者不详（源站未著录），年代著录为1930s。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 南京路，1930 年代 (the attributed maker, c. 1930) is a photographic print work from China, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1930s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, 南京路，1930 年代 (the attributed maker, 1930) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A street scene photo of Shanghai''s Nanjing Road in the 1930s: signboards, trams and pedestrians make up
+  the majority. Record of unnamed author, open via Wikimedia Commons, public domain. The original note reads: Signboards,
+  trams, pedestrians, a street clearly describes its era, but it does not need a date.
+
+  The main part of the picture is the street scene of Nanjing Road: signs along the street, trams and pedestrians constitute
+  the scene; Nanjing Road was the most prosperous commercial street in Shanghai in the 1930s, and trams, signboards and pedestrians
+  constitute the daily scene of "Ten Mil'
+why_here_zh: 《南京路，1930 年代》（作者不详（源站未著录），1930s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 南京路，1930 年代 (作者不详（源站未著录）, 1930s) adds a 纪实照片 sample to the 中国 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：南京路，1930 年代，作者不详（源站未著录）
+- 年代/地区：1930s，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 南京路，1930 年代 — 作者不详（源站未著录）'
+- 'Date/region: 1930s — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Shanghai_Nanking_Road_1930s.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1930s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1930s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![南京路，1930 年代](https://photo20c.chenhua.net/photos/1930s/commons-1930-shanghai-c11273b3.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the China sequence, 南京路，1930 年代 (the attributed make
 
 ## English
 
-南京路，1930 年代 (the attributed maker, c. 1930) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, 南京路，1930 年代 (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A street scene photo of Shanghai's Nanjing Road in the 1930s: signboards, trams and pedestrians make up the majority. Record of unnamed author, open via Wikimedia Commons, public domain. The original note reads: Signboards, trams, pedestrians, a street clearly describes its era, but it does not need a date.
+The main part of the picture is the street scene of Nanjing Road: signs along the street, trams and pedestrians constitute the scene; Nanjing Road was the most prosperous commercial street in Shanghai in the 1930s, and trams, signboards and pedestrians constitute the daily scene of "Ten Miles of Foreign Market" - the information density of one street is better than the entire city chronicle.
+In the 1930s, Shanghai was the largest city in the Far East. Department stores, cinemas and financial institutions were all concentrated on Nanjing Road. The value of this nameless street scene photo lies in its namelessness - it is not famous, but it allows the word "era" to fall on the specific street: who is walking, what is sold in the store, and what font is used on the sign.
+When looking at this photo, first read the signboard - font, language and industry; the street in a photo is closer to that time than many memorabilia. This is the democracy of urban images.

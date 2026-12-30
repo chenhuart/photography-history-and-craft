@@ -73,12 +73,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 351a7f8d6ee84a5ccfc01a1d7f647918a210de460f92d3b460c25f10315ca951
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《黄蜂复眼》，作者或署名为Nunzio Santisi，年代著录为2015-05-15 11:43:53。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Wasp eye.jpg by Nunzio Santisi (c. 2015) is a photographic print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2015-05-15 11:43:53，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wasp eye.jpg (Nunzio Santisi, 2015) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A macro photo of a wasp''s compound eye taken on May 15, 2015, by Nunzio Santisi, licensed under CC BY-SA
+  4.0.
+
+  The original note puts it well: The entire imaging system is hidden in the small cell, and the sharpness of the macro is
+  tested with compound eyes as the ultimate test. The compound eye is composed of thousands of independent small eyes, each
+  with its own lens and photosensitive structure. This mosaic array is how the wasp sees the world, which is sensitive to
+  motion and has limited resolution. The inversion ring plus zoom is an entry-level solution for high-power magnification:
+  using'
+why_here_zh: 《黄蜂复眼》（Nunzio Santisi，2015-05-15 11:43:53）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wasp eye.jpg (Nunzio Santisi, 2015-05-15 11:43:53) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：黄蜂复眼，Nunzio Santisi
+- 年代/地区：2015-05-15 11:43:53，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wasp eye.jpg — Nunzio Santisi'
+- 'Date/region: 2015-05-15 11:43:53 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wasp_eye.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-05-15 11:43:53, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -96,6 +125,8 @@ why_here_en: In the transregional contexts sequence, Wasp eye.jpg (Nunzio Santis
 
 ## English
 
-Wasp eye.jpg by Nunzio Santisi (c. 2015) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Wasp eye.jpg (Nunzio Santisi, 2015) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A macro photo of a wasp's compound eye taken on May 15, 2015, by Nunzio Santisi, licensed under CC BY-SA 4.0.
+The original note puts it well: The entire imaging system is hidden in the small cell, and the sharpness of the macro is tested with compound eyes as the ultimate test. The compound eye is composed of thousands of independent small eyes, each with its own lens and photosensitive structure. This mosaic array is how the wasp sees the world, which is sensitive to motion and has limited resolution. The inversion ring plus zoom is an entry-level solution for high-power magnification: using the lens in reverse to be used as a microscope, the cost is much lower than that of a dedicated macro lens.
+Macro photography magnifies the order that is ignored by the naked eye and shows it to you: the small grid of the compound eye is one layer of structure, and the fine tiles of the scales are another layer of structure - this photo tests the same ability.
+The inversion ring plus zoom is an entry-level solution for high-power magnification: the lens can be used as a microscope by inverting it, and the cost is much lower than that of a dedicated macro lens - the wasp relies on a mosaic array to see the world.
+When looking at this photo, first look for the structure on the focal plane: whether each of the small grids of the compound eye is clear - the macro sharpness test is not about capturing the image, but about clearly capturing the structure.

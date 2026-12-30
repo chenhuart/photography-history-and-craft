@@ -79,13 +79,42 @@ note: '一张 1900 年代的纪实照片：中国铁路 B6 型蒸汽机车。记
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Taiwan, China Railway Steam Locomotive Class B6》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, c. 1900) is a photographic print work
-  from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, 1900) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from the 1900s: China Railway B6 steam locomotive. The record is attributed to an unknown
+  author, released via Wikimedia Commons, and is in the public domain.
+
+  The source station description is brief: B6 steam locomotive, 1900s. At the turn of the century, China''s railways were
+  in a stage of parallel foreign investment and self-construction by the Qing government. Locomotives were the core technical
+  equipment of the railway system - the B6 type was one of the mainstream narrow gauge or standard gauge locomotive models
+  at that time. When looking at this photo, first look for'
+why_here_zh: 《Taiwan, China Railway Steam Locomotive Class B6》（作者不详（源站未著录），1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Taiwan, China Railway Steam Locomotive Class B6 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 中国 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Taiwan, China Railway Steam Locomotive C，作者不详（源站未著录）
+- 年代/地区：1900，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Taiwan, China Railway Steam Locomotive Class B6 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Taiwan_Railway_Steam_Locomotive_Class_B6.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -99,6 +128,5 @@ why_here_en: In the China sequence, Taiwan, China Railway Steam Locomotive Class
 
 ## English
 
-Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, c. 1900) is a photographic print work from China, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the China sequence, Taiwan, China Railway Steam Locomotive Class B6 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from the 1900s: China Railway B6 steam locomotive. The record is attributed to an unknown author, released via Wikimedia Commons, and is in the public domain.
+The source station description is brief: B6 steam locomotive, 1900s. At the turn of the century, China's railways were in a stage of parallel foreign investment and self-construction by the Qing government. Locomotives were the core technical equipment of the railway system - the B6 type was one of the mainstream narrow gauge or standard gauge locomotive models at that time. When looking at this photo, first look for the details of the locomotive: the boiler, chimney, wheel set and obstacle remover. The shape and characteristics of the steam locomotive are all in the picture; then think about the relationship between the locomotive, the rails and the station, which is a technical footnote to China's early railway history. The B6 locomotive was one of the mainstream models of railway locomotives at the turn of the century, and its images are archived in railway archives in various countries. Looking at this kind of photos, you can follow a technological history issue: from wooden frames to steel boilers, every change in locomotive form corresponds to a jump in railway transportation volume. B6 locomotives performed mainline and branch line transportation on China's railway network in the 1900s. The images of the locomotives are physical evidence of the history of railway technology. Looking at photos like this, one can identify the boiler, wheels, chimneys and drains one by one - each the result of technical choices.

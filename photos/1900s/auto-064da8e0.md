@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d》，作者或署名为Stophlet,
   Mark，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449 by Stophlet, Mark
-  (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d
-  (Stophlet, Mark, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A circa 1900 glass plate photograph: "Group Portrait at Dinner" - a group portrait at a dinner table. Records
+  from the Mark Stophlet Collection, cataloged by DPLA, open to Wikimedia Commons, and in the public domain. The source standing
+  record states: A group of young men and women posed for a group photo in front of a table where food was set.
+
+  The group portrait of a dining table is a standard image of middle-class life at the end of the century: dinner parties,
+  entertaining guests, and taking photos are the three-piece set of social life; the food, tableware, and sitting postures
+  in the phot'
+why_here_zh: 《Group Portrait at Dinner (approximately 1900) - DP》（Stophlet, Mark，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3 (Stophlet, Mark, 1900) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Group Portrait at Dinner (approximately ，Stophlet, Mark
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Group Portrait at Dinner (approximately 1900) - DP — Stophlet, Mark'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Group_Portrait_at_Dinner_(approximately_1900)_-_DPLA_-_f2365cc38979eb3fd3ad1f24d4754449.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449](https://photo20c.chenhua.net/photos/1900s/auto-064da8e0-8e6046dd.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Group Portrait at Dinner (a
 
 ## English
 
-Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d4754449 by Stophlet, Mark (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Group Portrait at Dinner (approximately 1900) - DPLA - f2365cc38979eb3fd3ad1f24d (Stophlet, Mark, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1900 glass plate photograph: "Group Portrait at Dinner" - a group portrait at a dinner table. Records from the Mark Stophlet Collection, cataloged by DPLA, open to Wikimedia Commons, and in the public domain. The source standing record states: A group of young men and women posed for a group photo in front of a table where food was set.
+The group portrait of a dining table is a standard image of middle-class life at the end of the century: dinner parties, entertaining guests, and taking photos are the three-piece set of social life; the food, tableware, and sitting postures in the photos constitute a "respectable" performance. Glass dry plates were the mainstream technology in photo studios at that time: the negatives were made of glass plates, and after printing, the picture was clear and the layers were delicate. The photos in Stofflet's collection belong to a private album - important moments of ordinary people, so they are preserved in private collections.
+When looking at this photo, first pay attention to the arrangement of food and people on the table: what is on the table, who is sitting where, and where the camera is coming from. In a group portrait of a table, the order of a dinner party is its entire narrative.

@@ -78,13 +78,42 @@ note: '一帧约摄于 1865 至 1866 年的北美风景照片：《圆顶石，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《The Domes, from the Sentinel Domes, Yosemite》，作者或署名为Carleton E. Watkins，年代著录为c. 1865–1866。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Domes, from the Sentinel Domes, Yosemite by Carleton E. Watkins (c. 1865) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为c. 1865–1866，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, 1865) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of the North American landscape taken around 1865-1866: The Domes, from the Sentinel Domes,
+  Yosemite. The record is signed by Carleton E. Watkins (1829–1916, American)—Yosemite’s most important early photographer.
+  His large-scale wet plate photographs shocked the world with images of the American West for the first time. Currently in
+  the collection of the Cleveland Museum of Art, accession number 2002.44, available under CC0.
+
+  The source site does not include a description of the scene; from the title, we know that the scene is a granite dome landscape:
+  looking out from the Sentine'
+why_here_zh: 《The Domes, from the Sentinel Domes, Yosemite》（Carleton E. Watkins，c. 1865–1866）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, c. 1865–1866) adds a 纪实照片 sample to the 北美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Domes, from the Sentinel Domes, Yose，Carleton E. Watkins
+- 年代/地区：c. 1865–1866，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Domes, from the Sentinel Domes, Yosemite — Carleton E. Watkins'
+- 'Date/region: c. 1865–1866 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.44
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated c. 1865–1866, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为c. 1865–1866，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Domes, from the Sentinel Domes, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-89fa48fb-9ef59211.jpg)
@@ -99,6 +128,7 @@ why_here_en: In the North America sequence, The Domes, from the Sentinel Domes, 
 
 ## English
 
-The Domes, from the Sentinel Domes, Yosemite by Carleton E. Watkins (c. 1865) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, The Domes, from the Sentinel Domes, Yosemite (Carleton E. Watkins, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the North American landscape taken around 1865-1866: The Domes, from the Sentinel Domes, Yosemite. The record is signed by Carleton E. Watkins (1829–1916, American)—Yosemite’s most important early photographer. His large-scale wet plate photographs shocked the world with images of the American West for the first time. Currently in the collection of the Cleveland Museum of Art, accession number 2002.44, available under CC0.
+The source site does not include a description of the scene; from the title, we know that the scene is a granite dome landscape: looking out from the Sentinel Domes, the dome, canyon and sky form the standard composition of Yosemite. Watkins shot from elephant-sized wet plate glass negatives with stunning detail. Judging from the age, this picture is mostly an albumen print.
+Watkins's Yosemite photos of the 1860s were both art and public relations: They provided visual evidence for the federal government's decision to protect the Gorge—photographs that changed the way America treated the West. This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the volume and texture of the granite: how the curved surface of the dome appears in the light; then look at the ratio of the foreground rocks to the distant sky - the shock of the Yosemite photo comes from the direct presentation of scale.

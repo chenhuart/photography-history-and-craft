@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Edward Weston
+  date_original: '1917'
+  source_year: 1917
+  license: Public domain
+  object_name: The American annual of photography (1917) (14781619474)
+  description: 'Identifier : americanannualof1917newy ( find matches ) Title : The American annual of photography Year : 1917
+    ( 1910s ) Authors : Subjects : Photography Publisher : New York : Tennant and Ward Contributing Library : Harold B. Lee
+    Library Di'
 ---
 
 ## 中文

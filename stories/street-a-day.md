@@ -39,6 +39,9 @@ chapters:
     caption: Jack Downey，1944。巴黎香榭丽舍大街，人群涌上街头；战争还没结束，街道先变成了庆典现场。
   - id: commons-1989-berlin
     caption: 作者不详，柏林，1989。有人在柏林墙上玩杂耍；墙倒之前，它先变成了舞台。
+quality_grade: C
+quality_score: 58
+quality_reviewed: '2026-12-30'
 ---
 
 一条街不是背景。它是历史最先把人聚在一起的地方：买卖在这里发生，陌生人在这里经过，庆典和冲突也在这里留下痕迹。

@@ -72,14 +72,41 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: acb39a28e1ca8f90835ce6c52780af55092bbd4698b072a3356fccee36de563b
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《LSST 相机工作组》，作者或署名为NOIRLab/ Vera C. Rubin Observatory/ NSF/，年代著录为8 May 2018 (upload
   date)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2018 by NOIRLab/ Vera C. Rubin Observatory/ NSF/ AURA, LSST 2016 Camera Workshop Group Photo
-  (rubin-camera-team-2016).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为8 May 2018 (upload date)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/
-  Vera C. Rubin Observatory/ NSF/, 2018) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A group photo uploaded in 2016 (the record date is recorded as May 8, 2018): LSST Sky Survey Camera Working
+  Group - Record Attribution NOIRLab/Vera Rubin Observatory/NSF/AURA, licensed under CC BY 4.0.
+
+  The original note reads "team engineering": the maintenance of human large-scale digital cameras is a team engineering,
+  and maintenance and calibration are written in the process. The LSST Survey Camera is one of the largest digital cameras
+  ever built. Its construction, maintenance and calibration are not a matter of one person, but the process discipline of
+  an entire working group. The camera i'
+why_here_zh: 《LSST 相机工作组》（NOIRLab/ Vera C. Rubin Obser，8 May 2018 (upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/ Vera C. Rubin Observatory/, 8 May
+  2018 (upload date)) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：LSST 相机工作组，NOIRLab/ Vera C. Rubin Observa
+- 年代/地区：8 May 2018 (upload date)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: LSST 2016 Camera Workshop Group Photo (rubin-camer — NOIRLab/ Vera C. Rubin Observatory/'
+- 'Date/region: 8 May 2018 (upload date) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:LSST_2016_Camera_Workshop_Group_Photo_(rubin-camera-team-2016).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 May 2018 (upload date), for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +122,7 @@ why_here_en: In the transregional contexts sequence, LSST 2016 Camera Workshop G
 
 ## English
 
-Created around 2018 by NOIRLab/ Vera C. Rubin Observatory/ NSF/ AURA, LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, LSST 2016 Camera Workshop Group Photo (rubin-camera-team-2016).jpg (NOIRLab/ Vera C. Rubin Observatory/ NSF/, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A group photo uploaded in 2016 (the record date is recorded as May 8, 2018): LSST Sky Survey Camera Working Group - Record Attribution NOIRLab/Vera Rubin Observatory/NSF/AURA, licensed under CC BY 4.0.
+The original note reads "team engineering": the maintenance of human large-scale digital cameras is a team engineering, and maintenance and calibration are written in the process. The LSST Survey Camera is one of the largest digital cameras ever built. Its construction, maintenance and calibration are not a matter of one person, but the process discipline of an entire working group. The camera is a mechanical device: the shutter group and the reflector box are consumable parts. Regular maintenance can prevent failures before shooting. The technician's workbench is the other half of the photography industry, allowing every piece of equipment in service to live for a few more years.
+When looking at this group photo, first recognize the "camera": the huge digital camera in the picture is the survey camera itself - and then think about the maintenance process behind it: replacement of consumable parts and calibration records are all daily routines for this "humankind's largest camera".
+In the group photo, the team members are gathered around the sky survey camera. The size of this giant equipment is in direct contrast with people - the engineering scale of human-scale digital cameras is clearly visible in the group photo.

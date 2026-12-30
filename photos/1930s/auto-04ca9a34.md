@@ -86,12 +86,42 @@ note: '一张约 1930 年代东京银座的纪实照片：身着「モガ」（m
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Moga women in Ginza, Tokyo, circa 1930s》，作者或署名为Kineo Kuwabara，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, c. 1930) is a photographic print work from East Asia,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Ginza, Tokyo, circa 1930s: women dressed in "moga" (modan gāru, modern girl) attire.
+  The photography is by Kineo Kuwabara, and the image is included in The Guardian''s 2019 "Lost Metropolis: 1930s Tokyo Street
+  Life" album. Recorded via Wikimedia Commons and in the public domain.
+
+  The main subject of the picture is a modern girl: Western-style fashion, hair style and makeup constitute the scene; Ginza
+  was the Westernized consumption center of Tokyo at that time, and the moga style was a visible symbol of the city''s modernity.
+  The photo is therefore an image specimen of urba'
+why_here_zh: 《Moga women in Ginza, Tokyo, circa 1930s》（Kineo Kuwabara，1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Moga women in Ginza, Tokyo, circa 1930s，Kineo Kuwabara
+- 年代/地区：1930，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Moga women in Ginza, Tokyo, circa 1930s — Kineo Kuwabara'
+- 'Date/region: 1930 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Moga_women_in_Ginza,_Tokyo,_circa_1930s.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Moga women in Ginza, Tokyo, circa 1930](https://photo20c.chenhua.net/photos/1930s/auto-04ca9a34-01591273.jpg)
@@ -106,6 +136,7 @@ why_here_en: In the East Asia sequence, Moga women in Ginza, Tokyo, circa 1930s 
 
 ## English
 
-Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, c. 1930) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Moga women in Ginza, Tokyo, circa 1930s (Kineo Kuwabara, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Ginza, Tokyo, circa 1930s: women dressed in "moga" (modan gāru, modern girl) attire. The photography is by Kineo Kuwabara, and the image is included in The Guardian's 2019 "Lost Metropolis: 1930s Tokyo Street Life" album. Recorded via Wikimedia Commons and in the public domain.
+The main subject of the picture is a modern girl: Western-style fashion, hair style and makeup constitute the scene; Ginza was the Westernized consumption center of Tokyo at that time, and the moga style was a visible symbol of the city's modernity. The photo is therefore an image specimen of urban history.
+In Tokyo around the 1930s, Ginza was the showcase of "modernity": coffee, department stores and modern girls formed the core of urban imagination; moga (modan gāru) was the name for urban professional women at the time, and their attire was a mix of Japanese and Western styles. Kuwahara Kaneo's street photography records Tokyo's urban life during this period.
+When looking at this photo, let’s first look at the details of Moga’s outfit—how hats, coats and hairstyles localize Western fashion; the fashion in a street photo is evidence of the openness of the city and is also the material of gender history.

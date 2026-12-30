@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《David Ben-Gurion dressed in Burmese national costume during his visit to Burma. 》，作者或署名为Paul
   Goldman，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059 (Paul Goldman, c.
-  1961) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, David Ben-Gurion dressed in Burmese national costume during his visit to Burma.  (Paul
-  Goldman, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1961 documentary photo: Israeli Prime Minister Ben-Gurion wearing Burmese national costume during his visit
+  to Burma. The source standing record shows that he visited Yangon at the invitation of Burmese Prime Minister U Nu. Recorded
+  attribution Paul Goldman, source Wikimedia Commons, from the Israeli Government Information Service National Photography
+  Collection (No. D684-059), public domain.
+
+  From the early 20th century to the 1960s, dress exchanges during mutual visits between countries were a common practice
+  in diplomatic situations: the host received the distinguished guests in their own'
+why_here_zh: 《David Ben-Gurion dressed in Burmese national costu》（Paul Goldman，1961）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: David Ben-Gurion dressed in Burmese national costume during his visit  (Paul Goldman, 1961) adds a 纪实照片 sample
+  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：David Ben-Gurion dressed in Burmese nati，Paul Goldman
+- 年代/地区：1961，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: David Ben-Gurion dressed in Burmese national costu — Paul Goldman'
+- 'Date/region: 1961 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:David_Ben-Gurion_dressed_in_Burmese_national_costume_during_his_visit_to_Burma._D684-059.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1961, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![David Ben-Gurion dressed in Burmese na](https://photo20c.chenhua.net/photos/1960s/auto-f1e9cf1c-1ae840de.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Southeast Asia sequence, David Ben-Gurion dressed in Burmese
 
 ## English
 
-David Ben-Gurion dressed in Burmese national costume during his visit to Burma. D684-059 (Paul Goldman, c. 1961) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Southeast Asia sequence, David Ben-Gurion dressed in Burmese national costume during his visit to Burma.  (Paul Goldman, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1961 documentary photo: Israeli Prime Minister Ben-Gurion wearing Burmese national costume during his visit to Burma. The source standing record shows that he visited Yangon at the invitation of Burmese Prime Minister U Nu. Recorded attribution Paul Goldman, source Wikimedia Commons, from the Israeli Government Information Service National Photography Collection (No. D684-059), public domain.
+From the early 20th century to the 1960s, dress exchanges during mutual visits between countries were a common practice in diplomatic situations: the host received the distinguished guests in their own national attire, which was both a courtesy and a declaration of gesture - this photo captured exactly this moment. The photos come from the Government Information Service system and are official archives: each one is numbered and has a purpose. It is an example of diplomatic images in the 1960s being systematically recorded.
+When looking at this photo, first pay attention to the clothes: a politician from Central and Eastern Europe, who is known as a suit, changed into the national costume of Southeast Asia with a tube skirt - the clothes first explain the posture of the trip, and then explain who the person is.

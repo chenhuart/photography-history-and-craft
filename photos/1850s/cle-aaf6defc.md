@@ -75,12 +75,42 @@ note: '一张 1856 至 1858 年的照片：题名「鲍德莱尔像」（Portrai
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Portrait of Baudelaire》，作者或署名为Nadar，年代著录为1856–58。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1856 and attributed to Nadar, Portrait of Baudelaire uses photographic print to address selected
-  themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1856–58，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Portrait of Baudelaire (Nadar, 1856) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken from 1856 to 1858: titled "Portrait of Baudelaire", the person in the painting is the poet
+  Charles Baudelaire, the author of "The Flowers of Evil", who was in his prime creative years. Record signed by Nadar (1820–1910),
+  whose real name was Gaspard-Félix Tournan-Nachon, a French photographer, cartoonist, and aviation pioneer. Now in the collection
+  of the Cleveland Museum of Art, No. 2022.350, open to CC0.
+
+  Nadar''s portrait library is the core archive of the cultural history of Paris during the Second Empire: Hugo, Balzac, Rossini,
+  and Baudelaire are all captured one by one - he el'
+why_here_zh: 《Portrait of Baudelaire》（Nadar，1856–58）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of Baudelaire (Nadar, 1856–58) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of Baudelaire，Nadar
+- 年代/地区：1856–58，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of Baudelaire — Nadar'
+- 'Date/region: 1856–58 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.350
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1856–58, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1856–58，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of Baudelaire](https://photo19c.chenhua.net/photos/1850s/cle-aaf6defc-9485696f.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Portrait of Baudelaire (Nad
 
 ## English
 
-Dated around 1856 and attributed to Nadar, Portrait of Baudelaire uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Portrait of Baudelaire (Nadar, 1856) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken from 1856 to 1858: titled "Portrait of Baudelaire", the person in the painting is the poet Charles Baudelaire, the author of "The Flowers of Evil", who was in his prime creative years. Record signed by Nadar (1820–1910), whose real name was Gaspard-Félix Tournan-Nachon, a French photographer, cartoonist, and aviation pioneer. Now in the collection of the Cleveland Museum of Art, No. 2022.350, open to CC0.
+Nadar's portrait library is the core archive of the cultural history of Paris during the Second Empire: Hugo, Balzac, Rossini, and Baudelaire are all captured one by one - he elevated photography from a craft to the status of the "seventh art". Taking photos of literati is equivalent to establishing biographies of the times. In the 1850s, he was already famous for his "levitation capsule" balloon photography experiments. His studio was on the Left Bank of Paris. His portraits were famous for their light levels and psychological portrayal. Baudelaire's face - aquiline nose, deep eyes - has been repeatedly reproduced in countless portraits since then. This picture was taken around the time when the poet wrote "Flowers of Evil" and was published.
+Look for the eyes first when looking at this photo: Nadar's camera never dodges, nor does Baudelaire's gaze - the second when the two artists look at each other is the most famous portrait of the 19th century.

@@ -157,6 +157,18 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: pellethepoet from Sydney, Australia
+  date_original: 1906-01-01 00:00
+  source_year: 1906
+  license: CC BY 2.0
+  object_name: Portrait of a man looking at a photography magazine (probably an issue of Die Kunst in der Photographie) by
+    Hans Clausen (c.1906) (14332327727)
+  description: Cabinet card. Studio of Hans Clausen, Jungfernstieg 4, Hadersleben, Germany [now Haderslev, Denmark]. Bought
+    from an eBay seller in Hamburg, Germany. The pinnacle of my collection of studio portraits that employ photos or photographic
+    magaz
 ---
 
 ## 中文

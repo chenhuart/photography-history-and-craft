@@ -72,14 +72,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 134a17cee80c34250a052726b30ac16cf86dd73f5e40e0d5d20811a2f75db4e3
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《旧弹药库的光绘》，作者或署名为Dietmar Rabich，年代著录为Taken on 14 October 2024, 19:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jp by Dietmar Rabich
-  (c. 2024) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为Taken on 14 October 2024, 19:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024  (Dietmar
-  Rabich, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photo taken on the evening of October 14, 2024: light painting operation at the old ammunition depot in
+  Dülmen, photographed by Dietmar Rabich, licensed under CC BY-SA 4.0; the title of the source site is "Dülmen, Kirchspiel,
+  special ammunition depot Dülmen-Visbeck, light painting 2024".
+
+  The reading of the original note is "the light source is the brush": long exposure is the canvas - light painting is an
+  experimental form of long exposure of night scenes. The light source is the brush, and the long exposure is the canvas;
+  the light painting of the old ammunition depot superimposes the build'
+why_here_zh: 《旧弹药库的光绘》（Dietmar Rabich，Taken on 14 October 2024, 19:02）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light paintin (Dietmar Rabich, Taken on 14 October 2024,
+  19:02) adds a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：旧弹药库的光绘，Dietmar Rabich
+- 年代/地区：Taken on 14 October 2024, 19:02，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Vi — Dietmar Rabich'
+- 'Date/region: Taken on 14 October 2024, 19:02 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Sondermunitionslager_D%C3%BClmen-Visbeck,_Light_painting_--_2024_--_5913.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 14 October 2024, 19:02, for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -95,6 +122,7 @@ why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Sondermunitionslager D
 
 ## English
 
-Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024 -- 5913.jp by Dietmar Rabich (c. 2024) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Dülmen, Kirchspiel, Sondermunitionslager Dülmen-Visbeck, Light painting -- 2024  (Dietmar Rabich, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the evening of October 14, 2024: light painting operation at the old ammunition depot in Dülmen, photographed by Dietmar Rabich, licensed under CC BY-SA 4.0; the title of the source site is "Dülmen, Kirchspiel, special ammunition depot Dülmen-Visbeck, light painting 2024".
+The reading of the original note is "the light source is the brush": long exposure is the canvas - light painting is an experimental form of long exposure of night scenes. The light source is the brush, and the long exposure is the canvas; the light painting of the old ammunition depot superimposes the building and the light track, and belongs to the same lineage of night scene long exposure practice as the three-piece set of high sensitivity, large aperture, and starry sky tracking of the Milky Way Photography—one uses starlight, and the other uses artificial light.
+The brick wall of the old ammunition depot is used as the base, and the light track is stacked on top, which is an experimental answer sheet for long exposure of night scenes - the light source is the brush, the long exposure is the canvas, and the exposure time determines how long the painting will be.
+To look at this light painting, first look for the direction of the light track: the path of the light source is the path of the paintbrush - the building is the canvas, the light is the pen, and the exposure time determines how long the painting will be; the brick wall of the old ammunition depot is used as the base, and the light track is stacked on top, which is an experimental answer sheet for a long exposure of a night scene.

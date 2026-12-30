@@ -41,6 +41,9 @@ chapters:
     caption: Ann Rosener，1942。换班时涌出厂门的工人；二战工业。
   - id: auto-652c87b0
     caption: Stanley Kubrick，1949。钢厂工人与熔融金属。
+quality_grade: C
+quality_score: 58
+quality_reviewed: '2026-12-30'
 ---
 
 劳动是历史里最容易被漏掉的部分。照片留下了动作：搬运、纺织、采摘、挖掘、浇铸；却常常没有留下名字。

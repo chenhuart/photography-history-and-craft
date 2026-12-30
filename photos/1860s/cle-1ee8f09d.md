@@ -74,12 +74,42 @@ note: '一张约 1860 年代的照片：《庞贝：圆塔教堂》。记录作�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Church with Round Tower, Pompeii, Italy》，作者或署名为作者不详（源站未著录），年代著录为c. 1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by the attributed maker, Church with Round Tower, Pompeii, Italy belongs to the visual
-  tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Church with Round Tower, Pompeii, Italy (the attributed maker, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo circa 1860s: Pompeii: Round Tower Church. Record author unknown, Cleveland Museum of Art (No. 2018.437),
+  open to CC0. There is no description attached to the source site, and the picture is based on the title.
+
+  Pompeii was at the peak of archaeological excavation and tourism in the 1860s: the Piagiane excavation area was fully opened
+  in 1860, and the new regime after the unification of Italy put into archaeological management; the Church with Round Tower
+  refers to the remains of a church on the edge of the ancient city, and is a laminated specimen of "medieval buildings superimposed
+  on'
+why_here_zh: 《Church with Round Tower, Pompeii, Italy》（作者不详（源站未著录），c. 1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Church with Round Tower, Pompeii, Italy (作者不详（源站未著录）, c. 1860s) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Church with Round Tower, Pompeii, Italy，作者不详（源站未著录）
+- 年代/地区：c. 1860s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Church with Round Tower, Pompeii, Italy — 作者不详（源站未著录）'
+- 'Date/region: c. 1860s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2018.437
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Church with Round Tower, Pompeii, Italy](https://photo19c.chenhua.net/photos/1860s/cle-1ee8f09d-c626023b.jpg)
@@ -93,6 +123,7 @@ why_here_en: In the Europe sequence, Church with Round Tower, Pompeii, Italy (th
 
 ## English
 
-Created around 1860 by the attributed maker, Church with Round Tower, Pompeii, Italy belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Church with Round Tower, Pompeii, Italy (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1860s: Pompeii: Round Tower Church. Record author unknown, Cleveland Museum of Art (No. 2018.437), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+Pompeii was at the peak of archaeological excavation and tourism in the 1860s: the Piagiane excavation area was fully opened in 1860, and the new regime after the unification of Italy put into archaeological management; the Church with Round Tower refers to the remains of a church on the edge of the ancient city, and is a laminated specimen of "medieval buildings superimposed on the ancient city." Landscape photography is a supporting industry for Pompeii tourism, and the works of unknown photographers are circulated in Europe along with photo albums.
+When looking at this photo, first look for the overlapping relationship between the ruins: the juxtaposition of volcanic ash layers, ancient walls, and later churches. The value of Pompeii photos lies in the fact that they turn the "time profile" into a viewable picture. A layer of stone is an era.
+Supplement: The picture shows the Round Tower Church of Pompeii, with the ruins and the tower forming the main body; when viewing, first look for the shape of the round tower, and then look at the distribution of the ruins.

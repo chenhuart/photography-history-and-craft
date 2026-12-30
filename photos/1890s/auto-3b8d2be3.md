@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)》，作者或署名为Núcleo de digitalização
   / IMS，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by Núcleo de digitalização / IMS, Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020)
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) (Núcleo
-  de digitalização / IMS, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo of the Santa Casa da Misericórdia do Rio de Janeiro, Rio de Janeiro, Brazil, circa 1890-1900. Record
+  from the collection of the Instituto Moreira Salles (IMS), Digital Division, available via Wikimedia Commons, in the public
+  domain; number 007A6P3F03-020.
+
+  The House of Mercy is a Portuguese-style charity fraternal (misericórdia) institution that served as a hospital, orphan
+  asylum and end-of-life care in colonial Brazil - the name "Mercy" is its function. Rio''s House of Mercy building, located
+  in the city center, was the hub of the city''s philanthropic network; charities were one of the'
+why_here_zh: 《Santa Casa da Misericórdia do Rio de Janeiro (007A》（Núcleo de digitalização / IM，1890）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) (Núcleo de digitalização / IMS, 1890) adds a 纪实照片
+  sample to the 中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Santa Casa da Misericórdia do Rio de Jan，Núcleo de digitalização / IMS
+- 年代/地区：1890，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Santa Casa da Misericórdia do Rio de Janeiro (007A — Núcleo de digitalização / IMS'
+- 'Date/region: 1890 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Santa_Casa_da_Miseric%C3%B3rdia_do_Rio_de_Janeiro_(007A6P3F03-020).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Santa Casa da Misericórdia do Rio de J](https://photo19c.chenhua.net/photos/1890s/auto-3b8d2be3-35078561.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Santa Casa da Misericórdia
 
 ## English
 
-Created around 1890 by Núcleo de digitalização / IMS, Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Santa Casa da Misericórdia do Rio de Janeiro (007A6P3F03-020) (Núcleo de digitalização / IMS, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Santa Casa da Misericórdia do Rio de Janeiro, Rio de Janeiro, Brazil, circa 1890-1900. Record from the collection of the Instituto Moreira Salles (IMS), Digital Division, available via Wikimedia Commons, in the public domain; number 007A6P3F03-020.
+The House of Mercy is a Portuguese-style charity fraternal (misericórdia) institution that served as a hospital, orphan asylum and end-of-life care in colonial Brazil - the name "Mercy" is its function. Rio's House of Mercy building, located in the city center, was the hub of the city's philanthropic network; charities were one of the few remaining functioning public sectors in late 19th-century Rio as it underwent post-abolition (1888) social reorganization. IMS is one of the most important private image archives in Brazil. Its collection is famous for its images of Rio and Europe in the 19th century. This photo is one of the city's archives.
+When looking at this photo, first look at the facade of the building: the colonnade, arched windows and nameplate are clues to judge the level of the organization; then look at the pedestrians and vehicles in front of the door - the flow of people at the door of the charity is a portrait of the people it serves; finally, look at the sign text, which is part of the Portuguese urban landscape.

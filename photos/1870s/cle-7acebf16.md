@@ -75,13 +75,42 @@ note: '一张 1870 年代的照片：「未题名：家庭合影（工作室）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Untitled (studio portrait of a family)》，作者或署名为Emil Tiedemann，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Untitled (studio portrait of a family) (Emil Tiedemann, c. 1870) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Untitled (studio portrait of a family) (Emil Tiedemann, 1870) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from the 1870s: "Untitled: Family Portrait (Studio)" - Untitled studio family portrait. Recorded
+  as Emil Tiedemann (German, active 1858–c. 1892), from Cleveland Museum of Art, Collection No. 2022.357, open CC0 1.0. The
+  source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  Emil Tiedemann was a German photographer active in China. He operated photography in Guangzhou and Shantou in the mid-to-late
+  19th century. Most of his works were sold in photo albums for export. His family photos belon'
+why_here_zh: 《Untitled (studio portrait of a family)》（Emil Tiedemann，1870s）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (studio portrait of a family) (Emil Tiedemann, 1870s) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (studio portrait of a family)，Emil Tiedemann
+- 年代/地区：1870s，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (studio portrait of a family) — Emil Tiedemann'
+- 'Date/region: 1870s — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.357
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (studio portrait of a family)](https://photo19c.chenhua.net/photos/1870s/cle-7acebf16-7b1a5402.jpg)
@@ -94,6 +123,6 @@ Emil Tiedemann 是在华活动的德裔摄影师，十九世纪中后期在广�
 
 ## English
 
-Untitled (studio portrait of a family) (Emil Tiedemann, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Untitled (studio portrait of a family) (Emil Tiedemann, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from the 1870s: "Untitled: Family Portrait (Studio)" - Untitled studio family portrait. Recorded as Emil Tiedemann (German, active 1858–c. 1892), from Cleveland Museum of Art, Collection No. 2022.357, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Emil Tiedemann was a German photographer active in China. He operated photography in Guangzhou and Shantou in the mid-to-late 19th century. Most of his works were sold in photo albums for export. His family photos belong to the category of studio portraits: the setting, background curtain and arranged seats put the family into one frame. When the suits and Chinese clothes are juxtaposed, the photos additionally record cross-cultural daily life. Studio portraits were a family ritual of that era: photographs replaced portraits and became the main way to "leave your appearance." Most of the photos at that time were albumen prints: in a silvery-brown tone, the texture of the fabric and the highlights of the jewelry were layered with shadow.
+Looking at this group photo, first arrange the seats: who sits in the middle and who stands on the sides - the position of the studio group photo is a picture of family order; look at the backdrop and props, which are the grammar used by the photographer to create "solemnity", and the characters have become fixed points in the set.

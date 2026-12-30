@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3a931563f009ac1ddb103127cbee120d1f0e07740b79946b14773e9151b192ef
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《拍摄前检查相机》，作者或署名为Shixart1985，年代著录为2023-04-22 13:31:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Person holds a modern camera while preparing to capture moments in a cozy indoor setting.j by Shixart1985
-  (c. 2023) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-04-22 13:31:01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Person holds a modern camera while preparing to capture moments in a
-  cozy indoor (Shixart1985, 2023) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo taken on the afternoon of April 22, 2023: a check gesture before raising the camera to prepare for
+  shooting, photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "A person preparing to
+  capture a moment in a comfortable room holds a modern camera."
+
+  The original note is read as "step by step before pressing the shutter": going through the framing, focus point and exposure
+  parameters one by one before pressing the shutter can prevent most low-level mistakes. Checking the camera before shooting
+  is the most underestimated habit: battery, memory card, date,'
+why_here_zh: 《拍摄前检查相机》（Shixart1985，2023-04-22 13:31:01）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Person holds a modern camera while preparing to capture moments in a c (Shixart1985, 2023-04-22 13:31:01) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：拍摄前检查相机，Shixart1985
+- 年代/地区：2023-04-22 13:31:01，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Person holds a modern camera while preparing to ca — Shixart1985'
+- 'Date/region: 2023-04-22 13:31:01 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-04-22 13:31:01, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Person holds a modern camer
 
 ## English
 
-Person holds a modern camera while preparing to capture moments in a cozy indoor setting.j by Shixart1985 (c. 2023) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Person holds a modern camera while preparing to capture moments in a cozy indoor (Shixart1985, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of April 22, 2023: a check gesture before raising the camera to prepare for shooting, photographed by Shixart1985, licensed under CC BY 2.0; the title of the source site is "A person preparing to capture a moment in a comfortable room holds a modern camera."
+The original note is read as "step by step before pressing the shutter": going through the framing, focus point and exposure parameters one by one before pressing the shutter can prevent most low-level mistakes. Checking the camera before shooting is the most underestimated habit: battery, memory card, date, white balance, mode dial - one second for each item can save an entire wasted shot; the common mistake is not that it is technically difficult, but that it is not checked at all.
+The gesture of raising the camera and preparing to shoot is the body language of "checking" - going through the framing, focus, and exposure parameters one by one before pressing the shutter button can prevent most low-level mistakes.
+When looking at this photo, first look for the holding posture: the camera is raised to your eyes, your finger is on the shutter - the one second of inspection before pressing the shutter is all that is recorded in this photo.

@@ -82,13 +82,42 @@ note: '一张 1900 年代的影像记录：题为「Mauresque」（穆斯林女�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《P. Cousin et Cie - Mauresque》，作者或署名为P. Cousin et Cie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'P. Cousin et Cie - Mauresque by P. Cousin et Cie (c. 1900) is a photographic print work in the regional visual
-  tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image record from the 1900s: a photo titled "Mauresque" (Muslim woman/Moorish style), signed P. Cousin
+  et Cie, sourced from Wikimedia Commons, public domain; the source website only has one sentence: P. Cousin et Cie postcard,
+  with Delcampe link.
+
+  P. Cousin et Cie was a French publishing house at the turn of the century that published postcards and photos of North Africa
+  and the Near East. "Mauresque" was a common French title for images of Muslim women in the Maghreb at the time. Such images
+  mostly appeared in publications in a colonial context. When looking at this photo, first pay attenti'
+why_here_zh: 《P. Cousin et Cie - Mauresque》（P. Cousin et Cie，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：P. Cousin et Cie - Mauresque，P. Cousin et Cie
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: P. Cousin et Cie - Mauresque — P. Cousin et Cie'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:P._Cousin_et_Cie_-_Mauresque.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![P. Cousin et Cie - Mauresque](https://photo20c.chenhua.net/photos/1900s/auto-ebfed0a9-b25aac46.jpg)
@@ -103,6 +132,7 @@ P. Cousin et Cie 是世纪之交的法国出版机构，发行北非与近东题
 
 ## English
 
-P. Cousin et Cie - Mauresque by P. Cousin et Cie (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, P. Cousin et Cie - Mauresque (P. Cousin et Cie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image record from the 1900s: a photo titled "Mauresque" (Muslim woman/Moorish style), signed P. Cousin et Cie, sourced from Wikimedia Commons, public domain; the source website only has one sentence: P. Cousin et Cie postcard, with Delcampe link.
+P. Cousin et Cie was a French publishing house at the turn of the century that published postcards and photos of North Africa and the Near East. "Mauresque" was a common French title for images of Muslim women in the Maghreb at the time. Such images mostly appeared in publications in a colonial context. When looking at this photo, first pay attention to the perspective of the title: "Mauresque" is the name given by outsiders - the characters and costumes recorded in the picture have been classified and arranged by the publisher. The source site records very little information, and the main text is based on the title and signature, without fictitious picture details.
+North Africa around 1900 was in the midst of French and Spanish colonial expansion; the circulation of such postcards was part of colonial visual culture. This photo is in the public domain and you need to be aware of the publication perspective when viewing it.
+When looking at this photo, first look for the clothing and characters: headscarves, robes and accessories are the main body of the picture's information; then think about the publisher's classification logic - why is it "Mauresque" and not another title.

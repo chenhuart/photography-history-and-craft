@@ -80,12 +80,42 @@ note: '一张 1878 至 1880 年的蛋白印相照片，题名《General View of 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《General View of Dakka》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'General View of Dakka by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition
-  of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, General View of Dakka (John Burke, 1878) serves as a albumen print example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878 to 1880, titled General View of Dakka, recorded as John Burke; sourced from the
+  Cleveland Museum of Art (Acquisition No. 2024.6.x), open to CC0 1.0.
+
+  The source site does not provide a description of the scene, and the confirmable information comes from the title and the
+  background of the photographer: Burke is an Irish photographer based in India. These photos belong to the records he took
+  with the British army during the second Anglo-Afghan War, and also cover local urban images in India; Dakka means Dhaka
+  (now Dhaka, Bangladesh), a historical city in the Ganges Del'
+why_here_zh: 《General View of Dakka》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: General View of Dakka (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：General View of Dakka，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: General View of Dakka — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.x
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![General View of Dakka](https://photo19c.chenhua.net/photos/1870s/cle-ef6fd6e8-2ab4e3ca.jpg)
@@ -102,6 +132,8 @@ why_here_en: In the transregional contexts sequence, General View of Dakka (John
 
 ## English
 
-General View of Dakka by John Burke (c. 1878) is a albumen print work in the regional visual tradition tradition of transregional contexts. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, General View of Dakka (John Burke, 1878) serves as a albumen print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878 to 1880, titled General View of Dakka, recorded as John Burke; sourced from the Cleveland Museum of Art (Acquisition No. 2024.6.x), open to CC0 1.0.
+The source site does not provide a description of the scene, and the confirmable information comes from the title and the background of the photographer: Burke is an Irish photographer based in India. These photos belong to the records he took with the British army during the second Anglo-Afghan War, and also cover local urban images in India; Dakka means Dhaka (now Dhaka, Bangladesh), a historical city in the Ganges Delta, famous for cotton spinning and river transportation in the 19th century. This photo captures a panoramic view of the city.
+Albumen printing was the mainstream process for military records and commercial photography at that time, and city panoramas were a common category in image bazaars.
+Its value lies in the examples of colonial-era metropolitan areas recorded systematically by images.
+When looking at this photo, first look for the skyline of the city walls, river bends and rooftops, and then see if there are any boats or markets in the picture - the outline of the delta city is mostly at the interface between the water and the city.

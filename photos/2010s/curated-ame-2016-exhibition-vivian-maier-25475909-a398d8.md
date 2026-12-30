@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Susanne Nilsson from Trelleborg, Sweden
+  date_original: 2016-03-05 12:34
+  source_year: 2016
+  license: CC BY-SA 2.0
+  object_name: Exhibition - Vivian Maier (25475909810)
+  description: Visited an exibihition with Vivian Maiers photography at Dunkers Kulturhus in Helsingborg.
 ---
 
 ## 中文

@@ -141,6 +141,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Félix Bonfils
+  date_original: '1890-01-01'
+  source_year: 1890
+  license: Public domain
+  object_name: Well of St. Mary, Nazareth, by Felix Bonfils
+  description: COLOR PHOTO TAKEN BY FRENCH PHOTOGRAPHER, BONFILS,IN THE LATE 19TH CENTURY OF A SCENE IN THE LAND OF PALESTINE.
 ---
 
 ## 中文

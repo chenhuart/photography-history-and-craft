@@ -73,12 +73,42 @@ note: '一张 1886 年的照片「The Village of Horning」：霍宁（Horning�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Village of Horning》，作者或署名为Peter Henry Emerson，年代著录为1886。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Village of Horning (Peter Henry Emerson, c. 1886) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1886，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Village of Horning (Peter Henry Emerson, 1886) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1886 photograph, "The Village of Horning": a rural landscape in the village of Horning. Record signature:
+  Peter Henry Emerson (1856–1936), British-American photographer, a core figure in the "naturalistic photography" movement
+  in the 1880s; now in the collection of the Cleveland Museum of Art (No. 2019.99), open to CC0.
+
+  The British countryside in the 1880s was at the intersection of art and photography: Ruskin''s view of nature and painterly
+  photography both advocated "seeing as it really is." Emerson even advocated in "The Naturalism of Photography" that photographers
+  should choose focus an'
+why_here_zh: 《The Village of Horning》（Peter Henry Emerson，1886）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Village of Horning (Peter Henry Emerson, 1886) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Village of Horning，Peter Henry Emerson
+- 年代/地区：1886，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Village of Horning — Peter Henry Emerson'
+- 'Date/region: 1886 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2019.99
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1886, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Village of Horning](https://photo19c.chenhua.net/photos/1880s/cle-3910ea2e-0f7e51b1.jpg)
@@ -89,6 +119,5 @@ why_here_en: In the transregional contexts sequence, The Village of Horning (Pet
 
 ## English
 
-The Village of Horning (Peter Henry Emerson, c. 1886) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, The Village of Horning (Peter Henry Emerson, 1886) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1886 photograph, "The Village of Horning": a rural landscape in the village of Horning. Record signature: Peter Henry Emerson (1856–1936), British-American photographer, a core figure in the "naturalistic photography" movement in the 1880s; now in the collection of the Cleveland Museum of Art (No. 2019.99), open to CC0.
+The British countryside in the 1880s was at the intersection of art and photography: Ruskin's view of nature and painterly photography both advocated "seeing as it really is." Emerson even advocated in "The Naturalism of Photography" that photographers should choose focus and depth of field in the same way that painters observe nature. This village image is exactly what he practiced when he was shooting in the countryside of Norwich, transforming "countryside" from a landscape postcard back to a real place of life. When looking at this photo, first look at which layer the focus is on: the clear foreground and softened distant scenery are Emerson's signature language, and the daily life of the village is photographed into a "picturesque" scenery; the village in his lens is a place of labor and residence, not a scenic spot. The villages in the lens are places of work and residence, not scenic spots - this is where the rural view of naturalistic photography is established.

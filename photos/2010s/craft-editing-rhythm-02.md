@@ -67,14 +67,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4d10bd01e2e706389a4e2923a954a9b83e8314dac18ee29f727752d9d1839c71
 description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《图片社的编辑台》，作者或署名为Asghar Khamseh，年代著录为2018-08-19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar Khamseh, c. 2018) is a photographic
-  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为亚洲序列补充一件彩色照片样本，年代著录为2018-08-19，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar
-  Khamseh, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A photo of the editorial desk of the Iranian news agency Photo Agency by Asghar Khamseh on August 19, 2018:
+  Record source Wikimedia Commons, licensed CC BY 4.0. The picture shows the editing desk of a photo agency: photos are arranged
+  on the desktop - at the photo festival event of an Iranian news agency photo agency (such as Meher, ISNA), the editor arranges
+  the photos on the desktop, and the order and breathing feeling are formed on the desktop before the screen; this is the
+  "desktop method" of traditional editing: the photos are spread out, the editor uses his hands to indicate the order, a'
+why_here_zh: 《图片社的编辑台》（Asghar Khamseh，2018-08-19）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar Khamseh, 2018-08-19) adds a 彩色照片
+  sample to the 亚洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：图片社的编辑台，Asghar Khamseh
+- 年代/地区：2018-08-19，亚洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photography Day in the Picture Desk of Iranian New — Asghar Khamseh'
+- 'Date/region: 2018-08-19 — 亚洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photography_Day_in_the_Picture_Desk_of_Iranian_News_Agencies_23.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2018-08-19, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +110,5 @@ why_here_en: In the transregional contexts sequence, Photography Day in the Pict
 
 ## English
 
-Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar Khamseh, c. 2018) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Photography Day in the Picture Desk of Iranian News Agencies 23.jpg (Asghar Khamseh, 2018) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the editorial desk of the Iranian news agency Photo Agency by Asghar Khamseh on August 19, 2018: Record source Wikimedia Commons, licensed CC BY 4.0. The picture shows the editing desk of a photo agency: photos are arranged on the desktop - at the photo festival event of an Iranian news agency photo agency (such as Meher, ISNA), the editor arranges the photos on the desktop, and the order and breathing feeling are formed on the desktop before the screen; this is the "desktop method" of traditional editing: the photos are spread out, the editor uses his hands to indicate the order, and the selection and sorting are performed at the same time. The desktop is a screen in the paper age. Editing rhythm: Film selection is not a one-time decision, but multiple rounds of convergence - first rough screening to eliminate waste films, then careful comparison, and finally sorting into sequences; contact the printed grid to help you see the overall situation, and the photo agency's editing desk to help you see the process: good photos are selected, not taken.
+In this photo, we first look at the arrangement of photos on the desktop - the sequence is formed on the table - and then look at the editor's gestures - the body language of selecting pictures. The desktop method has not disappeared in the digital age: many editors are still used to spreading the selected photos on the screen and "arranging them in a row" - the sense of order is human intuition, not the patent of algorithms.

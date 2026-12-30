@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 9b010fb4b59283c9c4cd2145b8bd581602c259f1440505478dd134f68088e707
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《IT8 校准目标》，作者或署名为DYVER，年代著录为2026-07-03 08:52:28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2026 by DYVER, 35mm IT8 Calibration Target LaserSoft.jpg belongs to the visual tradition of
-  transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2026-07-03 08:52:28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo taken on the morning of July 3, 2026: 35mm IT8 calibration target film, recorded with signature DYVER,
+  licensed under CC BY-SA 4.0; the title of the source site is "35mm IT8 calibration target film LaserSoft".
+
+  The original note reads "the first tool for link verification": a standard color patch for color calibration - the first
+  tool for link verification. A piece of film is a physical examination. In the color management link, cameras, monitors,
+  and printers each have color profile (ICC), and link verification relies on standard color blocks; IT8 calibration target
+  films and inkjet me'
+why_here_zh: 《IT8 校准目标》（DYVER，2026-07-03 08:52:28）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026-07-03 08:52:28) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：IT8 校准目标，DYVER
+- 年代/地区：2026-07-03 08:52:28，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 35mm IT8 Calibration Target LaserSoft.jpg — DYVER'
+- 'Date/region: 2026-07-03 08:52:28 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:35mm_IT8_Calibration_Target_LaserSoft.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2026-07-03 08:52:28, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the transregional contexts sequence, 35mm IT8 Calibration Target
 
 ## English
 
-Created around 2026 by DYVER, 35mm IT8 Calibration Target LaserSoft.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 35mm IT8 Calibration Target LaserSoft.jpg (DYVER, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the morning of July 3, 2026: 35mm IT8 calibration target film, recorded with signature DYVER, licensed under CC BY-SA 4.0; the title of the source site is "35mm IT8 calibration target film LaserSoft".
+The original note reads "the first tool for link verification": a standard color patch for color calibration - the first tool for link verification. A piece of film is a physical examination. In the color management link, cameras, monitors, and printers each have color profile (ICC), and link verification relies on standard color blocks; IT8 calibration target films and inkjet media color standard sets are the infrastructure that make "what you see is what you get" possible - without calibration, color is just luck.
+When looking at this target photo, first look for the color block array: each grid is a calibrated color value - scanning it and comparing it with the actual measured value is a physical examination of the link; only when the color blocks are correct can the profile be trusted.
+The color blocks on the target sheet are arranged in a grid, spread out from warm to cold, from dark to light - each grid is a color value calibrated by the laboratory. The calibration target in the form of a film is therefore easy to carry around and make batch comparisons.

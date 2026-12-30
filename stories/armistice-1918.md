@@ -38,6 +38,9 @@ chapters:
     caption: 美国第 64 团庆祝停战。
   - id: auto-eecc1f49
     caption: 停战之后，德军进入林堡地区。
+quality_grade: C
+quality_score: 62
+quality_reviewed: '2026-12-30'
 ---
 
 1918 年 11 月 11 日上午 11 点，西线停火生效。第一次世界大战的主要战斗结束，欧洲城市开始庆祝。

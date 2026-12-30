@@ -81,12 +81,42 @@ note: '一张 1890 年的照片：伦敦国王街（King William Street）。记
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《King William Street 1890》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by the attributed maker, King William Street 1890 belongs to the visual tradition of
-  Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, King William Street 1890 (the attributed maker, 1890) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1890 photo of King William Street, London. Record from the collection of Francis Frith (1822–1898), now
+  in the public domain on Wikimedia Commons with permission from Pamlin Pictures; File:King William Street 1890.jpg.
+
+  Frith was one of the most important British landscape photographers in the Victorian era: from Liverpool to Egypt and the
+  Holy Land, he used the "travel photography + publishing" model to take photos of British and Mediterranean landscapes and
+  sell them to people. He established a large-scale studio and distribution network in the 1850s. His collection was still
+  heavily licen'
+why_here_zh: 《King William Street 1890》（作者不详（源站未著录），1890）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: King William Street 1890 (作者不详（源站未著录）, 1890) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：King William Street 1890，作者不详（源站未著录）
+- 年代/地区：1890，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: King William Street 1890 — 作者不详（源站未著录）'
+- 'Date/region: 1890 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:King_William_Street_1890.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![King William Street 1890](https://photo19c.chenhua.net/photos/1890s/auto-59f4dc25-e3b7a6c1.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the Europe sequence, King William Street 1890 (the attributed ma
 
 ## English
 
-Created around 1890 by the attributed maker, King William Street 1890 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, King William Street 1890 (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1890 photo of King William Street, London. Record from the collection of Francis Frith (1822–1898), now in the public domain on Wikimedia Commons with permission from Pamlin Pictures; File:King William Street 1890.jpg.
+Frith was one of the most important British landscape photographers in the Victorian era: from Liverpool to Egypt and the Holy Land, he used the "travel photography + publishing" model to take photos of British and Mediterranean landscapes and sell them to people. He established a large-scale studio and distribution network in the 1850s. His collection was still heavily licensed in the 20th century, and was an early example of "commercialization of photography." King Street is a street in the City of London. The end of the 19th century coincided with the expansion of the City: banks, insurance companies and steam-era office buildings grew along the street, and carriages and pedestrians mixed together. This frame is thus a fin de siècle slice of the City of London.
+When looking at this photo, first look for the perspective of the street and the architectural facades: banks and businesses in the Victorian era had classical stone facades; then look at the density of horse-drawn carriages and pedestrians - the sense of speed in the Financial City is all in the flow of people; and finally look for the signboards and store signs, which are the literal landscape of commercial London.

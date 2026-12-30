@@ -143,6 +143,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: N509FZ
+  date_original: '2021-09-05 16:13:08'
+  source_year: 2021
+  license: CC BY-SA 4.0
+  object_name: Opening ceremony uniform for Team China, Tokyo 2020 by BIFT (20210905161308)
+  description: On exhibition at CIFTIS 2021.
 ---
 
 ## 中文

@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15)》，作者或署名为Agence
   Rol. Agence photographique，年代著录为1915。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1915 by Agence Rol. Agence photographique, Maison éventrée par une bombe de zeppelin, place
-  Cormeille à Levallois (21-3-15) - btv1b69 belongs to the visual tradition of transregional contexts and is rendered in photographic
-  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1915，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois
-  (21-3-15) (Agence Rol. Agence photographique, 1915) serves as a photographic print example of selected themes imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'A press photo from March 21, 1915: Place Cormeille in Levallois-Perret, houses blown apart by Zeppelin bombs
+  (another numbered version). Record signed by Agence Rol Press Photo Agency, collected by the French National Library, public
+  domain; the subject words are "aerial bombing" and "war destruction".
+
+  Continuous shots or records from different angles of another numbered scene of the same event: In March 1915, German airships
+  bombed Levallois, a suburb of Paris, and houses were blown apart. ROL Photo Agency provided such photos of damage scenes
+  to newspapers, forming one of the earliest image'
+why_here_zh: 《Maison éventrée par une bombe de zeppelin, place C》（Agence Rol. Agence photograp，1915）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (Agence Rol. Agence photographique, 1915)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maison éventrée par une bombe de zeppeli，Agence Rol. Agence photographi
+- 年代/地区：1915，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Maison éventrée par une bombe de zeppelin, place C — Agence Rol. Agence photographique'
+- 'Date/region: 1915 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Maison_%C3%A9ventr%C3%A9e_par_une_bombe_de_zeppelin,_place_Cormeille_%C3%A0_Levallois_(21-3-15)_-_btv1b6933634g.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1915, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maison éventrée par une bombe de zeppe](https://photo20c.chenhua.net/photos/1910s/auto-8ff7cc8a-f66fdd7a.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Maison éventrée par une b
 
 ## English
 
-Created around 1915 by Agence Rol. Agence photographique, Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) - btv1b69 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Maison éventrée par une bombe de zeppelin, place Cormeille à Levallois (21-3-15) (Agence Rol. Agence photographique, 1915) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from March 21, 1915: Place Cormeille in Levallois-Perret, houses blown apart by Zeppelin bombs (another numbered version). Record signed by Agence Rol Press Photo Agency, collected by the French National Library, public domain; the subject words are "aerial bombing" and "war destruction".
+Continuous shots or records from different angles of another numbered scene of the same event: In March 1915, German airships bombed Levallois, a suburb of Paris, and houses were blown apart. ROL Photo Agency provided such photos of damage scenes to newspapers, forming one of the earliest image archives of urban air raids in World War I - multi-angle records show that the photography agency regarded air raids as a news subject that could be purchased repeatedly.
+Source Rol Image Archive of the Bibliotheque Nationale de France (No. Rol, Series 44200), public domain. When looking at this photo, first compare the distribution range of the wreckage: the broken bricks and the degree of collapse around the bomb impact point can roughly infer the explosion yield. This type of on-site photos had both news and information functions in 1915, allowing newspaper readers to "see" the damage caused by air raids for the first time, and fear was converted into visible masonry.

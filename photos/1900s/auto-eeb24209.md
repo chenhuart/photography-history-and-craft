@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918)》，作者或署名为Pierce,
   C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Pierce, C.C. , 1861-1946, Paiute indian funeral, showing a dog in the
-  foreground, ca.1900 (CHS-918) uses photographic print to address selected themes imagery in the visual culture of South
-  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
-  region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918) (Pierce,
-  C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo from about 1900 of a Paiute Indian funeral, with a dog in the foreground. Record signed
+  C.C. Pierce (1861–1946), source Wikimedia Commons, public domain, number CHS-918; the source site record completely records
+  the scene: about two dozen people - mostly women and children, mostly men and boys standing - gathered around a newly dug
+  grave; the two graves are marked with crosses, and a wooden fence surrounds the grave area.
+
+  The Paiute people were found in the Great Basin region of the United States (the area of ​​present-day Nevada and Utah);
+  the funeral scene recorded in thi'
+why_here_zh: 《Paiute indian funeral, showing a dog in the foregr》（Pierce, C.C. , 1861-1946，1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-9 (Pierce, C.C. , 1861-1946, 1900) adds
+  a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Paiute indian funeral, showing a dog in ，Pierce, C.C. , 1861-1946
+- 年代/地区：1900，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Paiute indian funeral, showing a dog in the foregr — Pierce, C.C. , 1861-1946'
+- 'Date/region: 1900 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Paiute_indian_funeral,_showing_a_dog_in_the_foreground,_ca.1900_(CHS-918).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Paiute indian funeral, showing a dog i](https://photo20c.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg)
@@ -111,6 +139,7 @@ why_here_en: In the South Asia sequence, Paiute indian funeral, showing a dog in
 
 ## English
 
-Dated around 1900 and attributed to Pierce, C.C. , 1861-1946, Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918) uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Paiute indian funeral, showing a dog in the foreground, ca.1900 (CHS-918) (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1900 of a Paiute Indian funeral, with a dog in the foreground. Record signed C.C. Pierce (1861–1946), source Wikimedia Commons, public domain, number CHS-918; the source site record completely records the scene: about two dozen people - mostly women and children, mostly men and boys standing - gathered around a newly dug grave; the two graves are marked with crosses, and a wooden fence surrounds the grave area.
+The Paiute people were found in the Great Basin region of the United States (the area of ​​present-day Nevada and Utah); the funeral scene recorded in this photo—sitting and standing divisions, new graves, and crosses—represents the funeral scene of the Paiute community at the turn of the century. When looking at this photo, first look for the divisions of the crowd: the seated women and children and the standing men and boys represent the order of the funeral ceremony; then look at the tomb and fence: the newly dug tomb and the area enclosed by the wooden fence are the physical center of the funeral.
+The source site records mark the region field as "South Asia", but the Paiute are in the southwestern United States - according to the description content and common sense, this is a misalignment at the metadata level. The text is based on the content of the picture and does not extend; the photo has been cataloged by the Historical Image Agency (CHS number) and is open to the public domain.
+When looking at this photo, first count the number of people: the scale of the funeral ceremony for more than 20 people; then look at the cross: the traces of two faith traditions in the same frame in this photo.

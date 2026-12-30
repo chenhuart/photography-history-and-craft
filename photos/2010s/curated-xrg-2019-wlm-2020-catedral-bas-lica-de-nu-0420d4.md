@@ -142,6 +142,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Moahim
+  date_original: '2019-10-17 22:30:32'
+  source_year: 2019
+  license: CC BY-SA 4.0
+  object_name: WLM - 2020 - Catedral-basílica de Nuestra Señora del Pilar - 02
+  description: Cathedral-Basilica of Our Lady of the Pillar at night, north facade, panorama with cylindrical projection,
+    Zaragoza , Aragon , Spain .
 ---
 
 ## 中文

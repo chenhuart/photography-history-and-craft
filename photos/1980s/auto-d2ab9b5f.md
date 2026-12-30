@@ -84,13 +84,42 @@ note: '一帧航天影像：挑战者号回收残骸中的轨道器部件，编�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002》，作者或署名为NASA，年代著录为1986。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 by NASA (c. 1986) is a photographic print work in the
-  regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the
-  main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A space image: Challenger recovers orbiter components from the wreckage, number GPN-2004-00002. The source
+  station record states: On January 28, 1986, the Challenger and seven crew members crashed due to the failure of the right
+  solid rocket booster O-ring. The search and rescue team spent several months transporting the wreckage from the Atlantic
+  Ocean back to the detention area at the Kennedy Space Center and Cape Canaveral. The reconstruction team separated and pieced
+  together the wreckage to find out the cause.
+
+  "Recovering the wreckage" is the silent and most arduous part of the accident i'
+why_here_zh: 《STS-51-L Recovered Debris (Orbiter) - GPN-2004-000》（NASA，1986）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-51-L Recovered Debris (Orbiter) - GP，NASA
+- 年代/地区：1986，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-51-L Recovered Debris (Orbiter) - GPN-2004-000 — NASA'
+- 'Date/region: 1986 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-51-L_Recovered_Debris_%28Orbiter%29_-_GPN-2004-00002.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002](https://photo20c.chenhua.net/photos/1980s/auto-d2ab9b5f-21c0e321.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the transregional contexts sequence, STS-51-L Recovered Debris (
 
 ## English
 
-STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 by NASA (c. 1986) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, STS-51-L Recovered Debris (Orbiter) - GPN-2004-00002 (NASA, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image: Challenger recovers orbiter components from the wreckage, number GPN-2004-00002. The source station record states: On January 28, 1986, the Challenger and seven crew members crashed due to the failure of the right solid rocket booster O-ring. The search and rescue team spent several months transporting the wreckage from the Atlantic Ocean back to the detention area at the Kennedy Space Center and Cape Canaveral. The reconstruction team separated and pieced together the wreckage to find out the cause.
+"Recovering the wreckage" is the silent and most arduous part of the accident investigation: over several months, salvage ships and divers removed hundreds of fragments from the seabed, numbered, registered, and pieced them together - this is how the Challenger's disintegration sequence was restored piece by piece. This image was taken before it was put back together: the wreckage was on display, waiting to be interpreted.
+Looking at this image, first look for the edges of the fragments: the shape of the fracture can speak - how the material breaks determines how the accident is explained.
+Supplement: The wreckage in the picture is displayed in the detention area, the edges of the fragments are clearly deformed, and the number marks are visible; the frame number is GPN-2004-00002, from NASA archive images.

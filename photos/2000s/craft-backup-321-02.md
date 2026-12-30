@@ -69,12 +69,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8e019edc4dc9f38e7648b20f90ad64e83e8fafdfa8854946cccb67e6a164aa90
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《网络存储设备（NAS）》，作者或署名为Hämmerle S，年代著录为2007-03-18。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2007 by Hämmerle S, Network Attached Storage.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2007-03-18，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Network Attached Storage.jpg (Hämmerle S, 2007) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a network storage device (NAS) taken by Hämmerle S on March 18, 2007: Record source Wikimedia
+  Commons, licensed under CC BY-SA 2.5. The picture shows a studio-level NAS: multi-disk chassis, indicator lights and network
+  connections - multiple disks are mutually backed up and can be accessed remotely, which is a common location for off-site
+  copies in the 3-2-1 principle; the value of NAS is not in speed, but in the "always-on copy": multiple hard drives are RAID
+  redundant, and data will not be lost if one is broken. Remote access allows photos to be retrieved when going out, and data'
+why_here_zh: 《网络存储设备（NAS）》（Hämmerle S，2007-03-18）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Network Attached Storage.jpg (Hämmerle S, 2007-03-18) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：网络存储设备（NAS），Hämmerle S
+- 年代/地区：2007-03-18，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Network Attached Storage.jpg — Hämmerle S'
+- 'Date/region: 2007-03-18 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Network_Attached_Storage.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-03-18, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Network Attached Storage.jp
 
 ## English
 
-Created around 2007 by Hämmerle S, Network Attached Storage.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Network Attached Storage.jpg (Hämmerle S, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a network storage device (NAS) taken by Hämmerle S on March 18, 2007: Record source Wikimedia Commons, licensed under CC BY-SA 2.5. The picture shows a studio-level NAS: multi-disk chassis, indicator lights and network connections - multiple disks are mutually backed up and can be accessed remotely, which is a common location for off-site copies in the 3-2-1 principle; the value of NAS is not in speed, but in the "always-on copy": multiple hard drives are RAID redundant, and data will not be lost if one is broken. Remote access allows photos to be retrieved when going out, and data at home can be used during the trip. 3-2-1 Backup principle: three copies, two media, and one off-site; mechanical hard disks are cheap and large, but they are afraid of falling and dampness, NAS multi-disk backup can be remotely accessed, and the cloud can solve off-site problems; any single medium is not insurance - the meaning of a copy is that only one copy will be lost in any accident.
+For this device, first count the disks: the hardware foundation for multi-disk redundancy; then look at the interfaces - the physical channels for remote access. NAS disk redundancy is not equal to backup: RAID protects against hard drive failure, not accidental deletion and blackmail - in the copy principle, "multiple copies" always take precedence over "mutual backup".

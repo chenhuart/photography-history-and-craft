@@ -88,14 +88,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的彩色印刷文献《South Branch of the Chicago River at 14th Street 1900 photochrom》，作者或署名为Detroit Publishing
   Co，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, c. 1900) is a photographic
-  print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为北美序列补充一件彩色印刷样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing
-  Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A 1900 photochrom print of the South Branch of the Chicago River looking north along 14th Street. Record
+  from Detroit Publishing Co., color print, held in the Library of Congress, open to the public domain via Wikimedia Commons.
+  The source standing record highlights elements of the scene: the Iowa and the two grain elevator towers of Rock Island A
+  and Rock Island B are visible; this section of the river was later filled in during the river straightening project of 1927–29.
+
+  Coloro chrom (photochrom) was the most exquisite color printing process at the turn of the century: color separation with'
+why_here_zh: 《South Branch of the Chicago River at 14th Street 1》（Detroit Publishing Co，1900）为北美序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, 1900) adds a 彩色印刷 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：South Branch of the Chicago River at 14t，Detroit Publishing Co
+- 年代/地区：1900，北美
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: South Branch of the Chicago River at 14th Street 1 — Detroit Publishing Co'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:South_Branch_of_the_Chicago_River_at_14th_Street_1900_photochrom.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色印刷 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色印刷样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![South Branch of the Chicago River at 1](https://photo20c.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)
@@ -108,6 +135,6 @@ coloro chrom（photochrom）是世纪之交最精美的彩色印刷工艺：以�
 
 ## English
 
-South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, South Branch of the Chicago River at 14th Street 1900 photochrom (Detroit Publishing Co, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 photochrom print of the South Branch of the Chicago River looking north along 14th Street. Record from Detroit Publishing Co., color print, held in the Library of Congress, open to the public domain via Wikimedia Commons. The source standing record highlights elements of the scene: the Iowa and the two grain elevator towers of Rock Island A and Rock Island B are visible; this section of the river was later filled in during the river straightening project of 1927–29.
+Coloro chrom (photochrom) was the most exquisite color printing process at the turn of the century: color separation with stone plates and then hand-overprinting. The colors were saturated and delicate. The Detroit Publishing Company used it to publish "Color America" ​​in batches. The Chicago River Grain Elevator was the hub of agriculture in the Midwestern United States at the end of the 19th century: grain entered the lake on ships, and the height of the elevator was the throughput of commercial grain.
+Looking at this photo, first look for the outline and color of the elevator complex - the skyline of the grain trade; then think about the fate of the river: this stretch of river water in 1900 was filled into the city's skeleton twenty-seven years later.

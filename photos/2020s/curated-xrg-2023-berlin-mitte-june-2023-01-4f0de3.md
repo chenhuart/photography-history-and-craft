@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ArildV
+  date_original: Taken on 24 June 2023, 19:12:20
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Berlin Mitte June 2023 01
+  description: Central Berlin (Berlin-Mitte) seen from Fischerinsel.
 ---
 
 ## 中文

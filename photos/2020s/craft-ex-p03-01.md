@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6aed674503985d6243fcf82b36d1b130b9741a71493cff9965a53605dc32a4fc
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《花上的熊蜂》，作者或署名为Kmarshall512，年代著录为2025-09-10 09:14:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2025 by Kmarshall512, Bumble Bee at the Bloom.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-09-10 09:14:00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Bumble Bee at the Bloom.jpg (Kmarshall512, 2025) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An ecological photo taken on the morning of September 10, 2025: a bumblebee resting on a flower, photographed
+  by Kmarshall512, licensed under CC BY 4.0; the title of the source site is "Bumblebee on a Flower".
+
+  The reading of the original note is "a standard sample of shallow depth of field": the bumblebee stops the flower and the
+  background melts away - a large aperture with a shallow depth of field makes the subject sharp and dissolves everything
+  outside the focal plane; soft focus is a choice rather than a failure. With the same lens, when the aperture is reduced,
+  all the blurred flowers wil'
+why_here_zh: 《花上的熊蜂》（Kmarshall512，2025-09-10 09:14:00）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bumble Bee at the Bloom.jpg (Kmarshall512, 2025-09-10 09:14:00) adds a 彩色照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：花上的熊蜂，Kmarshall512
+- 年代/地区：2025-09-10 09:14:00，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bumble Bee at the Bloom.jpg — Kmarshall512'
+- 'Date/region: 2025-09-10 09:14:00 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bumble_Bee_at_the_Bloom.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-09-10 09:14:00, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the transregional contexts sequence, Bumble Bee at the Bloom.jpg
 
 ## English
 
-Created around 2025 by Kmarshall512, Bumble Bee at the Bloom.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Bumble Bee at the Bloom.jpg (Kmarshall512, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An ecological photo taken on the morning of September 10, 2025: a bumblebee resting on a flower, photographed by Kmarshall512, licensed under CC BY 4.0; the title of the source site is "Bumblebee on a Flower".
+The reading of the original note is "a standard sample of shallow depth of field": the bumblebee stops the flower and the background melts away - a large aperture with a shallow depth of field makes the subject sharp and dissolves everything outside the focal plane; soft focus is a choice rather than a failure. With the same lens, when the aperture is reduced, all the blurred flowers will stand upright. Bumblebee Stops Flowers is a standard sample of shallow depth of field: the subject is on the focal plane, and the background becomes a block of color; the shallow depth of field with a large aperture makes the subject sharp and everything outside the focal plane dissolves.
+Bumblebee Stops Flower is a standard sample of shallow depth of field: the subject is on the focal plane, and the background becomes a block of color; a large aperture and shallow depth of field make the subject sharp and everything outside the focal plane dissolves - soft focus is a choice, not a failure.
+When looking at this photo, first look for the focal plane: the compound eyes of the bumble bee are clearly defined on the focal plane, and everything except the stamens is melted - this dividing line between clarity and blur is written by the aperture.

@@ -79,12 +79,42 @@ note: '一张 1877 年的摄影影像，题名《Sufferers from the Floods》（
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Sufferers from the Floods》，作者或署名为John Thomson，年代著录为1877。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1877 and attributed to John Thomson, Sufferers from the Floods uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1877，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Sufferers from the Floods (John Thomson, 1877) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1877 photographic image titled "Sufferers from the Floods" by Scottish photographer John Thomson (1837–1921);
+  source: Cleveland Museum of Art (Collection 2019.52), available under CC0 1.0.
+
+  The source website does not provide a description of the scene. The confirmable information comes from the title and author''s
+  background: Thomson was one of the most important photographers who visited China in the early days. He traveled all over
+  China''s coastal ports and inland areas, and also photographed Southeast Asia and the Middle East. He not only recorded
+  images but also wrote travel notes. He wa'
+why_here_zh: 《Sufferers from the Floods》（John Thomson，1877）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sufferers from the Floods (John Thomson, 1877) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sufferers from the Floods，John Thomson
+- 年代/地区：1877，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Sufferers from the Floods — John Thomson'
+- 'Date/region: 1877 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2019.52
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1877, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sufferers from the Floods](https://photo19c.chenhua.net/photos/1870s/cle-c694d5c2-5101d71b.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the transregional contexts sequence, Sufferers from the Floods (
 
 ## English
 
-Dated around 1877 and attributed to John Thomson, Sufferers from the Floods uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Sufferers from the Floods (John Thomson, 1877) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1877 photographic image titled "Sufferers from the Floods" by Scottish photographer John Thomson (1837–1921); source: Cleveland Museum of Art (Collection 2019.52), available under CC0 1.0.
+The source website does not provide a description of the scene. The confirmable information comes from the title and author's background: Thomson was one of the most important photographers who visited China in the early days. He traveled all over China's coastal ports and inland areas, and also photographed Southeast Asia and the Middle East. He not only recorded images but also wrote travel notes. He was a representative of "photography as a field method" of that era. Floods were one of the most serious disasters in traditional agricultural societies. Floods occurred frequently in coastal areas along rivers in the late Qing Dynasty. Images of victims therefore became a branch of Chinese documentary photography in the 19th century.
+Droughts in northern China and floods in southern China were recorded around 1877. Such photos served both documentary and public communication functions.
+When looking at this photo, first look at the state of the group of characters - their clothing, shelter and expressions; then think about Thomson's camera stance: he treats the victims as serious recording objects, rather than as curiosity material.

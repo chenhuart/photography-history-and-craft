@@ -68,13 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 439d99464a938c492b61f51066050e9cd5744bc6d093dce49e3e08e2d0eea74f
 description_zh: '本页是一件收录于北美图像序列的摄影文献《布什总统样张 1989》，作者或署名为Series: George H. W. Bush Presidential P，年代著录为1989-10-19。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Dated around 1989 and attributed to Series: George H. W. Bush Presidential Photographs, Bush Contact Sheet
-  P07296.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1989-10-19，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the North America sequence, Bush Contact Sheet P07296.jpg (Series: George H. W. Bush Presidential P, 1989)
-  serves as a photography example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.'
+description_en: 'A White House Press Office contact sample photo from October 19, 1989: belonging to the George H.W. Bush
+  Presidential Photograph Archive (January 20, 1989 to January 20, 1993), records from the Library of Congress, source Wikimedia
+  Commons, public domain. The picture shows a whole roll of contact proofs arranged in thumbnails in a grid - a roll of negatives
+  from the president''s trip has been contacted and printed into a grid, and the candidates and discards are clearly visible;
+  this is how the film selection scene for political documentaries is: the photographer selects ten publishable frames'
+why_here_zh: '《布什总统样张 1989》（Series: George H. W. Bush Pr，1989-10-19）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
+why_here_en: 'Bush Contact Sheet P07296.jpg (Series: George H. W. Bush President, 1989-10-19) adds a 摄影 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.'
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：布什总统样张 1989，Series: George H. W. Bush Pres'
+- 年代/地区：1989-10-19，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bush Contact Sheet P07296.jpg — Series: George H. W. Bush President'
+- 'Date/region: 1989-10-19 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bush_Contact_Sheet_P07296.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1989-10-19, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +111,5 @@ why_here_en: 'In the North America sequence, Bush Contact Sheet P07296.jpg (Seri
 
 ## English
 
-Dated around 1989 and attributed to Series: George H. W. Bush Presidential Photographs, Bush Contact Sheet P07296.jpg uses photography to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Bush Contact Sheet P07296.jpg (Series: George H. W. Bush Presidential P, 1989) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A White House Press Office contact sample photo from October 19, 1989: belonging to the George H.W. Bush Presidential Photograph Archive (January 20, 1989 to January 20, 1993), records from the Library of Congress, source Wikimedia Commons, public domain. The picture shows a whole roll of contact proofs arranged in thumbnails in a grid - a roll of negatives from the president's trip has been contacted and printed into a grid, and the candidates and discards are clearly visible; this is how the film selection scene for political documentaries is: the photographer selects ten publishable frames out of hundreds of frames, and the editor makes the final decision on the proofs. Contact proofs practice: thumbnails of the entire volume are arranged in a grid, and candidates and rejections are clear at a glance - the desktop form of film selection; President Bush's proofs are contact prints of institutional archives, and numbering and sorting are cataloging rules.
+For this proof, you first practice scanning for three seconds: you scan the entire page grid at a glance, and the frame that is caught first is the candidate - this is the kind of intuitive speed you practice when selecting pictures; then look at the numbering - the way in which White House photos are cataloged. The contact samples of the White House photo archive are numbered by date and event. The selection, archiving and release of photos are completed in the same numbering system. Discipline means efficiency.

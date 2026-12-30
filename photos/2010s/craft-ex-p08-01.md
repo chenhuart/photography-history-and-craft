@@ -69,13 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 58a4816b9c0a2c6a61b810f81d79b65943207c482a0f0124a35e82291daa64ec
 description_zh: 本页是一件收录于北美图像序列的摄影文献《纽约斑马线》，作者或署名为Giuseppe Milo，年代著录为25 November 2017, 18:28:46 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg by Giuseppe Milo (c. 2017)
-  is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为25 November 2017, 18:28:46 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg
-  (Giuseppe Milo, 2017) serves as a photography example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A black and white street photo of a zebra crossing in New York taken by Giuseppe Milo on November 25, 2017:
+  Record source Wikimedia Commons, licensed CC BY 3.0. The picture shows a black-and-white street shot at a zebra crossing
+  in New York: decide the composition first and wait for people to get into position - the old formula for the decisive moment;
+  the black and white processing returns the picture to the shape and tone: umbrellas, shadows and pedestrians rub shoulders,
+  and relationships happen in half a second. The zebra crossing in New York is the "theater" of street photography, and eve'
+why_here_zh: 《纽约斑马线》（Giuseppe Milo，25 November 2017, 18:28:46 (UTC)）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pedestrian Crossing New York Black And White Street Photography (23901 (Giuseppe Milo, 25 November 2017, 18:28:46
+  (UTC)) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：纽约斑马线，Giuseppe Milo
+- 年代/地区：25 November 2017, 18:28:46 (UTC)，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Pedestrian Crossing New York Black And White Stree — Giuseppe Milo'
+- 'Date/region: 25 November 2017, 18:28:46 (UTC) — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_(239013123).jpeg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/3.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 25 November 2017, 18:28:46 (UTC), for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +113,5 @@ why_here_en: In the North America sequence, Pedestrian Crossing New York Black A
 
 ## English
 
-Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg by Giuseppe Milo (c. 2017) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Pedestrian Crossing New York Black And White Street Photography (239013123).jpeg (Giuseppe Milo, 2017) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white street photo of a zebra crossing in New York taken by Giuseppe Milo on November 25, 2017: Record source Wikimedia Commons, licensed CC BY 3.0. The picture shows a black-and-white street shot at a zebra crossing in New York: decide the composition first and wait for people to get into position - the old formula for the decisive moment; the black and white processing returns the picture to the shape and tone: umbrellas, shadows and pedestrians rub shoulders, and relationships happen in half a second. The zebra crossing in New York is the "theater" of street photography, and everyone is an extra. Street timing practice: Umbrellas on zebra crossings, shadows brushing against pedestrians - the relationship lies in the half-second when you are wrong; the core of street photography is prediction: stand still before the relationship happens, and wait for it to walk into the frame - good street photography is "waiting for the rabbit", and the rabbit is the relationship.
+When looking for street photos, first look for the decisive half-second: the moment when the umbrella opens, the moment when two people rub shoulders - if it is a second earlier and a second later, the relationship will not be established; then look at black and white - after removing the color, shape and tone are the entire language. The black and white processing makes the "line sense" of the New York zebra crossing more prominent: the white of the zebra crossing, the black of the shadows, and the gray of the pedestrians, the picture itself is a geometric composition.

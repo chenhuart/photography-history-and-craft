@@ -76,13 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Two Shepherdesses Resting with Two Sheep》，作者或署名为Auguste Giraudon's Artist，年代著录为late
   1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to Auguste Giraudon's Artist, Two Shepherdesses Resting with Two Sheep uses
-  albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为late 1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist,
-  1870) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An albumen print from the late 1870s: "Two Shepherdesses Resting with Two Sheep" (original title: Two Shepherdesses
+  Resting with Two Sheep). Recorded attribution Auguste Giraudon Studio Creator (France), Source Cleveland Museum of Art,
+  Collection No. 2010.8, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described
+  in accordance with the title and the conventions of this batch of photos.
+
+  Giraudon Studio undertakes reproductions of artworks and landscape and folkloric images from institutions such as the Louvre.
+  The signature of "Auguste Giraudon Studio C'
+why_here_zh: 《Two Shepherdesses Resting with Two Sheep》（Auguste Giraudon's Artist，late 1870s）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist, late 1870s) adds a 蛋白印相 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Two Shepherdesses Resting with Two Sheep，Auguste Giraudon's Artist
+- 年代/地区：late 1870s，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Two Shepherdesses Resting with Two Sheep — Auguste Giraudon''s Artist'
+- 'Date/region: late 1870s — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2010.8
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated late 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为late 1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Two Shepherdesses Resting with Two Sheep](https://photo19c.chenhua.net/photos/1870s/cle-1efc3989-f2a77497.jpg)
@@ -95,6 +124,6 @@ Giraudon 工作室承接卢浮宫等机构的艺术品复制与风景、民俗�
 
 ## English
 
-Dated around 1870 and attributed to Auguste Giraudon's Artist, Two Shepherdesses Resting with Two Sheep uses albumen print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Two Shepherdesses Resting with Two Sheep (Auguste Giraudon's Artist, 1870) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from the late 1870s: "Two Shepherdesses Resting with Two Sheep" (original title: Two Shepherdesses Resting with Two Sheep). Recorded attribution Auguste Giraudon Studio Creator (France), Source Cleveland Museum of Art, Collection No. 2010.8, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Giraudon Studio undertakes reproductions of artworks and landscape and folkloric images from institutions such as the Louvre. The signature of "Auguste Giraudon Studio Creator" indicates that the works are from his studio team rather than his own name - photos from the studio era are often the product of collaboration among multiple people. This type of shepherd-themed film belongs to the folklore genre: shepherdess, sheep, and fields resting are collected as visual symbols of "pastoral", and the characters are arranged in postures during labor breaks. Albumen printing was the mainstream photo reproduction process at that time: egg white and salt-toned photosensitive paper were printed in contact with each other. The picture took on a warm silver-brown tone, and the texture of the grass was explained by the details of the shadow tone.
+When looking at this photo, you first need to understand the relationship between people and sheep: whether the resting posture is real or fake, and whether the sheep are included in the play - the highlight of genre films lies in the moment when labor is arranged as "resting"; then look at the sky and horizon in the background, which are blank spaces in the composition.

@@ -88,14 +88,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblan》，作者或署名为Agence
   de presse Meurisse，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Premiers essais avec l''auto laboratoire de l''hélicoptère parachute de Mr Damblanc - btv1b9 by Agence de
-  presse Meurisse (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts.
-  The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and
-  how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de
-  Mr Damblan (Agence de presse Meurisse, 1920) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A French press photo from December 10, 1920: the first test of Mr. Damblanc''s "automatic experimental device
+  for helicopter parachutes." The image was taken by Agence Meurisse, a French news agency, and belongs to the Press Photo
+  Archive of the French National Library (No. Meurisse 85652, part of the Pho20Meu archive). It is open to the public domain
+  through Wikimedia Commons.
+
+  The screen records the test site: the main body of the device and the test site constitute the scene; the title itself is
+  the history of technology - the two phrases "automatic experimental device" and "first test" fully'
+why_here_zh: 《Premiers essais avec l'auto laboratoire de l'hélic》（Agence de presse Meurisse，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de  (Agence de presse Meurisse, 1920) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Premiers essais avec l'auto laboratoire ，Agence de presse Meurisse
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Premiers essais avec l''auto laboratoire de l''hélic — Agence de presse Meurisse'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Premiers_essais_avec_l%27auto_laboratoire_de_l%27h%C3%A9licopt%C3%A8re_parachute_de_Mr_Damblanc_-_btv1b90378803.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Premiers essais avec l'auto laboratoir](https://photo20c.chenhua.net/photos/1920s/auto-c0f070dd-71a357c3.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, Premiers essais avec l'auto
 
 ## English
 
-Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblanc - btv1b9 by Agence de presse Meurisse (c. 1920) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Premiers essais avec l'auto laboratoire de l'hélicoptère parachute de Mr Damblan (Agence de presse Meurisse, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A French press photo from December 10, 1920: the first test of Mr. Damblanc's "automatic experimental device for helicopter parachutes." The image was taken by Agence Meurisse, a French news agency, and belongs to the Press Photo Archive of the French National Library (No. Meurisse 85652, part of the Pho20Meu archive). It is open to the public domain through Wikimedia Commons.
+The screen records the test site: the main body of the device and the test site constitute the scene; the title itself is the history of technology - the two phrases "automatic experimental device" and "first test" fully describe the archival value of a photo.
+In the 1920s, the word "helicopter" was still new, and automatic rotor landing devices were a popular test direction among aviation adventurers. News agencies recorded the first test with photos, and failed inventions were also left in news archives. The significance of the first test photo was that it set the coordinates for all subsequent tests.
+When looking at this photo, first look for the subject of the device and the test site: the texture of early aviation history is made up of these fully recorded moments of unknown success or failure; the device in a photo may have never left the ground, but it has left that era forever.

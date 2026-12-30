@@ -76,12 +76,42 @@ note: '一张约 1882 至 87 年拍于南亚的肖像照片：题名「印度妇
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Indian Lady 250 BC (verso, right)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Indian Lady 250 BC (verso, right) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional
-  visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Indian Lady 250 BC (verso, right) (Raja Deen Dayal, 1882) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A portrait photograph taken in South Asia around 1882-87: titled "Indian Lady", it is one of the pages of
+  Dayal''s album, and the suffix 4.3 indicates that it was cut from the entire album. Record signed as Raja Deen Dayal (1844–1905),
+  now in the collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of
+  the picture is based on the title.
+
+  In Dayal''s album, buildings, tombs, street scenes and portraits are juxtaposed into an album. "Indian women" is one of
+  the standard subjects: the attire of noble and burgher women in the state - saris, jewelr'
+why_here_zh: 《Indian Lady 250 BC (verso, right)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Indian Lady 250 BC (verso, right) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Indian Lady 250 BC (verso, right)，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Indian Lady 250 BC (verso, right) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.4.3
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Indian Lady 250 BC (verso, right)](https://photo19c.chenhua.net/photos/1880s/cle-e3b074f4-813230c5.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the South Asia sequence, Indian Lady 250 BC (verso, right) (Raja
 
 ## English
 
-Indian Lady 250 BC (verso, right) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Indian Lady 250 BC (verso, right) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A portrait photograph taken in South Asia around 1882-87: titled "Indian Lady", it is one of the pages of Dayal's album, and the suffix 4.3 indicates that it was cut from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of the picture is based on the title.
+In Dayal's album, buildings, tombs, street scenes and portraits are juxtaposed into an album. "Indian women" is one of the standard subjects: the attire of noble and burgher women in the state - saris, jewelry, hairstyles - are recorded as "customs". The words "250 BC" in the title are no longer decipherable, either due to a misreading during archiving, or originally referring to some old-fashioned chronology, which cannot be confirmed. The only certainty is that this is an image of a South Asian woman being scrutinized by the camera, and the shooting context was the British Indian society in the 1880s.
+When looking at this portrait, first look at the layers of clothing and accessories: the pleats of the sari, the shapes of earrings and nose rings are first-hand materials for judging region and identity; then look at the direction of the person's gaze - the subject's eyes often reveal her attitude towards the camera.

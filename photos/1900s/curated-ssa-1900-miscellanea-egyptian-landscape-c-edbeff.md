@@ -152,6 +152,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Adelphoi Zangaki
+  date_original: '2024-12-10 08:45:10'
+  source_year: 2024
+  license: CC0
+  object_name: 'Miscellanea, Egyptian landscape, Autore: C. Zangaki, G. Zangaki'
+  description: The shot shows some workers and a child engaged in irrigation work near a shaduf, to bring water to the ground
+    level above. The author's signature is visible at the bottom left.
 ---
 
 ## 中文

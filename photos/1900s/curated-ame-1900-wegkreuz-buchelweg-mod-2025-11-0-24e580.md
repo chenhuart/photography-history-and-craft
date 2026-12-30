@@ -142,6 +142,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Martinus KE
+  date_original: '2025-11-05'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Wegkreuz Buchelweg MOD - 2025-11-05 - 864b
+  description: 'Marktoberdorf, Waldrand am Buchelweg: Wegkreuz mit Gedenktafel für den Orkan Wiebke (1990, restauriert 2002)
+    Bete und wandere Gott steht am Ende deines Weges Erinnerung an den Orkan "Wiebke", Februar 1990, eingeweiht Okt. 1990,
+    gespendet vo'
 ---
 
 ## 中文

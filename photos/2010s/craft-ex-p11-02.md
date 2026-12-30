@@ -77,14 +77,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 63bd140b5b159b94ca6c0e91db18d3d41b55b3444abbf8a798309cb7cfac4d31
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《垂直线》，作者或署名为Bosc d'Anjou from New York, NY, USA，年代著录为2014-03-01 16:00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, c. 2014) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2014-03-01 16:00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA,
-  2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A geometric-themed photo taken in New York on March 1, 2014, authored by Bosc d’Anjou from New York, licensed
+  under CC BY 2.0; the title recorded on the source site is "Vertical Lines" - the photo itself is a composition.
+
+  The original note positioned it as "the first lesson in architectural geometry": whichever way the lines tilt, that''s where
+  the perspective will fall. The vertical lines of the colonnade are the lifeblood of architectural photos - once the camera
+  tilts up or down, the vertical lines will converge towards the top or bottom of the picture, and shifting the axis or correcting
+  th'
+why_here_zh: 《垂直线》（Bosc d'Anjou from New York, ，2014-03-01 16:00）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, 2014-03-01 16:00) adds a 彩色照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：垂直线，Bosc d'Anjou from New York, NY
+- 年代/地区：2014-03-01 16:00，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Vertical lines (13921845034).jpg — Bosc d''Anjou from New York, NY, USA'
+- 'Date/region: 2014-03-01 16:00 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Vertical_lines_(13921845034).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-03-01 16:00, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -102,6 +128,8 @@ why_here_en: In the transregional contexts sequence, Vertical lines (13921845034
 
 ## English
 
-Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, c. 2014) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Vertical lines (13921845034).jpg (Bosc d'Anjou from New York, NY, USA, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A geometric-themed photo taken in New York on March 1, 2014, authored by Bosc d’Anjou from New York, licensed under CC BY 2.0; the title recorded on the source site is "Vertical Lines" - the photo itself is a composition.
+The original note positioned it as "the first lesson in architectural geometry": whichever way the lines tilt, that's where the perspective will fall. The vertical lines of the colonnade are the lifeblood of architectural photos - once the camera tilts up or down, the vertical lines will converge towards the top or bottom of the picture, and shifting the axis or correcting them in post-processing is essentially to return the vertical lines to the eyes.
+The value of this kind of photos is not in "what buildings are photographed", but in visualizing the rules of perspective: for the same building, the direction of the vertical lines is completely different when photographed from above and when photographed from above. Looking at the photos is to see the geometric relationship. The original note calls it "the first lesson in architectural geometry" - the first lesson teaches not composition, but the cause and effect of perspective: tilt is not a defect, but a record of the camera's posture.
+The street scenes of New York provide the densest material of vertical lines, and a casual shot is an exercise in perspective.
+When looking at this photo, first look for the direction of convergence of the vertical lines, and then compare it with the horizontal reference object in the picture - looking for the vertical lines first is the only correct way to read this type of photo.

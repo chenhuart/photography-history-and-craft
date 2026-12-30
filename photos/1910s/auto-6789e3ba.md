@@ -86,14 +86,40 @@ note: 一张 1918 年拍摄的纪实照片：美国红十字会救护车队前�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《American Red Cross - Ambulances - American Red Cross Ambulances on the way to th》，作者或署名为作者不详（源站未著录），年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian  by the attributed
-  maker (c. 1918) is a photographic print work in the regional visual tradition tradition of North America. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, American Red Cross - Ambulances - American Red Cross Ambulances on the way to
-  th (the attributed maker, 1918) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: A 1918 documentary photo of an American Red Cross ambulance convoy heading to the front lines in Italy, showing
+  one of the hundreds of Red Cross ambulances that helped bring the wounded back from the battlefield in Italy in 1918; photographed
+  in Milan as the convoy was about to leave for the front lines. Authored by Cadell and Herbert, National Archives, No. 20803448,
+  public domain via Wikimedia Commons. In 1918, the Italian front was one of the main battlefields in the confrontation between
+  the Allied Powers and the Austro-Hungarian Empire. The Red Cross ambulance system set up a convoy base
+why_here_zh: 《American Red Cross - Ambulances - American Red Cro》（作者不详（源站未著录），1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: American Red Cross - Ambulances - American Red Cross Ambulances on the (作者不详（源站未著录）, 1918) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：American Red Cross - Ambulances - Americ，作者不详（源站未著录）
+- 年代/地区：1918，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: American Red Cross - Ambulances - American Red Cro — 作者不详（源站未著录）'
+- 'Date/region: 1918 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:American_Red_Cross_-_Ambulances_-_American_Red_Cross_Ambulances_on_the_way_to_the_Italian_Front._Here_are_seen_some_of_the_hundreds_of_Red_Cross_ambulances_that_were_in_Italy_1918,_helping_to_bring_back_the_wound(...)_-_NARA_-_20803448.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![American Red Cross - Ambulances - Amer](https://photo20c.chenhua.net/photos/1910s/auto-6789e3ba-d3873e8b.jpg)
@@ -102,6 +128,4 @@ why_here_en: In the North America sequence, American Red Cross - Ambulances - Am
 
 ## English
 
-American Red Cross - Ambulances - American Red Cross Ambulances on the way to the Italian  by the attributed maker (c. 1918) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, American Red Cross - Ambulances - American Red Cross Ambulances on the way to th (the attributed maker, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1918 documentary photo of an American Red Cross ambulance convoy heading to the front lines in Italy, showing one of the hundreds of Red Cross ambulances that helped bring the wounded back from the battlefield in Italy in 1918; photographed in Milan as the convoy was about to leave for the front lines. Authored by Cadell and Herbert, National Archives, No. 20803448, public domain via Wikimedia Commons. In 1918, the Italian front was one of the main battlefields in the confrontation between the Allied Powers and the Austro-Hungarian Empire. The Red Cross ambulance system set up a convoy base in Milan to evacuate the wounded from the field hospital step by step. Most of these photos are silver salt prints, which are a cross between military photography and ambulance system archives. Looking at this photo, first look for the number and arrangement of ambulances in the convoy, and then look at the brands and red cross logos of the vehicles - that is the standard configuration of the ambulance system and one of the largest civilian logistics networks in this war.

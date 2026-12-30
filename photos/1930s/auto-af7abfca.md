@@ -85,13 +85,42 @@ note: '一张约 1930 年代的朝鲜街景照片：京城（Keijo）本町一�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《First Street of Honmachi Keijo Korea 1930s》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: First Street of Honmachi Keijo Korea 1930s (the attributed maker, c. 1930) is a photographic print work from
-  East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, First Street of Honmachi Keijo Korea 1930s (the attributed maker, 1930) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of a Korean street scene circa 1930s: Honmachi Ichidori Street in Keijo. According to the source
+  site: Korea was under Japanese colonial rule (1910–1945), and Seoul was called Keijo; the image is from the research archive
+  (researchmap.jp). Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main part of the picture is streets and buildings: Honmachi’s storefronts, signboards and streets constitute the scene;
+  Honmachi is the commercial district of the capital (today’s Seoul), so street scene photos from the colonial period have
+  a duality - the modernization of t'
+why_here_zh: 《First Street of Honmachi Keijo Korea 1930s》（作者不详（源站未著录），1930）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: First Street of Honmachi Keijo Korea 1930s (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：First Street of Honmachi Keijo Korea 193，作者不详（源站未著录）
+- 年代/地区：1930，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: First Street of Honmachi Keijo Korea 1930s — 作者不详（源站未著录）'
+- 'Date/region: 1930 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:First_Street_of_Honmachi_Keijo_Korea_1930s.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![First Street of Honmachi Keijo Korea 1](https://photo20c.chenhua.net/photos/1930s/auto-af7abfca-ba15d59b.png)
@@ -106,6 +135,7 @@ why_here_en: In the East Asia sequence, First Street of Honmachi Keijo Korea 193
 
 ## English
 
-First Street of Honmachi Keijo Korea 1930s (the attributed maker, c. 1930) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, First Street of Honmachi Keijo Korea 1930s (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a Korean street scene circa 1930s: Honmachi Ichidori Street in Keijo. According to the source site: Korea was under Japanese colonial rule (1910–1945), and Seoul was called Keijo; the image is from the research archive (researchmap.jp). Unattributed record, released via Wikimedia Commons, public domain.
+The main part of the picture is streets and buildings: Honmachi’s storefronts, signboards and streets constitute the scene; Honmachi is the commercial district of the capital (today’s Seoul), so street scene photos from the colonial period have a duality - the modernization of the city and the coexistence of colonial power.
+In the 1930s and 1940s, the capital was under Japanese colonial rule, and Honmachi was a commercial and modern district. These street scene photos are archives of the history of colonial cities. When viewing them, you need to be aware of the colonial context of naming and perspective - "Keijo" was the name of the Japanese colonial rule at that time.
+Honmachi is the commercial district of the capital city (today’s Seoul), so street scene photos from the colonial period have a dual nature - the modernization of the city and colonial power coexist; when viewing, you need to be aware of the colonial context of naming and perspective. "Keijo" was the name of the Japanese colonial rule at that time. When looking at this photo, first look at the sign text and architectural style - the language level of the colonial street scene; the street in a photo is a passage in urban history that needs to be read with caution.

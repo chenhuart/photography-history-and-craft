@@ -84,14 +84,42 @@ note: '一张约 1900 年的纪实照片：迪宾溪原住民传教会（Deebing
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aborigi》，作者或署名为Unindentified，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Missio by Unindentified
-  (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aborigi (Unindentified,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo from around 1900 of an Aboriginal man named Bilin Bilin sitting outside his tent at the
+  Deebing Creek Aboriginal Mission. Record of the undocumented photographer, held in the John Oxley Library, State Library
+  of Queensland, open via Wikimedia Commons, public domain.
+
+  The source station records explain the background of the organization: Dibbin Creek Mission is a Christian missionary institution
+  for Aboriginal people near Brisbane. It is part of the "protection-assimilation" policy across Australia from the late 19th
+  century to the early 20th century - Aboriginal people were'
+why_here_zh: 《Aboriginal man, Bilin Bilin, sitting outside a ten》（Unindentified，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Cre (Unindentified, 1900) adds a 纪实照片 sample
+  to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Aboriginal man, Bilin Bilin, sitting out，Unindentified
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Aboriginal man, Bilin Bilin, sitting outside a ten — Unindentified'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Aboriginal_man,_Bilin_Bilin,_sitting_outside_a_tent_at_the_Deebing_Creek_Aboriginal_Mission,_ca._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Aboriginal man, Bilin Bilin, sitting o](https://photo20c.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the Oceania sequence, Aboriginal man, Bilin Bilin, sitting outsi
 
 ## English
 
-Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aboriginal Missio by Unindentified (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, Aboriginal man, Bilin Bilin, sitting outside a tent at the Deebing Creek Aborigi (Unindentified, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from around 1900 of an Aboriginal man named Bilin Bilin sitting outside his tent at the Deebing Creek Aboriginal Mission. Record of the undocumented photographer, held in the John Oxley Library, State Library of Queensland, open via Wikimedia Commons, public domain.
+The source station records explain the background of the organization: Dibbin Creek Mission is a Christian missionary institution for Aboriginal people near Brisbane. It is part of the "protection-assimilation" policy across Australia from the late 19th century to the early 20th century - Aboriginal people were removed from their traditional lands and lived, worked and received religious education in the missionary church. This photo therefore exists in a dual context: on the one hand it is an individual (Bilin Bilin) ​​recorded, on the other hand it is the product of institutional viewing and governance. When reading such images today, one needs to see the dignity of the characters and the oppression of the system at the same time.
+When looking at this photo, first read the posture and clothing of the characters - how the traditional body and missionary clothing are juxtaposed; then think about the background of the tent: the daily space of a missionary church, which is also the site where policies are implemented.

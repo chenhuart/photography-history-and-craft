@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before tra》，作者或署名为pressumably
   Šechtl and Voseček，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by pressumably Šechtl and Voseček, Image from the wedding day of Francisco Ctibor and
-  Rosa Zeis in Tábor before traveling to  belongs to the visual tradition of transregional contexts and is rendered in photographic
-  print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface,
-  then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor
-  before tra (pressumably Šechtl and Voseček, 1900) serves as a photographic print example of selected themes imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1900: Francisco Ctibor and Rosa Zeis on their wedding day in Tábor, before they
+  moved to La Plata to settle permanently. Record attribution may be attributed to Šechtl and Voseček Photo Studio, available
+  via Wikimedia Commons, in the public domain.
+
+  The source account explains the background: This is a photo from the wedding day, taken before the couple settled in La
+  Plata. The immigration of the Czechoslovak community to Argentina at the end of the 19th century is an important chapter
+  in the history of Latin American immigration, and the wedding image is an emotional n'
+why_here_zh: 《Image from the wedding day of Francisco Ctibor and》（pressumably Šechtl and Voseč，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor  (pressumably Šechtl and Voseček, 1900)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Image from the wedding day of Francisco ，pressumably Šechtl and Voseček
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Image from the wedding day of Francisco Ctibor and — pressumably Šechtl and Voseček'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Image_from_the_wedding_day_of_Francisco_Ctibor_and_Rosa_Zeis_in_T%C3%A1bor_before_traveling_to_settle_permanently_in_La_Plata,_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Image from the wedding day of Francisc](https://photo20c.chenhua.net/photos/1900s/auto-b03b65c9-5e5267cb.jpg)
@@ -104,6 +132,5 @@ why_here_en: In the transregional contexts sequence, Image from the wedding day 
 
 ## English
 
-Created around 1900 by pressumably Šechtl and Voseček, Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before traveling to  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Image from the wedding day of Francisco Ctibor and Rosa Zeis in Tábor before tra (pressumably Šechtl and Voseček, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Francisco Ctibor and Rosa Zeis on their wedding day in Tábor, before they moved to La Plata to settle permanently. Record attribution may be attributed to Šechtl and Voseček Photo Studio, available via Wikimedia Commons, in the public domain.
+The source account explains the background: This is a photo from the wedding day, taken before the couple settled in La Plata. The immigration of the Czechoslovak community to Argentina at the end of the 19th century is an important chapter in the history of Latin American immigration, and the wedding image is an emotional node in the migration chain: take a photo at home, and then go. When looking at this photo, first pay attention to the costumes of the couple and the setting of the photo studio, and then think about the distance between Tabor and La Plata - the image records the final freeze before leaving. Šechtl and Voseček is a long-established photo studio in Tabor. Czech immigrants brought this wedding photo to Argentina and it became part of the family memory. The circulation history of immigrant images is often a family history. The role of wedding photos in the history of immigration is very special: it is the final moment before departure and a reference for rebuilding life after arrival. The circulation of this photo from Tabor to La Plata is itself physical evidence of an immigration story.

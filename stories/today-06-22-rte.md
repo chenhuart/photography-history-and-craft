@@ -43,6 +43,9 @@ chapters:
     caption: 爱尔兰广播电视 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: C
+quality_score: 64
+quality_reviewed: '2026-12-30'
 ---
 
 爱尔兰电视电台（爱尔兰语：Radio Telefís Éireann，简写为RTÉ，英文读作“RTE”）是爱尔兰共和国的公共广播公司，为其电视台、电台和网上业务制作节目。 爱尔兰电视电台的前身为1926年1月1日开播，总部设于都柏林的2RN电台。1960年6月1日，依据《1960年版广播法》（Broadcasting Authority Act 1960），2RN改名为爱尔兰电台（Radio Éireann），总部仍设于都柏林。1961年12月31日，爱尔兰电台附设的爱尔兰电视台（Télifis Éireann）开播。之后，依据《1966年版广播法》（Broadcasting Authority (Amendment) Act 1966），爱尔兰电台改名为爱尔兰广播电视，爱尔兰语名称为“Radio Telefís Éireann”。1978年，爱尔兰电视电台开播了其第二个电视频道。之后，依据《2009年版广播法》第113条（Broadcasting Act 2009 (Section 113)），爱尔兰广播电视爱尔兰语名称改为“Raidió Teilifís Éireann”。

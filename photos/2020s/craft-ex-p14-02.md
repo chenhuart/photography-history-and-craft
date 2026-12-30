@@ -76,14 +76,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5cc9453821232e440a104cadbdc8ab0da68b34a61fef8e0ec2b52139714c9f36
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《红色酒吧门面的夜巷》，作者或署名为PattayaPatrol，年代著录为2024-11-19 22:37:01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the  (PattayaPatrol,
-  c. 2024) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2024-11-19 22:37:01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons
-  seat (PattayaPatrol, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo taken late at night on November 19, 2024: a bar facade that glows red at night, photographed by PattayaPatrol,
+  licensed under CC BY-SA 4.0; complete title description of the source site: a small bar with red lights on the dim sidewalk,
+  customers sitting at the bar, and colored lights and flags hanging under the awning.
+
+  The original note reads "White balance determines which side is seen first": Warm light pours out from the door, and the
+  cold blue of the street catches it - white balance determines which side the audience sees first. In a street scene at night,
+  the warm red light of th'
+why_here_zh: 《红色酒吧门面的夜巷》（PattayaPatrol，2024-11-19 22:37:01）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: DSC 7686 A dimly lit sidewalk at night with a small bar glowing red pa (PattayaPatrol, 2024-11-19 22:37:01) adds
+  a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：红色酒吧门面的夜巷，PattayaPatrol
+- 年代/地区：2024-11-19 22:37:01，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: DSC 7686 A dimly lit sidewalk at night with a smal — PattayaPatrol'
+- 'Date/region: 2024-11-19 22:37:01 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-11-19 22:37:01, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![红色酒吧门面的夜巷](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg/1920px-DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -98,6 +124,7 @@ why_here_en: In the transregional contexts sequence, DSC 7686 A dimly lit sidewa
 
 ## English
 
-DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seated at the  (PattayaPatrol, c. 2024) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, DSC 7686 A dimly lit sidewalk at night with a small bar glowing red patrons seat (PattayaPatrol, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken late at night on November 19, 2024: a bar facade that glows red at night, photographed by PattayaPatrol, licensed under CC BY-SA 4.0; complete title description of the source site: a small bar with red lights on the dim sidewalk, customers sitting at the bar, and colored lights and flags hanging under the awning.
+The original note reads "White balance determines which side is seen first": Warm light pours out from the door, and the cold blue of the street catches it - white balance determines which side the audience sees first. In a street scene at night, the warm red light of the bar and the cold blue light of the street are two color temperature light sources. Whichever side the white balance is set to is more prominent; color here is not a matter of restoration, but a matter of choice.
+Color here is not a matter of restoration, but a matter of trade-offs - whichever way the white balance is set will be more prominent; in street scenes at night, two color temperature light sources coexist, and the choice is style.
+When looking at this night scene, first look for the color temperature zone of the light source: the red inside the door and the blue on the street occupy one side each - whichever side the white balance leans towards will be where the audience falls at first sight.

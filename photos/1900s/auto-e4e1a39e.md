@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707》，作者或署名为Underwood
   & Underwood，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707
-  belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a
-  selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707
-  (Underwood & Underwood, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo from 1900 of the Syrian Christian church in Jerusalem. The record is signed Underwood
+  & Underwood, sourced from Wikimedia Commons, public domain, stored in the Library of Congress (no. ppmsca.10707); the source
+  site contains only one sentence: "Beautiful little church of the Syrian Christians, Jerusalem, Palestine".
+
+  Underwood & Underwood was one of the largest photographic publishers in the United States at the turn of the century, best
+  known for its landscape and documentary photographs of the world; this photograph is part of its Sacred Lands series available
+  to the publi'
+why_here_zh: 《Church of the Syrian Christians in Jerusalem. 1900》（Underwood & Underwood，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 (Underwood & Underwood, 1900) adds a 纪实照片 sample
+  to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Church of the Syrian Christians in Jerus，Underwood & Underwood
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Church of the Syrian Christians in Jerusalem. 1900 — Underwood & Underwood'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Church_of_the_Syrian_Christians_in_Jerusalem._1900._ppmsca.10707.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Church of the Syrian Christians in Jer](https://photo20c.chenhua.net/photos/1900s/auto-e4e1a39e-2052541c.jpg)
@@ -111,6 +139,7 @@ Underwood & Underwood 是世纪之交美国最大的摄影出版机构之一，�
 
 ## English
 
-Created around 1900 by Underwood & Underwood, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Church of the Syrian Christians in Jerusalem. 1900. ppmsca.10707 (Underwood & Underwood, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900 of the Syrian Christian church in Jerusalem. The record is signed Underwood & Underwood, sourced from Wikimedia Commons, public domain, stored in the Library of Congress (no. ppmsca.10707); the source site contains only one sentence: "Beautiful little church of the Syrian Christians, Jerusalem, Palestine".
+Underwood & Underwood was one of the largest photographic publishers in the United States at the turn of the century, best known for its landscape and documentary photographs of the world; this photograph is part of its Sacred Lands series available to the public. Syrian Christians are an ancient Christian community in the Levant region, and their church in Jerusalem is the center of the community's faith. The description of "beautiful little church" highlights the temperament of the picture: small, simple and solemn. Looking at this photo, first look for the facade and entrance of the church: the architectural vocabulary of churches in the Middle East - a simplified combination of stone masonry, arches and bell towers; then look at the relationship between the church and the surrounding streets.
+Jerusalem in 1900 was a multi-communal city under the Ottoman Empire, with buildings from all major religious communities coexisting; Underwood's images are cataloged by the Library of Congress and are now in the public domain.
+When looking at this photo, first look at the size of the church: it is "little" compared to surrounding buildings; then look at the details - lintels, window arches and decorative moldings, which are the smallest unit of community aesthetics.

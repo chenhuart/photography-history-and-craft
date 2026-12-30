@@ -76,12 +76,42 @@ note: '一张 1865–66 年的照片：《约塞米蒂：新娘面纱瀑布》�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Bridal Veil, Yosemite》，作者或署名为Carleton E. Watkins，年代著录为1865–66。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1865 by Carleton E. Watkins, Bridal Veil, Yosemite belongs to the visual tradition of North
-  America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1865–66，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Bridal Veil, Yosemite (Carleton E. Watkins, 1865) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1865–66 photograph: Yosemite: Bridal Veil Falls. Attribution to American photographer Carleton E. Watkins
+  (1829–1916), Cleveland Museum of Art (No. 1992.12), open CC0. There is no description attached to the source site, and the
+  picture is based on the title.
+
+  Watkins was a pioneer in Yosemite photography: in 1861, he entered the valley with a large wet-plate glass negative and
+  photographed repeatedly for more than ten years. His work contributed to the transfer of Yosemite Valley to federal protection
+  in 1864. Bridal Veil Fall is a thin waterfall on the side of El Capitan, and it is a class'
+why_here_zh: 《Bridal Veil, Yosemite》（Carleton E. Watkins，1865–66）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bridal Veil, Yosemite (Carleton E. Watkins, 1865–66) adds a 纪实照片 sample to the 北美 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bridal Veil, Yosemite，Carleton E. Watkins
+- 年代/地区：1865–66，北美
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Bridal Veil, Yosemite — Carleton E. Watkins'
+- 'Date/region: 1865–66 — 北美'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1992.12
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1865–66, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1865–66，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bridal Veil, Yosemite](https://photo19c.chenhua.net/photos/1860s/cle-38ffb70e-0c2d6e79.jpg)
@@ -95,6 +125,7 @@ why_here_en: In the North America sequence, Bridal Veil, Yosemite (Carleton E. W
 
 ## English
 
-Created around 1865 by Carleton E. Watkins, Bridal Veil, Yosemite belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Bridal Veil, Yosemite (Carleton E. Watkins, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1865–66 photograph: Yosemite: Bridal Veil Falls. Attribution to American photographer Carleton E. Watkins (1829–1916), Cleveland Museum of Art (No. 1992.12), open CC0. There is no description attached to the source site, and the picture is based on the title.
+Watkins was a pioneer in Yosemite photography: in 1861, he entered the valley with a large wet-plate glass negative and photographed repeatedly for more than ten years. His work contributed to the transfer of Yosemite Valley to federal protection in 1864. Bridal Veil Fall is a thin waterfall on the side of El Capitan, and it is a classic camera shot to be framed with "Lower Yosemite Falls". The year 1865–66 was his most creative period.
+When looking at this photo, first look for the contrast between the waterline and the rock wall: the thin waterfall is like a veil, and the huge rock is like a wall. Watkins's pictures juxtapose "soft" and "hard" - his waterfall photos are not only landscapes, but also self-portraits of the American landscape view in the 1860s.
+Supplement: The picture shows Yosemite Bridal Veil Falls, with the waterfall and the rock wall forming the main body. When viewing, first look for the direction of the waterfall, and then look at the shape of the rock wall.

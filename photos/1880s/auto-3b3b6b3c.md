@@ -88,13 +88,42 @@ note: '一张 1880 年的摄影影像：仰光大金塔周边的龛室与 shrine
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Grafkamers rond de Grote Pagode, Rangoon, Myanmar》，作者或署名为Rijksmuseum，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1880 and attributed to Rijksmuseum, Grafkamers rond de Grote Pagode, Rangoon, Myanmar uses photographic
-  print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1880 photographic image of the niches and shrine surrounding the Shwedagon Pagoda in Yangon, Burma (circa
+  1880), from the Rijksmuseum album no. RP-F-00-6382-1; source Wikimedia Commons, CC0.
+
+  The source station record describes the scene and inscription: the Shwedagon Pagoda (Shwedagon Pagoda) and the surrounding
+  grafkamers and palm trees were taken from an open area; there is a handwritten inscription on the front of the photo "Shrines
+  round the great Pagoda, Rangoon". The Shwedagon Pagoda is a Buddhist holy place in Myanmar. The base of the pagoda is surrounded
+  by niches, shrines and memor'
+why_here_zh: 《Grafkamers rond de Grote Pagode, Rangoon, Myanmar》（Rijksmuseum，1880）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) adds a 纪实照片 sample to the 东南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Grafkamers rond de Grote Pagode, Rangoon，Rijksmuseum
+- 年代/地区：1880，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Grafkamers rond de Grote Pagode, Rangoon, Myanmar — Rijksmuseum'
+- 'Date/region: 1880 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Grafkamers_rond_de_Grote_Pagode,_Rangoon,_Myanmar,_RP-F-00-6382-1.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1880, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Grafkamers rond de Grote Pagode, Rango](https://photo19c.chenhua.net/photos/1880s/auto-3b3b6b3c-a0ba74e6.jpg)
@@ -109,6 +138,7 @@ why_here_en: In the Southeast Asia sequence, Grafkamers rond de Grote Pagode, Ra
 
 ## English
 
-Dated around 1880 and attributed to Rijksmuseum, Grafkamers rond de Grote Pagode, Rangoon, Myanmar uses photographic print to address selected themes imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Southeast Asia sequence, Grafkamers rond de Grote Pagode, Rangoon, Myanmar (Rijksmuseum, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1880 photographic image of the niches and shrine surrounding the Shwedagon Pagoda in Yangon, Burma (circa 1880), from the Rijksmuseum album no. RP-F-00-6382-1; source Wikimedia Commons, CC0.
+The source station record describes the scene and inscription: the Shwedagon Pagoda (Shwedagon Pagoda) and the surrounding grafkamers and palm trees were taken from an open area; there is a handwritten inscription on the front of the photo "Shrines round the great Pagoda, Rangoon". The Shwedagon Pagoda is a Buddhist holy place in Myanmar. The base of the pagoda is surrounded by niches, shrines and memorial rooms, where believers worship and pray. This photo records the religious landscape outside the holy place.
+In the second half of the 19th century, Myanmar experienced three Anglo-Burmese wars, and in 1886 Upper Myanmar was incorporated into British India; this type of photo is an image record of the religious geography of Southeast Asia during the colonial era.
+Looking at this photo, first look for the level of the golden spire of the Shwedagon Pagoda and the surrounding niches, and then look at the position of the palm trees - the sense of scale of the holy land landscape is hidden in the contrast between the large pagoda and the niches. The handwritten inscription indicates that this photo has been systematically named by a collector and is an archival image.

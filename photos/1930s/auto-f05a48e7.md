@@ -82,12 +82,44 @@ note: '一张约 1930–1940 年代的芬兰纪实照片：科特卡港（Kotkan
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kotkan satama 1930》，作者或署名为作者不详（源站未著录），年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Kotkan satama 1930 by the attributed maker (c. 1930) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Kotkan satama 1930 (the attributed maker, 1930) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of Finland, circa 1930s–1940s: Kotkan satama. Image circulated on the vaunut.org
+  Vehicle and Traffic Archive website, source unattributed, circa 1930s–1940s. Open domain via Wikimedia Commons.
+
+  The main part of the picture is the port: docks, waters, possible ships, and warehouses constitute the scene; Kotka is a
+  port city in southeastern Finland. This photo records the shape of its port and is an archive of Finnish transportation
+  and local history.
+
+  Kotka in about the 1930s and 1940s was an important port and industrial town in Finland; vaunut.org is a Finnish vehicle
+  a'
+why_here_zh: 《Kotkan satama 1930》（作者不详（源站未著录），1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kotkan satama 1930 (作者不详（源站未著录）, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kotkan satama 1930，作者不详（源站未著录）
+- 年代/地区：1930，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Kotkan satama 1930 — 作者不详（源站未著录）'
+- 'Date/region: 1930 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kotkan_satama_1930.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kotkan satama 1930](https://photo20c.chenhua.net/photos/1930s/auto-f05a48e7-b074b645.jpg)
@@ -102,6 +134,7 @@ why_here_en: In the transregional contexts sequence, Kotkan satama 1930 (the att
 
 ## English
 
-Kotkan satama 1930 by the attributed maker (c. 1930) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Kotkan satama 1930 (the attributed maker, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Finland, circa 1930s–1940s: Kotkan satama. Image circulated on the vaunut.org Vehicle and Traffic Archive website, source unattributed, circa 1930s–1940s. Open domain via Wikimedia Commons.
+The main part of the picture is the port: docks, waters, possible ships, and warehouses constitute the scene; Kotka is a port city in southeastern Finland. This photo records the shape of its port and is an archive of Finnish transportation and local history.
+Kotka in about the 1930s and 1940s was an important port and industrial town in Finland; vaunut.org is a Finnish vehicle and transportation history archive website, explaining the collection context of the photos; the port photos are therefore cross-material between Finnish economic history and local history, and the Ice operation in the winter port may also be in the picture.
+When looking at this photo, first look for the relationship between the dock and the ship - the functional layout of the port; the port in a photo is the economic window of the southern shore of the Gulf of Finland. The existence of the archive website gives the local image a systematic destination.

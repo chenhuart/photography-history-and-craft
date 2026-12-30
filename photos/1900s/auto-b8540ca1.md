@@ -81,14 +81,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900.》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by File URL IIIF manifest Catalog record, General Telephone Company of the Northwest,
-  Interior of Exchange Room, ca. 1900. - DPLA -  belongs to the visual tradition of transregional contexts and is rendered
-  in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition,
-  light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, General Telephone Company of the Northwest, Interior of Exchange Room,
-  ca. 1900. (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo, circa 1900, of the interior of the switch room of the General Telephone Company of the
+  Northwest. Record attributed to unknown author, from DPLA Digital Collection, open via Wikimedia Commons, public domain.
+
+  The source station directory explains the source: the transcript on the back of the photo reads "Everett. Buildings. General
+  Telephone Company of the Northwest. Interior. Exchange room. ca. 1900.", with the words "Snohomish" on the back. The telephone
+  exchange room is the heart of telecommunications infrastructure: it is where operators manually answer every call. When'
+why_here_zh: 《General Telephone Company of the Northwest, Interi》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: General Telephone Company of the Northwest, Interior of Exchange Room, (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：General Telephone Company of the Northwe，File URL IIIF manifest Catalog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: General Telephone Company of the Northwest, Interi — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:General_Telephone_Company_of_the_Northwest,_Interior_of_Exchange_Room,_ca._1900._-_DPLA_-_da75d4b665cc000e7a0c9212bed7b2bf.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![General Telephone Company of the North](https://photo20c.chenhua.net/photos/1900s/auto-b8540ca1-510bc5ce.jpg)
@@ -99,6 +126,5 @@ why_here_en: In the transregional contexts sequence, General Telephone Company o
 
 ## English
 
-Created around 1900 by File URL IIIF manifest Catalog record, General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. - DPLA -  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, General Telephone Company of the Northwest, Interior of Exchange Room, ca. 1900. (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of the interior of the switch room of the General Telephone Company of the Northwest. Record attributed to unknown author, from DPLA Digital Collection, open via Wikimedia Commons, public domain.
+The source station directory explains the source: the transcript on the back of the photo reads "Everett. Buildings. General Telephone Company of the Northwest. Interior. Exchange room. ca. 1900.", with the words "Snohomish" on the back. The telephone exchange room is the heart of telecommunications infrastructure: it is where operators manually answer every call. When looking at this photo, first pay attention to the equipment arrangement and wiring in the computer room, and then think about the working method of the switchboard - telephone communication at the turn of the century relied on manual wiring, and every call was a manual operation. Manual switchboards were still the mainstay of the telephone industry in the 1900s: operators connected each pair of users with cords and jacks, and the room was organized around operational efficiency. Such computer room images are important on-site materials for the history of telecommunications. The spatial arrangement of the switch room revolves around operational efficiency: the position of the operator, the direction of the lines, and the spacing of the equipment are all early forms of telecommunications engineering. Such images of computer rooms are therefore also fundamental materials for the history of office space.

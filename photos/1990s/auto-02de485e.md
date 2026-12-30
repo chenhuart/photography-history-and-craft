@@ -83,13 +83,42 @@ note: '一帧 1990 年 4 月的航天影像：「发现号」轨道器（OV-103�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Discovery, lands on EAFB concrete runway 22》，作者或署名为NASA，年代著录为1990-04-29。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1990 and attributed to NASA, STS-31 Discovery, lands on EAFB concrete runway 22 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-29，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A frame of aerospace image from April 1990: The Discovery orbiter (OV-103) landed on concrete runway 22 at
+  Edwards Air Force Base after the STS-31 mission, numbered STS031-S-136. The source was standing to record the moment when
+  the nose landing gear and the main landing gear touched down. The perspective was from the main engine of the fuselage looking
+  towards the nose. The record was signed NASA, public domain.
+
+  The mission of STS-31 is to put the Hubble Space Telescope into orbit; landing on a runway rather than a lake bed shows
+  that runway landings became routine as the space shuttle entere'
+why_here_zh: 《STS-31 Discovery, lands on EAFB concrete runway 22》（NASA，1990-04-29）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990-04-29) adds a 航天影像 sample to the 太空 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-31 Discovery, lands on EAFB concrete，NASA
+- 年代/地区：1990-04-29，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-31 Discovery, lands on EAFB concrete runway 22 — NASA'
+- 'Date/region: 1990-04-29 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-31_Discovery%2C_lands_on_EAFB_concrete_runway_22.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-29, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-29，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-31 Discovery, lands on EAFB concrete runway 22](https://photo20c.chenhua.net/photos/1990s/auto-02de485e-5c99ba1c.jpg)
@@ -103,6 +132,7 @@ STS-31 的任务是把哈勃空间望远镜送入轨道；降落在跑道而非�
 
 ## English
 
-Dated around 1990 and attributed to NASA, STS-31 Discovery, lands on EAFB concrete runway 22 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, STS-31 Discovery, lands on EAFB concrete runway 22 (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame of aerospace image from April 1990: The Discovery orbiter (OV-103) landed on concrete runway 22 at Edwards Air Force Base after the STS-31 mission, numbered STS031-S-136. The source was standing to record the moment when the nose landing gear and the main landing gear touched down. The perspective was from the main engine of the fuselage looking towards the nose. The record was signed NASA, public domain.
+The mission of STS-31 is to put the Hubble Space Telescope into orbit; landing on a runway rather than a lake bed shows that runway landings became routine as the space shuttle entered its mature stage. This image captures the side view at the moment of touchdown: the engine nozzle has been turned to the landing position, and the rudder and speed brakes are opened - all actions are in service of the "last minute of unpowered gliding."
+When looking at this image, first look for the lowered speed brake: the "brake" of the space shuttle is a posture designed from the beginning.
+Supplement: The engine nacelle and nose canopy of the front section of the fuselage can be seen in the close range of the picture, and the runway concrete extends in the foreground; the frame is from the NASA STS-31 file, which is a side-stand record of the moment of touchdown.

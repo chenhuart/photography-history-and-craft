@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Martin Kraft
+  date_original: '2020-02-20'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: MJK 68550 Margaret Qualley (Berlinale 2020)
+  description: Margaret Qualley at the Berlinale 2020.
 ---
 
 ## 中文

@@ -83,14 +83,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Ya》，作者或署名为Yamahata
   Yōsuke，年代著录为1945。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1945 by Yamahata Yōsuke, Near Sandō of San''nō Jinja in Iwakawa-machi, Nagasaki City - 10
-  August 1945 - Yamahata Yōs belongs to the visual tradition of East Asia and is rendered in photographic print. It can be
-  read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1945，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Ya (Yamahata
-  Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A documentary photo of Nagasaki on August 10, 1945: Street scene around the San’nō Jinja approach in Iwakawa-cho,
+  Nagasaki City. The record is signed by Yamahata Yōsuke, and the source is quoted from Iwanami Shoten''s "Japanese Photographer
+  23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5). The image is open to the public domain through Wikimedia Commons.
+
+  After the atomic bomb exploded in Nagasaki, Yamahata Yusuke walked into the city the day after the bombing to record the
+  disaster. This set of photos comes from that batch: the shrine approach is the spatial coordinate of Nagasaki’s reli'
+why_here_zh: 《Near Sandō of San'nō Jinja in Iwakawa-machi, Nagas》（Yamahata Yōsuke，1945）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August (Yamahata Yōsuke, 1945) adds a 纪实照片 sample
+  to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Near Sandō of San'nō Jinja in Iwakawa-ma，Yamahata Yōsuke
+- 年代/地区：1945，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Near Sandō of San''nō Jinja in Iwakawa-machi, Nagas — Yamahata Yōsuke'
+- 'Date/region: 1945 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Near_Sand%C5%8D_of_San%27n%C5%8D_Jinja_in_Iwakawa-machi,_Nagasaki_City_-_10_August_1945_-_Yamahata_Y%C5%8Dsuke.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Near Sandō of San'nō Jinja in Iwakawa-](https://photo20c.chenhua.net/photos/1940s/auto-70b9fdc1-375dbb7b.png)
@@ -103,6 +130,6 @@ why_here_en: In the East Asia sequence, Near Sandō of San'nō Jinja in Iwakawa-
 
 ## English
 
-Created around 1945 by Yamahata Yōsuke, Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Yamahata Yōs belongs to the visual tradition of East Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the East Asia sequence, Near Sandō of San'nō Jinja in Iwakawa-machi, Nagasaki City - 10 August 1945 - Ya (Yamahata Yōsuke, 1945) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Nagasaki on August 10, 1945: Street scene around the San’nō Jinja approach in Iwakawa-cho, Nagasaki City. The record is signed by Yamahata Yōsuke, and the source is quoted from Iwanami Shoten's "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5). The image is open to the public domain through Wikimedia Commons.
+After the atomic bomb exploded in Nagasaki, Yamahata Yusuke walked into the city the day after the bombing to record the disaster. This set of photos comes from that batch: the shrine approach is the spatial coordinate of Nagasaki’s religious and community life. The Iwakawa Shrine was within the blast radius. The houses along the approach were severely damaged, and the ruins were juxtaposed with the remaining torii gates and stone steps. The local photographer's lens does not judge, but only records - the value of this photo lies in the fact that it is from the eyes of survivors, rather than aerial photography or retellings from behind.
+Looking at this photo, first look at the components of the shrine: the torii, stone steps, and the degree of damage to the houses on both sides of the approach. The remains of a shrine are the most silent testimony in the ruins of Nagasaki. The space of faith was also involved in the explosion.

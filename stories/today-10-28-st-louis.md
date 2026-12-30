@@ -39,6 +39,9 @@ chapters:
     caption: 圣路易斯 (密苏里州) · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 78
+quality_reviewed: '2026-12-30'
 ---
 
 圣路易斯（英语：St. Louis，/seɪnt ˈluːɪs, sənt ˈluːɪs/）位于密苏里河和密西西比河汇合处，是美国密苏里州唯一的独立市，也是该州第二大城市（第一大城市为堪萨斯城）。市内人口为308,626人，为美国按人口排名第58大城市。 圣路易斯是美国中西部的交通枢纽，由法国探险家兼皮草商人皮埃尔·拉克莱德（Pierre Laclède）和奥古斯特·舒托（Auguste Chouteau）于1764年建立，以中世纪是法王路易九世的封号圣路易斯命名，曾于1904年举办第三届夏季奥林匹克运动会。

@@ -73,14 +73,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: da137cd1956f96e8db0a07f563db437e0b53b343633a0a1b1d4e0de91a4ffd70
 description_zh: 本页是一件收录于大洋洲图像序列的摄影文献《霍巴特港广角视图》，作者或署名为John Watt Beattie，年代著录为circa 1890-1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by John Watt Beattie, Gezicht op Hobart met schepen in de haven en achterliggende bergen
-  Hobart from the Bay (ti belongs to the visual tradition of Oceania and is rendered in photography. It can be read as a landscape
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为大洋洲序列补充一件摄影样本，年代著录为circa 1890-1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from t (John
-  Watt Beattie, 1890) serves as a photography example of landscape imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A panoramic photograph of Hobart Harbor, Tasmania, taken circa 1890-1910: record titled ''Hobart Harbor:
+  Ships in Harbor with Mountains Behind'', Tillmans Fund, Netherlands (No. RP-F-F01103-B), record signed John Watt Beattie,
+  CC0. The picture presents a wide-angle view of the harbor, ships and towns - the wide-angle lens incorporates the large
+  scene, and the depth of the harbor, the density of the masts and the mountainous outline are established at the same time;
+  Hobart was one of the busiest ports in Australia at the end of the 19th century. This type of landscape photo is both a
+  city busines'
+why_here_zh: 《霍巴特港广角视图》（John Watt Beattie，circa 1890-1910）为大洋洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gezicht op Hobart met schepen in de haven en achterliggende bergen Hob (John Watt Beattie, circa 1890-1910) adds
+  a 摄影 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：霍巴特港广角视图，John Watt Beattie
+- 年代/地区：circa 1890-1910，大洋洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Gezicht op Hobart met schepen in de haven en achte — John Watt Beattie'
+- 'Date/region: circa 1890-1910 — 大洋洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_(titel_op_object),_RP-F-F01103-B.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 摄影 sample to the 大洋洲 sequence, dated circa 1890-1910, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![霍巴特港广角视图](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg/1920px-Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -91,6 +116,5 @@ why_here_en: In the Oceania sequence, Gezicht op Hobart met schepen in de haven 
 
 ## English
 
-Created around 1890 by John Watt Beattie, Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from the Bay (ti belongs to the visual tradition of Oceania and is rendered in photography. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Oceania sequence, Gezicht op Hobart met schepen in de haven en achterliggende bergen Hobart from t (John Watt Beattie, 1890) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A panoramic photograph of Hobart Harbor, Tasmania, taken circa 1890-1910: record titled 'Hobart Harbor: Ships in Harbor with Mountains Behind', Tillmans Fund, Netherlands (No. RP-F-F01103-B), record signed John Watt Beattie, CC0. The picture presents a wide-angle view of the harbor, ships and towns - the wide-angle lens incorporates the large scene, and the depth of the harbor, the density of the masts and the mountainous outline are established at the same time; Hobart was one of the busiest ports in Australia at the end of the 19th century. This type of landscape photo is both a city business card and a geographical archive of the colonial era. The visual tradition of "seeing the whole city in one picture" began with this type of photo. Photographer John Watt Beattie is Tasmania's pioneering photographer, famous for his extensive documentation of Tasmanian scenery and people. His photo album is an image library of Tasmanian immigration history.
+In this photo, let’s first look at the layers: the harbor in the foreground, the town in the middle, and the mountains in the distance—how to arrange the three-layer depth of the wide angle; and then look at the ratio of the mast to the building—the wide angle allows nearby objects to magnify and distant objects to shrink. The drama of the space is the drama of the framing.

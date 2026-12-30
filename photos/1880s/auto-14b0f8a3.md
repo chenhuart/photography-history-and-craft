@@ -83,12 +83,42 @@ note: '一张 1880 年代（约 1880 年）的摄影影像：东京银座街景�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Ginza in 1880s》，作者或署名为Kimbei Kusakabe，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Ginza in 1880s by Kimbei Kusakabe (c. 1880) is a photographic print work in the regional visual tradition
-  tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and
-  colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from the 1880s (circa 1880): Street scene in Ginza, Tokyo, attributed to Kimbei Kusakabe,
+  East Asia; source Wikimedia Commons, public domain.
+
+  Source station records provide clues to publication: this photo was included in the Japanese book "Shogunate and Meiji Era
+  Photography Collection" ("Bakumo and Meiji Era", World Culture Publishing)—that is, it was circulated as a compilation of
+  Meiji photos. Ginza was redesigned with brick buildings after a fire in the 1870s. It was the first "modern" neighborhood
+  in Tokyo, with banks, restaurants and shops spread out along the stree'
+why_here_zh: 《Ginza in 1880s》（Kimbei Kusakabe，1880）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ginza in 1880s (Kimbei Kusakabe, 1880) adds a 纪实照片 sample to the 东亚 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Ginza in 1880s，Kimbei Kusakabe
+- 年代/地区：1880，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ginza in 1880s — Kimbei Kusakabe'
+- 'Date/region: 1880 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ginza_in_1880s.JPG
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1880, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ginza in 1880s](https://photo19c.chenhua.net/photos/1880s/auto-14b0f8a3-69b2cea5.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) s
 
 ## English
 
-Ginza in 1880s by Kimbei Kusakabe (c. 1880) is a photographic print work in the regional visual tradition tradition of East Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the East Asia sequence, Ginza in 1880s (Kimbei Kusakabe, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from the 1880s (circa 1880): Street scene in Ginza, Tokyo, attributed to Kimbei Kusakabe, East Asia; source Wikimedia Commons, public domain.
+Source station records provide clues to publication: this photo was included in the Japanese book "Shogunate and Meiji Era Photography Collection" ("Bakumo and Meiji Era", World Culture Publishing)—that is, it was circulated as a compilation of Meiji photos. Ginza was redesigned with brick buildings after a fire in the 1870s. It was the first "modern" neighborhood in Tokyo, with banks, restaurants and shops spread out along the street. Photos of Ginza in the 1880s often show brick street houses and new storefronts.
+The value of this type of image lies in the fact that Ginza is a model of "modern street scene" in Meiji Japan. Photos are both urban records and the mood of the times.
+When looking at this photo, first look for the outlines of brick buildings and street pavements, and then look at store signs and pedestrian clothing - the coexistence of old and new is a key feature of the Meiji Ginza street scene. Such images included in albums were mostly circulated after plate making and were the standard carrier of Meiji city images.

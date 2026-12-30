@@ -72,12 +72,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b7ce7caf9e09f292f00cbc480d05d96195ae5ba816db79c476a6c44ffc2e16c5
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《星轨堆栈（starstax）》，作者或署名为A. Duro/ESO，年代著录为25 September 2014, 09:40:00 (upload date。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2014 and attributed to A. Duro/ESO, Star trails (starstax).jpg uses photographic print to address
-  selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为25 September 2014, 09:40:00 (upload date，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Star trails (starstax).jpg (A. Duro/ESO, 2014) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A star track stack photo (starstax) uploaded on September 25, 2014, photographed by A. Duro/ESO, licensed
+  under CC BY 4.0; the title of the source site is "star track (starstax)".
+
+  The reading of the original note is "time becomes the shutter": superimposing multiple images of the night sky into a star
+  track map, an extreme form of time-lapse photography - the core of time-lapse is consistent intervals and complete sequences.
+  A frame break is a flash. Star track stack is different from a single long-exposure star track: it uses dozens or hundreds
+  of continuous night sky frames to stack, each fr'
+why_here_zh: 《星轨堆栈（starstax）》（A. Duro/ESO，25 September 2014, 09:40:00 (upload date)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Star trails (starstax).jpg (A. Duro/ESO, 25 September 2014, 09:40:00 (upload date)) adds a 彩色照片 sample to the
+  跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：星轨堆栈（starstax），A. Duro/ESO
+- 年代/地区：25 September 2014, 09:40:00 (upload date)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Star trails (starstax).jpg — A. Duro/ESO'
+- 'Date/region: 25 September 2014, 09:40:00 (upload date) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Star_trails_(starstax).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/4.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 25 September 2014, 09:40:00 (upload date), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +122,7 @@ why_here_en: In the transregional contexts sequence, Star trails (starstax).jpg 
 
 ## English
 
-Dated around 2014 and attributed to A. Duro/ESO, Star trails (starstax).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Star trails (starstax).jpg (A. Duro/ESO, 2014) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A star track stack photo (starstax) uploaded on September 25, 2014, photographed by A. Duro/ESO, licensed under CC BY 4.0; the title of the source site is "star track (starstax)".
+The reading of the original note is "time becomes the shutter": superimposing multiple images of the night sky into a star track map, an extreme form of time-lapse photography - the core of time-lapse is consistent intervals and complete sequences. A frame break is a flash. Star track stack is different from a single long-exposure star track: it uses dozens or hundreds of continuous night sky frames to stack, each frame only records a small arc, and time itself becomes the shutter; after superposition, the trajectory of the stars is completely displayed; ESO's star track stack is a representative work of this type of multi-frame synthesis - pressing the entire night's rotation into one picture.
+When looking at this star track, first check whether the sequence is complete: whether the arc is continuous without breaks - a frame break is a flash. Consistent intervals and complete sequences are the two iron laws of delay.
+The arc of the star path unfolds continuously, and the star points at the center of the circle are the densest. The results of the superposition of multiple frames are directly recorded. The extreme form of time becoming a shutter can be seen in this picture.

@@ -81,13 +81,42 @@ note: '一张约 1900 年的黑白纪实照片：港口边停靠的船只，记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《-Ships Dockside in a Harbor- MET DP114》，作者或署名为Rudolf Eickemeyer, Jr，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Rudolf Eickemeyer, Jr, -Ships Dockside in a Harbor- MET DP114 belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A black-and-white documentary photograph of ships docked in a harbor, circa 1900, signed by Rudolf Eickemeyer,
+  Jr (1863–1933), now in the Metropolitan Museum of Art (no. DP114600), open under CC0. The source catalog indicates a donation
+  from the Metropolitan Museum of Art in accordance with its open access policy.
+
+  Eike Meyer was an important figure in the Photo-Secession circle in the United States. He was a contemporary of Alfred Stieglitz.
+  American Pictorialism at the turn of the century advocated photography as an art. Its composition, tone and theme management
+  were on par with painting. Ph'
+why_here_zh: 《-Ships Dockside in a Harbor- MET DP114》（Rudolf Eickemeyer, Jr，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：-Ships Dockside in a Harbor- MET DP114，Rudolf Eickemeyer, Jr
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: -Ships Dockside in a Harbor- MET DP114 — Rudolf Eickemeyer, Jr'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:-Ships_Dockside_in_a_Harbor-_MET_DP114600.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![-Ships Dockside in a Harbor- MET DP114](https://photo20c.chenhua.net/photos/1900s/auto-514faacd-cc1c4ee7.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, -Ships Dockside in a Harbor
 
 ## English
 
-Created around 1900 by Rudolf Eickemeyer, Jr, -Ships Dockside in a Harbor- MET DP114 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, -Ships Dockside in a Harbor- MET DP114 (Rudolf Eickemeyer, Jr, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black-and-white documentary photograph of ships docked in a harbor, circa 1900, signed by Rudolf Eickemeyer, Jr (1863–1933), now in the Metropolitan Museum of Art (no. DP114600), open under CC0. The source catalog indicates a donation from the Metropolitan Museum of Art in accordance with its open access policy.
+Eike Meyer was an important figure in the Photo-Secession circle in the United States. He was a contemporary of Alfred Stieglitz. American Pictorialism at the turn of the century advocated photography as an art. Its composition, tone and theme management were on par with painting. Photos often replaced sharpness with soft focus and rich gray scales. Ports and ships are common subjects in pictorial photography: the industrial landscape is processed into a structure of lines and light and shadow, and masts and cables become abstract skeletons. This photo is licensed to the Metropolitan Museum of Art, CC0 means free to use.
+When looking at this photo, first look for the level of tone: Pictorial photography does not pursue clarity, but pursues a sense of air - the progressive brightness of the ship and mast in the fog is its language.

@@ -83,14 +83,42 @@ note: '一张约 1900 至 1915 年间的幻灯照片（black and white lantern s
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Baringa chapel interior, Congo, ca. 1900-1915》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Baringa chapel interior, Congo, ca. 1900-1915 (the attributed maker, c. 1900) is a photographic print work
-  from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Baringa chapel interior, Congo, ca. 1900-1915 (the attributed maker, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A black and white lantern slide, circa 1900-1915: church interior at Baringa, Congo. Record attributed to
+  unknown author, public domain via Wikimedia Commons, number IMP-CSCNWW33-OS10-76.
+
+  The source site records explain the content: Regions Beyond Missionary Union Inside the church in Baringa (now the Democratic
+  Republic of the Congo) - wooden benches face a small wooden altar. Lantern slides were a viewing medium of the late 19th
+  and early 20th centuries: images on dry glass plates projected through a slide projector and used for evangelism, education,
+  and entertainment. The images of church'
+why_here_zh: 《Baringa chapel interior, Congo, ca. 1900-1915》（作者不详（源站未著录），1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Baringa chapel interior, Congo, ca. 1900-1915 (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Baringa chapel interior, Congo, ca. 1900，作者不详（源站未著录）
+- 年代/地区：1900，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Baringa chapel interior, Congo, ca. 1900-1915 — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Baringa_chapel_interior,_Congo,_ca._1900-1915_(IMP-CSCNWW33-OS10-76).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Baringa chapel interior, Congo, ca. 19](https://photo20c.chenhua.net/photos/1900s/auto-b71b3c50-41a90f1e.jpg)
@@ -101,6 +129,5 @@ why_here_en: In the Sub-Saharan Africa sequence, Baringa chapel interior, Congo,
 
 ## English
 
-Baringa chapel interior, Congo, ca. 1900-1915 (the attributed maker, c. 1900) is a photographic print work from Sub-Saharan Africa, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Sub-Saharan Africa sequence, Baringa chapel interior, Congo, ca. 1900-1915 (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white lantern slide, circa 1900-1915: church interior at Baringa, Congo. Record attributed to unknown author, public domain via Wikimedia Commons, number IMP-CSCNWW33-OS10-76.
+The source site records explain the content: Regions Beyond Missionary Union Inside the church in Baringa (now the Democratic Republic of the Congo) - wooden benches face a small wooden altar. Lantern slides were a viewing medium of the late 19th and early 20th centuries: images on dry glass plates projected through a slide projector and used for evangelism, education, and entertainment. The images of church interiors taken by missionaries have both recording and missionary functions. When looking at this photo, first pay attention to the arrangement of the benches and altar, and then think about the scene of viewing the slideshow - in a dark room, a beam of light casts the distant church on the wall. Regions Beyond Missionary Union is a British missionary organization, and images of its sites in the Congo have been circulated through the slide lecture network. The spatial arrangement within the church - with pews facing the small altar - is standard for missionary buildings. The circulation of slide photos relies on the lecture network: missionaries and travelers show slides in various places, with narration telling stories from distant places. The interior of this church has therefore appeared in countless darkrooms - the history of the dissemination of images is longer than the building itself.

@@ -84,13 +84,42 @@ note: '一张 1900 年的纪实照片：墨尔本慈善机构（Melbourne Benevo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Melbourne Benevolent Asylum committee, 1900》，作者或署名为Harvie & Sutcliffe photography studio，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Melbourne Benevolent Asylum committee, 1900 by Harvie & Sutcliffe photography studio (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography studio,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1900 documentary photograph: Members of the Melbourne Benevolent Asylum committee pose for a jubilee celebration
+  on 28 June 1900. Attribution to Harvie & Sutcliffe Photo Studio, public domain via Wikimedia Commons.
+
+  The source station description lists the complete list: John Barwise, Samuel Lancashire, C. F. Heales and other six people
+  in the back row, A. C. Sturrock, M. M. Perl and other six people in the middle row, Bertha Main, Louisa Jane Beva and others
+  seated in the front row. The group photo of charity committees is a typical product of the corporate culture of the Victorian
+  era: inst'
+why_here_zh: 《Melbourne Benevolent Asylum committee, 1900》（Harvie & Sutcliffe photograp，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography stud, 1900) adds a 纪实照片 sample to
+  the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Melbourne Benevolent Asylum committee, 1，Harvie & Sutcliffe photography
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Melbourne Benevolent Asylum committee, 1900 — Harvie & Sutcliffe photography stud'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Melbourne_Benevolent_Asylum_committee,_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Melbourne Benevolent Asylum committee, 1900](https://photo20c.chenhua.net/photos/1900s/auto-a84b38d7-eade59dc.jpg)
@@ -101,6 +130,5 @@ why_here_en: In the Oceania sequence, Melbourne Benevolent Asylum committee, 190
 
 ## English
 
-Melbourne Benevolent Asylum committee, 1900 by Harvie & Sutcliffe photography studio (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, Melbourne Benevolent Asylum committee, 1900 (Harvie & Sutcliffe photography studio, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 documentary photograph: Members of the Melbourne Benevolent Asylum committee pose for a jubilee celebration on 28 June 1900. Attribution to Harvie & Sutcliffe Photo Studio, public domain via Wikimedia Commons.
+The source station description lists the complete list: John Barwise, Samuel Lancashire, C. F. Heales and other six people in the back row, A. C. Sturrock, M. M. Perl and other six people in the middle row, Bertha Main, Louisa Jane Beva and others seated in the front row. The group photo of charity committees is a typical product of the corporate culture of the Victorian era: institutions, committees, and celebrations, all three together constitute the visibility of urban public welfare. When looking at this photo, first count the number of people and the arrangement - the seating and positioning of the group photo is the power structure of the organization; then look at the set of the photo studio, which is the standard configuration of a commercial studio. Committee photos were standard practice in the Victorian era for institutional self-documentation: lists, seating and attire combined to form a graphic annual report. Harvie & Sutcliffe is a long-established photo studio in Melbourne. Its studio photography is famous for its neat settings and clear outlines. Jubilee celebrations in 1900 had a dual context: a celebration of the colonial empire and a self-recognition of a local charity. Names on committee lists can be checked against contemporary newspapers and institutional annual reports, and such photographs are therefore also indexes for social history research.

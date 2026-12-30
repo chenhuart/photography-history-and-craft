@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sergei Prokudin-Gorskii
+  date_original: '1912'
+  source_year: 1912
+  license: Public domain
+  object_name: Viciebski zamak. Віцебскі замак (S. Prokudin-Gorsky, 1912)
+  description: Віцебск (Viciebsk) . Від з Прачысьценскай гары на рэшткі замка і мужчынскую гімназію
 ---
 
 ## 中文

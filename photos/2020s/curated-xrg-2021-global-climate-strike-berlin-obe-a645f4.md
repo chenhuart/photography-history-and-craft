@@ -142,6 +142,16 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Leonhard Lenz
+  date_original: '2021-03-19 14:23:42'
+  source_year: 2021
+  license: CC0
+  object_name: Global Climate Strike Berlin Oberbaumbrücke 2021-03-19 03
+  description: Zentrale Aktion von FridaysForFuture zum Global Climate Strike in Berlin mit einer Kunstaktion auf der Oberbaumbrücke
+    am 19. März 2021.
 ---
 
 ## 中文

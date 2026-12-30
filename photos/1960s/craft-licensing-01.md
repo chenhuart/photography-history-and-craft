@@ -68,14 +68,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f375322cdf0695ce2d683cb12fc6d302f79240117c74895415b58e5be90a6239
 description_zh: 本页是一件收录于亚洲图像序列的彩色照片文献《审阅合同文件》，作者或署名为Cameron, Harry F.，年代著录为January 1968 date QS:P571,+1968-01-00T00。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg by Cameron, Harry F. (c. 1968) is
-  a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为亚洲序列补充一件彩色照片样本，年代著录为January 1968 date QS:P571,+1968-01-00T00，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg
-  (Cameron, Harry F., 1968) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A January 1968 photo of the U.S. Army Corps of Engineers reviewing contract documents: Recorded as Cameron,
+  Harry F., in the U.S. Army Corps of Engineers Image Archive (No. USACE-p15141coll5-15675), from Wikimedia Commons, in the
+  public domain. The picture shows a scene of project representatives reviewing contract documents - the last page before
+  signing. Quotations and authorizations are counted only when they are written on paper; photography authorization and royalties
+  are written between the contract and the page: signature, purpose, term, and region. Four dimensions determine how a photo'
+why_here_zh: 《审阅合同文件》（Cameron, Harry F.，January 1968 date QS:P571,+1968-01-00T00:00:00Z/10）为亚洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpe (Cameron, Harry F., January 1968 date
+  QS:P571,+1968-01-00T00:00:00Z/10) adds a 彩色照片 sample to the 亚洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：审阅合同文件，Cameron, Harry F.
+- 年代/地区：January 1968 date QS:P571,+1968-01-00T00:00:00Z/10，亚洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 541 Cameron reviewing contract documents - USACE-p — Cameron, Harry F.'
+- 'Date/region: January 1968 date QS:P571,+1968-01-00T00:00:00Z/10 — 亚洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated January 1968 date QS:P571,+1968-01-00T00:00:00Z/10, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +113,5 @@ why_here_en: In the transregional contexts sequence, 541 Cameron reviewing contr
 
 ## English
 
-541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg by Cameron, Harry F. (c. 1968) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, 541 Cameron reviewing contract documents - USACE-p15141coll5-15675.jpeg (Cameron, Harry F., 1968) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A January 1968 photo of the U.S. Army Corps of Engineers reviewing contract documents: Recorded as Cameron, Harry F., in the U.S. Army Corps of Engineers Image Archive (No. USACE-p15141coll5-15675), from Wikimedia Commons, in the public domain. The picture shows a scene of project representatives reviewing contract documents - the last page before signing. Quotations and authorizations are counted only when they are written on paper; photography authorization and royalties are written between the contract and the page: signature, purpose, term, and region. Four dimensions determine how a photo can be used. The circulation of works without licensing terms depends entirely on trust - verbal promises are zero in the business world, and black and white words are the "passport" for images. When looking at authorization, first ask four questions: to whom it is signed, where it is used, how long it is used, and in which regions - the four answers determine the commercial life of a photo; these four questions also apply to every authorization you issue yourself.
+This photo first looks at the arrangement of documents and the signature area - the "last mile" of the authorization document; and then looks at the reviewer's gestures - the daily posture of contract review.

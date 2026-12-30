@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (C》，作者或署名为C.
   C. Pierce，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) (C. C. Pierce, c.
-  1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme
-  of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page
-  for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900
-  (C (C. C. Pierce, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A black and white documentary photo, circa 1900, of an outboard flatboat, CHS-3430, at the mouth of the Bill
+  Williams Fork of the Colorado River. Record signed C. C. Pierce, public domain. The source station records say: The flat-bottomed
+  boat is moored on the shore, and one end is tied to the rock with a knot; in the center of the picture are the boat and
+  the people on the shore.
+
+  At the turn of the century, the Colorado River system was the transportation and irrigation artery of the Southwest: flat
+  boats had a shallow draft and were suitable for sailing between sandbars and tributaries. They'
+why_here_zh: 《Small outboard flat boat at Bill Williams Fork in 》（C. C. Pierce，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Small outboard flat boat at Bill Williams Fork in the Colorado River,  (C. C. Pierce, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Small outboard flat boat at Bill William，C. C. Pierce
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Small outboard flat boat at Bill Williams Fork in  — C. C. Pierce'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Small_outboard_flat_boat_at_Bill_Williams_Fork_in_the_Colorado_River,_ca.1900_(CHS-3430).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Small outboard flat boat at Bill Willi](https://photo20c.chenhua.net/photos/1900s/auto-5a64c2ec-7867bc95.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the North America sequence, Small outboard flat boat at Bill Wil
 
 ## English
 
-Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (CHS-3430) (C. C. Pierce, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Small outboard flat boat at Bill Williams Fork in the Colorado River, ca.1900 (C (C. C. Pierce, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photo, circa 1900, of an outboard flatboat, CHS-3430, at the mouth of the Bill Williams Fork of the Colorado River. Record signed C. C. Pierce, public domain. The source station records say: The flat-bottomed boat is moored on the shore, and one end is tied to the rock with a knot; in the center of the picture are the boat and the people on the shore.
+At the turn of the century, the Colorado River system was the transportation and irrigation artery of the Southwest: flat boats had a shallow draft and were suitable for sailing between sandbars and tributaries. They were the most practical ship types in the colonial era and were often used for ferrying, transporting goods, and exploring routes. The Bill Williams River is an important tributary of the Colorado River, and the mouth of the river is a supply point for shepherds and travelers. C. C. Pierce was a commercial photographer during the Arizona Territory period, and many of his negatives are now in historical collections. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the mooring method between the ship and the shore: a rope, a stone - in a section of the river without a dock, this is all the infrastructure.

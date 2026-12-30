@@ -80,12 +80,42 @@ note: '一张 1911 年的纪实照片：英王乔治五世与玛丽王后在德�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Delhi Durbar, 1911》，作者或署名为作者不详（源站未著录），年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1911 by the attributed maker, Delhi Durbar, 1911 belongs to the visual tradition of South
-  Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Delhi Durbar, 1911 (the attributed maker, 1911) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1911 documentary photo of the Imperial Ceremony of King George V and Queen Mary in Delhi (Delhi Durbar).
+  Credited to no author, sourced from Wikimedia Commons, public domain. The source directory notes that this is a scan of
+  a print purchased from a flea market seller and is dated December 12, 1911.
+
+  In December 1911, George V held a coronation ceremony in Delhi to declare his rule over India. Hundreds of princes came
+  from all over India to attend the ceremony. The ceremony was the most solemn display of the British Empire in its largest
+  colony. The photo records George V and Queen Mary durin'
+why_here_zh: 《Delhi Durbar, 1911》（作者不详（源站未著录），1911）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Delhi Durbar, 1911 (作者不详（源站未著录）, 1911) adds a 纪实照片 sample to the 南亚 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Delhi Durbar, 1911，作者不详（源站未著录）
+- 年代/地区：1911，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Delhi Durbar, 1911 — 作者不详（源站未著录）'
+- 'Date/region: 1911 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Delhi_Durbar,_1911.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1911, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Delhi Durbar, 1911](https://photo20c.chenhua.net/photos/1910s/auto-6cbf4748-20ca8677.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the South Asia sequence, Delhi Durbar, 1911 (the attributed make
 
 ## English
 
-Created around 1911 by the attributed maker, Delhi Durbar, 1911 belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Delhi Durbar, 1911 (the attributed maker, 1911) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1911 documentary photo of the Imperial Ceremony of King George V and Queen Mary in Delhi (Delhi Durbar). Credited to no author, sourced from Wikimedia Commons, public domain. The source directory notes that this is a scan of a print purchased from a flea market seller and is dated December 12, 1911.
+In December 1911, George V held a coronation ceremony in Delhi to declare his rule over India. Hundreds of princes came from all over India to attend the ceremony. The ceremony was the most solemn display of the British Empire in its largest colony. The photo records George V and Queen Mary during the ceremony - a print that was brought in through an eBay seller and then scanned and made public. It also carries layers of traces of image circulation.
+The source is Wikimedia Commons, public domain, free to use and reproduce. When looking at this photo, first look for the pomp of the ceremony: the canopy, the formality of the gowns and the queues - the value of the imperial ceremony photos lies in these carefully arranged details. What they photograph is not the people, but the scenery of power.

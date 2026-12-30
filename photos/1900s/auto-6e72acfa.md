@@ -90,14 +90,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 》，作者或署名为George
   Wharton James , 1858—1923，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522) (George Wharton
-  James , 1858—1923, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo,
-  ca.1900  (George Wharton James , 1858—1923, 1900) serves as a photographic print example of selected themes imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from about 1900: the Fiesta de San Esteban parade in Acoma Pueblo, New Mexico, USA. The
+  record is signed by George Wharton James (1858-1923) - he was a photographer and ethnographic recorder who traveled in the
+  southwestern United States in that era. He was famous for photographing the religion and life rituals of the Pueblo Aboriginal
+  people. The work is released under Wikimedia Commons, Public Domain, number CHS-4522.
+
+  The source station description describes: A large group of people marching along the right side of the road between the
+  high pueblo walls on both sides. The'
+why_here_zh: 《Procession for the Fiesta de San Esteban (Saint St》（George Wharton James , 1858—，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo (George Wharton James , 1858—1923, 1900)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Procession for the Fiesta de San Esteban，George Wharton James , 1858—19
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Procession for the Fiesta de San Esteban (Saint St — George Wharton James , 1858—1923'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Procession_for_the_Fiesta_de_San_Esteban_(Saint_Stephen),_Acoma_Pueblo,_ca.1900_(CHS-4522).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Procession for the Fiesta de San Esteb](https://photo20c.chenhua.net/photos/1900s/auto-6e72acfa-f5cfe3ab.jpg)
@@ -112,6 +140,7 @@ why_here_en: In the transregional contexts sequence, Procession for the Fiesta d
 
 ## English
 
-Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900 (CHS-4522) (George Wharton James , 1858—1923, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Procession for the Fiesta de San Esteban (Saint Stephen), Acoma Pueblo, ca.1900  (George Wharton James , 1858—1923, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1900: the Fiesta de San Esteban parade in Acoma Pueblo, New Mexico, USA. The record is signed by George Wharton James (1858-1923) - he was a photographer and ethnographic recorder who traveled in the southwestern United States in that era. He was famous for photographing the religion and life rituals of the Pueblo Aboriginal people. The work is released under Wikimedia Commons, Public Domain, number CHS-4522.
+The source station description describes: A large group of people marching along the right side of the road between the high pueblo walls on both sides. The picture therefore has two levels: the crowd queue as the main subject, and the towering adobe wall as the background. Acoma is built on an isolated rock hill, and its stone and adobe buildings are stacked on top of each other. It is one of the oldest human settlements in North America.
+St. Stephen's Day is Acoma's patron saint's annual feast, and the Catholic saint has long been intertwined with Pueblo traditions in this area; James's photos are among the earliest photographic records of such ceremonies.
+Looking at this photo, first count the size and orientation of the queue, and then look at how the high walls on both sides sandwich the crowd - the wall is the building, and the building is the boundary of the faith community.

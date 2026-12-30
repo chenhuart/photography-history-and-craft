@@ -79,12 +79,42 @@ note: '一张 1900 年的纪实照片：托莱多与门罗铁路（Toledo and Mo
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Toledo and Monroe Railway Construction》，作者或署名为Hague, Wilbur E，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Hague, Wilbur E, Toledo and Monroe Railway Construction belongs to the visual tradition
-  of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Toledo and Monroe Railway Construction (Hague, Wilbur E, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1900 documentary photo of a Toledo and Monroe Railway road-building locomotive on the tracks at South End
+  in Monroe, Michigan. Record signed Wilbur E. Hague, source DPLA Digital Collection, open via Wikimedia Commons, public domain.
+
+  The source station description explains the theme: This locomotive is parked on the track at the southern end of Monroe
+  City. The keywords include locomotive, railway design and construction, and railway tracks. The Toledo and Monroe Railway
+  is a short-distance branch railway. The road construction video records the moment when the railway penetrated into the
+  loc'
+why_here_zh: 《Toledo and Monroe Railway Construction》（Hague, Wilbur E，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Toledo and Monroe Railway Construction (Hague, Wilbur E, 1900) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Toledo and Monroe Railway Construction，Hague, Wilbur E
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Toledo and Monroe Railway Construction — Hague, Wilbur E'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Toledo_and_Monroe_Railway_Construction_Locomotive,_Monroe,_Michigan,_1900_-_DPLA_-_b9a80915e80ce5ff28a4bc112d848c3a.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Toledo and Monroe Railway Construction](https://photo20c.chenhua.net/photos/1900s/auto-af95da02-e0e51f5b.jpg)
@@ -95,6 +125,5 @@ why_here_en: In the North America sequence, Toledo and Monroe Railway Constructi
 
 ## English
 
-Created around 1900 by Hague, Wilbur E, Toledo and Monroe Railway Construction belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Toledo and Monroe Railway Construction (Hague, Wilbur E, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 documentary photo of a Toledo and Monroe Railway road-building locomotive on the tracks at South End in Monroe, Michigan. Record signed Wilbur E. Hague, source DPLA Digital Collection, open via Wikimedia Commons, public domain.
+The source station description explains the theme: This locomotive is parked on the track at the southern end of Monroe City. The keywords include locomotive, railway design and construction, and railway tracks. The Toledo and Monroe Railway is a short-distance branch railway. The road construction video records the moment when the railway penetrated into the local area. When looking at this photo, first look for the relationship between the locomotive and the track, and then pay attention to the surrounding construction traces - the on-site feeling of railway construction is often better than the finished product. The Toledo and Monroe Railway was a short branch line in Michigan built in the early 20th century and now long gone. The images of the locomotives during the road construction phase thus become one of the few pieces of evidence that this line ever existed. Road-building locomotives bear witness to the most arduous stages of railway construction: track laying, soil acquisition, and bridge erection. Each advance of the locomotive corresponds to a new segment of line on the map. The track in this photo was just laid, and the sense of place comes from this unfinished state.

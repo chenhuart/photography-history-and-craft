@@ -80,13 +80,42 @@ note: '一张约 1918 至 1920 年间的新闻照片：一处游乐场（Playgro
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Playground LCCN2016819579》，作者或署名为National Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by National Photo Company Collection, Playground LCCN2016819579 belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Playground LCCN2016819579 (National Photo Company Collection, 1918) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A press photo of a playground, circa 1918-1920. Record attribution National Photo Company Collection, Library
+  of Congress, glass negative 4×5 inches, public domain.
+
+  National Photo Company has long recorded people, activities and urban facilities in and around Washington, D.C.; this playground
+  photo belongs to its urban life theme sequence - at the turn of the century, public playgrounds emerged in various countries
+  as a product of urban reforms and social policies. The photos record the use of this new type of public space: cities began
+  to allocate space specifically for children and citizens,'
+why_here_zh: 《Playground LCCN2016819579》（National Photo Company Colle，1918）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Playground LCCN2016819579 (National Photo Company Collection, 1918) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Playground LCCN2016819579，National Photo Company Collect
+- 年代/地区：1918，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Playground LCCN2016819579 — National Photo Company Collection'
+- 'Date/region: 1918 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Playground_LCCN2016819579.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Playground LCCN2016819579](https://photo20c.chenhua.net/photos/1910s/auto-ed8e3c09-e9afeb10.jpg)
@@ -99,6 +128,6 @@ National Photo Company 长期记录华盛顿特区及周边的人物、活动与
 
 ## English
 
-Created around 1918 by National Photo Company Collection, Playground LCCN2016819579 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Playground LCCN2016819579 (National Photo Company Collection, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo of a playground, circa 1918-1920. Record attribution National Photo Company Collection, Library of Congress, glass negative 4×5 inches, public domain.
+National Photo Company has long recorded people, activities and urban facilities in and around Washington, D.C.; this playground photo belongs to its urban life theme sequence - at the turn of the century, public playgrounds emerged in various countries as a product of urban reforms and social policies. The photos record the use of this new type of public space: cities began to allocate space specifically for children and citizens, and playgrounds are evidence of urban civilization facilities.
+Source National Photo Company Collection, Library of Congress, public domain. When looking at this photo, first pay attention to the relationship between the amusement facilities and the crowd: the simplicity of the equipment and the openness of the site indicate that this is an early public amusement space - the value of the photo is not to hunt for novelties, but to record how the city allocates space for children and citizens; pay attention to the boundaries of the site and surrounding buildings, which are slices of urban space and the site where public policies are implemented.

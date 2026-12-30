@@ -70,13 +70,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 42cf4115a9c1908c4931e2e30dbf65e0d153c24e6b0bef0ae7f781706026f88c
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《CFexpress 存储卡》，作者或署名为D-Kuru，年代著录为Taken on 26 March 2022。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2022 and attributed to D-Kuru, Transcend Information CFexpress card-top PNr°0910.jpg uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 26 March 2022，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, 2022)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo taken on March 26, 2022: Transcend 256GB CFexpress Type B card, recorded with signature D-Kuru, licensed
+  under CC BY-SA 4.0; the title of the source site is "Top of Transcend CFexpress card, PNr°0910".
+
+  The original note reads "the confidence of on-site simultaneous recording": the speed and capacity of high-speed cards are
+  the confidence of on-site simultaneous recording - dual cards are recorded at the same time, and replacement of cards means
+  backup. The high speed of CFexpress allows RAW continuous shooting without lag, but the discipline of on-site backup remains
+  unchanged: take on'
+why_here_zh: 《CFexpress 存储卡》（D-Kuru，Taken on 26 March 2022）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, Taken on 26 March 2022) adds a 彩色照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：CFexpress 存储卡，D-Kuru
+- 年代/地区：Taken on 26 March 2022，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Transcend Information CFexpress card-top PNr°0910. — D-Kuru'
+- 'Date/region: Taken on 26 March 2022 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Transcend_Information_CFexpress_card-top_PNr%C2%B00910.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 26 March 2022, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Transcend Information CFexp
 
 ## English
 
-Dated around 2022 and attributed to D-Kuru, Transcend Information CFexpress card-top PNr°0910.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Transcend Information CFexpress card-top PNr°0910.jpg (D-Kuru, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on March 26, 2022: Transcend 256GB CFexpress Type B card, recorded with signature D-Kuru, licensed under CC BY-SA 4.0; the title of the source site is "Top of Transcend CFexpress card, PNr°0910".
+The original note reads "the confidence of on-site simultaneous recording": the speed and capacity of high-speed cards are the confidence of on-site simultaneous recording - dual cards are recorded at the same time, and replacement of cards means backup. The high speed of CFexpress allows RAW continuous shooting without lag, but the discipline of on-site backup remains unchanged: take one picture and prepare another, without leaving the original in the card. In the workflow of the outdoor shooting scene, netbooks and high-speed memory cards are the backup nodes of two eras.
+When looking at this card, first check out the specifications: CFexpress Type B’s golden contacts and 256GB capacity – high speed and large capacity are the basis for simultaneous recording on the spot, and the backup discipline does not change due to the speed of the card; the 256GB capacity makes it possible to “dual-copy the entire shooting” – speed solves continuous shooting, and capacity solves backup. These two factors are the basis for simultaneous recording on the spot.
+The card body logo and golden contacts are clearly identifiable in the picture - the specifications and characteristics of Type B are directly recorded, and the two keywords of high speed and large capacity have physical correspondence.

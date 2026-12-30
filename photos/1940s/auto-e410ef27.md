@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的航天影像文献《Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627》，作者或署名为U.S.
   Department of State，年代著录为1948。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8 by U.S. Department
-  of State (c. 1948) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a
-  selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record
-  documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件航天影像样本，年代著录为1948，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627 (U.S.
-  Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A 1948 documentary photo of a French baby saved by Marshall Plan streptomycin aid. Record attributed to the
+  U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library
+  DPLA Collaboration), public domain via Wikimedia Commons.
+
+  Streptomycin was an antibiotic that came out in the mid-1940s and was very effective in treating bacterial infections such
+  as tuberculosis. In 1948, the aid of the Marshall Plan introduced drugs and medical supplies to Europe. The theme of "Streptomycin
+  saved French babies" was the most touching narrative unit'
+why_here_zh: 《Marshall Plan Streptomycin Saves French Baby - DPL》（U.S. Department of State，1948）为欧洲序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517 (U.S. Department of State, 1948) adds
+  a 航天影像 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Marshall Plan Streptomycin Saves French ，U.S. Department of State
+- 年代/地区：1948，欧洲
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Marshall Plan Streptomycin Saves French Baby - DPL — U.S. Department of State'
+- 'Date/region: 1948 — 欧洲'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Marshall_Plan_Streptomycin_Saves_French_Baby_-_DPLA_-_91b8d5a90cbf2517424b35e627dd4ac8.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 航天影像 sample to the 欧洲 sequence, dated 1948, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件航天影像样本，年代著录为1948，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Marshall Plan Streptomycin Saves Frenc](https://photo20c.chenhua.net/photos/1940s/auto-e410ef27-f9ae4163.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the Europe sequence, Marshall Plan Streptomycin Saves French Bab
 
 ## English
 
-Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627dd4ac8 by U.S. Department of State (c. 1948) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Marshall Plan Streptomycin Saves French Baby - DPLA - 91b8d5a90cbf2517424b35e627 (U.S. Department of State, 1948) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1948 documentary photo of a French baby saved by Marshall Plan streptomycin aid. Record attributed to the U.S. Department of State, image transferred from the U.S. National Archives (digitized through the Digital Public Library DPLA Collaboration), public domain via Wikimedia Commons.
+Streptomycin was an antibiotic that came out in the mid-1940s and was very effective in treating bacterial infections such as tuberculosis. In 1948, the aid of the Marshall Plan introduced drugs and medical supplies to Europe. The theme of "Streptomycin saved French babies" was the most touching narrative unit of the aid plan - in addition to machines and food, medicines and doctors were also aid. This batch of photos comes from the State Council's public imaging archives, and turns the economic plan into a humanitarian story - aid in the era of antibiotics, named after the treatment - the image of a dose of medicine is the most touching passage of the plan.
+When looking at this photo, first look for the medical scene: the baby, the medicine and the gestures of the medical staff - the picture of a dose of medicine is the softest proof of the Marshall Plan.

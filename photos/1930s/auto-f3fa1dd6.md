@@ -90,14 +90,42 @@ note: '一张 1938 年的伦敦家庭肖像照片：肯尼迪家族合影。摄�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Kennedy family portrait photograph (KFC-008-019-p0001)》，作者或署名为Dorothy Wilding，年代著录为1938。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1938 by Dorothy Wilding, Kennedy family portrait photograph (KFC-008-019-p0001) belongs to
-  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1938，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding,
-  1938) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A London family portrait from 1938: the Kennedy family together. Photography by Dorothy Wilding; image by
+  Kennedy Family Library (KFC-008-019-p0001). Source website description: This family portrait was taken at 14 Princes Gate,
+  London (the official residence of the U.S. Ambassador) when Joseph P. Kennedy, Sr. was serving as the U.S. Ambassador to
+  the United Kingdom; standing from left to right are Kathleen Kennedy, Joseph P. Kennedy, Jr., Jean Kennedy, Eunice Kennedy,
+  Ambassador Kennedy, Rosemary Kennedy and John Kennedy. Open domain via Wikimedia Commons.
+
+  The main part of the picture is a fa'
+why_here_zh: 《Kennedy family portrait photograph (KFC-008-019-p0》（Dorothy Wilding，1938）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding, 1938) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Kennedy family portrait photograph (KFC-，Dorothy Wilding
+- 年代/地区：1938，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Kennedy family portrait photograph (KFC-008-019-p0 — Dorothy Wilding'
+- 'Date/region: 1938 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Kennedy_family_portrait_photograph_(KFC-008-019-p0001).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1938, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1938，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Kennedy family portrait photograph (KFC-008-019-p0001)](https://photo20c.chenhua.net/photos/1930s/auto-f3fa1dd6-71fb2745.jpg)
@@ -112,6 +140,7 @@ why_here_en: In the transregional contexts sequence, Kennedy family portrait pho
 
 ## English
 
-Created around 1938 by Dorothy Wilding, Kennedy family portrait photograph (KFC-008-019-p0001) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Kennedy family portrait photograph (KFC-008-019-p0001) (Dorothy Wilding, 1938) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A London family portrait from 1938: the Kennedy family together. Photography by Dorothy Wilding; image by Kennedy Family Library (KFC-008-019-p0001). Source website description: This family portrait was taken at 14 Princes Gate, London (the official residence of the U.S. Ambassador) when Joseph P. Kennedy, Sr. was serving as the U.S. Ambassador to the United Kingdom; standing from left to right are Kathleen Kennedy, Joseph P. Kennedy, Jr., Jean Kennedy, Eunice Kennedy, Ambassador Kennedy, Rosemary Kennedy and John Kennedy. Open domain via Wikimedia Commons.
+The main part of the picture is a family portrait: the ranking of members, formal attire and the environment of the official residence constitute the scene; the recorded ranking list turns the photo into an accurate record of the family archives - each member's position and average life expectancy can be tested.
+In 1938, Joseph P. Kennedy was appointed as the U.S. Ambassador to the United Kingdom. This family photo was an official record of the ambassador's residence; Dorothy Wilding was a famous British portrait photographer (later a royal photographer); therefore, this photo is a dual archive of political family history and photography history, and one of the starting images of the Kennedy dynasty.
+When looking at this photo, first count the members and their ranking - the order of family portraits; the Kennedy family in one photo is the first standard portrait of a political family in the twentieth century, and the name of the photographer is as resounding as the name of the family.

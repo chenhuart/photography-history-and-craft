@@ -144,6 +144,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: MODIS Land Rapid Response Team, NASA GSFC
+  date_original: Taken on 19 August 2022
+  source_year: 2022
+  license: Public domain
+  object_name: Fires in Brazil (MODIS 2022-08-20)
+  description: 'Despite a canopy of heavy cloud and thick smoke, dozens of fires can be seen burning in the forests of the
+    states of Amazonas and Pará, northern Brazil in mid-August 2022. The Moderate Resolution Imaging Spectroradiometer (MODIS)
+    on NASA’s '
 ---
 
 ## 中文

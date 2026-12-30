@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 90a062a7f1d8151370b99863d3cd01b1be508261e208b34a51fd8b3104d3526b
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《档案馆前厅展陈》，作者或署名为Jules Verne Times Two，年代著录为2024-02-16。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2024 by Jules Verne Times Two, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv
-  St. Gallen, St. Gallen, Swi belongs to the visual tradition of Europe and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2024-02-16，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. G (Jules
-  Verne Times Two, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A photo taken on February 16, 2024: Exhibition layout in the foyer of the St. Gallen Abbey Archives and the
+  former Cantonal Archives, photo by Jules Verne Times Two, licensed under CC BY-SA 4.0; the original title fully describes
+  the location: St. Gallen, Switzerland.
+
+  The reading of the original note is "the public form of portfolio editing": the arrangement and breathing of the works before
+  they are put on the wall - the display in the front hall is the public version of the portfolio editing: which works are
+  put on the wall, in what order, and how much space is left between each other, are a'
+why_here_zh: 《档案馆前厅展陈》（Jules Verne Times Two，2024-02-16）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gal (Jules Verne Times Two, 2024-02-16) adds
+  a 彩色照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：档案馆前厅展陈，Jules Verne Times Two
+- 年代/地区：2024-02-16，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Exhibition display in the foyer, Stiftsarchiv and  — Jules Verne Times Two'
+- 'Date/region: 2024-02-16 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Exhibition_display_in_the_foyer,_Stiftsarchiv_and_Staatsarchiv_St._Gallen,_St._Gallen,_Switzerland_julesvernex2.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-02-16, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![档案馆前厅展陈](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -93,6 +119,7 @@ why_here_en: In the Europe sequence, Exhibition display in the foyer, Stiftsarch
 
 ## English
 
-Created around 2024 by Jules Verne Times Two, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. Gallen, Swi belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Exhibition display in the foyer, Stiftsarchiv and Staatsarchiv St. Gallen, St. G (Jules Verne Times Two, 2024) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on February 16, 2024: Exhibition layout in the foyer of the St. Gallen Abbey Archives and the former Cantonal Archives, photo by Jules Verne Times Two, licensed under CC BY-SA 4.0; the original title fully describes the location: St. Gallen, Switzerland.
+The reading of the original note is "the public form of portfolio editing": the arrangement and breathing of the works before they are put on the wall - the display in the front hall is the public version of the portfolio editing: which works are put on the wall, in what order, and how much space is left between each other, are all the judgments of the "editor". The arrangement logic of the exhibition is the same as that of the collection: rhythm, density, and white space determine the audience's perception of the entire process.
+The arrangement logic of the exhibition is the same as that of the portfolio: rhythm, density, and white space determine the audience's perception of the entire process - the front hall display is the public version of the portfolio editor.
+When looking at this exhibition, first look for the rhythm of the arrangement: whether the spacing and height between the works are uniform - the arrangement and breathing before they are put on the wall are the editing logic of this exhibition.

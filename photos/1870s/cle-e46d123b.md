@@ -79,12 +79,42 @@ note: '一张约 1870 年的摄影影像，题名《Stone Horses》（石马）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Stone Horses》，作者或署名为Lai Fong，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Stone Horses (Lai Fong, c. 1870) is a photographic print work from transregional contexts, placed within regional
-  visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling
-  of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Stone Horses (Lai Fong, 1870) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image circa 1870, titled "Stone Horses", recorded and signed by Lai Fong (Lai Fong, owner
+  of Afang Photography Studio, circa 1839–1890), a Chinese photographer active in Guangzhou and Hong Kong; source is the Cleveland
+  Museum of Art (collection number 2026.69.b), CC0 1.0 open.
+
+  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
+  Li Fang was one of the most famous Chinese photographers in South China in the 19th century, and his works were circulated
+  at home and abroad; the stone horse belongs to the traditional'
+why_here_zh: 《Stone Horses》（Lai Fong，c. 1870）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Stone Horses (Lai Fong, c. 1870) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Stone Horses，Lai Fong
+- 年代/地区：c. 1870，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Stone Horses — Lai Fong'
+- 'Date/region: c. 1870 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.69.b
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Stone Horses](https://photo19c.chenhua.net/photos/1870s/cle-e46d123b-2393514b.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the transregional contexts sequence, Stone Horses (Lai Fong, 187
 
 ## English
 
-Stone Horses (Lai Fong, c. 1870) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Stone Horses (Lai Fong, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image circa 1870, titled "Stone Horses", recorded and signed by Lai Fong (Lai Fong, owner of Afang Photography Studio, circa 1839–1890), a Chinese photographer active in Guangzhou and Hong Kong; source is the Cleveland Museum of Art (collection number 2026.69.b), CC0 1.0 open.
+The source site does not provide a description of the scene. The confirmable information comes from the title and author: Li Fang was one of the most famous Chinese photographers in South China in the 19th century, and his works were circulated at home and abroad; the stone horse belongs to the traditional category of Shinto stone carvings in Chinese mausoleums - pairs of stone horses, stone sheep, military commanders, etc. are often listed in front of imperial mausoleums and tombs of honorary officials. There are groups of Shinto stone carvings in the area around the Xiaoling Mausoleum of the Ming Dynasty in Nanjing. The same batch of photos by Lai Fang recorded the stone figures and beasts in the Nanjing Mausoleum. This "Stone Horses" should belong to the same series of stone carving records.
+In the 1870s, photographs of Chinese monuments were mostly intended for Chinese and foreign visitors and collectors.
+When looking at this photo, first look at the size and carving of the stone horse - the lines of the mane, saddle and legs; then look at the weathered surface and surrounding vegetation. The "age" of the stone carving is written on the stone.

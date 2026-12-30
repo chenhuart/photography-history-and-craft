@@ -77,13 +77,41 @@ note: 一张 1917 年 7 月 22 日 19 时 15 分拍摄的空中侦察照片：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Aerial view Loos-Hulluch trench system》，作者或署名为作者不详（源站未著录），年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1917 by the attributed maker, Aerial view Loos-Hulluch trench system belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Aerial view Loos-Hulluch trench system (the attributed maker, 1917) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An aerial reconnaissance photograph taken at 19:15 on 22 July 1917: the trench system between Lois-en-Goël
+  and Illu, in the Artois region, France. Author unknown, source Wikimedia Commons, public domain. The source station records
+  record: The right and bottom of the picture are German trenches, and the upper left are British trenches. The vertical line
+  to the left of the center represents the direction of a pre-war road or trail. This type of aerial reconnaissance photos
+  was an important category of military photography in World War I: aircraft captured the layout of the trench system into
+  ima'
+why_here_zh: 《Aerial view Loos-Hulluch trench system》（作者不详（源站未著录），1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Aerial view Loos-Hulluch trench system (作者不详（源站未著录）, 1917) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Aerial view Loos-Hulluch trench system，作者不详（源站未著录）
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Aerial view Loos-Hulluch trench system — 作者不详（源站未著录）'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Aerial view Loos-Hulluch trench system](https://photo20c.chenhua.net/photos/1910s/auto-4bd19dbc-1fb0e94f.jpg)
@@ -92,6 +120,4 @@ why_here_en: In the transregional contexts sequence, Aerial view Loos-Hulluch tr
 
 ## English
 
-Created around 1917 by the attributed maker, Aerial view Loos-Hulluch trench system belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Aerial view Loos-Hulluch trench system (the attributed maker, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An aerial reconnaissance photograph taken at 19:15 on 22 July 1917: the trench system between Lois-en-Goël and Illu, in the Artois region, France. Author unknown, source Wikimedia Commons, public domain. The source station records record: The right and bottom of the picture are German trenches, and the upper left are British trenches. The vertical line to the left of the center represents the direction of a pre-war road or trail. This type of aerial reconnaissance photos was an important category of military photography in World War I: aircraft captured the layout of the trench system into images for the staff to analyze enemy fortifications and terrain. The value of the photos lay in their accuracy rather than their beauty. The Artois region in July 1917 was an area with frequent fighting, and this photo records the confrontation on both sides of the battle line. When looking at this photo, first look for the direction and relationship of the lines of the trenches - there is no man's land between the two fronts; then look at the pre-war road marked by the vertical line, which is the way the war recoded the landscape in peacetime.

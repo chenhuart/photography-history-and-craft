@@ -139,6 +139,15 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: John D.
+  date_original: Taken on 5 July 2023
+  source_year: 2023
+  license: CC BY 2.0
+  object_name: Lake Tahoe at morning - 7-2023
+  description: Lake Tahoe at morning, Speedboat beach, 2023.
 ---
 
 ## 中文

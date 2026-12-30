@@ -82,14 +82,42 @@ note: '一张约 1850 年的银版肖像，源站题名「Robert Louis Stevenson
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的银版文献《Robert Louis Stevenson daguerreotype portrait as a child》，作者或署名为作者不详（源站未著录），年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Robert Louis Stevenson daguerreotype portrait as a child (the attributed maker, c. 1850) is a photographic
-  print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes.
-  Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为跨地域序列补充一件银版样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Robert Louis Stevenson daguerreotype portrait as a child (the attributed
-  maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A daguerreotype portrait circa 1850, titled "Robert Louis Stevenson daguerreotype portrait as a child": a
+  childhood portrait of the Scottish novelist and poet Robert Louis Stevenson (1850–1894). Author unknown, now in the Beinecke
+  Rare Book and Manuscript Library at Yale University, open via Wikimedia Commons, public domain.
+
+  Stevenson was born in Edinburgh and would later become famous for his works such as "Treasure Island" and "Dr. Jekyll";
+  this daguerreotype was taken in the same year he was born - eleven years after the birth of photography. A writer who was
+  not yet born had already left h'
+why_here_zh: 《Robert Louis Stevenson daguerreotype portrait as a》（作者不详（源站未著录），1850）为跨地域序列提供一件银版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Robert Louis Stevenson daguerreotype portrait as a child (作者不详（源站未著录）, 1850) adds a 银版 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- daguerreotype
+key_facts_zh:
+- 题名/署名：Robert Louis Stevenson daguerreotype por，作者不详（源站未著录）
+- 年代/地区：1850，跨地域
+- 媒介/来源：银版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Robert Louis Stevenson daguerreotype portrait as a — 作者不详（源站未著录）'
+- 'Date/region: 1850 — 跨地域'
+- 'Medium/source: 银版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_daguerreotype_portrait_as_a_child.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 银版 sample to the 跨地域 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Robert Louis Stevenson daguerreotype p](https://photo19c.chenhua.net/photos/1850s/auto-6d0ec663-84868a22.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Robert Louis Stevenson dagu
 
 ## English
 
-Robert Louis Stevenson daguerreotype portrait as a child (the attributed maker, c. 1850) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Robert Louis Stevenson daguerreotype portrait as a child (the attributed maker, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A daguerreotype portrait circa 1850, titled "Robert Louis Stevenson daguerreotype portrait as a child": a childhood portrait of the Scottish novelist and poet Robert Louis Stevenson (1850–1894). Author unknown, now in the Beinecke Rare Book and Manuscript Library at Yale University, open via Wikimedia Commons, public domain.
+Stevenson was born in Edinburgh and would later become famous for his works such as "Treasure Island" and "Dr. Jekyll"; this daguerreotype was taken in the same year he was born - eleven years after the birth of photography. A writer who was not yet born had already left his earliest images in front of the camera. The daguerreotype is a unique portrait on a copper plate, exposed for tens of seconds. The "stillness" of the childhood portrait is the product of the craftsmanship requirements. The Beinecke Library has a large collection of manuscripts and early images of literati, and this silver plate is a frame directly connected to the history of literature.
+Let’s look at this photo to compare childhood and later famous portraits: the same face in different eras – in this daguerreotype from about 1850, the future writer is still a baby, and the camera has already recorded the image version of his first “birth certificate”.

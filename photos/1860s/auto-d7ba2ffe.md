@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《East and West Shaking hands at the laying of last rail Union Pacific Railroad - 》，作者或署名为Andrew
   J. Russell / Adam Cuerden，年代著录为1869。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoratio (Andrew J. Russell
-  / Adam Cuerden, c. 1869) is a photographic print work from transregional contexts, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1869，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, East and West Shaking hands at the laying of last rail Union Pacific
-  Railroad -  (Andrew J. Russell / Adam Cuerden, 1869) serves as a photographic print example of selected themes imagery and
-  a point of comparison with related works from the same region and across regions.
+description_en: 'A restored historical image from 1869: East-West Handshake: Laying the Last Railroad. Recorded and signed
+  by Andrew J. Russell. Original work. Restored by Adam Cuerden. Opened via Wikimedia Commons and in the public domain. Description
+  from the source station: This is the Golden Spike Ceremony of the Promontory Summit in Utah on May 10, 1869, that is, the
+  completion ceremony of the first transcontinental railroad; in the center left of the picture is Samuel S. Montague of the
+  Central Pacific.
+
+  Russell was the official photographer of the Union Pacific Railroad at the time, and he took photos of'
+why_here_zh: 《East and West Shaking hands at the laying of last 》（Andrew J. Russell / Adam Cue，1869）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: East and West Shaking hands at the laying of last rail Union Pacific R (Andrew J. Russell / Adam Cuerden, 1869)
+  adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：East and West Shaking hands at the layin，Andrew J. Russell / Adam Cuerd
+- 年代/地区：1869，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: East and West Shaking hands at the laying of last  — Andrew J. Russell / Adam Cuerden'
+- 'Date/region: 1869 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1869, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1869，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![East and West Shaking hands at the lay](https://photo19c.chenhua.net/photos/1860s/auto-d7ba2ffe-e409fb03.jpg)
@@ -107,6 +135,7 @@ why_here_en: In the transregional contexts sequence, East and West Shaking hands
 
 ## English
 
-East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoratio (Andrew J. Russell / Adam Cuerden, c. 1869) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, East and West Shaking hands at the laying of last rail Union Pacific Railroad -  (Andrew J. Russell / Adam Cuerden, 1869) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A restored historical image from 1869: East-West Handshake: Laying the Last Railroad. Recorded and signed by Andrew J. Russell. Original work. Restored by Adam Cuerden. Opened via Wikimedia Commons and in the public domain. Description from the source station: This is the Golden Spike Ceremony of the Promontory Summit in Utah on May 10, 1869, that is, the completion ceremony of the first transcontinental railroad; in the center left of the picture is Samuel S. Montague of the Central Pacific.
+Russell was the official photographer of the Union Pacific Railroad at the time, and he took photos of the ceremony; the "East-West Handshake" was the official name of the ceremony - the meeting of the two lines symbolized the rejoining of the separated coasts. This piece has been digitally restored to remove the damage from the original negative.
+When looking at this frame, first look for the positions of the people shaking hands and the golden nails: the ceremony ritualized the project instantly, and the restored version makes the details of 1869 readable again - the traces of time on the original negative are themselves part of history.
+Supplement: The picture shows the East-West handshake laying the final railway track, a restored version of the image; when watching, first look for the direction of the railway track, and then look at the positions of the characters.

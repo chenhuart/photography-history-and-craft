@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Lehnert & Landrock
+  date_original: 1900s date QS:P,+1900-00-00T00:00:00Z/8 -1910s
+  source_year: 1900
+  license: Public domain
+  object_name: Lehnert & Landrock - 218 - Au harem
+  description: Lehnert & Landrock postcard
 ---
 
 ## 中文

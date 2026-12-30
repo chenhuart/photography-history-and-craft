@@ -71,12 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4c355a5cc63e8b836a8e78b264511524294ab627a1540236cd1b7a7b3ce756b7
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《环境光肖像》，作者或署名为Danieljksn，年代著录为2022-10-05。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Available light portrait.jpg (Danieljksn, c. 2022) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2022-10-05，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Available light portrait.jpg (Danieljksn, 2022) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A portrait photo taken on October 5, 2022: a portrait using only ambient light, photographed by Danieljksn,
+  licensed under CC BY-SA 4.0; the title of the source site is "Ambient Light Portrait".
+
+  The original note reads "minimum sample": no lights, no accessories, the direction of the light determines the volume of
+  the face - an ambient light portrait is the smallest sample sculpted with available light. Side light creates volume, top
+  light creates eye sockets, and smooth light is used to practice "ambient light portraiture": no accessories are needed,
+  the direction of the light source is the t'
+why_here_zh: 《环境光肖像》（Danieljksn，2022-10-05）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Available light portrait.jpg (Danieljksn, 2022-10-05) adds a 彩色照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：环境光肖像，Danieljksn
+- 年代/地区：2022-10-05，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Available light portrait.jpg — Danieljksn'
+- 'Date/region: 2022-10-05 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Available_light_portrait.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2022-10-05, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -92,6 +120,7 @@ why_here_en: In the transregional contexts sequence, Available light portrait.jp
 
 ## English
 
-Available light portrait.jpg (Danieljksn, c. 2022) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Available light portrait.jpg (Danieljksn, 2022) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A portrait photo taken on October 5, 2022: a portrait using only ambient light, photographed by Danieljksn, licensed under CC BY-SA 4.0; the title of the source site is "Ambient Light Portrait".
+The original note reads "minimum sample": no lights, no accessories, the direction of the light determines the volume of the face - an ambient light portrait is the smallest sample sculpted with available light. Side light creates volume, top light creates eye sockets, and smooth light is used to practice "ambient light portraiture": no accessories are needed, the direction of the light source is the three-dimensional view of the face.
+Ambient light portraits are the smallest sample of sculpting using existing light: no accessories are needed, and the direction of the light source is the three-dimensional view of the face - side light to sculpt volume, top light to create eye sockets, and smooth light to flatten.
+When looking at this portrait, first look for the direction of the light source: if the window is on the left, the right side of the face will be dark, and if the top light is on, the eye sockets will be deep - the direction of the light is the three-dimensional view of the face, and no accessories are needed. The key point of practicing ambient light portraits is to first understand the light in the scene and then decide where to stand - light comes before the lamp, which is the first lesson of this practice.

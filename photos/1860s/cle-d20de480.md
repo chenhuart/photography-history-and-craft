@@ -77,14 +77,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Untitled (French Military Heroes and Political Leaders)》，作者或署名为André Adolphe-Eugène
   Disdéri，年代著录为mid-1860s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri, c. 1860) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为mid-1860s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri,
-  1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photograph of Europe from the mid-1860s: a group portrait of French military heroes and political
+  figures. Attributed to French photographer André Adolphe-Eugène Disdéri (1819–1889), now in the collection of the Cleveland
+  Museum of Art (No. 2017.12), available under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. In France during
+  the Second Empire, military victories and political figures were the biggest demand for public images: newspapers, prints,
+  and photo albums all needed human images. Disdéri''s business card pho'
+why_here_zh: 《Untitled (French Military Heroes and Political Lea》（André Adolphe-Eugène Disdéri，mid-1860s）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri, mid-1860s) adds a 纪实照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (French Military Heroes and Pol，André Adolphe-Eugène Disdéri
+- 年代/地区：mid-1860s，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (French Military Heroes and Political Lea — André Adolphe-Eugène Disdéri'
+- 'Date/region: mid-1860s — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2017.12
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated mid-1860s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为mid-1860s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (French Military Heroes and Political Leaders)](https://photo19c.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg)
@@ -97,6 +125,6 @@ why_here_en: In the Europe sequence, Untitled (French Military Heroes and Politi
 
 ## English
 
-Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri, c. 1860) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Untitled (French Military Heroes and Political Leaders) (André Adolphe-Eugène Disdéri, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of Europe from the mid-1860s: a group portrait of French military heroes and political figures. Attributed to French photographer André Adolphe-Eugène Disdéri (1819–1889), now in the collection of the Cleveland Museum of Art (No. 2017.12), available under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. In France during the Second Empire, military victories and political figures were the biggest demand for public images: newspapers, prints, and photo albums all needed human images. Disdéri's business card photo business happened to meet this demand - taking generals and politicians into small, circulated photos was a typical practice in the imaging industry of that era. The value of this photo lies in its "list" nature: who is in the picture and in what posture is itself an image archive of the French power structure in the 1860s; for today's readers, it is a who's who who can be identified one by one.
+When looking at this photo, first identify the person: the badges, ribbons, and job marks of the military uniform are the main clues to determine the identity; then look at the arrangement - the order of the group photo is often more revealing than the faces.

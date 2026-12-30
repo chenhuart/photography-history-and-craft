@@ -86,13 +86,42 @@ note: '一张 1927 年 4 月的新闻照片：巴黎大清真寺内的市集（s
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, souk, café maure - btv1b531772984》，作者或署名为Agence Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1927 and attributed to Agence Rol. Agence photographique, Mosquée de Paris, souk, café maure
-  - btv1b531772984 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as
-  part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1927，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique,
-  1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A press photo from April 1927: a souk and Moorish café scene at the Grand Mosque in Paris. The image was
+  taken by the French Rol news agency (Agence Rol). It belongs to the press photo archive of the French National Library (No.
+  Rol 118085, part of the Pho20Rol collection). It is open to the public domain through Wikimedia Commons.
+
+  The main part of the picture is market stalls and commodities: the display method of souk, commodities and customers together
+  constitute the scene; this set of three Rol News Agency photos (café, stove, market) together complete an image survey of
+  the commercial spa'
+why_here_zh: 《Mosquée de Paris, souk, café maure - btv1b53177298》（Agence Rol. Agence photograp，1927）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique, 1927) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mosquée de Paris, souk, café maure - btv，Agence Rol. Agence photographi
+- 年代/地区：1927，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mosquée de Paris, souk, café maure - btv1b53177298 — Agence Rol. Agence photographique'
+- 'Date/region: 1927 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Paris,_souk,_caf%C3%A9_maure_-_btv1b531772984.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1927, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mosquée de Paris, souk, café maure - b](https://photo20c.chenhua.net/photos/1920s/auto-f83ef508-331da777.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the Europe sequence, Mosquée de Paris, souk, café maure - btv1
 
 ## English
 
-Dated around 1927 and attributed to Agence Rol. Agence photographique, Mosquée de Paris, souk, café maure - btv1b531772984 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Mosquée de Paris, souk, café maure - btv1b531772984 (Agence Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from April 1927: a souk and Moorish café scene at the Grand Mosque in Paris. The image was taken by the French Rol news agency (Agence Rol). It belongs to the press photo archive of the French National Library (No. Rol 118085, part of the Pho20Rol collection). It is open to the public domain through Wikimedia Commons.
+The main part of the picture is market stalls and commodities: the display method of souk, commodities and customers together constitute the scene; this set of three Rol News Agency photos (café, stove, market) together complete an image survey of the commercial space of the Grand Mosque in Paris. This one is from the perspective of the market.
+In the 1920s, the Paris media used pictures with oriental themes, and the commercial spaces in the mosques were recorded by the camera as spectacles. The cameras registered the commercial spaces one by one, and the "objective" recording of the photos overlapped with the "spectacle" consumption.
+When looking at this photo, first look at the display of stalls and products: the so-called "souk" is a recreated space in the mosque building. The miraculous assembly line and even the scenery have clear divisions of labor; the "realism" of the market is exactly the product of the scenery engineering.

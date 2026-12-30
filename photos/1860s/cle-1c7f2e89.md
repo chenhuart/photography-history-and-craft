@@ -74,12 +74,42 @@ note: '一张约 1860–65 年的照片：《夫妻》（Husband and Wife）。�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Husband and Wife》，作者或署名为作者不详（源站未著录），年代著录为c. 1860–65。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1860 by the attributed maker, Husband and Wife belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1860–65，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Husband and Wife (the attributed maker, 1860) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1860–65: Husband and Wife. Record author unknown, Cleveland Museum of Art (No. 2022.11),
+  open to CC0. There is no description attached to the source site, and the picture is based on the title.
+
+  The couple''s photo taken in the 1860s was an early "everyday portrait": in the wet plate era, photo studios gradually entered
+  people''s lives. Couples sitting side by side, holding handrails or bringing children into the frame were the common practice
+  for middle-class families at the time. The anonymous images of unknown authors are the basis of the history of popular photography
+  - not'
+why_here_zh: 《Husband and Wife》（作者不详（源站未著录），c. 1860–65）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Husband and Wife (作者不详（源站未著录）, c. 1860–65) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Husband and Wife，作者不详（源站未著录）
+- 年代/地区：c. 1860–65，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Husband and Wife — 作者不详（源站未著录）'
+- 'Date/region: c. 1860–65 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.11
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1860–65, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1860–65，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Husband and Wife](https://photo19c.chenhua.net/photos/1860s/cle-1c7f2e89-7549ac56.jpg)
@@ -93,6 +123,7 @@ why_here_en: In the transregional contexts sequence, Husband and Wife (the attri
 
 ## English
 
-Created around 1860 by the attributed maker, Husband and Wife belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Husband and Wife (the attributed maker, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1860–65: Husband and Wife. Record author unknown, Cleveland Museum of Art (No. 2022.11), open to CC0. There is no description attached to the source site, and the picture is based on the title.
+The couple's photo taken in the 1860s was an early "everyday portrait": in the wet plate era, photo studios gradually entered people's lives. Couples sitting side by side, holding handrails or bringing children into the frame were the common practice for middle-class families at the time. The anonymous images of unknown authors are the basis of the history of popular photography - not every picture has a name, but every couple uses photos to confirm the existence of their family.
+When looking at this photo, first read the formality of the posture and clothing: the group photo in the 1860s has the solemnity of a photo studio. The more formal the posture, the more it shows that "taking pictures" is still a serious event rather than a casual record - this is a mirror for reading today's selfies.
+Supplement: The picture is a portrait of a couple, with the characters sitting side by side forming the main body; when viewing, first look for the postures of the two people, and then look at the background processing - the daily images of the anonymous photographer in the 1860s.

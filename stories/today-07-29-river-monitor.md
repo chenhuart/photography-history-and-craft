@@ -47,6 +47,9 @@ chapters:
     caption: 内河重炮舰 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 内河重炮舰（英语：River monitor），是一种在内河活动的最大类别的战舰，安装最重可能的火炮。英文名称源自美国南北战争期间联邦海军（北军）旗下的莫尼特号（USS Monitor）。 阿穆尔河区舰队从1907年开始使用Taifun级内河重炮舰。1918年都被日本军队俘获。排水量1000吨，装备130 mm舰炮。二战苏联海军使用斯维尔德洛夫级。

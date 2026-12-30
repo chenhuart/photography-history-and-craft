@@ -76,14 +76,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight》，作者或署名为Carlo
   Naya，年代著录为c. 1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Created around 1870 by Carlo Naya, Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight
-  belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Europe sequence, Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya,
-  1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.'
+description_en: 'A documentary photo from about 1870: "Moonlight looking from Piazza San Marco to San Giorgio Maggiore" (the
+  original English title was recorded between San Marco Basilica and San Giorgio Maggiore, taken from a moonlit night scene,
+  including a possessive apostrophe, and is omitted here) - Venice under the moonlight, looking from Piazza San Marco to San
+  Giorgio Maggiore. Recorded signed as Carlo Naya (Italian, 1816–1882), Source: Cleveland Museum of Art, Accession No. 2009.350,
+  Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with th'
+why_here_zh: '《Venice: Saint Mark''s Looking toward San Giorgio Ma》（Carlo Naya，c. 1870）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。'
+why_here_en: 'Venice: Saint Mark''s Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, c. 1870) adds a 纪实照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- '题名/署名：Venice: Saint Mark''s Looking toward San ，Carlo Naya'
+- 年代/地区：c. 1870，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Venice: Saint Mark''s Looking toward San Giorgio Ma — Carlo Naya'
+- 'Date/region: c. 1870 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2009.350
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight](https://photo19c.chenhua.net/photos/1870s/cle-3f8c43da-b6052312.jpg)
@@ -96,6 +122,6 @@ Carlo Naya 是威尼斯的职业摄影家，其工作室以水城风景照行销
 
 ## English
 
-Created around 1870 by Carlo Naya, Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight (Carlo Naya, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1870: "Moonlight looking from Piazza San Marco to San Giorgio Maggiore" (the original English title was recorded between San Marco Basilica and San Giorgio Maggiore, taken from a moonlit night scene, including a possessive apostrophe, and is omitted here) - Venice under the moonlight, looking from Piazza San Marco to San Giorgio Maggiore. Recorded signed as Carlo Naya (Italian, 1816–1882), Source: Cleveland Museum of Art, Accession No. 2009.350, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Carlo Naya is a professional photographer in Venice. His studio has been marketing photos of the water city for half a century and is the main supplier of "Venice photo albums". Moonlit night scenes belong to his signature category: St. Mark's Square and the lagoon are redrawn by light and moonlight at night, completely different from the postcard Venice during the day. This type of photos satisfies tourists' imagination of "poetic Venice" and is an early example of the marriage between photography and the taste of painting (the nocturne tradition). Most of the photos at that time were albumen prints: in silvery-brown tones, the night colors were controlled by long exposure and water reflection.
+When looking at this photo, first look for the light source: how the moonlight and shore lights fall on the dome and facade respectively - the highlight of the night view photo is the "map of light"; then look at the water surface: whether the reflection of San Giorgio Maggiore is complete is evidence of the exposure time.

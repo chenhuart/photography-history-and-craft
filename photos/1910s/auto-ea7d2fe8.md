@@ -85,13 +85,42 @@ note: '一张约 1917 至 1918 年的纪实照片：美国红十字会在意大�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《American Red Cross - Groups - American》，作者或署名为作者不详（源站未著录），年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'American Red Cross - Groups - American by the attributed maker (c. 1917) is a photographic print work in
-  the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, American Red Cross - Groups - American (the attributed maker, 1917) serves as
-  a photographic print example of landscape imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A documentary photo of a group of American Red Cross ambulance drivers in Italy, circa 1917-1918, in front
+  of Milan Cathedral. Record without credit, photographed by Kadel & Herbert Photo Agency, National Archives of the United
+  States (No. NARA 20806854), public domain; Source: Drivers set out for a group photo at the front.
+
+  During World War I, the American Red Cross organized a large number of volunteers and vehicles to go to Italy to support
+  the transport of the wounded; these photos record the collective moments of the driver group in front of the Milan Cathedral
+  - unlike the photos of the'
+why_here_zh: 《American Red Cross - Groups - American》（作者不详（源站未著录），1917）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: American Red Cross - Groups - American (作者不详（源站未著录）, 1917) adds a 纪实照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：American Red Cross - Groups - American，作者不详（源站未著录）
+- 年代/地区：1917，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: American Red Cross - Groups - American — 作者不详（源站未著录）'
+- 'Date/region: 1917 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:American_Red_Cross_-_Groups_-_American_Red_Cross_Drivers_in_Italy._American_had_hundreds_of_Red_Cross_ambulance_drivers_in_Italy_helping_the_Italian_Red_Cross_in_handling_her_wounded._Early_in_1918._This_photogra(...)_-_NARA_-_20806854.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![American Red Cross - Groups - American](https://photo20c.chenhua.net/photos/1910s/auto-ea7d2fe8-ec3890ae.jpg)
@@ -104,6 +133,6 @@ why_here_en: In the North America sequence, American Red Cross - Groups - Americ
 
 ## English
 
-American Red Cross - Groups - American by the attributed maker (c. 1917) is a photographic print work in the regional visual tradition tradition of North America. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, American Red Cross - Groups - American (the attributed maker, 1917) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of a group of American Red Cross ambulance drivers in Italy, circa 1917-1918, in front of Milan Cathedral. Record without credit, photographed by Kadel & Herbert Photo Agency, National Archives of the United States (No. NARA 20806854), public domain; Source: Drivers set out for a group photo at the front.
+During World War I, the American Red Cross organized a large number of volunteers and vehicles to go to Italy to support the transport of the wounded; these photos record the collective moments of the driver group in front of the Milan Cathedral - unlike the photos of the ambulance queue, this is a group portrait of people, recording "people" rather than "machines": the volunteer network of hundreds of American drivers on the Italian front began to be remembered from a group photo.
+Sourced from the collection of the U.S. National Archives, public domain. When looking at this photo, first pay attention to the arrangement and expressions of the group portrait: the formal formation of the group photo shows that this is a ceremonial photo before departure - everyone in the photo knows where they are going, and this awareness gives the photo an epic feel; pay attention to the relative position of the vehicles and the cathedral, which is the boundary between the city and the battlefield.

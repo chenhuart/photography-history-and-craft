@@ -68,12 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ac0e02ea01913301f24dcb51481528277617ae6a28dec6b79417f22ff23dd4b4
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《TFT 屏幕特写》，作者或署名为Edward Xuereb，年代著录为1 December 2008, 17:14:25 (according to 。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2008 by Edward Xuereb, LCD TFT Screen Closeup.jpg belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为1 December 2008, 17:14:25 (according to ，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, LCD TFT Screen Closeup.jpg (Edward Xuereb, 2008) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A close-up photo of a TFT screen taken by Edward Xuereb on December 1, 2008 (according to Exif data): Record
+  source Wikimedia Commons, Public Domain. The picture shows a close-up of the pixels of the LCD TFT screen - the pixel matrix
+  is ​​revealed at a close distance; metadata lives in the file header, and the screen is the first place to read it: shooting
+  parameters, time, location, and copyright information are all in the file header; without metadata, the time and place of
+  the photo are all guesswork, and the "identity" of a photo depends entirely on this layer of invisible files. File rena'
+why_here_zh: 《TFT 屏幕特写》（Edward Xuereb，1 December 2008, 17:14:25 (according to Exif data)）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: LCD TFT Screen Closeup.jpg (Edward Xuereb, 1 December 2008, 17:14:25 (according to Exif data)) adds a 彩色照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：TFT 屏幕特写，Edward Xuereb
+- 年代/地区：1 December 2008, 17:14:25 (according to Exif data)，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: LCD TFT Screen Closeup.jpg — Edward Xuereb'
+- 'Date/region: 1 December 2008, 17:14:25 (according to Exif data) — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:LCD_TFT_Screen_Closeup.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 1 December 2008, 17:14:25 (according to Exif data), for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +112,5 @@ why_here_en: In the transregional contexts sequence, LCD TFT Screen Closeup.jpg 
 
 ## English
 
-Created around 2008 by Edward Xuereb, LCD TFT Screen Closeup.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, LCD TFT Screen Closeup.jpg (Edward Xuereb, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A close-up photo of a TFT screen taken by Edward Xuereb on December 1, 2008 (according to Exif data): Record source Wikimedia Commons, Public Domain. The picture shows a close-up of the pixels of the LCD TFT screen - the pixel matrix is ​​revealed at a close distance; metadata lives in the file header, and the screen is the first place to read it: shooting parameters, time, location, and copyright information are all in the file header; without metadata, the time and place of the photo are all guesswork, and the "identity" of a photo depends entirely on this layer of invisible files. File renaming and EXIF ​​cleaning will cause metadata to be lost - metadata is the identity file of the photo, and if it is lost, the photo will become anonymous; forwarding and compression on social platforms will also wash away part of the metadata, and the identity will be lost layer by layer during the communication.
+For photos, first check the file header: shooting parameters, time, copyright - metadata is the identity file of the photo; then look at the pixel matrix of the screen - the display device itself is a window for "reading metadata": every pixel on the screen is driven by the data in the file header. The integrity of metadata also affects the archival value of photos: Institutional collections require that each photo carry complete shooting information and copyright status, and the file header is the "birth certificate."

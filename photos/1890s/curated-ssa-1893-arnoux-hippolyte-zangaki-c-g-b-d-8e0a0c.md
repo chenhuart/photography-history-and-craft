@@ -149,6 +149,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Hippolyte Arnoux (18..-19..? ; photographe). Photographe Zangaki, C. G. (18..-18.. ; frères). Photographe
+  date_original: 1893 date QS:P571,+1893-00-00T00:00:00Z/9
+  source_year: 1893
+  license: Public domain
+  object_name: Bédouins chameliers de Palestine.
+  description: 89 phot. d'Egypte, de Nubie, de Palestine, d'Ethiopie, de Somalie, certaines par H. Arnoux, phot. à Port-Said,
+    et Zangaki, don Méhier de Mathuisieulx en 1893.
 ---
 
 ## 中文

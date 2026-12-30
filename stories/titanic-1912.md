@@ -51,6 +51,9 @@ chapters:
   items:
   - id: auto-09be9e19
     caption: 南安普敦的泰坦尼克号。它从这里出发，再也没有回来。
+quality_grade: C
+quality_score: 68
+quality_reviewed: '2026-12-30'
 ---
 
 1912 年 4 月 10 日，泰坦尼克号从南安普敦驶出。它是当时世界上最大的客轮，船上有富有的乘客，也有大量船员和移民。四天后，它在北大西洋撞上冰山，于 4 月 15 日凌晨沉没。

@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim》，作者或署名为Nationaal
   Archief，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1918 by Nationaal Archief, WORLD WAR 1. Soon after the armistice, German troops entered the
-  Province of Lim, Bestandd belongs to the visual tradition of Europe and is rendered in photographic print. It can be read
-  as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim (Nationaal
-  Archief, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo from 1918: German troops enter the province of Limburg (Netherlands) and are disarmed
+  by Dutch troops shortly after the signing of the Armistice. The record is from the Dutch National Archives (No. 158-0831),
+  open under CC0; the source site records: The German side said this action was necessary, and the Dutch side disarmed.
+
+  After the armistice agreement in November 1918, some German troops were still stranded in the occupied areas or retreated
+  to the neutral country of the Netherlands; this photo records the scene when the German troops entered the Limburg province
+  of the'
+why_here_zh: 《WORLD WAR 1. Soon after the armistice, German troo》（Nationaal Archief，1918）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: WORLD WAR 1. Soon after the armistice, German troops entered the Provi (Nationaal Archief, 1918) adds a 纪实照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：WORLD WAR 1. Soon after the armistice, G，Nationaal Archief
+- 年代/地区：1918，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: WORLD WAR 1. Soon after the armistice, German troo — Nationaal Archief'
+- 'Date/region: 1918 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:WORLD_WAR_1._Soon_after_the_armistice,_German_troops_entered_the_Province_of_Lim,_Bestanddeelnr_158-0831.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestanddeelnr 158-0831](https://photo20c.chenhua.net/photos/1910s/auto-eecc1f49-3e8259ea.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the Europe sequence, WORLD WAR 1. Soon after the armistice, Germ
 
 ## English
 
-Created around 1918 by Nationaal Archief, WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim, Bestandd belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, WORLD WAR 1. Soon after the armistice, German troops entered the Province of Lim (Nationaal Archief, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1918: German troops enter the province of Limburg (Netherlands) and are disarmed by Dutch troops shortly after the signing of the Armistice. The record is from the Dutch National Archives (No. 158-0831), open under CC0; the source site records: The German side said this action was necessary, and the Dutch side disarmed.
+After the armistice agreement in November 1918, some German troops were still stranded in the occupied areas or retreated to the neutral country of the Netherlands; this photo records the scene when the German troops entered the Limburg province of the Netherlands and were disarmed. At the end of the war, the military withdrawal and the response of the neutral countries constituted a complicated situation in the early stages of the armistice: the armistice was not an order, but a series of handovers and disarms.
+Sourced from the First World War Photography Collection of the Netherlands National Archives, CC0 public domain. When looking at this photo, first pay attention to the queue relationship between the German and Dutch troops: the disarmament process was recorded in the photo, and the difference in postures between the two sides illustrates the concretization of victory and defeat at the moment of the armistice; pay attention to the way equipment is stacked, which is visual evidence of the breakdown of military order.

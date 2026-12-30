@@ -80,13 +80,42 @@ note: '一张约 1913 年的新闻照片：巴拿马运河施工场景。记录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Panama Canal construction LCCN20066800》，作者或署名为Library of Congress，年代著录为1913。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Panama Canal construction LCCN20066800 (Library of Congress, c. 1913) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1913，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Panama Canal construction LCCN20066800 (Library of Congress, 1913) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A press photo circa 1913: Panama Canal construction scene. Record from the Library of Congress (No. LCCN2006680089),
+  made public domain via Wikimedia Commons.
+
+  In the final stage before the Panama Canal opened to navigation in 1914, the Library of Congress system collected a large
+  number of project photos as documentary records; these photos cover scenes such as channel excavation, lock pouring, and
+  steam shovel operations, forming one of the most complete image archives of the canal project. Acquired by the Library of
+  Congress, the photograph became a national memory of the American engineerin'
+why_here_zh: 《Panama Canal construction LCCN20066800》（Library of Congress，1913）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Panama Canal construction LCCN20066800 (Library of Congress, 1913) adds a 纪实照片 sample to the 中南美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Panama Canal construction LCCN20066800，Library of Congress
+- 年代/地区：1913，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Panama Canal construction LCCN20066800 — Library of Congress'
+- 'Date/region: 1913 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Panama_Canal_construction_LCCN2006680089.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1913, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Panama Canal construction LCCN20066800](https://photo20c.chenhua.net/photos/1910s/auto-cbed82dd-4cd38f2d.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the transregional contexts sequence, Panama Canal construction L
 
 ## English
 
-Panama Canal construction LCCN20066800 (Library of Congress, c. 1913) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Panama Canal construction LCCN20066800 (Library of Congress, 1913) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo circa 1913: Panama Canal construction scene. Record from the Library of Congress (No. LCCN2006680089), made public domain via Wikimedia Commons.
+In the final stage before the Panama Canal opened to navigation in 1914, the Library of Congress system collected a large number of project photos as documentary records; these photos cover scenes such as channel excavation, lock pouring, and steam shovel operations, forming one of the most complete image archives of the canal project. Acquired by the Library of Congress, the photograph became a national memory of the American engineering narrative—an image of an international project that was eventually deposited in the National Library.
+Source Library of Congress Prints & Photographs Division, Public Domain. When looking at this photo, first look for the scale of the construction machinery and earthwork: steam shovels, tracks and the blasted rock wall are in the same frame - in the era before modern cranes, this kind of "moving mountains" picture is all proof of engineering capabilities; pay attention to the people in the picture, their size compared with the machinery illustrates the true intensity of labor.

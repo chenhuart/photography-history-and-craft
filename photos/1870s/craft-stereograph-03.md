@@ -70,14 +70,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 830bb38728f72f34cdfa759d3a3c900593b8b74879966c55757bb45711f3d79a
 description_zh: 本页是一件收录于北美图像序列的立体照片文献《绿河立体照片视图》，作者或署名为U.S. Geological Survey，年代著录为Taken in 1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jp (U.S. Geological
-  Survey, c. 1870) is a photographic print work from North America, placed within regional visual tradition and centred on
-  the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件立体照片样本，年代著录为Taken in 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464
-  (U.S. Geological Survey, 1870) serves as a photographic print example of landscape imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'An 1870 stereogram of the Browns Hollow Green River in Daggett County, Utah: Attribution to the U.S. Geological
+  Survey. Source: Wikimedia Commons, public domain. The pictures show the direction of river valleys, rock walls and rivers
+  - this type of photos comes from the tradition of survey photography in the American West: geological survey teams and survey
+  photography teams use photos to document remote areas. The three-dimensional version allows these files to obtain depth
+  information, allowing viewers to "walk into" the canyon; for readers in the east, the West in the three-dimensional phot'
+why_here_zh: 《绿河立体照片视图》（U.S. Geological Survey，Taken in 1870）为北美序列提供一件立体照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic vi (U.S. Geological Survey, Taken in 1870)
+  adds a 立体照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：绿河立体照片视图，U.S. Geological Survey
+- 年代/地区：Taken in 1870，北美
+- 媒介/来源：立体照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Green River, in Browns Hole Daggett County, Utah 1 — U.S. Geological Survey'
+- 'Date/region: Taken in 1870 — 北美'
+- 'Medium/source: 立体照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Green_River,_in_Browns_Hole_Daggett_County,_Utah_1870_(Stereoscopic_view)_(30464449182).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated Taken in 1870, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -89,6 +113,5 @@ why_here_en: In the North America sequence, Green River, in Browns Hole Daggett 
 
 ## English
 
-Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182).jp (U.S. Geological Survey, c. 1870) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464 (U.S. Geological Survey, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1870 stereogram of the Browns Hollow Green River in Daggett County, Utah: Attribution to the U.S. Geological Survey. Source: Wikimedia Commons, public domain. The pictures show the direction of river valleys, rock walls and rivers - this type of photos comes from the tradition of survey photography in the American West: geological survey teams and survey photography teams use photos to document remote areas. The three-dimensional version allows these files to obtain depth information, allowing viewers to "walk into" the canyon; for readers in the east, the West in the three-dimensional photos is closer to the "real world" than in the plan view. Stereoscopic photographs are taken from slightly different angles and then combined into a deep image when viewed through a stereoscope. It was the most popular home viewing device in the 19th century - the glass negative three-dimensional albumen photograph, which was the "3D movie" of that era.
+This photo first thinks of a stereoscope: the depth of the river valley and the layers of the rock walls are established in the double mirror at the same time - 3D in the 19th century does not rely on glasses, but on the brain; then look at the curvature of the river - the stereoscopic perspective makes the reading of geographical information more realistic.

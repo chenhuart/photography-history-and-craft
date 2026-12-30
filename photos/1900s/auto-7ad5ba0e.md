@@ -89,14 +89,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukko》，作者或署名为Matson
   Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC ma by Matson Collection
-  (c. 1900) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukko
-  (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A circa 1900 documentary photograph of Bukhara Jews during Sukkot in Bukhara, Central Asia, from the G. Eric
+  and Edith Matson Photograph Collection, Library of Congress, No. matpc.05651, glass negative, open via Wikimedia Commons.
+
+  The Feast of Tabernacles is one of the most important festivals in the Jewish calendar. Believers build temporary huts (sukkah)
+  to live in for seven days to commemorate the wilderness dwelling during the Exodus. The Bukhara Jews are a branch of the
+  Persian-speaking Jewish community in Central Asia. They have lived in Bukhara and Samarkand for generations. This photo'
+why_here_zh: 《Various types, etc. Bokhara (i.e., Bukharan) Jews 》（Matson Collection，1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernac (Matson Collection, 1900) adds a 纪实照片
+  sample to the 中亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Various types, etc. Bokhara (i.e., Bukha，Matson Collection
+- 年代/地区：1900，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Various types, etc. Bokhara (i.e., Bukharan) Jews  — Matson Collection'
+- 'Date/region: 1900 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Various_types,_etc._Bokhara_(i.e.,_Bukharan)_Jews_on_Feast_of_Tabernacles_(Sukkot)._LOC_matpc.05651.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC matpc.05651](https://photo20c.chenhua.net/photos/1900s/auto-7ad5ba0e-e1d48403.jpg)
@@ -111,6 +138,7 @@ why_here_en: In the Central Asia sequence, Various types, etc. Bokhara (i.e., Bu
 
 ## English
 
-Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukkot). LOC ma by Matson Collection (c. 1900) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Central Asia sequence, Various types, etc. Bokhara (i.e., Bukharan) Jews on Feast of Tabernacles (Sukko (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1900 documentary photograph of Bukhara Jews during Sukkot in Bukhara, Central Asia, from the G. Eric and Edith Matson Photograph Collection, Library of Congress, No. matpc.05651, glass negative, open via Wikimedia Commons.
+The Feast of Tabernacles is one of the most important festivals in the Jewish calendar. Believers build temporary huts (sukkah) to live in for seven days to commemorate the wilderness dwelling during the Exodus. The Bukhara Jews are a branch of the Persian-speaking Jewish community in Central Asia. They have lived in Bukhara and Samarkand for generations. This photo records the scenes of this community during its own traditional festivals. The source station records are classified under "Various types, etc." and are records of people and customs.
+The Mattsons were photographers active in the Near East and Central Asia in the early 20th century, and their collection has been included in the Library of Congress. Glass negatives were the standard carrier for professional photography at the time. Public domain means freely available.
+Looking at this photo, first look for traces of festival costumes and temporary shacks, and then think about the name Bukhara—the Jewish community on the Silk Road celebrated the festival in an oasis city.

@@ -73,13 +73,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f73f525297b9a3e709ea4da43f4fed2a91556bc6ced80b4767bed6c6d8d52b16
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《影像编辑工作坊》，作者或署名为ProtoplasmaKid，年代著录为2016-10-15 22:55:37。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2016 by ProtoplasmaKid, Editatona Mujeres en el cine - 8.jpg belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2016-10-15 22:55:37，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of an image editing workshop taken on the night of October 15, 2016, taken by ProtoplasmaKid, licensed
+  under CC BY-SA 4.0; the title of the source site contains "Editatona Mujeres en el cine" - an image editing workshop in
+  the film field.
+
+  The original note reads it as a collaborative form of digital color grading: multiple people grading colors on the same
+  screen, and color grading changes from a personal darkroom technique to an assembly line process. Color grading was once
+  a craft in the darkroom where masters led apprentices. In the digital age, it has become a collaborative space:'
+why_here_zh: 《影像编辑工作坊》（ProtoplasmaKid，2016-10-15 22:55:37）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016-10-15 22:55:37) adds a 彩色照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：影像编辑工作坊，ProtoplasmaKid
+- 年代/地区：2016-10-15 22:55:37，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Editatona Mujeres en el cine - 8.jpg — ProtoplasmaKid'
+- 'Date/region: 2016-10-15 22:55:37 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Editatona_Mujeres_en_el_cine_-_8.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2016-10-15 22:55:37, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -97,6 +124,8 @@ why_here_en: In the transregional contexts sequence, Editatona Mujeres en el cin
 
 ## English
 
-Created around 2016 by ProtoplasmaKid, Editatona Mujeres en el cine - 8.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Editatona Mujeres en el cine - 8.jpg (ProtoplasmaKid, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of an image editing workshop taken on the night of October 15, 2016, taken by ProtoplasmaKid, licensed under CC BY-SA 4.0; the title of the source site contains "Editatona Mujeres en el cine" - an image editing workshop in the film field.
+The original note reads it as a collaborative form of digital color grading: multiple people grading colors on the same screen, and color grading changes from a personal darkroom technique to an assembly line process. Color grading was once a craft in the darkroom where masters led apprentices. In the digital age, it has become a collaborative space: multiple people grading on the same screen, parameter sharing, and version management. But the core remains the same - using tones and colors to express emotions.
+This photo records the workshop scene: screens, seats, discussions, and the color-grading "darkroom" was moved from the darkroom to the table in the light.
+Color grading was once a craft in the darkroom where masters led apprentices. In the digital age, it has become a collaborative space: multiple people grading on the same screen, parameter sharing, version management - but the core remains the same, using tones and colors to express emotions.
+Looking at this on-site photo, first look for evidence of collaboration: multiple people are surrounding the same screen, but they all adjust their own settings - parameter sharing and version management are the dividing line between digital color grading and darkroom technology.

@@ -81,12 +81,42 @@ note: '一张约 1900 年的纪实照片：斐济本地人与欧洲 trader 交�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Fijian native trading with white traders》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Fijian native trading with white traders uses photographic
-  print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Fijian native trading with white traders (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900 of a scene of Fijian natives trading with European traders. Illustration from
+  an official publication of Richard John Seddon''s 1900 visit to Tonga, Fiji, etc. (Published by John Mackay Government Printing
+  House, p. 177), public domain via Wikimedia Commons.
+
+  The source site record explains the source: This picture comes from the official record publication of New Zealand Prime
+  Minister Seddon''s visit to the South Pacific. Images in government publications had a clear narrative purpose: to document
+  colonial trade and "civilizational contact." When looking at this p'
+why_here_zh: 《Fijian native trading with white traders》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fijian native trading with white traders (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fijian native trading with white traders，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fijian native trading with white traders — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fijian_native_trading_with_white_traders.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fijian native trading with white trade](https://photo20c.chenhua.net/photos/1900s/auto-bf4e8366-6d54a132.jpg)
@@ -97,6 +127,5 @@ why_here_en: In the Oceania sequence, Fijian native trading with white traders (
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Fijian native trading with white traders uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Oceania sequence, Fijian native trading with white traders (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900 of a scene of Fijian natives trading with European traders. Illustration from an official publication of Richard John Seddon's 1900 visit to Tonga, Fiji, etc. (Published by John Mackay Government Printing House, p. 177), public domain via Wikimedia Commons.
+The source site record explains the source: This picture comes from the official record publication of New Zealand Prime Minister Seddon's visit to the South Pacific. Images in government publications had a clear narrative purpose: to document colonial trade and "civilizational contact." When looking at this photo, first pay attention to the objects and gestures of both parties to the transaction, and then think about the context of publication—the "transaction" in the official image is both an economic record and a political expression. Prime Minister Seddon's South Pacific visit was an important event in New Zealand's diplomatic history, and the photos in official publications are a visual archive of the visit. Images of transaction scenes are often used to demonstrate the results of "contact" in colonial contexts. Reading such photos requires retaining a layer of criticism. Images of transaction scenes are often used in colonial contexts to demonstrate the results of contact, but the objects and gestures in the photos can also be read as evidence of the resilience of the local economy. Reading such photos requires retaining a layer of critique: whose perspective, and for what purpose.

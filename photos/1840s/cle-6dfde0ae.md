@@ -76,12 +76,42 @@ note: '一张 1846 年的照片：源站题名「Scots Guards at Edinburgh Castl
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Scots Guards at Edinburgh Castle》，作者或署名为David Octavius Hill，年代著录为1846。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Scots Guards at Edinburgh Castle by David Octavius Hill (c. 1846) is a photographic print work in the regional
-  visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1846，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1846 photo: Source title "Scots Guards at Edinburgh Castle" - Scots Guards at Edinburgh Castle. Recorded
+  as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.17, same lot),
+  open CC0.
+
+  In the 1840s, Hill photographed not only clergymen but also public life in Edinburgh - the garrison and the castle being
+  among them. Photographic exposures in 1846 were still measured in tens of seconds. If soldiers on guard wanted to remain
+  clear in front of the camera, they had to practice a kind of "military stillness": this was closer to the original'
+why_here_zh: 《Scots Guards at Edinburgh Castle》（David Octavius Hill，1846）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Scots Guards at Edinburgh Castle，David Octavius Hill
+- 年代/地区：1846，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Scots Guards at Edinburgh Castle — David Octavius Hill'
+- 'Date/region: 1846 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1987.17
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1846, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1846，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Scots Guards at Edinburgh Castle](https://photo19c.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)
@@ -94,6 +124,6 @@ Hill 在 1840 年代不仅拍牧师群像，也为爱丁堡的公共生活留影
 
 ## English
 
-Scots Guards at Edinburgh Castle by David Octavius Hill (c. 1846) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Scots Guards at Edinburgh Castle (David Octavius Hill, 1846) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1846 photo: Source title "Scots Guards at Edinburgh Castle" - Scots Guards at Edinburgh Castle. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.17, same lot), open CC0.
+In the 1840s, Hill photographed not only clergymen but also public life in Edinburgh - the garrison and the castle being among them. Photographic exposures in 1846 were still measured in tens of seconds. If soldiers on guard wanted to remain clear in front of the camera, they had to practice a kind of "military stillness": this was closer to the original action of the photo than any staged shot, and it also explains why the characters in early images generally have a sculptural feel. The photos are in the documentary category, and Hill mostly used Daguerreotype daguerreotypes and early collodion wet plates in this issue.
+When looking at this photo, first count the details of the soldiers and uniforms in the picture, and then look at the stone walls of the castle: one plate simultaneously captures people, buildings and an everyday moment of the British army in 1846 - this kind of "daily" was no more common than battles at that time, but it just didn't have a name.

@@ -85,13 +85,42 @@ note: '一张 1918 年的新闻照片局部：华盛顿特区红十字会急救�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Detail, Demonstration at the Red Cross》，作者或署名为National Photo Company Collection，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1918 and attributed to National Photo Company Collection, Detail, Demonstration at the Red Cross
-  uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Detail, Demonstration at the Red Cross (National Photo Company Collection, 1918)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'Detail from a 1918 press photo: Demonstration scene at the Red Cross Emergency Ambulance Station in Washington,
+  D.C., during the 1918 influenza pandemic. Record attribution National Photo Company Collection, Library of Congress, glass
+  negative 4×5 inches, public domain.
+
+  The 1918–1919 influenza pandemic spread across the world, and cities across the United States urgently set up first aid
+  stations and isolation facilities; the Red Cross in Washington, D.C., provided first aid demonstrations and volunteer services
+  during this plague. This photo is a record of the scene at the DC ambulance statio'
+why_here_zh: 《Detail, Demonstration at the Red Cross》（National Photo Company Colle，1918）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Detail, Demonstration at the Red Cross (National Photo Company Collection, 1918) adds a 纪实照片 sample to the 北美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Detail, Demonstration at the Red Cross，National Photo Company Collect
+- 年代/地区：1918，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Detail, Demonstration at the Red Cross — National Photo Company Collection'
+- 'Date/region: 1918 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Detail,_Demonstration_at_the_Red_Cross_Emergency_Ambulance_Station_in_Washington,_D.C.,_during_the_influenza_pandemic_of_1918_LCCN2016844533_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Detail, Demonstration at the Red Cross](https://photo20c.chenhua.net/photos/1910s/auto-8be0142b-0c1d18d1.jpg)
@@ -104,6 +133,6 @@ why_here_en: In the North America sequence, Detail, Demonstration at the Red Cro
 
 ## English
 
-Dated around 1918 and attributed to National Photo Company Collection, Detail, Demonstration at the Red Cross uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Detail, Demonstration at the Red Cross (National Photo Company Collection, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Detail from a 1918 press photo: Demonstration scene at the Red Cross Emergency Ambulance Station in Washington, D.C., during the 1918 influenza pandemic. Record attribution National Photo Company Collection, Library of Congress, glass negative 4×5 inches, public domain.
+The 1918–1919 influenza pandemic spread across the world, and cities across the United States urgently set up first aid stations and isolation facilities; the Red Cross in Washington, D.C., provided first aid demonstrations and volunteer services during this plague. This photo is a record of the scene at the DC ambulance station - war and influenza overlapped in the same year, and the city's public health system was stretched at the same time. The demonstration in the photo was both training and public comfort.
+Source National Photo Company Collection, Library of Congress, public domain. When looking at this partial photo, first pay attention to the relative positions of the people and the rescue equipment: the arrangement of beds, stretchers, and demonstration queues shows that this is an organized public demonstration rather than an emergency scene. The value of the photo lies in recording the city's institutional posture in response to the plague at that time, rather than the fate of a specific patient.

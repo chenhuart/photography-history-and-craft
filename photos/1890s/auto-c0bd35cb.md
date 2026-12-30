@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Exterior view of the first custom house in California, an adobe structure in Mon》，作者或署名为Pierce,
   C.C. , 1861-1946，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Pierce, C.C. , 1861-1946, Exterior view of the first custom house in California,
-  an adobe structure in Monterey, ca. uses photographic print to address selected themes imagery in the visual culture of
-  North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from
-  the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Exterior view of the first custom house in California, an adobe structure in Mon
-  (Pierce, C.C. , 1861-1946, 1890) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1890: "Exterior view of the first custom house in California, an adobe structure
+  in Monterey" - Exterior view of the first custom house in California, an adobe structure in Monterey. Attribution of record
+  to C.C. Pierce (1861–1946), public domain via Wikimedia Commons.
+
+  The source standing record is very specific: a two-story building with a circular covered balcony is in the center of the
+  frame; adjacent houses extend along the track to the far left. The customs is the institutional starting point of a port
+  city—imported and exported goods are registered and taxed her'
+why_here_zh: 《Exterior view of the first custom house in Califor》（Pierce, C.C. , 1861-1946，1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Exterior view of the first custom house in California, an adobe struct (Pierce, C.C. , 1861-1946, 1890) adds
+  a 纪实照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Exterior view of the first custom house ，Pierce, C.C. , 1861-1946
+- 年代/地区：1890，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Exterior view of the first custom house in Califor — Pierce, C.C. , 1861-1946'
+- 'Date/region: 1890 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_first_custom_house_in_California,_an_adobe_structure_in_Monterey,_ca.1890_(CHS-322).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Exterior view of the first custom hous](https://photo19c.chenhua.net/photos/1890s/auto-c0bd35cb-86e22604.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the North America sequence, Exterior view of the first custom ho
 
 ## English
 
-Dated around 1890 and attributed to Pierce, C.C. , 1861-1946, Exterior view of the first custom house in California, an adobe structure in Monterey, ca. uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Exterior view of the first custom house in California, an adobe structure in Mon (Pierce, C.C. , 1861-1946, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1890: "Exterior view of the first custom house in California, an adobe structure in Monterey" - Exterior view of the first custom house in California, an adobe structure in Monterey. Attribution of record to C.C. Pierce (1861–1946), public domain via Wikimedia Commons.
+The source standing record is very specific: a two-story building with a circular covered balcony is in the center of the frame; adjacent houses extend along the track to the far left. The customs is the institutional starting point of a port city—imported and exported goods are registered and taxed here. Monterey was an important early port in Northern California, and this adobe building is a testimony to the port administration of that era. Most of the 19th-century California photos were albumen prints, and the images were silvery-brown in color, making them suitable for local archive collections. C.C. Pierce stayed in Southern California throughout his life to record the climate. Most of these early architectural images are local historical records.
+When looking at this photo, first look for the surrounding balconies, and then look at how the railway tracks lead the view into the distance - the juxtaposition of architecture and transportation is the skeleton of a port town.

@@ -75,14 +75,40 @@ note: 一张约 1910 年发行的明信片：关塔那摩湾美国海军基地�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Guantanamo Bay - Boxing match, U.S. Naval Station》，作者或署名为H. H. Stratton，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, c. 1910) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A circa 1910 postcard of a boxing match at the U.S. Naval Base at Guantánamo Bay, mechanically printed postcard,
+  split-back style. Author: H.H. Stratton, Source: Wikimedia Commons, Public Domain. Guantánamo Bay is a naval base in southeastern
+  Cuba. The United States has leased land and established a naval station here since 1903. This postcard depicts the sports
+  activities at the base and is a common theme for records of naval life at the time. Split-back postcards were the standard
+  format of the early 20th century: an image on the front and two columns on the back, with an address on the left'
+why_here_zh: 《Guantanamo Bay - Boxing match, U.S. Naval Station》（H. H. Stratton，1910）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) adds a 明信片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Guantanamo Bay - Boxing match, U.S. Nava，H. H. Stratton
+- 年代/地区：1910，跨地域
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Guantanamo Bay - Boxing match, U.S. Naval Station — H. H. Stratton'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Guantanamo_Bay_-_Boxing_match,_U.S._Naval_Station.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Guantanamo Bay - Boxing match, U.S. Na](https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)
@@ -91,6 +117,4 @@ why_here_en: In the transregional contexts sequence, Guantanamo Bay - Boxing mat
 
 ## English
 
-Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, c. 1910) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Guantanamo Bay - Boxing match, U.S. Naval Station (H. H. Stratton, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1910 postcard of a boxing match at the U.S. Naval Base at Guantánamo Bay, mechanically printed postcard, split-back style. Author: H.H. Stratton, Source: Wikimedia Commons, Public Domain. Guantánamo Bay is a naval base in southeastern Cuba. The United States has leased land and established a naval station here since 1903. This postcard depicts the sports activities at the base and is a common theme for records of naval life at the time. Split-back postcards were the standard format of the early 20th century: an image on the front and two columns on the back, with an address on the left and a message on the right. They were cheap and popular. Most of these postcards are photolithographic or photocopying processes. The tone of the picture is hard but the details are still there. When looking at this postcard, first look at the image on the front: the layout of the boxing ring and the surrounding area of ​​the audience, which were the daily form of sports entertainment in the early twentieth century and a record of the internal life of the naval base; then look at the column lines on the back - that is the identity of this card.

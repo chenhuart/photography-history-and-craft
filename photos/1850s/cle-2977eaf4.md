@@ -75,13 +75,42 @@ note: '一张 1855 年的照片，源站题名「Lord Burghersh, Earl of Westmor
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Lord Burghersh, Earl of Westmorland》，作者或署名为Roger Fenton，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1855 by Roger Fenton, Lord Burghersh, Earl of Westmorland belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Lord Burghersh, Earl of Westmorland (Roger Fenton, 1855) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1855 photograph titled "Lord Burghersh, Earl of Westmorland" - a portrait of Lord Burghersh, Earl of Westmorland.
+  Record signed Roger Fenton (British, 1819–1869), official photographer of the Crimean War and a pioneer of British photography,
+  now in the collection of the Cleveland Museum of Art (no. 2021.205), open CC0.
+
+  Fenton went to the Crimea in 1855 to shoot war documentaries, which is one of the most famous battlefield reports in the
+  history of photography. However, he also took a large number of portraits of nobles and literati in the UK, and this portrait
+  of a Lord belongs to his "Sal'
+why_here_zh: 《Lord Burghersh, Earl of Westmorland》（Roger Fenton，1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Lord Burghersh, Earl of Westmorland (Roger Fenton, 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Lord Burghersh, Earl of Westmorland，Roger Fenton
+- 年代/地区：1855，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Lord Burghersh, Earl of Westmorland — Roger Fenton'
+- 'Date/region: 1855 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2021.205
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1855, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Lord Burghersh, Earl of Westmorland](https://photo19c.chenhua.net/photos/1850s/cle-2977eaf4-919c5435.jpg)
@@ -94,6 +123,6 @@ Fenton 在 1855 年赴克里米亚拍摄战争纪实，是摄影史上最著名�
 
 ## English
 
-Created around 1855 by Roger Fenton, Lord Burghersh, Earl of Westmorland belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Lord Burghersh, Earl of Westmorland (Roger Fenton, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1855 photograph titled "Lord Burghersh, Earl of Westmorland" - a portrait of Lord Burghersh, Earl of Westmorland. Record signed Roger Fenton (British, 1819–1869), official photographer of the Crimean War and a pioneer of British photography, now in the collection of the Cleveland Museum of Art (no. 2021.205), open CC0.
+Fenton went to the Crimea in 1855 to shoot war documentaries, which is one of the most famous battlefield reports in the history of photography. However, he also took a large number of portraits of nobles and literati in the UK, and this portrait of a Lord belongs to his "Salon Period" works. In the 1850s, British portrait photography was mostly wet plate and albumen prints, and portraits of aristocrats had a strong sense of ritual: formal attire, sitting sideways, and dark backgrounds. The photos are documentary photos, and the specific printing process is not documented on the source site.
+When looking at this photo, first look for the class symbols of clothing and posture: the portrait of an earl in 1855 was to "pose" one's identity - the lord in the photo was not a person, but a carrier of a title; Fenton later photographed the war, which was the process of shifting the lens from the salon to the battlefield.

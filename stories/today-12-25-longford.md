@@ -46,6 +46,9 @@ chapters:
     caption: 朗福德 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 71
+quality_reviewed: '2026-12-30'
 ---
 
 朗福德（英语：Longford；爱尔兰语：an Longfort），是爱尔兰朗福德郡的一个城镇，位于该郡西部。总人口9601（2011年）。该城镇为朗福德郡郡治。

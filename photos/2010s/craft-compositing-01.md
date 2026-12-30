@@ -70,13 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: a2dbea43bd0a7140c79d85416dccca44e9405b75aa40001e2f60964f3160f57f
 description_zh: 本页是一件收录于东亚图像序列的彩色照片文献《双重曝光（Splitzer）》，作者或署名为Toomore Chiang，年代著录为before 28 July 2016, 15:22:53 (UTC)。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2016 and attributed to Toomore Chiang, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg
-  uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东亚序列补充一件彩色照片样本，年代著录为before 28 July 2016, 15:22:53 (UTC)，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, 2016)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A double-exposure photo of Taipei taken by Toomore Chiang before July 28, 2016: Documented source Wikimedia
+  Commons, licensed CC BY 3.0. The picture shows a street scene in Taipei that was exposed twice on the same film using a
+  Splitzer. The double exposure experiment: instead of adding a filter, the two scenes were developed at the same time. The
+  Splitzer is a semi-blocking accessory installed in front of the lens. It covers half of the frame and takes one shot, then
+  turns the direction and takes another shot. The two exposures are superimposed on the same frame of film. Double exposure
+  and i'
+why_here_zh: 《双重曝光（Splitzer）》（Toomore Chiang，before 28 July 2016, 15:22:53 (UTC)）为东亚序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, before 28 July 2016, 15:22:53
+  (UTC)) adds a 彩色照片 sample to the 东亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：双重曝光（Splitzer），Toomore Chiang
+- 年代/地区：before 28 July 2016, 15:22:53 (UTC)，东亚
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Double Exposure Splitzer Taipei Taiwan Fujifi (165 — Toomore Chiang'
+- 'Date/region: before 28 July 2016, 15:22:53 (UTC) — 东亚'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_(165248943).jpeg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/3.0/
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated before 28 July 2016, 15:22:53 (UTC), for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +115,5 @@ why_here_en: In the East Asia sequence, Double Exposure Splitzer Taipei Taiwan F
 
 ## English
 
-Dated around 2016 and attributed to Toomore Chiang, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg uses photographic print to address selected themes imagery in the visual culture of East Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the East Asia sequence, Double Exposure Splitzer Taipei Taiwan Fujifi (165248943).jpeg (Toomore Chiang, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A double-exposure photo of Taipei taken by Toomore Chiang before July 28, 2016: Documented source Wikimedia Commons, licensed CC BY 3.0. The picture shows a street scene in Taipei that was exposed twice on the same film using a Splitzer. The double exposure experiment: instead of adding a filter, the two scenes were developed at the same time. The Splitzer is a semi-blocking accessory installed in front of the lens. It covers half of the frame and takes one shot, then turns the direction and takes another shot. The two exposures are superimposed on the same frame of film. Double exposure and intentional camera movement (ICM) are two methods of "single exposure, multiple recordings": the former uses split exposure with half-masking Splitzer, and the latter moves the camera in slow motion to superimpose the clear subject and the flowing background; synthesis is not fake, but compressing time into one photo.
+This photo first looks at two scenes: there are several layers of images stacked in the frame - Splitzer's half-blocking allows the two exposures to occupy half and then overlap; look at the overlap again - the sense of time compression is in the half second of overlap. Splitzer's semi-masked design allows the two exposures to each occupy half of the frame and then overlap: the "magic" of double exposure is actually the cooperation of a piece of iron and a camera.

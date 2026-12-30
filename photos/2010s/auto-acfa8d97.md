@@ -81,13 +81,42 @@ note: '一帧 2011 年 7 月的航天影像：灯光照亮的 STS-135 任务「�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Brightly lit STS-135 on launch pad 39a》，作者或署名为Bill Ingalls，年代著录为2011。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Brightly lit STS-135 on launch pad 39a by Bill Ingalls (c. 2011) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2011，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A July 2011 spaceflight image of the illuminated STS-135 mission Atlantis on launch pad 39A. Source station
+  recording shows the Rotating Service Structure (RSS) being pushed back on Thursday, July 7, 2011. Record attributed to Bill
+  Ingalls, NASA work, public domain.
+
+  STS-135 is the last flight of the space shuttle program: Atlantis''s mission is not to deploy anything, but to "leave the
+  opportunity to the next one" - it can be a rescue ship if something goes wrong with the space station. Pushing back the
+  service structure is the last ritual before launch: the machine gets out of the way, and the'
+why_here_zh: 《Brightly lit STS-135 on launch pad 39a》（Bill Ingalls，2011）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Brightly lit STS-135 on launch pad 39a，Bill Ingalls
+- 年代/地区：2011，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Brightly lit STS-135 on launch pad 39a — Bill Ingalls'
+- 'Date/region: 2011 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Brightly_lit_STS-135_on_launch_pad_39a.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2011, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2011，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Brightly lit STS-135 on launch pad 39a](https://photo21c.chenhua.net/photos/2010s/auto-acfa8d97-96379871.jpg)
@@ -100,6 +129,6 @@ STS-135 是航天飞机计划的最后一次飞行：亚特兰蒂斯号的任务
 
 ## English
 
-Brightly lit STS-135 on launch pad 39a by Bill Ingalls (c. 2011) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Brightly lit STS-135 on launch pad 39a (Bill Ingalls, 2011) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A July 2011 spaceflight image of the illuminated STS-135 mission Atlantis on launch pad 39A. Source station recording shows the Rotating Service Structure (RSS) being pushed back on Thursday, July 7, 2011. Record attributed to Bill Ingalls, NASA work, public domain.
+STS-135 is the last flight of the space shuttle program: Atlantis's mission is not to deploy anything, but to "leave the opportunity to the next one" - it can be a rescue ship if something goes wrong with the space station. Pushing back the service structure is the last ritual before launch: the machine gets out of the way, and the spacecraft stands alone in the night; "alone" is not a rhetoric, but a state - from this moment on, the spacecraft no longer relies on ground equipment, but relies on its own systems. This image captures that moment: the lights are still on, but the structure has receded.
+Looking at this image, first look for the service structure that was pushed back: the equipment left the scene, and what was left was the "last" weight; the last weight can be measured by photos. The last weight was measured by a photo, and this image was the scale.

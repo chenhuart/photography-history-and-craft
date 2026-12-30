@@ -86,13 +86,41 @@ note: '一张 1900 年的立体照片：巴黎世界博览会上的阿尔及利�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625》，作者或署名为Société Industrielle de Photographie，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 by Société Industrielle de Photographie (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de
-  Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A 1900 stereogram: Algeria Pavilion at the Paris Universal Exhibition, No. PH24625, recorded attribution
+  Société Industrielle de Photographie (S.I.P.), open under CC0. The source station record gives another title (proposed title):
+  "1900 World''s Fair. Algerian Pavilion at Trocadéro, District 16", and the type of artifact is a three-dimensional photograph.
+
+  The Trocadéro Palace and the Palais de Chaillot area of ​​the 1900 Paris World Expo were the focus of colonial pavilions—France
+  moved colonies such as Algeria and Tunisia into the exhibition venue to display the wealth and governance achievem'
+why_here_zh: 《84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625》（Société Industrielle de Phot，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de Photographi, 1900) adds a 纪实照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：84. EXPON 1900. PALAIS DE L'ALGERIE, PH2，Société Industrielle de Photog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 84. EXPON 1900. PALAIS DE L''ALGERIE, PH24625 — Société Industrielle de Photographi'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:84._EXPON_1900._PALAIS_DE_L%27ALGERIE,_PH24625.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![84. EXPON 1900. PALAIS DE L'ALGERIE, P](https://photo20c.chenhua.net/photos/1900s/auto-589eb51c-1495f47d.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, 84. EXPON 1900. PALAIS DE L
 
 ## English
 
-84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 by Société Industrielle de Photographie (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, 84. EXPON 1900. PALAIS DE L'ALGERIE, PH24625 (Société Industrielle de Photographie, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 stereogram: Algeria Pavilion at the Paris Universal Exhibition, No. PH24625, recorded attribution Société Industrielle de Photographie (S.I.P.), open under CC0. The source station record gives another title (proposed title): "1900 World's Fair. Algerian Pavilion at Trocadéro, District 16", and the type of artifact is a three-dimensional photograph.
+The Trocadéro Palace and the Palais de Chaillot area of ​​the 1900 Paris World Expo were the focus of colonial pavilions—France moved colonies such as Algeria and Tunisia into the exhibition venue to display the wealth and governance achievements of the empire to the public through "colonial expositions"; such pavilions were the spatialization of imperial ideology. Stereophotography at the turn of the century was a domestic medium for picture viewing: the stereoscope brought the distant into the living room, making the exotic pavilions of the World's Fair a best-selling subject, allowing French families to "visit" corners of the Empire. Photo by S.I.P. Open under Wikimedia Commons, CC0 license.
+When looking at this three-dimensional photo, first look for the facade language of the colonial pavilion: domes, arches and tile patterns - the design of a colonial pavilion is to paint the geography of the empire into architecture.

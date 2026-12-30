@@ -89,13 +89,41 @@ note: '一张 1903 年 12 月 17 日的纪实照片：历史上第一次有动�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Wright First Flight 1903Dec17 (full restore 115)》，作者或署名为John T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1903 and attributed to John T. Daniels, Wright First Flight 1903Dec17 (full restore 115) uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of December 17, 1903: the first powered, controllable, sustained aircraft flight in history.
+  Attribution of record John T. Daniels, Source Wikimedia Commons, Public Domain. The source website recorded the scene completely:
+  32-year-old Orville Wright was lying prone on the lower wing to control, with his buttocks sitting in the cradle that drives
+  the wing tilt mechanism; 36-year-old Wilbur Wright was letting go of his hands to help the fuselage maintain balance.
+
+  This photo and the record numbered auto-d58c5344 belong to the Kitty Hawk first flight image: a restored version o'
+why_here_zh: 《Wright First Flight 1903Dec17 (full restore 115)》（John T. Daniels，1903）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wright First Flight 1903Dec17 (full rest，John T. Daniels
+- 年代/地区：1903，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wright First Flight 1903Dec17 (full restore 115) — John T. Daniels'
+- 'Date/region: 1903 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wright_First_Flight_1903Dec17_(full_restore_115).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1903, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wright First Flight 1903Dec17 (full restore 115)](https://photo20c.chenhua.net/photos/1900s/auto-e7ca592a-fc817f76.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the transregional contexts sequence, Wright First Flight 1903Dec
 
 ## English
 
-Dated around 1903 and attributed to John T. Daniels, Wright First Flight 1903Dec17 (full restore 115) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Wright First Flight 1903Dec17 (full restore 115) (John T. Daniels, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of December 17, 1903: the first powered, controllable, sustained aircraft flight in history. Attribution of record John T. Daniels, Source Wikimedia Commons, Public Domain. The source website recorded the scene completely: 32-year-old Orville Wright was lying prone on the lower wing to control, with his buttocks sitting in the cradle that drives the wing tilt mechanism; 36-year-old Wilbur Wright was letting go of his hands to help the fuselage maintain balance.
+This photo and the record numbered auto-d58c5344 belong to the Kitty Hawk first flight image: a restored version of the same scene. In the picture, Orville is prone to control and Wilbur is running beside him. The 12 seconds before and after the flight are completely preserved. The configuration for the first flight was extremely simple: slide take-off, two-person cooperation, and wing-tilt control—human beings’ first attempt to leave the ground began with “two people and a piece of sand.” Looking at this photo, first look for the wings and cradle mechanism: the twisting angle of the wings is all about control; then look at the slide rails on the sand - the support for takeoff is at the bottom of the picture.
+This photo has been digitally restored and circulated in the public domain; it is the most direct evidence to understand "flight starts in seconds".
+Looking at this photo, first look for two people: one on the plane and one next to the plane - all members of the 1903 flight; then look at the twisted shape of the wings: they are substitutes for the wings.

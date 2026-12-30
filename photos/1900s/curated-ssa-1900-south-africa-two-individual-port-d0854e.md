@@ -142,6 +142,15 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: '2014-11-05 20:40:38'
+  source_year: 2014
+  license: CC BY 4.0
+  object_name: A portrait of a woman
+  description: A portrait of a woman. Iconographic Collections
 ---
 
 ## 中文

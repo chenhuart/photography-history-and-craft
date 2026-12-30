@@ -84,14 +84,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: '本页是一件收录于欧洲图像序列的纪实照片文献《Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [》，作者或署名为Agence
   Rol. Agence photographique，年代著录为1927。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。'
-description_en: 'Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [Agence Rol (Agence Rol. Agence
-  photographique, c. 1927) is a photographic print work from Europe, placed within regional visual tradition and centred on
-  the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to
-  the source page for title, medium and collection details.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1927，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: 'In the Europe sequence, Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [ (Agence
-  Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.'
+description_en: '![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
+
+  A press photo from April 1927: the café lobby and fourneau area inside the Mosquée de Paris. Record attribution Agence Rol
+  Photojournalism Agency, Bibliothèque Nationale de France (No. Rol, 118078), public domain; subject heading: Cafés and Mosques
+  of Paris.
+
+  Completed in 1926, the Paris Mosque is the center of religious and social life for the North African immigrant community
+  in France; the café and hookah area inside the temp'
+why_here_zh: 《Mosquée de Paris, la salle du café et le fourneau 》（Agence Rol. Agence photograp，1927）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 'Mosquée de Paris, la salle du café et le fourneau : [photographie de p (Agence Rol. Agence photographique, 1927)
+  adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.'
+story_routes:
+- workshop-workshop-collector
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mosquée de Paris, la salle du café et le，Agence Rol. Agence photographi
+- 年代/地区：1927，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mosquée de Paris, la salle du café et le fourneau  — Agence Rol. Agence photographique'
+- 'Date/region: 1927 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Paris,_la_salle_du_caf%C3%A9_et_le_fourneau_-_btv1b531772910.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1927, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
@@ -104,6 +133,7 @@ why_here_en: 'In the Europe sequence, Mosquée de Paris, la salle du café et le
 
 ## English
 
-Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [Agence Rol (Agence Rol. Agence photographique, c. 1927) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Mosquée de Paris, la salle du café et le fourneau : [photographie de presse] / [ (Agence Rol. Agence photographique, 1927) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
+A press photo from April 1927: the café lobby and fourneau area inside the Mosquée de Paris. Record attribution Agence Rol Photojournalism Agency, Bibliothèque Nationale de France (No. Rol, 118078), public domain; subject heading: Cafés and Mosques of Paris.
+Completed in 1926, the Paris Mosque is the center of religious and social life for the North African immigrant community in France; the café and hookah area inside the temple are social places for male visitors. The interior scene photos taken by ROL Photo Agency for the newspaper record how the building simultaneously serves as a religious, leisure and community function - a mosque cafe that is the fulcrum of life for the immigrant community in a foreign country.
+Source Rol Image Archive of the Bibliotheque Nationale de France, public domain. When looking at this photo, first pay attention to the elements of space decoration: the arrangement of ceramic tiles, arches and hookah seats, indicating that this is the transplantation of North African architectural traditions in Paris - a photo of a cafe, which captures the public living side of a mosque; pay attention to the position and posture of customers, which is the daily use of social space.

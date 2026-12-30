@@ -82,13 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Prime Minister Risto Ryti speaking on the radio 18.8.1940.》，作者或署名为Yle Arkisto - Yle
   Archives，年代著录为1940。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Prime Minister Risto Ryti speaking on the radio 18.8.1940. by Yle Arkisto - Yle Archives (c. 1940) is a photographic
-  print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1940，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto
-  - Yle Archives, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A documentary photo from August 18, 1940: Finnish Prime Minister Risto Ryti delivers a radio address in a
+  radio studio. Recording from the archives of the Finnish Broadcasting Corporation (Yle), image available via Wikimedia Commons,
+  public domain.
+
+  In August 1940, Finland was in a period of reconstruction after the end of the Winter War: after the signing of the Moscow
+  Peace Treaty in March, the country faced territorial cessions and a diplomatic shift. The Prime Minister''s radio speech
+  was a key moment to explain the policy to the people. Luti had previously led the Winter War with the stance'
+why_here_zh: 《Prime Minister Risto Ryti speaking on the radio 18》（Yle Arkisto - Yle Archives，1940）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto - Yle Archives, 1940) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Prime Minister Risto Ryti speaking on th，Yle Arkisto - Yle Archives
+- 年代/地区：1940，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Prime Minister Risto Ryti speaking on the radio 18 — Yle Arkisto - Yle Archives'
+- 'Date/region: 1940 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Prime_Minister_Risto_Ryti_speaking_on_the_radio_18.8.1940..jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1940, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Prime Minister Risto Ryti speaking on the radio 18.8.1940.](https://photo20c.chenhua.net/photos/1940s/auto-ba48dfb4-b09a40e5.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Prime Minister Risto Ryti s
 
 ## English
 
-Prime Minister Risto Ryti speaking on the radio 18.8.1940. by Yle Arkisto - Yle Archives (c. 1940) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Prime Minister Risto Ryti speaking on the radio 18.8.1940. (Yle Arkisto - Yle Archives, 1940) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from August 18, 1940: Finnish Prime Minister Risto Ryti delivers a radio address in a radio studio. Recording from the archives of the Finnish Broadcasting Corporation (Yle), image available via Wikimedia Commons, public domain.
+In August 1940, Finland was in a period of reconstruction after the end of the Winter War: after the signing of the Moscow Peace Treaty in March, the country faced territorial cessions and a diplomatic shift. The Prime Minister's radio speech was a key moment to explain the policy to the people. Luti had previously led the Winter War with the stance of "not ceding territory" and continued to be in power after the war; the broadcast in the studio was a form of direct dialogue between national leaders and the people in the radio era.
+To look at this photo, first look at the broadcasting studio: the microphone in front of Rudy and the equipment in the studio - a national speech is completed in a broadcasting studio - the prime minister's voice passes through the radio waves and becomes the common memory of the nation - the broadcasting studio is the national sound device - the speech in front of the microphone is the voice of the wartime government - the voice is the policy, and the broadcasting studio is the podium.

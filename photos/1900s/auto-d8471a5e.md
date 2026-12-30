@@ -86,12 +86,42 @@ note: '一帧约 1900 年的照片：墨尔本与都市工程局（Melbourne and
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《East Melbourne 1900》，作者或署名为Melbourne and Metropolitan Board of Work，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: East Melbourne 1900 (Melbourne and Metropolitan Board of Works, c. 1900) is a photographic print work from
-  Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, East Melbourne 1900 (Melbourne and Metropolitan Board of Work, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph circa 1900: A detailed map of East Melbourne published by the Melbourne and Metropolitan Board
+  of Works in 1900, covering Jolimont Street, Swan Street, Jolimont Road and the Scotch College Cricket Ground, and later
+  republished by the East Melbourne Historical Society. Recorded attributable to Melbourne and Metropolitan Works, source
+  Wikimedia Commons, public domain.
+
+  Strictly speaking, this is a map rather than a photograph: it charts a neighborhood''s distribution of streets, parcels,
+  and institutions. At the turn of the century, East Melbourne was transforming from suburbia to urb'
+why_here_zh: 《East Melbourne 1900》（Melbourne and Metropolitan B，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: East Melbourne 1900 (Melbourne and Metropolitan Board of, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：East Melbourne 1900，Melbourne and Metropolitan Boa
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: East Melbourne 1900 — Melbourne and Metropolitan Board of'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:East_Melbourne_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![East Melbourne 1900](https://photo20c.chenhua.net/photos/1900s/auto-d8471a5e-0b6f8776.jpg)
@@ -106,6 +136,7 @@ why_here_en: In the Oceania sequence, East Melbourne 1900 (Melbourne and Metropo
 
 ## English
 
-East Melbourne 1900 (Melbourne and Metropolitan Board of Works, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Oceania sequence, East Melbourne 1900 (Melbourne and Metropolitan Board of Work, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph circa 1900: A detailed map of East Melbourne published by the Melbourne and Metropolitan Board of Works in 1900, covering Jolimont Street, Swan Street, Jolimont Road and the Scotch College Cricket Ground, and later republished by the East Melbourne Historical Society. Recorded attributable to Melbourne and Metropolitan Works, source Wikimedia Commons, public domain.
+Strictly speaking, this is a map rather than a photograph: it charts a neighborhood's distribution of streets, parcels, and institutions. At the turn of the century, East Melbourne was transforming from suburbia to urban neighbourhood, and the Bureau of Works' detailed maps were the mapping evidence of urban expansion - street lines, lot numbering, public facilities located. Looking at this picture, first look for the Scotch College cricket ground: the sports ground was an important public space in the colonial city; then look at the street network: the street grid pattern in the Jolimont area is still there today.
+Melbourne in 1900 experienced the prosperity of the end of the century and the Great Depression of the 1890s, with the rhythm of urban construction rising and falling; this detailed map preserves the spatial order of East Melbourne at that time. Reprinted by the Historical Society and circulated in digital form, now in the public domain.
+Look first at the cricket ground and surrounding streets: the sports ground was the anchor of community life in 1900; then look at the density of land parcels - evidence of the city's transition from countryside to neighbourhoods.

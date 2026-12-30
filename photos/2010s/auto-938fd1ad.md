@@ -85,13 +85,42 @@ note: '一帧 2016 年的影像：好奇号火星车在「纳米布沙丘」（N
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Curiosity rover selfie at Namib Dune Sol 1128》，作者或署名为semeion.photo，年代著录为2016。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, c. 2016) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2016，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image from 2016: a selfie taken by the Curiosity rover at the Namib Dune. The source recording shows the
+  prominent slopes of Mount Sharp on the right in the background; the MAHLI source image was color-processed to approximate
+  what the human eye would see. The sky is stretched in Photoshop. Record attribution NASA/JPL-Caltech/Malvern Space Science
+  System, public domain.
+
+  Taking selfies is a routine operation of the Mars rover: the MAHLI camera at the end of the robotic arm takes pictures in
+  frames and stitches them together into a "self" photo - for purposes including status inspection and p'
+why_here_zh: 《Curiosity rover selfie at Namib Dune Sol 1128》（semeion.photo，2016）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) adds a 航天影像 sample to the 太空 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- city-streets
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Curiosity rover selfie at Namib Dune Sol，semeion.photo
+- 年代/地区：2016，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Curiosity rover selfie at Namib Dune Sol 1128 — semeion.photo'
+- 'Date/region: 2016 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Namib_Dune_Sol_1128_(53678107023).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2016, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2016，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Curiosity rover selfie at Namib Dune S](https://photo21c.chenhua.net/photos/2010s/auto-938fd1ad-8c0b2c7a.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Curiosity rover selfie at N
 
 ## English
 
-Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, c. 2016) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Curiosity rover selfie at Namib Dune Sol 1128 (semeion.photo, 2016) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 2016: a selfie taken by the Curiosity rover at the Namib Dune. The source recording shows the prominent slopes of Mount Sharp on the right in the background; the MAHLI source image was color-processed to approximate what the human eye would see. The sky is stretched in Photoshop. Record attribution NASA/JPL-Caltech/Malvern Space Science System, public domain.
+Taking selfies is a routine operation of the Mars rover: the MAHLI camera at the end of the robotic arm takes pictures in frames and stitches them together into a "self" photo - for purposes including status inspection and position recording. The "stretch of the sky" in this frame of image is due to post-processing: when multiple frames are spliced, the edge of the picture is incomplete, and Photoshop completes the sky - the boundary between scientific imaging and image processing is publicly marked here.
+Self-portraits taken by Curiosity at the Namib Dunes, an active dune at the base of Mount Sharp, simultaneously record the texture of the dunes and the tracks of its vehicle in the sand—the intersection of two geological processes.
+When looking at this image, first look for the robotic arm in the selfie: a robot takes a photo of itself - the "author" of this photo is a camera and an arm.

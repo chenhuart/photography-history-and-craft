@@ -77,14 +77,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A View in the Gardens, Secundra》，作者或署名为Louis-Théophile Marie Rousselet，年代著录为1865–68,
   published 1869–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A View in the Gardens, Secundra (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, A View in the Gardens, Secundra (Louis-Théophile Marie Rousselet, 1865)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photographic image taken between 1865 and 1868 and published between 1869 and 1870: a view from the Sikandra
+  (Secundra) gardens. Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection
+  of the Cleveland Museum of Art (No. 2022.58.11), open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. Sikandra is the
+  location of Akbar''s mausoleum near Agra. The garden is the traditional configuration of the Mughal mausoleum complex: terraces,
+  waterways, trees and mausoleums together form a commem'
+why_here_zh: 《A View in the Gardens, Secundra》（Louis-Théophile Marie Rousse，1865–68, published 1869–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A View in the Gardens, Secundra (Louis-Théophile Marie Rousselet, 1865–68, published 1869–70) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A View in the Gardens, Secundra，Louis-Théophile Marie Roussele
+- 年代/地区：1865–68, published 1869–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: A View in the Gardens, Secundra — Louis-Théophile Marie Rousselet'
+- 'Date/region: 1865–68, published 1869–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2022.58.11
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1865–68, published 1869–70, for comparison with related works across
+  periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1865–68, published 1869–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![A View in the Gardens, Secundra](https://photo19c.chenhua.net/photos/1860s/cle-fbde6add-b10ec329.jpg)
@@ -97,6 +126,6 @@ why_here_en: In the transregional contexts sequence, A View in the Gardens, Secu
 
 ## English
 
-A View in the Gardens, Secundra (Louis-Théophile Marie Rousselet, c. 1865) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, A View in the Gardens, Secundra (Louis-Théophile Marie Rousselet, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image taken between 1865 and 1868 and published between 1869 and 1870: a view from the Sikandra (Secundra) gardens. Attributed to French photographer Louis-Théophile Marie Rousselet (1845–1929), now in the collection of the Cleveland Museum of Art (No. 2022.58.11), open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. Sikandra is the location of Akbar's mausoleum near Agra. The garden is the traditional configuration of the Mughal mausoleum complex: terraces, waterways, trees and mausoleums together form a commemorative space, and also constitute a design of "seeing eternity in the garden". Rousselet's images included gardens, mausoleums, and pools together in the atlas, forming a complete record of sikandra: gardens, pools, and mausoleums are three sides of the same place in the album. For European readers in the 1860s, garden photos were the direct source of the "Oriental Garden Imagination": the shadows and tree shadows in gardens are what photographs are best at preserving.
+When looking at this photo, first look for the layout of the garden: the spacing of the trees, the direction of the waterways, the position of the mausoleum in the picture - the value of garden photos lies in preserving the design relationship between architecture and nature.

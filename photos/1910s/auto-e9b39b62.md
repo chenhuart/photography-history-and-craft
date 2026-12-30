@@ -82,12 +82,42 @@ note: '一张 1910 年的三色照片：齐柏林伯爵在斯匹次卑尔根（�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Zeppelin Spitzbergen 1910》，作者或署名为Adolf Miethe，年代著录为1910。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1910 by Adolf Miethe, Zeppelin Spitzbergen 1910 belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1910，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1910 three-color photograph: images of Graf Zeppelin from his expedition to Spitsbergen (Arctic Svalbard).
+  Attribution to Adolf Miethe (1862–1927), published in Mit Zeppelin nach Spitzbergen (Miethe and Hugo Hergesell), three-color
+  print, public domain via Wikimedia Commons.
+
+  In July 1910, the Zeppelin carried the German Arctic expedition to Spitsbergen for a scientific expedition for polar research;
+  Miethe, an authority on German photographic chemistry, accompanied the team to record the journey using three-color technology.
+  This batch of color plate photos is a rare representative of early'
+why_here_zh: 《Zeppelin Spitzbergen 1910》（Adolf Miethe，1910）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Zeppelin Spitzbergen 1910，Adolf Miethe
+- 年代/地区：1910，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Zeppelin Spitzbergen 1910 — Adolf Miethe'
+- 'Date/region: 1910 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Zeppelin_Spitzbergen_1910.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1910, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Zeppelin Spitzbergen 1910](https://photo20c.chenhua.net/photos/1910s/auto-e9b39b62-34a541e4.png)
@@ -100,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Zeppelin Spitzbergen 1910 (
 
 ## English
 
-Created around 1910 by Adolf Miethe, Zeppelin Spitzbergen 1910 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Zeppelin Spitzbergen 1910 (Adolf Miethe, 1910) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1910 three-color photograph: images of Graf Zeppelin from his expedition to Spitsbergen (Arctic Svalbard). Attribution to Adolf Miethe (1862–1927), published in Mit Zeppelin nach Spitzbergen (Miethe and Hugo Hergesell), three-color print, public domain via Wikimedia Commons.
+In July 1910, the Zeppelin carried the German Arctic expedition to Spitsbergen for a scientific expedition for polar research; Miethe, an authority on German photographic chemistry, accompanied the team to record the journey using three-color technology. This batch of color plate photos is a rare representative of early aerial scientific expedition images - airships not only carried people, but also carried cameras into the polar regions; scientific expeditions and image recordings were twins from the starting point.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the dot marks of three-color printing: red, green and blue are overprinted to produce color. The graininess and color cast are characteristics of the process - the photo was taken in the North Pole, but the printing process itself was also part of the technological level in 1910. Pay attention to the position of the characters in the cabin, which is an internal perspective of airship travel.

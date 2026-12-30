@@ -88,14 +88,42 @@ note: '一张约 1900 年的纪实照片：纽约市公寓住房局（Tenement H
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Two officials of the New York City Tenement House Department inspect a cluttered》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Two officials of the New York City Tenement House Department
-  inspect a cluttered basement  belongs to the visual tradition of North America and is rendered in photographic print. It
-  can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Two officials of the New York City Tenement House Department inspect a cluttered
-  (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900 of two New York City Tenement House Department officers inspecting a cluttered
+  basement living room, from the National Archives and Archives of the United States (NARA), accession number 535469, unknown
+  author, image is in the public domain via Wikimedia Commons.
+
+  New York faced a serious housing problem at the end of the 19th century: a large number of immigrants poured into the city,
+  apartments (tenements) were overcrowded, had poor lighting and ventilation, and basements were rented out as the cheapest
+  accommodation. Before New York State passed the New Apartme'
+why_here_zh: 《Two officials of the New York City Tenement House 》（作者不详（源站未著录），1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Two officials of the New York City Tenement House Department inspect a (作者不详（源站未著录）, 1900) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Two officials of the New York City Tenem，作者不详（源站未著录）
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Two officials of the New York City Tenement House  — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Two_officials_of_the_New_York_City_Tenement_House_Department_inspect_a_cluttered_basement_living_room,_ca._1900_-_NARA_-_535469.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Two officials of the New York City Ten](https://photo20c.chenhua.net/photos/1900s/auto-8d03bc71-4f1a792c.jpg)
@@ -110,6 +138,7 @@ why_here_en: In the North America sequence, Two officials of the New York City T
 
 ## English
 
-Created around 1900 by the attributed maker, Two officials of the New York City Tenement House Department inspect a cluttered basement  belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Two officials of the New York City Tenement House Department inspect a cluttered (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900 of two New York City Tenement House Department officers inspecting a cluttered basement living room, from the National Archives and Archives of the United States (NARA), accession number 535469, unknown author, image is in the public domain via Wikimedia Commons.
+New York faced a serious housing problem at the end of the 19th century: a large number of immigrants poured into the city, apartments (tenements) were overcrowded, had poor lighting and ventilation, and basements were rented out as the cheapest accommodation. Before New York State passed the New Apartment Law in 1901, the Department of Apartment Housing was the agency responsible for inspection and enforcement. This photo records the scene of officials inspecting a basement residence. The source description of "cluttered" points out the poor living conditions and the function of such photos: they are both investigative records and evidence to promote housing reform.
+The collection of the National Archives makes these photographs a reliable source of social history of American cities. Public domain means free research.
+When looking at this photo, first look for the spatial relationship between the two officials and the indoor debris, and then think about the action of "inspection" - the photo was not taken for the residents, but for the system.

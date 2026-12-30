@@ -76,12 +76,42 @@ note: '一张 1878–80 年间的蛋白印相照片：「Khyber Side of Sarkai H
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Khyber Side of Sarkai Hill》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Khyber Side of Sarkai Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Khyber Side of Sarkai Hill (John Burke, 1878) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: “Khyber Side of Sarkai Hill”. Record signed John Burke (Irish, 1845–1915),
+  Source Cleveland Museum of Art, Collection No. 2024.6.i, Open CC0 1.0. The source station is recorded in a simplified form,
+  and the pictures are described in accordance with the title and the conventions of this batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  the Khyber Pass is the most famous pass in the Hindu Kush Mountains, and has always been a military and trade corridor between
+  South Asia and C'
+why_here_zh: 《Khyber Side of Sarkai Hill》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Khyber Side of Sarkai Hill (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Khyber Side of Sarkai Hill，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Khyber Side of Sarkai Hill — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.i
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Khyber Side of Sarkai Hill](https://photo19c.chenhua.net/photos/1870s/cle-5bdbb494-97e65135.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Khyber Side of Sarkai Hill 
 
 ## English
 
-Khyber Side of Sarkai Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Khyber Side of Sarkai Hill (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: “Khyber Side of Sarkai Hill”. Record signed John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.i, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: the Khyber Pass is the most famous pass in the Hindu Kush Mountains, and has always been a military and trade corridor between South Asia and Central Asia; Sarkai Mountain is located in the pass area, and the "Kyber side" indicates that the photos were taken on this slope of the mountain - the same mountain, which side is taken, determines the direction of the road and the visibility of the village in the picture. Albumen printing was the mainstream process for photo reproduction at that time, and the picture has a warm silver-brown tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first read the slope: how the vegetation, rock formations and trails are distributed on the mountain - the key point of the slope image is "travelability": which sections can be walked by people and horses, and which sections are only rock walls; then look at whether there are traces of people on the mountain trails, that is the only clue of activity in the picture.

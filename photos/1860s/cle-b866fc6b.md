@@ -78,12 +78,42 @@ note: '一帧摄于 1863 至 1870 年间的喜马拉雅 湖泊照片：《Hyree 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Hyree Lake. South End of the Lake》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1863 and attributed to Samuel Bourne, Hyree Lake. South End of the Lake uses photographic print
-  to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Hyree Lake. South End of the Lake (Samuel Bourne, 1863) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of a Himalayan lake taken between 1863 and 1870: Lake Hyree. South End of the Lake" (Hyree Lake.
+  South End of the Lake). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland
+  Museum of Art, accession number 2024.5.15, open under CC0.
+
+  The source station does not attach a description of the scene; from the title, we can know that the scene is the southern
+  end of a mountain lake: the lake surface, coastline and surrounding mountains form the water landscape of the Himalayan
+  plateau. Lake Hyree is a 19th-century transliteration of a p'
+why_here_zh: 《Hyree Lake. South End of the Lake》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hyree Lake. South End of the Lake (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hyree Lake. South End of the Lake，Samuel Bourne
+- 年代/地区：1863–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Hyree Lake. South End of the Lake — Samuel Bourne'
+- 'Date/region: 1863–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.15
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hyree Lake. South End of the Lake](https://photo19c.chenhua.net/photos/1860s/cle-b866fc6b-b98ca43f.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the transregional contexts sequence, Hyree Lake. South End of th
 
 ## English
 
-Dated around 1863 and attributed to Samuel Bourne, Hyree Lake. South End of the Lake uses photographic print to address landscape imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Hyree Lake. South End of the Lake (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a Himalayan lake taken between 1863 and 1870: Lake Hyree. South End of the Lake" (Hyree Lake. South End of the Lake). The record is signed by Samuel Bourne (1834–1912, English). Currently in the collection of the Cleveland Museum of Art, accession number 2024.5.15, open under CC0.
+The source station does not attach a description of the scene; from the title, we can know that the scene is the southern end of a mountain lake: the lake surface, coastline and surrounding mountains form the water landscape of the Himalayan plateau. Lake Hyree is a 19th-century transliteration of a place name, located on the high-altitude section of Bern's Himalayan itinerary; judging from the age, this is mostly an albumen print. Alpine lakes were representative of "unnamed geography" in the 1860s - photographs being the first accurate records.
+Himalayan photography from the 1860s treated bodies of water as mirrors of the landscape: lakes reflecting snow-capped mountains were a favorite composition for travel images. This photo can be used freely under a CC0 license.
+When looking at this photo, first look for the interface between the lake and the ridge: where the reflection is and how the shoreline curves; then look at the openness of the lake - in photos of mountain lakes, the ratio of sky to water often determines its expression.

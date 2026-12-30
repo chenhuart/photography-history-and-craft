@@ -82,13 +82,41 @@ note: '一张约 1900 年的纪实照片：俄亥俄州沃特维尔（Waterville
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Miami and Erie Canal, Waterville, Ohio》，作者或署名为Mensing, Charles F., 1880-1950，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Miami and Erie Canal, Waterville, Ohio by Mensing, Charles F., 1880-1950 (c. 1900) is a photographic print
-  work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Miami and Erie Canal, Waterville, Ohio (Mensing, Charles F., 1880-1950, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of the Miami and Erie Canal in Waterville, Ohio, circa 1900. Record attributed to Charles
+  F. Mensing (1880–1950), held by the Digital Public Library Alliance (DPLA), open via Wikimedia Commons, in the public domain.
+
+  The source station records give a background on the history of transportation: It took four days and five nights to transport
+  grain and goods from Waterville to Cincinnati via canal in the late nineteenth century; canal boats were pulled by mule
+  teams and mule drivers. This photo records exactly this mode of transportation: mules walking on the shore, the boat f'
+why_here_zh: 《Miami and Erie Canal, Waterville, Ohio》（Mensing, Charles F., 1880-19，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Miami and Erie Canal, Waterville, Ohio (Mensing, Charles F., 1880-1950, 1900) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Miami and Erie Canal, Waterville, Ohio，Mensing, Charles F., 1880-1950
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Miami and Erie Canal, Waterville, Ohio — Mensing, Charles F., 1880-1950'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Miami_and_Erie_Canal,_Waterville,_Ohio_(approximately_1900)_-_DPLA_-_e770049c940868734abaec86f6a8635b.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Miami and Erie Canal, Waterville, Ohio](https://photo20c.chenhua.net/photos/1900s/auto-32aa239e-9baec919.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the North America sequence, Miami and Erie Canal, Waterville, Oh
 
 ## English
 
-Miami and Erie Canal, Waterville, Ohio by Mensing, Charles F., 1880-1950 (c. 1900) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Miami and Erie Canal, Waterville, Ohio (Mensing, Charles F., 1880-1950, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of the Miami and Erie Canal in Waterville, Ohio, circa 1900. Record attributed to Charles F. Mensing (1880–1950), held by the Digital Public Library Alliance (DPLA), open via Wikimedia Commons, in the public domain.
+The source station records give a background on the history of transportation: It took four days and five nights to transport grain and goods from Waterville to Cincinnati via canal in the late nineteenth century; canal boats were pulled by mule teams and mule drivers. This photo records exactly this mode of transportation: mules walking on the shore, the boat following in the water, and the boatman controlling the direction on the bow or on the shore. The Miami-Erie Canal was the lifeline of Ohio in its early days. It was replaced by railroads and highways in the early 20th century. Canal photos have therefore become a visual archive of "pre-industrial transportation."
+Looking at this photo, first look for the connection between the mule team and the ship: harness, rope, distance - how a slow logistics works; then think about the width of the river and the size of the ship: the "freight" in the canal era was the waterway a few meters wide.

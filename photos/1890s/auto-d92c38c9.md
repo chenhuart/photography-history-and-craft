@@ -82,14 +82,42 @@ note: '一幅约 1890 年的 Photochrom 彩色印刷：「Resting Bedouins and t
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的彩色印刷文献《Resting Bedouins and the Grand Pyramid》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1890 by Library of Congress, Resting Bedouins and the Grand Pyramid belongs to the visual
-  tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为西亚·北非序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Resting Bedouins and the Grand Pyramid (Library of Congress, 1890)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A circa 1890 Photochrom print: "Resting Bedouins and the Grand Pyramid, Cairo, Egypt" - Bedouin resting and
+  the Grand Pyramid in Cairo. From the Color Print Collection of the Library of Congress, record signed Library of Congress,
+  open via Wikimedia Commons, public domain; the source record states that the original is a photochrom, color print.
+
+  The Photochrom process, which uses plate-engraving and color-by-color overprinting on black-and-white negatives, was the
+  mainstream for color landscape reproduction at the end of the 19th century; the combination of the Great Pyramid and the
+  Bedouins wa'
+why_here_zh: 《Resting Bedouins and the Grand Pyramid》（Library of Congress，1890）为西亚·北非序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Resting Bedouins and the Grand Pyramid (Library of Congress, 1890) adds a 彩色印刷 sample to the 西亚·北非 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Resting Bedouins and the Grand Pyramid，Library of Congress
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Resting Bedouins and the Grand Pyramid — Library of Congress'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Resting_Bedouins_and_the_Grand_Pyramid,_Cairo,_Egypt_LCCN2003653102.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 彩色印刷 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Resting Bedouins and the Grand Pyramid](https://photo19c.chenhua.net/photos/1890s/auto-d92c38c9-edc0df57.jpg)
@@ -102,6 +130,6 @@ Photochrom 工艺在黑白底片上分版刻版、逐色套印，是十九世纪
 
 ## English
 
-Created around 1890 by Library of Congress, Resting Bedouins and the Grand Pyramid belongs to the visual tradition of West Asia and North Africa and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the West Asia and North Africa sequence, Resting Bedouins and the Grand Pyramid (Library of Congress, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1890 Photochrom print: "Resting Bedouins and the Grand Pyramid, Cairo, Egypt" - Bedouin resting and the Grand Pyramid in Cairo. From the Color Print Collection of the Library of Congress, record signed Library of Congress, open via Wikimedia Commons, public domain; the source record states that the original is a photochrom, color print.
+The Photochrom process, which uses plate-engraving and color-by-color overprinting on black-and-white negatives, was the mainstream for color landscape reproduction at the end of the 19th century; the combination of the Great Pyramid and the Bedouins was the classic recipe for Egyptian images of that era - the monuments provided scale, the characters provided the exotic atmosphere, and this was what travelers bought. Cairo at the end of the 19th century was the first stop for European tourists arriving in Egypt via the Suez Canal. Pyramid tourism was already quite mature, and the tourism photography industry took shape accordingly.
+When looking at this print, first pay attention to the size relationship between the pyramids and the characters: the scale of the monuments is conveyed by this ratio in the picture; then look at the colors - the warm colors of the desert and the color gradation of the characters' clothing are the areas where the overprinting process cannot withstand closer inspection.

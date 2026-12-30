@@ -85,14 +85,42 @@ note: '一张 1870 年的东南亚纪实照片：曼谷玉佛寺（Wat Pra Keo�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Ban》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F (Rijksmuseum, c.
-  1870) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in
-  Ban (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'An 1870 documentary photo of Southeast Asia: Inside Wat Pra Keo (Temple of the Emerald Buddha) in Bangkok.
+  Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-AA), part of the album "50 Frames from Travels in Southeast
+  Asia", stamped G.R. Lambert Singapore, open under CC0.
+
+  The source record states: The front of the photo is stamped by G.R. Lambert in Singapore and belongs to a 50-frame Southeast
+  Asia travel album; the picture is of the interior of the Temple of the Emerald Buddha. The main hall of the Temple of the
+  Emerald Buddha is dedicated to the Emerald Buddha, and the interior'
+why_here_zh: 《Interieur van de Wat Pra Keo-tempel (Tempel van de》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boedd (Rijksmuseum, 1870) adds a 纪实照片 sample
+  to the 东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Interieur van de Wat Pra Keo-tempel (Tem，Rijksmuseum
+- 年代/地区：1870，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Interieur van de Wat Pra Keo-tempel (Tempel van de — Rijksmuseum'
+- 'Date/region: 1870 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Interieur_van_de_Wat_Pra_Keo-tempel_(Tempel_van_de_Smaragdgroene_Boeddha)_in_Bangkok,_RP-F-F01197-AA.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F-F01197-AA](https://photo19c.chenhua.net/photos/1870s/auto-feb3ee79-6ba3de07.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the Southeast Asia sequence, Interieur van de Wat Pra Keo-tempel
 
 ## English
 
-Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Bangkok, RP-F (Rijksmuseum, c. 1870) is a photographic print work from Southeast Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Southeast Asia sequence, Interieur van de Wat Pra Keo-tempel (Tempel van de Smaragdgroene Boeddha) in Ban (Rijksmuseum, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1870 documentary photo of Southeast Asia: Inside Wat Pra Keo (Temple of the Emerald Buddha) in Bangkok. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-AA), part of the album "50 Frames from Travels in Southeast Asia", stamped G.R. Lambert Singapore, open under CC0.
+The source record states: The front of the photo is stamped by G.R. Lambert in Singapore and belongs to a 50-frame Southeast Asia travel album; the picture is of the interior of the Temple of the Emerald Buddha. The main hall of the Temple of the Emerald Buddha is dedicated to the Emerald Buddha, and the interior space is composed of pillars, niches and murals. In the 1870s, most of the interior photos of the temple were taken by traveling photographers and published in albums. Such images are not only records of religious space, but also part of the "Oriental images" commodity in the Straits Settlements: the interior is more difficult to photograph and rarer than the exterior, so every interior photo is additional evidence.
+When looking at this photo, first look for the source of light: how the natural light in the temple illuminates the Buddha statues and pillars; then look at the level of murals and decorations - the value of photos of the interior of the temple lies in preserving the invisible parts of the outside.

@@ -85,13 +85,41 @@ note: '一张约 1900 年的黑白纪实照片：荷属东印度（今印度尼�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ》，作者或署名为Rijksmuseum，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Rijksmuseum, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ belongs to the
-  visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A black and white documentary photo from about 1900: the entrance to the Hotel des Indes in Batavia (now
+  Jakarta) in the Dutch East Indies (now Indonesia), No. RP-F-F01149-FZ, unknown author (source description "fotograaf: anoniem"),
+  from the collection of the National Library in Amsterdam, open to CC0. The source directory states: This photo belongs to
+  a travel album covering activities and attractions in Sumatra and Java, as well as trips to and from the Dutch East Indies.
+
+  The India Hotel in Batavia was one of the most important European-style hotels in the Dutch East Indies at the turn of t'
+why_here_zh: 《Ingang van Hotel des Indes in Batavia, RP-F-F01149》（Rijksmuseum，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) adds a 纪实照片 sample to the 东南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Ingang van Hotel des Indes in Batavia, R，Rijksmuseum
+- 年代/地区：1900，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Ingang van Hotel des Indes in Batavia, RP-F-F01149 — Rijksmuseum'
+- 'Date/region: 1900 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Ingang_van_Hotel_des_Indes_in_Batavia,_RP-F-F01149-FZ.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ](https://photo20c.chenhua.net/photos/1900s/auto-6769fa6c-0f4e2952.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the Southeast Asia sequence, Ingang van Hotel des Indes in Batav
 
 ## English
 
-Created around 1900 by Rijksmuseum, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, Ingang van Hotel des Indes in Batavia, RP-F-F01149-FZ (Rijksmuseum, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photo from about 1900: the entrance to the Hotel des Indes in Batavia (now Jakarta) in the Dutch East Indies (now Indonesia), No. RP-F-F01149-FZ, unknown author (source description "fotograaf: anoniem"), from the collection of the National Library in Amsterdam, open to CC0. The source directory states: This photo belongs to a travel album covering activities and attractions in Sumatra and Java, as well as trips to and from the Dutch East Indies.
+The India Hotel in Batavia was one of the most important European-style hotels in the Dutch East Indies at the turn of the century. It received merchants, officials and travelers traveling to and from Java; the hotel entrance was the first welcoming sight in the colonial city. The collection context of this travel album hints at its origin - the records of a Dutch traveler's trip to East India. Photo available under Wikimedia Commons, CC0 license.
+Looking at this photo, first look for the entrance porch and sign: the facade of a hotel in a colonial city is the entire statement about who it welcomes and how it welcomes it.

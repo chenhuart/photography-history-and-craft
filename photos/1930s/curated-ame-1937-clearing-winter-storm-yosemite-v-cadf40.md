@@ -139,6 +139,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ansel Adams
+  date_original: 1937, printed 1976/1977
+  source_year: 1937
+  license: Public domain
+  object_name: Clearing Winter Storm, Yosemite Valley
+  description: Clearing Winter Storm, Yosemite Valley . 10 1/2 x 13 1/4 in. (26.7 x 33.7 cm).
 ---
 
 ## 中文

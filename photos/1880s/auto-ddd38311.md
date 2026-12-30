@@ -97,14 +97,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P》，作者或署名为Feau,
   Théophile , 21–12–1895)，年代著录为1888-09-14。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1888 by Feau, Théophile , 21–12–1895), Construction de la tour Eiffel, 7ème arrondissement,
-  Paris. 14 septembre 1888, PH9114-12 belongs to the visual tradition of Europe and is rendered in photographic print. It
-  can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888-09-14，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P (Feau,
-  Théophile , 21–12–1895), 1888) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'Photographic image of the Eiffel Tower construction site in Paris'' 7th arrondissement, September 14, 1888,
+  documented by Théophile Féau (1839–1895); Source: Wikimedia Commons, CC0.
+
+  The source station records explain the carrier and inscription: album photo album (Album) album album (tirage sur papier
+  albuminé), the photo has a handwritten inscription "14 septembre 1888"; Fio was a Parisian photographer who left a series
+  of dated records for the Eiffel Tower in 1888, and this is one of them. In September 1888, the construction of the tower''s
+  superstructure and tower top platform was in progress'
+why_here_zh: 《Construction de la tour Eiffel, 7ème arrondissemen》（Feau, Théophile , 21–12–1895，1888-09-14）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septemb (Feau, Théophile , 21–12–1895), 1888-09-14)
+  adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Construction de la tour Eiffel, 7ème arr，Feau, Théophile , 21–12–1895)
+- 年代/地区：1888-09-14，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Construction de la tour Eiffel, 7ème arrondissemen — Feau, Théophile , 21–12–1895)'
+- 'Date/region: 1888-09-14 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Construction_de_la_tour_Eiffel%2C_7%C3%A8me_arrondissement%2C_Paris._14_septembre_1888%2C_PH9114-12.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-09-14, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-09-14，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://photo19c.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)
@@ -119,6 +147,7 @@ album 印相是 19 世纪档案照片的标准工艺，影调细腻、便于成�
 
 ## English
 
-Created around 1888 by Feau, Théophile , 21–12–1895), Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12 belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, P (Feau, Théophile , 21–12–1895), 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Photographic image of the Eiffel Tower construction site in Paris' 7th arrondissement, September 14, 1888, documented by Théophile Féau (1839–1895); Source: Wikimedia Commons, CC0.
+The source station records explain the carrier and inscription: album photo album (Album) album album (tirage sur papier albuminé), the photo has a handwritten inscription "14 septembre 1888"; Fio was a Parisian photographer who left a series of dated records for the Eiffel Tower in 1888, and this is one of them. In September 1888, the construction of the tower's superstructure and tower top platform was in progress, and it would be completed at the end of March 1889 with the World Exposition.
+Album printing was the standard process for archival photographs in the 19th century, providing fine tones and ease of use in albums.
+When looking at this photo, first look at the height of the tower and the state of construction on the top, and then look for details on the construction site - the date inscription indicates that it is a record filed in chronological order. The date inscription indicates that it is a chronologically archived record and is part of the Feo series. Albumen album prints have fine tones and are suitable for preservation in volumes. The date and carrier information together form the archival identity of this photograph.

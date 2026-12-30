@@ -81,13 +81,42 @@ note: '一张 1911 年的照片：马丘比丘的部分城址景象。记录署�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Partial view of Machu Picchu in 1911》，作者或署名为H. L. Tucker，年代著录为1911。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Partial view of Machu Picchu in 1911 (H. L. Tucker, c. 1911) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1911，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Partial view of Machu Picchu in 1911 (H. L. Tucker, 1911) serves as a
-  photographic print example of landscape imagery and a point of comparison with related works from the same region and across
-  regions.
+description_en: 'A 1911 photo showing part of Machu Picchu. Record signed H. L. Tucker, associated with the Bingham Expedition
+  Image Report, open via Wikimedia Commons, public domain; source site description: Comparison with the photos from the following
+  year shows the huge effort expended by the 1912 expedition in clearing the ruins.
+
+  When Bingham first visited Machu Picchu in 1911, most of the site was covered by forest and crops; these photos record the
+  original state before clearing - stone walls emerging from the vines, farmland intertwined with the ruins. As visual evidence
+  of the "discovery site", they f'
+why_here_zh: 《Partial view of Machu Picchu in 1911》（H. L. Tucker，1911）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Partial view of Machu Picchu in 1911 (H. L. Tucker, 1911) adds a 纪实照片 sample to the 中南美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Partial view of Machu Picchu in 1911，H. L. Tucker
+- 年代/地区：1911，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Partial view of Machu Picchu in 1911 — H. L. Tucker'
+- 'Date/region: 1911 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Partial_view_of_Machu_Picchu_in_1911.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1911, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1911，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Partial view of Machu Picchu in 1911](https://photo20c.chenhua.net/photos/1910s/auto-c4ab91d8-c3a27056.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the transregional contexts sequence, Partial view of Machu Picch
 
 ## English
 
-Partial view of Machu Picchu in 1911 (H. L. Tucker, c. 1911) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Partial view of Machu Picchu in 1911 (H. L. Tucker, 1911) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A 1911 photo showing part of Machu Picchu. Record signed H. L. Tucker, associated with the Bingham Expedition Image Report, open via Wikimedia Commons, public domain; source site description: Comparison with the photos from the following year shows the huge effort expended by the 1912 expedition in clearing the ruins.
+When Bingham first visited Machu Picchu in 1911, most of the site was covered by forest and crops; these photos record the original state before clearing - stone walls emerging from the vines, farmland intertwined with the ruins. As visual evidence of the "discovery site", they form a precious time comparison with the photos taken after the cleanup in 1912: without this set of photos, the significance of the "cleanup" would be impossible to measure.
+Source is Wikimedia Commons, public domain. When looking at this photo, first look for the boundaries buried by vegetation: which stone walls have been exposed and which are still buried in the soil slopes - Machu Picchu in 1911 was not the ruins seen by today's tourists, and the photo records this misunderstood intermediate state; compare it with the 1912 photo, and you will have a new understanding of the word "discovery".

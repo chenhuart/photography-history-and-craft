@@ -68,12 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 5ec6b1a36ef9f228507c9888f405de7b5bab620eccfa74e9ce3aa25668f2f526
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《CF 转 SD 适配器》，作者或署名为Afrank99，年代著录为2009-05-04 16:02。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2009 and attributed to Afrank99, CompactFlash SecureDigital Adapter.jpg uses photographic print
-  to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2009-05-04 16:02，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of the CompactFlash to SD adapter taken by Afrank99 on May 4, 2009: Record source Wikimedia Commons,
+  licensed under CC BY-SA 3.0. The screen shows a CF card to SD card adapter - the replacement period of the bayonet specifications.
+  The adapter is the bridge during the transition period: the old body uses CF card, and the new device uses SD card. The
+  adapter makes the two specifications compatible with each other. The unification of the physical interface is always slower
+  than the replacement of the device. The adapter is the bridge during the period when it is slow. The memory card is'
+why_here_zh: 《CF 转 SD 适配器》（Afrank99，2009-05-04 16:02）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009-05-04 16:02) adds a 彩色照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：CF 转 SD 适配器，Afrank99
+- 年代/地区：2009-05-04 16:02，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: CompactFlash SecureDigital Adapter.jpg — Afrank99'
+- 'Date/region: 2009-05-04 16:02 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:CompactFlash_SecureDigital_Adapter.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-05-04 16:02, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +111,5 @@ why_here_en: In the transregional contexts sequence, CompactFlash SecureDigital 
 
 ## English
 
-Dated around 2009 and attributed to Afrank99, CompactFlash SecureDigital Adapter.jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, CompactFlash SecureDigital Adapter.jpg (Afrank99, 2009) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the CompactFlash to SD adapter taken by Afrank99 on May 4, 2009: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows a CF card to SD card adapter - the replacement period of the bayonet specifications. The adapter is the bridge during the transition period: the old body uses CF card, and the new device uses SD card. The adapter makes the two specifications compatible with each other. The unification of the physical interface is always slower than the replacement of the device. The adapter is the bridge during the period when it is slow. The memory card is a consumable part and a bottleneck: the speed determines the upper limit of continuous shooting and video, and the capacity determines how many frames are taken out; from 8MB CF card to CFexpress, the adapter is a transitional bridge during the bayonet specification replacement period - but don't take the adapter as the norm, it has one more failure point; if it can be plugged in directly, don't transfer it.
+In this photo, we first think about the history of bayonet replacement: CF to SD and then to CFexpress - each generation of adapters is the price of transition; then look at the contacts of the adapter - one more set of contacts means one more failure point. The experience of the adapter era is: plug it in if it can be plugged in, and transfer is only used for emergencies - with every additional transfer link, data security becomes more uncertain.

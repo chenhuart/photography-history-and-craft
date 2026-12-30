@@ -82,14 +82,42 @@ note: '一张约 1900 年的纪实照片：俄亥俄州托莱多（Toledo）的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Toledo And Ohio Central Railroad Docks》，作者或署名为File URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by File URL IIIF manifest Catalog record, Toledo And Ohio Central Railroad Docks belongs
-  to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Toledo And Ohio Central Railroad Docks (File URL IIIF manifest Catalog record,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo circa 1900: Railroad workers pose on and off Brown-Hoist machinery at the Toledo And
+  Ohio Central Railroad dock in Toledo, Ohio. Record from the Digital Public Library Alliance (DPLA) catalog archive, open
+  via Wikimedia Commons, and in the public domain.
+
+  The source station description explains the location and facilities: the dock is located on the east bank of the Maumee
+  River, opposite the mouth of Swan Creek; the Brown-Hoist Machine is a lifting and loading machinery used to move goods from
+  ships to railroad freight cars. Toledo at the turn of the century was a hub for r'
+why_here_zh: 《Toledo And Ohio Central Railroad Docks》（File URL IIIF manifest Catal，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Toledo And Ohio Central Railroad Docks (File URL IIIF manifest Catalog reco, 1900) adds a 纪实照片 sample to the
+  北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Toledo And Ohio Central Railroad Docks，File URL IIIF manifest Catalog
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Toledo And Ohio Central Railroad Docks — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Toledo_And_Ohio_Central_Railroad_Docks,_Toledo,_Ohio_(approximately_1900)_-_DPLA_-_04bc4e3bbe28286d34bfb2832842ce2d.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Toledo And Ohio Central Railroad Docks](https://photo20c.chenhua.net/photos/1900s/auto-2fbc7a37-3310ed14.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the North America sequence, Toledo And Ohio Central Railroad Doc
 
 ## English
 
-Created around 1900 by File URL IIIF manifest Catalog record, Toledo And Ohio Central Railroad Docks belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Toledo And Ohio Central Railroad Docks (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: Railroad workers pose on and off Brown-Hoist machinery at the Toledo And Ohio Central Railroad dock in Toledo, Ohio. Record from the Digital Public Library Alliance (DPLA) catalog archive, open via Wikimedia Commons, and in the public domain.
+The source station description explains the location and facilities: the dock is located on the east bank of the Maumee River, opposite the mouth of Swan Creek; the Brown-Hoist Machine is a lifting and loading machinery used to move goods from ships to railroad freight cars. Toledo at the turn of the century was a hub for railroad and water transportation on the Great Lakes: lake freighters and overland trains exchanged hands here, and the stevedores at the docks were an important group in the city's labor history. The value of this group photo lies in the fact that "workers are the protagonists": not the scenery, but the crowd at the labor site.
+When looking at this photo, first look for the structure of the machinery: the layout of the boom, chain, and track; then look at the positions and postures of the workers—the teams and types of work behind the photo are the list of the most basic level of the railway economy.

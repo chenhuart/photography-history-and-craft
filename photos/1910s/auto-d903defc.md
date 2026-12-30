@@ -79,12 +79,42 @@ note: '一张 1912 年 4 月 10 日的纪实照片：南安普敦的泰坦尼克
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《RMS Titanic in Southampton》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1912 and attributed to the attributed maker, RMS Titanic in Southampton uses photographic print
-  to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, RMS Titanic in Southampton (the attributed maker, 1912) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 10 April 1912: Titanic at Southampton. The record is not attributed to the author,
+  and is recorded from the image archive of the Dutch cruise history website Liners.dk. It is open to the public domain through
+  Wikimedia Commons.
+
+  The Titanic left Southampton on its maiden voyage on April 10, 1912; the ship was famous in the history of shipping for
+  its "unsinkable" propaganda, and its sinking became a watershed in modern maritime safety reforms. This batch of port photos
+  has been compiled and collected by the cruise history website, making the ship images enter a special'
+why_here_zh: 《RMS Titanic in Southampton》（作者不详（源站未著录），1912）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: RMS Titanic in Southampton (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：RMS Titanic in Southampton，作者不详（源站未著录）
+- 年代/地区：1912，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: RMS Titanic in Southampton — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:RMS_Titanic_in_Southampton.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![RMS Titanic in Southampton](https://photo20c.chenhua.net/photos/1910s/auto-d903defc-9c9d558b.png)
@@ -97,6 +127,6 @@ why_here_en: In the Europe sequence, RMS Titanic in Southampton (the attributed 
 
 ## English
 
-Dated around 1912 and attributed to the attributed maker, RMS Titanic in Southampton uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, RMS Titanic in Southampton (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 10 April 1912: Titanic at Southampton. The record is not attributed to the author, and is recorded from the image archive of the Dutch cruise history website Liners.dk. It is open to the public domain through Wikimedia Commons.
+The Titanic left Southampton on its maiden voyage on April 10, 1912; the ship was famous in the history of shipping for its "unsinkable" propaganda, and its sinking became a watershed in modern maritime safety reforms. This batch of port photos has been compiled and collected by the cruise history website, making the ship images enter a special technical history archive sequence - cruise history researchers regard each famous ship as a technical specimen.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the proportions of the hull lines and funnels: Titanic's tripod masts and four funnels are the symbol of White Star's top cruise ships - every structure in the photo is a confident reflection of the ship engineering of that era; pay attention to the waterline of the hull, which is a technical detail that is invisible to passengers and crew.

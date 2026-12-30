@@ -41,7 +41,7 @@ note: '这是 1994 年 10 月 21 日「所羅門·古根漢美術館」主题的
 
 
   看这幅图先找舞者的衣色：绿与黄两种并置的颜色如何划分画面，德加用颜色代替动作——这就是舞者系列最迷人的地方。'
-record_class: artwork_reproduction
+record_class: photograph
 record_class_confidence: high
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 所羅門·古根漢美術館
@@ -49,12 +49,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: e430a0874a5e27182e0cdab4db2a5c86340300829047eed746fff480398b178e
 description_zh: 本页是一件收录于世界图像序列的摄影文献《所羅門·古根漢美術館 · 影像 1》，作者或署名为Edgar Degas，年代著录为1994-10-21。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, c. 1994) is a photography work from the world, placed within regional visual
-  tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of
-  materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-10-21，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, 1994) serves as a photography example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another
+  historical clue from the same day.
+
+  This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is
+  not of the museum building or its interior: judging from the file name, it is of Edgar Degas'' 1903 work "Dancers in Green
+  and Yellow" - a set of images of paintings featuring dancers. Attribution of record to Edgar Degas, source Wikimedia Commons,
+  public domain.
+
+  Degas was the painter most devoted to dancers in the Impressionist cir'
+why_here_zh: 《所羅門·古根漢美術館 · 影像 1》（Edgar Degas，1994-10-21）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, 1994-10-21) adds a 摄影 sample to the 世界 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：所羅門·古根漢美術館 · 影像 1，Edgar Degas
+- 年代/地区：1994-10-21，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 所羅門·古根漢美術館 · 影像 1 — Edgar Degas'
+- 'Date/region: 1994-10-21 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Dancers_in_Green_and_Yellow_by_Edgar_Degas,_c._1903.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -73,6 +103,11 @@ why_here_en: In the the world sequence, 所羅門·古根漢美術館 · 影像 
 
 ## English
 
-所羅門·古根漢美術館 · 影像 1 (Edgar Degas, c. 1994) is a photography work from the world, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
+Historical images related to the Solomon R. Guggenheim Museum. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is not of the museum building or its interior: judging from the file name, it is of Edgar Degas' 1903 work "Dancers in Green and Yellow" - a set of images of paintings featuring dancers. Attribution of record to Edgar Degas, source Wikimedia Commons, public domain.
+Degas was the painter most devoted to dancers in the Impressionist circle: the dance floor, rehearsal corner, and stage wings were the scenes he repeatedly described. Pastels and sketches made the movements stop at the moment they were about to move. Judging from the file name, this painting "Dancers in Green and Yellow" comes from his dancer series in his later years - at the turn of the century. The relationship between images and themes is at the "collection" level: the Solomon R. Guggenheim Museum is an institution known for its collection of Impressionist and modern art, and Degas' works belong to the same collection vein. The theme anchor of 1994-10-21 records the relevant events of the museum that day, while the images record works from earlier years, and are presented as related images to the theme of the museum.
+When looking at this picture, first look for the color of the dancer's clothes: how the two juxtaposed colors of green and yellow divide the picture, Degas uses color instead of movement - this is the most charming part of the dancer series.
+This is a historical image related to the theme of "Solomon Guggenheim Museum" on October 21, 1994. The image itself is not a museum building or a scene inside the museum, but a painting: from the file name, it is inferred that it is Edgar Degas's 1903 "Dancers in Green and Yellow" (Dancers in Green and Yellow) - a group of paintings with dancers as the theme. Attribution of record to Edgar Degas, source Wikimedia Commons, public domain.
 
-In the the world sequence, 所羅門·古根漢美術館 · 影像 1 (Edgar Degas, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Degas was the most devoted painter of dancers in the Impressionist circle: the dance floor, rehearsal corner, and stage wings were scenes he repeatedly painted, with pastels and sketches stopping the action at a moment of immobility; this work, circa 1903, comes from his dancers series in his later years, at the turn of the century. The relationship between images and themes is at the "collection" level: the Solomon R. Guggenheim Museum is an institution known for its collection of Impressionist and modern art, and Degas' works belong to the same collection vein. The theme anchor of 1994-10-21 records the relevant events of the museum that day, while the images record works from earlier years, and are presented as related images to the theme of the museum.
+When looking at this picture, first look for the color of the dancer's clothes: how the two juxtaposed colors of green and yellow divide the picture, Degas uses color instead of movement - this is the most charming part of the dancer series.

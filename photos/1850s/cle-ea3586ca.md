@@ -76,13 +76,42 @@ note: '一张约 1855 年的照片：题名「比利牛斯山温泉峡谷」（G
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Gorge at Eaux Chaudes, Pyrenees》，作者或署名为Jean-Jacques Heilmann，年代著录为c. 1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Gorge at Eaux Chaudes, Pyrenees by Jean-Jacques Heilmann (c. 1855) is a photographic print work in the regional
-  visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, 1855) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo from about 1855: titled "Gorge at Eaux Chaudes, Pyrenees", the subject of the picture is the canyon
+  landscape of the French Pyrenees. Attribution to Jean-Jacques Heilmann (1822–1859), French photographer, Cleveland Museum
+  of Art, no. 1995.27, open CC0.
+
+  The gorges around the town of Eaux-Chaudes were part of the health tourism circuit in the mid-19th century, and mountain
+  roads and bridges were built in response to the increase in tourists. The Pyrenees have been included in the "landscape"
+  shelf since the early days of photography: mountains and valleys represent the "sublime" and are'
+why_here_zh: 《Gorge at Eaux Chaudes, Pyrenees》（Jean-Jacques Heilmann，c. 1855）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, c. 1855) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Gorge at Eaux Chaudes, Pyrenees，Jean-Jacques Heilmann
+- 年代/地区：c. 1855，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Gorge at Eaux Chaudes, Pyrenees — Jean-Jacques Heilmann'
+- 'Date/region: c. 1855 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1995.27
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1855, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Gorge at Eaux Chaudes, Pyrenees](https://photo19c.chenhua.net/photos/1850s/cle-ea3586ca-b1f27d22.jpg)
@@ -95,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Gorge at Eaux Chaudes, Pyre
 
 ## English
 
-Gorge at Eaux Chaudes, Pyrenees by Jean-Jacques Heilmann (c. 1855) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Gorge at Eaux Chaudes, Pyrenees (Jean-Jacques Heilmann, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about 1855: titled "Gorge at Eaux Chaudes, Pyrenees", the subject of the picture is the canyon landscape of the French Pyrenees. Attribution to Jean-Jacques Heilmann (1822–1859), French photographer, Cleveland Museum of Art, no. 1995.27, open CC0.
+The gorges around the town of Eaux-Chaudes were part of the health tourism circuit in the mid-19th century, and mountain roads and bridges were built in response to the increase in tourists. The Pyrenees have been included in the "landscape" shelf since the early days of photography: mountains and valleys represent the "sublime" and are a continuation of the Romantic visual tradition. Heilmann lived a short life (he was only thirty-seven years old) and most of his works related to his travels in southern France in the 1850s. In the wet plate era, outdoor exposures were measured in seconds, and the processing of canyon water was particularly technical. There are not many surviving works by Heilmann, which makes this mountain scene even more rare.
+When looking at this photo, first look for the depth of the canyon and the direction of light: where is the junction of light and dark on the rock wall - the point of mountain photography is always how light cuts through space; this record of the canyon also reminds us that the Pyrenees' healing route had been systematically traveled by the lens in the 1850s.

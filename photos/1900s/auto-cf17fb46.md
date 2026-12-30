@@ -81,14 +81,42 @@ note: '一张 1900 至 1950 年间的纪实照片：停泊在科罗拉多河 Nee
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Flat boat moored in Needles Canyon, on》，作者或署名为George Wharton James , 1858—1923，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, c. 1900) is a photographic print
-  work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, 1900)
-  serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from 1900 to 1950 of a flatboat moored in Needles Canyon on the Colorado River. Attribution
+  of record to George Wharton James (1858–1923), from Wikimedia Commons, Public Domain, number CHS-3443.
+
+  The source website describes the scene: a small flat-bottomed boat filled with camping equipment parked on the Colorado
+  River downstream of the town of Needles, California, on one of the few sandy beaches between rocky outcrops. James is a
+  Southwest writer, photographer, and naturalist whose books and images document the early history of tourism in the Colorado
+  River Corridor. When'
+why_here_zh: 《Flat boat moored in Needles Canyon, on》（George Wharton James , 1858—，1900）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, 1900) adds a 纪实照片 sample to the 北美
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Flat boat moored in Needles Canyon, on，George Wharton James , 1858—19
+- 年代/地区：1900，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Flat boat moored in Needles Canyon, on — George Wharton James , 1858—1923'
+- 'Date/region: 1900 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Flat_boat_moored_in_Needles_Canyon,_on_the_Colorado_River,_1900-1950_(CHS-3443).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Flat boat moored in Needles Canyon, on](https://photo20c.chenhua.net/photos/1900s/auto-cf17fb46-71f0e8ab.jpg)
@@ -99,6 +127,5 @@ why_here_en: In the North America sequence, Flat boat moored in Needles Canyon, 
 
 ## English
 
-Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, c. 1900) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Flat boat moored in Needles Canyon, on (George Wharton James , 1858—1923, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900 to 1950 of a flatboat moored in Needles Canyon on the Colorado River. Attribution of record to George Wharton James (1858–1923), from Wikimedia Commons, Public Domain, number CHS-3443.
+The source website describes the scene: a small flat-bottomed boat filled with camping equipment parked on the Colorado River downstream of the town of Needles, California, on one of the few sandy beaches between rocky outcrops. James is a Southwest writer, photographer, and naturalist whose books and images document the early history of tourism in the Colorado River Corridor. When looking at this photo, first pay attention to the relationship between the boat and the canyon wall, and then look for the details of the camping equipment - flat-bottomed boats and beaches are the earliest tourist infrastructure on this river. James has multiple identities: writer, photographer, naturalist and travel lecturer. His images are often published in conjunction with his books. The combination of flatboats and beaches documents the early tourism infrastructure of the Colorado River Corridor—how the history of tourism on a river began. Flat-bottomed boats were the infrastructure of early tourism on the Colorado River: they had shallow drafts, heavy loads, and were suitable for navigating rapids and shoals. The camping equipment in this photo illustrates that the boat was both transportation and living space - this is how the history of tourism on a river began.

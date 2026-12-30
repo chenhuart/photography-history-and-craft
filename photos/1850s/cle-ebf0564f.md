@@ -79,14 +79,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madu》，作者或署名为Captain
   Linnaeus Tripe，年代著录为1858。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1858 by Captain Linnaeus Tripe, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara
-  Temple, Madurai belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can
-  be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check
-  the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1858，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple,
-  Madu (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'An 1858 photograph titled "Pudhu Mandapa of Tirumal Nayak, Minakshi Sundareshvara Temple, Madurai" shows
+  the "new hall" of the temple built by Tirumalai Nayak (r. 1623–1659). Record signed Captain Linnaeus Tripe (1822–1902),
+  now in the collection of the Cleveland Museum of Art, no. 2020.211, open to CC0.
+
+  The Meenakshi Sundeshwara Temple is the city center of Madurai and has been expanded throughout the ages. Tirumal Nayak
+  was the monarch of the Nayak dynasty of Madurai in the 17th century, and the temple he expanded was the "New Temple". Tripe''s
+  records of Indian architecture are based on the'
+why_here_zh: 《Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minak》（Captain Linnaeus Tripe，1858）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te (Captain Linnaeus Tripe, 1858) adds a
+  纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pudhu Mandapa of Tirumal Nayak (r. 1623–，Captain Linnaeus Tripe
+- 年代/地区：1858，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minak — Captain Linnaeus Tripe'
+- 'Date/region: 1858 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2020.211
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1858, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1858，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Te](https://photo19c.chenhua.net/photos/1850s/cle-ebf0564f-07cf2709.jpg)
@@ -99,6 +127,6 @@ why_here_en: In the transregional contexts sequence, Pudhu Mandapa of Tirumal Na
 
 ## English
 
-Created around 1858 by Captain Linnaeus Tripe, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madurai belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Pudhu Mandapa of Tirumal Nayak (r. 1623–59), Minakshi Sundareshvara Temple, Madu (Captain Linnaeus Tripe, 1858) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1858 photograph titled "Pudhu Mandapa of Tirumal Nayak, Minakshi Sundareshvara Temple, Madurai" shows the "new hall" of the temple built by Tirumalai Nayak (r. 1623–1659). Record signed Captain Linnaeus Tripe (1822–1902), now in the collection of the Cleveland Museum of Art, no. 2020.211, open to CC0.
+The Meenakshi Sundeshwara Temple is the city center of Madurai and has been expanded throughout the ages. Tirumal Nayak was the monarch of the Nayak dynasty of Madurai in the 17th century, and the temple he expanded was the "New Temple". Tripe's records of Indian architecture are based on the standard of "one temple, many frames", and the titles are accurate to the builder and the name of the temple - this is a typical example of knowledge production in the colonial era: buildings are registered frame by frame, and names are checked one by one. The mandapa is a pillared hall in a temple, used for gatherings and ceremonies. The capitals and beams often have the highest density of carvings; the title accurately identifies the builder, which is the style of the Tripe iconography.
+Looking at this photo, first count the spacing of the columns and the carvings on the tops of the columns: the highlight of Padu Mandapa is the "rhythm of the column hall" - Tripe's surveying composition makes the details of the carvings countable and readable.

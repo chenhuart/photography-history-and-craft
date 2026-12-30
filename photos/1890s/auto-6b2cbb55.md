@@ -84,13 +84,42 @@ note: '一张约 1890 至 1900 年的照片：南加州一间酒馆（saloon）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Men in a tavern in Southern California》，作者或署名为Pierce, C.C. , 1861-1946，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Men in a tavern in Southern California by Pierce, C.C. , 1861-1946 (c. 1890) is a photographic print work
-  in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main
-  subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Men in a tavern in Southern California (Pierce, C.C. , 1861-1946, 1890) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph of a group of men in a Southern California saloon, circa 1890-1900. Attribution of record to
+  Pierce, C.C., 1861–1946, California Historical Society, No. CHS-802, Public Domain via Wikimedia Commons. The source website
+  description describes: There are at least sixteen men in the pub, some standing at the bar and some sitting at two tables;
+  the bartender wearing a vest stands behind the bar and raises his glass to greet the camera.
+
+  California taverns at the end of the 19th century were the hub of small town life: immigrants, miners, railroad workers
+  and farmers exchanged news at the'
+why_here_zh: 《Men in a tavern in Southern California》（Pierce, C.C. , 1861-1946，1890）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Men in a tavern in Southern California (Pierce, C.C. , 1861-1946, 1890) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Men in a tavern in Southern California，Pierce, C.C. , 1861-1946
+- 年代/地区：1890，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Men in a tavern in Southern California — Pierce, C.C. , 1861-1946'
+- 'Date/region: 1890 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Men_in_a_tavern_in_Southern_California,_ca.1890-1900_(CHS-802).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Men in a tavern in Southern California](https://photo19c.chenhua.net/photos/1890s/auto-6b2cbb55-e6b25dbc.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the North America sequence, Men in a tavern in Southern Californ
 
 ## English
 
-Men in a tavern in Southern California by Pierce, C.C. , 1861-1946 (c. 1890) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Men in a tavern in Southern California (Pierce, C.C. , 1861-1946, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a group of men in a Southern California saloon, circa 1890-1900. Attribution of record to Pierce, C.C., 1861–1946, California Historical Society, No. CHS-802, Public Domain via Wikimedia Commons. The source website description describes: There are at least sixteen men in the pub, some standing at the bar and some sitting at two tables; the bartender wearing a vest stands behind the bar and raises his glass to greet the camera.
+California taverns at the end of the 19th century were the hub of small town life: immigrants, miners, railroad workers and farmers exchanged news at the bar, whiskey and beer were daily drinks, and pianos and card tables were entertainment. In the photo, the bartender raises his glass to greet the camera, indicating that the photographer interacted with the subject - this is not a candid shot, but more like a permitted record; Pierce's signature suggests that it came from a professional photography or investigative project. Such interior photos were not common in the 1890s (the bar was dark and exposure was difficult), so this frame is an example of the "dark technique".
+When looking at this photo, first look at the level of the bar: wine bottles, cups and mirrors form the standard setting of a pub; then look at the posture of the bartender - raising a glass to the camera is a rare direct interaction in photos of the 1890s; and lastly, look at the clothes of the people at the table: vests, ties and hats, which are clues to their professional status.

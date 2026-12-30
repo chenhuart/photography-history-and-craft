@@ -81,12 +81,42 @@ note: '一张 1888 年 12 月 26 日拍摄的摄影影像：埃菲尔铁塔，�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Eiffel Tower 1888-12-26》，作者或署名为Théophile Féau，年代著录为1888-12-26。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Eiffel Tower 1888-12-26 (Théophile Féau, c. 1888) is a photographic print work from Europe, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1888-12-26，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 1888) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Photographic image of the Eiffel Tower, December 26, 1888, documented by Théophile Féau, Paris; Source Wikimedia
+  Commons, public domain.
+
+  The record of the source station is very simple - only the title and date. The confirmable information comes from the photographer
+  and the year: Fio was a professional photographer in Paris. In 1888, he left a series of dated records for the Eiffel Tower,
+  and this is one of them. In December 1888, the superstructure of the tower was completed, and antennas and facilities were
+  about to be installed on the top of the tower. It would be officially completed at t'
+why_here_zh: 《Eiffel Tower 1888-12-26》（Théophile Féau，1888-12-26）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Eiffel Tower 1888-12-26 (Théophile Féau, 1888-12-26) adds a 纪实照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- sky-sea-mountain-sublime
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Eiffel Tower 1888-12-26，Théophile Féau
+- 年代/地区：1888-12-26，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Eiffel Tower 1888-12-26 — Théophile Féau'
+- 'Date/region: 1888-12-26 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Eiffel_Tower_1888-12-26.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1888-12-26, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-12-26，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Eiffel Tower 1888-12-26](https://photo19c.chenhua.net/photos/1880s/auto-c31b8c07-08adbafb.jpg)
@@ -101,6 +131,7 @@ why_here_en: In the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 
 
 ## English
 
-Eiffel Tower 1888-12-26 (Théophile Féau, c. 1888) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Eiffel Tower 1888-12-26 (Théophile Féau, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Photographic image of the Eiffel Tower, December 26, 1888, documented by Théophile Féau, Paris; Source Wikimedia Commons, public domain.
+The record of the source station is very simple - only the title and date. The confirmable information comes from the photographer and the year: Fio was a professional photographer in Paris. In 1888, he left a series of dated records for the Eiffel Tower, and this is one of them. In December 1888, the superstructure of the tower was completed, and antennas and facilities were about to be installed on the top of the tower. It would be officially completed at the end of March 1889 with the World Exposition. Feo's year-end records happened to cover the final stage of the project, and the "last weeks" of the tower were also left in the archives.
+The value of a series of dated photos lies in the time sequence: the same camera can be compared day by day, and the progress can be seen at a glance.
+When looking at this photo, first look at the structure on the top of the tower and traces of hoisting, and then look at the state of the construction site in a festive atmosphere - in the photo at the end of the year, construction and festivals may be in the same frame. At the end of the year, the Iron Tower has entered the "countdown to completion", so the photo has a milestone character.

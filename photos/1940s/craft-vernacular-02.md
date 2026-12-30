@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c0365ae53cb490aad60a320411159381c61153743bfada78d40f751470d3f7e4
 description_zh: 本页是一件收录于欧洲图像序列的明信片文献《1947 年赫尔辛堡明信片》，作者或署名为Unknown author Unknown author，年代著录为before July 1947 date QS:P,+1947-07-00T0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1947 by Unknown author Unknown author, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg
-  belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image
-  within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为欧洲序列补充一件明信片样本，年代著录为before July 1947 date QS:P,+1947-07-00T0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (Unknown author Unknown author,
-  1947) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph of a postcard from Helsingborg, Sweden, dated July 1947: Street view of the Terrassen and Kärnan
+  towers, credited to unknown author, Wikimedia Commons, public domain. The picture shows the seaside landscape of Helsingborg
+  - Kärnan is the medieval tower, and Terrassen is the bathing beach and leisure area. The front of the postcard is printed
+  with the city scenery, and the back is left for the sender to write. The postcard is the most typical civilian image carrier
+  in the early 20th century: a printed landscape plus a few lines of handwritten words, sent from a small town to a big'
+why_here_zh: 《1947 年赫尔辛堡明信片》（Unknown author Unknown autho，before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19）为欧洲序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (Unknown author Unknown author, before July 1947 date
+  QS:P,+1947-07-00T00:00:00Z/7,P1326,+19) adds a 明信片 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1947 年赫尔辛堡明信片，Unknown author Unknown author
+- 年代/地区：before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19，欧洲
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1947-07-24a vykort Helsingborg Terrassen och Kärna — Unknown author Unknown author'
+- 'Date/region: before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19 — 欧洲'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19, for
+  comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -90,6 +116,5 @@ why_here_en: In the Europe sequence, 1947-07-24a vykort Helsingborg Terrassen oc
 
 ## English
 
-Created around 1947 by Unknown author Unknown author, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, 1947-07-24a vykort Helsingborg Terrassen och Kärnan.jpg (Unknown author Unknown author, 1947) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a postcard from Helsingborg, Sweden, dated July 1947: Street view of the Terrassen and Kärnan towers, credited to unknown author, Wikimedia Commons, public domain. The picture shows the seaside landscape of Helsingborg - Kärnan is the medieval tower, and Terrassen is the bathing beach and leisure area. The front of the postcard is printed with the city scenery, and the back is left for the sender to write. The postcard is the most typical civilian image carrier in the early 20th century: a printed landscape plus a few lines of handwritten words, sent from a small town to a big city, with half pictures and half letters, which is the earliest "mass image communication". Vernacular photography is a record of non-artistic intentions - the redwood tree next to the service station, the beach in the postcard: these photos are not signed by the author and have no intention of being exhibited, but they are the most honest evidence of the daily life of the times; the scenery on the postcard is mass-produced "folk photography".
+In this postcard, we first look at the face: the handwriting of the sender and recipient - the postmark and handwriting are the body temperature of the postcard as "communication"; then we look at the street scene - how the image of the city is printed in batches.

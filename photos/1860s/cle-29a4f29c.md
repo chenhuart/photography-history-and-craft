@@ -79,14 +79,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri P》，作者或署名为Samuel
   Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,45 (Samuel Bourne,
-  c. 1863) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on
-  the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the
-  Jumnootri P (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photograph from 1863–70: Upper Himalayas: Bandepur and Jumunotri, 20,458 feet. Recorded as Samuel Bourne
+  (1834–1912), Cleveland Museum of Art (No. 2024.5.24), open CC0. There is no description attached to the source site, and
+  the picture is based on the title.
+
+  Born was one of the first photographers to move a camera to high-altitude mountains in the 19th century: he and Hill took
+  photos of their Himalayan journeys (1863–70) over mountain passes and mapping peak lines, and these photos also served as
+  geographical records. The title directly gives the altitude (20,458 feet, approximately 6236'
+why_here_zh: 《The Upper Himmalayahs. View of the Mountain of Bun》（Samuel Bourne，1863–70）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J (Samuel Bourne, 1863–70) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Upper Himmalayahs. View of the Mount，Samuel Bourne
+- 年代/地区：1863–70，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: The Upper Himmalayahs. View of the Mountain of Bun — Samuel Bourne'
+- 'Date/region: 1863–70 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.24
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J](https://photo19c.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg)
@@ -100,6 +128,7 @@ why_here_en: In the transregional contexts sequence, The Upper Himmalayahs. View
 
 ## English
 
-The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri Peak, 20,45 (Samuel Bourne, c. 1863) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the Jumnootri P (Samuel Bourne, 1863) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1863–70: Upper Himalayas: Bandepur and Jumunotri, 20,458 feet. Recorded as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.24), open CC0. There is no description attached to the source site, and the picture is based on the title.
+Born was one of the first photographers to move a camera to high-altitude mountains in the 19th century: he and Hill took photos of their Himalayan journeys (1863–70) over mountain passes and mapping peak lines, and these photos also served as geographical records. The title directly gives the altitude (20,458 feet, approximately 6236 meters) - in the history of photography, the recording method of "elevation + peak name" shows that the image has been included in the scientific geography system. Jumunotri Peak belongs to the glacier area of ​​the upper reaches of the Ganges River and is a dual landmark for pilgrimage and surveying.
+When looking at this photo, first look for the level of the peak line: the overlapping of the foreground ridge and the distant ice slope is the composition convention of the Born Mountain landscape; the numbers (elevation) and the picture confirm each other, and the image becomes a product of measurement.
+Supplement: The picture shows Bandepur Peak and Jumunotri Peak, with snow-capped mountains forming the main body. When viewing, first look for the relative position of the two peaks, and then look at the direction of the mountain.

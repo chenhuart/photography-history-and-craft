@@ -84,14 +84,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)》，作者或署名为Pierce,
   C.C. , 1861-1946，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, c.
-  1900) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of
-  selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce,
-  C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900 of eleven Hopi children playing on the roof of an adobe house. Attribution
+  of record to C.C. Pierce (1861–1946), from Wikimedia Commons, Public Domain, number CHS-3929.
+
+  The source recorded the scene: Eleven children were playing on the roof of an adobe house. There were ten windows visible
+  in the house, and a person was sitting on the largest window sill, with his back to the outside. Adobe buildings are the
+  living form of indigenous communities in the southwest, and the roof is an extended space for daily activities. When looking
+  at this photo, first pay attenti'
+why_here_zh: 《Hopi Indian children playing on top of an adobe dw》（Pierce, C.C. , 1861-1946，1900）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS (Pierce, C.C. , 1861-1946, 1900) adds
+  a 纪实照片 sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Hopi Indian children playing on top of a，Pierce, C.C. , 1861-1946
+- 年代/地区：1900，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Hopi Indian children playing on top of an adobe dw — Pierce, C.C. , 1861-1946'
+- 'Date/region: 1900 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Hopi_Indian_children_playing_on_top_of_an_adobe_dwelling,_ca.1900_(CHS-3929).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929)](https://photo20c.chenhua.net/photos/1900s/auto-c62af701-7c069f2e.jpg)
@@ -102,6 +130,5 @@ why_here_en: In the South Asia sequence, Hopi Indian children playing on top of 
 
 ## English
 
-Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, c. 1900) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Hopi Indian children playing on top of an adobe dwelling, ca.1900 (CHS-3929) (Pierce, C.C. , 1861-1946, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900 of eleven Hopi children playing on the roof of an adobe house. Attribution of record to C.C. Pierce (1861–1946), from Wikimedia Commons, Public Domain, number CHS-3929.
+The source recorded the scene: Eleven children were playing on the roof of an adobe house. There were ten windows visible in the house, and a person was sitting on the largest window sill, with his back to the outside. Adobe buildings are the living form of indigenous communities in the southwest, and the roof is an extended space for daily activities. When looking at this photo, first pay attention to the position and posture of the children on the roof, and then look for the details of the windows and walls - the architectural features of the Hopi settlement are fully displayed at the edge of the picture. The adobe roof is the public space of the Hopi settlement: playing, drying and socializing are all done on the roof. The windows and the characters’ back postures in this photo record the boundaries between private and public life in the settlement. Pierce's images of children were often used in educational exhibitions at the turn of the century. The use of roof space is the architectural wisdom of Hopi settlements: the flat roof serves as both a working surface and a social place. In this photo, the children use the roof as a playground, while the people on the windowsill have their backs to the outside - the public and private boundaries of the settlement are hidden in this daily arrangement.

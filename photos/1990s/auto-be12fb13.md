@@ -80,12 +80,42 @@ note: '一帧 1998 年 12 月的航天影像：以厚重云层为背景，俄罗
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Rendezvous with Zarya - GPN-2000-001043》，作者或署名为NASA，年代著录为1998-12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Rendezvous with Zarya - GPN-2000-001043 by NASA (c. 1998) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1998-12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from December 1998: With thick clouds as the background, the Russian-made FGB (Zayar) is approaching
+  the space shuttle Endeavor and the American Node 1 "Unity" in the foreground, STS-88 mission, number GPN-2000-001043, record
+  signature NASA, public domain. The source standing record states: The crew in the Endeavor cabin is preparing the robotic
+  arm to capture the Dawn, waiting for a carefully choreographed rendezvous "dance".
+
+  The clouds were used as a backdrop: the rendezvous occurred in a daytime orbit, and the sea of ​​clouds became the spacecraft''s
+  only reference. This image'
+why_here_zh: 《Rendezvous with Zarya - GPN-2000-001043》（NASA，1998-12）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998-12) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Rendezvous with Zarya - GPN-2000-001043，NASA
+- 年代/地区：1998-12，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Rendezvous with Zarya - GPN-2000-001043 — NASA'
+- 'Date/region: 1998-12 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Rendezvous_with_Zarya_-_GPN-2000-001043.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Rendezvous with Zarya - GPN-2000-001043](https://photo20c.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg)
@@ -99,6 +129,7 @@ why_here_en: In the transregional contexts sequence, Rendezvous with Zarya - GPN
 
 ## English
 
-Rendezvous with Zarya - GPN-2000-001043 by NASA (c. 1998) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Rendezvous with Zarya - GPN-2000-001043 (NASA, 1998) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 1998: With thick clouds as the background, the Russian-made FGB (Zayar) is approaching the space shuttle Endeavor and the American Node 1 "Unity" in the foreground, STS-88 mission, number GPN-2000-001043, record signature NASA, public domain. The source standing record states: The crew in the Endeavor cabin is preparing the robotic arm to capture the Dawn, waiting for a carefully choreographed rendezvous "dance".
+The clouds were used as a backdrop: the rendezvous occurred in a daytime orbit, and the sea of ​​clouds became the spacecraft's only reference. This image was taken "before rendezvous" - the two modules are in the same sky as the orbiter, but have not yet become the same structure. Every step of the space assembly is treated as a "choreography": position, speed, posture, all have to be calculated in advance.
+When looking at this image, first look for the layers of clouds and capsules: in the foreground is the Unity spacecraft, and in the distance is the Dawn spacecraft - two spaceflight relays lined up in one photo.
+Supplement: In the picture, the sea of ​​clouds is at the bottom, Dawn and Unity are in tandem, and the orbiter is in the foreground; frame number GPN-2000-001043, from NASA archive images.

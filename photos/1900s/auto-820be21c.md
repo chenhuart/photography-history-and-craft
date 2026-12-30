@@ -85,13 +85,42 @@ note: '一张约 1900 年的纪实照片：德属巴格达铁路（German Baghda
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《German Baghdad Railway, 190 . Railroad》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'German Baghdad Railway, 190 . Railroad by Matson Collection (c. 1900) is a photographic print work in the
-  regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Railroad (Matson Collection, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photograph of a railroad construction camp on the German Baghdad Railway, circa 1900, from
+  the G. Eric and Edith Matson Photograph Collection, Library of Congress, no. matpc.04666, glass negative, open to the public
+  domain via Wikimedia Commons. The source site records date from the 1900s.
+
+  The Baghdad Railway is a strategic railway plan promoted by the German Empire in the Near East, with the intention of connecting
+  Berlin and the Persian Gulf. It has been surveyed and mapped in sections since 1899. It was a focus project in the geopolitics
+  of the Near East at the turn of the cen'
+why_here_zh: 《German Baghdad Railway, 190 . Railroad》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：German Baghdad Railway, 190 . Railroad，Matson Collection
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: German Baghdad Railway, 190 . Railroad — Matson Collection'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:German_Baghdad_Railway,_190_._Railroad_construction_camp_LOC_matpc.04666.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![German Baghdad Railway, 190 . Railroad](https://photo20c.chenhua.net/photos/1900s/auto-820be21c-35d1e0d6.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the West Asia and North Africa sequence, German Baghdad Railway,
 
 ## English
 
-German Baghdad Railway, 190 . Railroad by Matson Collection (c. 1900) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, German Baghdad Railway, 190 . Railroad (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of a railroad construction camp on the German Baghdad Railway, circa 1900, from the G. Eric and Edith Matson Photograph Collection, Library of Congress, no. matpc.04666, glass negative, open to the public domain via Wikimedia Commons. The source site records date from the 1900s.
+The Baghdad Railway is a strategic railway plan promoted by the German Empire in the Near East, with the intention of connecting Berlin and the Persian Gulf. It has been surveyed and mapped in sections since 1899. It was a focus project in the geopolitics of the Near East at the turn of the century. The Mattsons' photographic collection documents scenes of encampments, surveys, and construction along the railroad, serving both as engineering archives and as graphic evidence of imperialist competition. Scenes of construction camps usually include tents, material piles and labor settlements, showing how a railway "grows" on the front line.
+Glass negatives were the standard carrier for professional photography at the time. Public domain means free for research and citation.
+When looking at this photo, first look for the camp tents and material piles, and then think about the line on the map - a railway is a plan on paper, but in the photo it is a labor site of thousands of people.

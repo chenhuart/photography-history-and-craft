@@ -73,14 +73,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)》，作者或署名为Raja Deen
   Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882) is a photographic
-  print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal,
-  1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A multi-frame photograph circa 1882-1887: a sheet containing multiple frames on each side - portraits of
+  Col. F. G. Oldham and Mr. Nowell of Simla, front and bottom. Recorded as Raja Deen Dayal (1844–1905), now in the collection
+  of the Cleveland Museum of Art (No. 2023.121.19), open to CC0.
+
+  In the 1880s, Shimla was a summer resort for British Indian officials. Photographers took single-frame portraits of passing
+  military officers and civil servants, which was one of the studio''s main businesses. Putting multiple portraits on one
+  page for sale was both convenient to carry and kept the unit pric'
+why_here_zh: 《Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片
+  sample to the 南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Col. F. G. Oldham (recto, top); Mr. Nowe，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.19
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom)](https://photo19c.chenhua.net/photos/1880s/cle-0bd5785a-9df88338.jpg)
@@ -91,6 +119,5 @@ why_here_en: In the South Asia sequence, Col. F. G. Oldham (recto, top); Mr. Now
 
 ## English
 
-Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, c. 1882) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Col. F. G. Oldham (recto, top); Mr. Nowell, Shimla (recto, bottom) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A multi-frame photograph circa 1882-1887: a sheet containing multiple frames on each side - portraits of Col. F. G. Oldham and Mr. Nowell of Simla, front and bottom. Recorded as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.19), open to CC0.
+In the 1880s, Shimla was a summer resort for British Indian officials. Photographers took single-frame portraits of passing military officers and civil servants, which was one of the studio's main businesses. Putting multiple portraits on one page for sale was both convenient to carry and kept the unit price low. This was direct evidence of the commercialization of images in that era - multiple portraits were sold on one piece of photographic paper. When looking at this photo, first compare the postures and backgrounds of the upper and lower frames: both are formal portraits of people sitting upright, but the difference in setting and clothing reveals the difference between a resort and a residence; the two names on the same page also indicate that the customers may not know each other - paging is a production method, not a social relationship. A collage of two frames on a piece of paper, nailing the portraits of two customers on the same piece of paper - the first mass circulation of images in the commodity era.

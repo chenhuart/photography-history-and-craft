@@ -80,13 +80,42 @@ note: '一帧 1986 年 1 月 28 日的影像：挑战者号最后一次上升段
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《70mm frame of Challenger during ascent》，作者或署名为作者不详（源站未著录），年代著录为1986-01-28。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 70mm frame of Challenger during ascent (the attributed maker, c. 1986) is a photographic print work from transregional
-  contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1986-01-28，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 70mm frame of Challenger during ascent (the attributed maker, 1986) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An image from January 28, 1986: 70 mm film during Challenger''s final ascent - Source standing recording
+  showing the smoke plume from a malfunctioning solid rocket booster. The film format is 70 mm 10-perf. Record attribution
+  unknown, source Wikimedia Commons, public domain.
+
+  70mm film is one of the specifications for space launch records: large format, high resolution, used to preserve the most
+  critical seconds. The frame captured the plume - later investigation pointed to the right booster''s O-ring failing in the
+  cold, spewing gases that corroded the structure. The image existed before the con'
+why_here_zh: 《70mm frame of Challenger during ascent》（作者不详（源站未著录），1986-01-28）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 70mm frame of Challenger during ascent (作者不详（源站未著录）, 1986-01-28) adds a 航天影像 sample to the 太空 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：70mm frame of Challenger during ascent，作者不详（源站未著录）
+- 年代/地区：1986-01-28，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 70mm frame of Challenger during ascent — 作者不详（源站未著录）'
+- 'Date/region: 1986-01-28 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:70mm_frame_of_Challenger_during_ascent.png
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1986-01-28, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1986-01-28，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![70mm frame of Challenger during ascent](https://photo20c.chenhua.net/photos/1980s/auto-9c3e563a-cfd741fe.jpg)
@@ -100,6 +129,7 @@ why_here_en: In the transregional contexts sequence, 70mm frame of Challenger du
 
 ## English
 
-70mm frame of Challenger during ascent (the attributed maker, c. 1986) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, 70mm frame of Challenger during ascent (the attributed maker, 1986) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from January 28, 1986: 70 mm film during Challenger's final ascent - Source standing recording showing the smoke plume from a malfunctioning solid rocket booster. The film format is 70 mm 10-perf. Record attribution unknown, source Wikimedia Commons, public domain.
+70mm film is one of the specifications for space launch records: large format, high resolution, used to preserve the most critical seconds. The frame captured the plume - later investigation pointed to the right booster's O-ring failing in the cold, spewing gases that corroded the structure. The image existed before the conclusion: the anomalies in the photograph were the first visual evidence of the incident reported months later.
+Look for the smoke plume first when looking at this image: the first clue to the disaster is a plume of white smoke that doesn’t look right.
+Supplement: The smoke plume in the picture is discharged from the solid rocket booster on the right side, and its shape is different from the normal; the frame is from the Wikimedia Commons archive image.

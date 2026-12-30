@@ -75,12 +75,42 @@ note: '一张 1855 年的照片：题名「斯旺西港，威尔士」（Harbour
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Harbour, Swansea, Wales》，作者或署名为Alfred Rosling，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Harbour, Swansea, Wales by Alfred Rosling (c. 1855) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are
-  organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Harbour, Swansea, Wales (Alfred Rosling, 1855) serves as a photographic print example
-  of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1855 photo: titled "Harbour, Swansea, Wales", the subject of the picture is the port of Swansea, Wales.
+  Attributed to Alfred Rosling (1802–c. 1880s), British photographer, now in the collection of the Cleveland Museum of Art,
+  no. 1996.353, open to CC0.
+
+  Swansea was a British copper and coal export port in the mid-19th century. The industrial port city was rapidly expanding:
+  docks, warehouses, sailing ships and distant factories formed a typical picture of a "boom town". In Britain in the 1850s,
+  local images were mostly produced by local or traveling photographers, with clients including merc'
+why_here_zh: 《Harbour, Swansea, Wales》（Alfred Rosling，1855）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Harbour, Swansea, Wales (Alfred Rosling, 1855) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Harbour, Swansea, Wales，Alfred Rosling
+- 年代/地区：1855，欧洲
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Harbour, Swansea, Wales — Alfred Rosling'
+- 'Date/region: 1855 — 欧洲'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1996.353
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1855, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Harbour, Swansea, Wales](https://photo19c.chenhua.net/photos/1850s/cle-df20ec79-67f678f7.jpg)
@@ -93,6 +123,6 @@ Rosling 的存世作品不多，这张港口记录因此更显难得。看这张
 
 ## English
 
-Harbour, Swansea, Wales by Alfred Rosling (c. 1855) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Harbour, Swansea, Wales (Alfred Rosling, 1855) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An 1855 photo: titled "Harbour, Swansea, Wales", the subject of the picture is the port of Swansea, Wales. Attributed to Alfred Rosling (1802–c. 1880s), British photographer, now in the collection of the Cleveland Museum of Art, no. 1996.353, open to CC0.
+Swansea was a British copper and coal export port in the mid-19th century. The industrial port city was rapidly expanding: docks, warehouses, sailing ships and distant factories formed a typical picture of a "boom town". In Britain in the 1850s, local images were mostly produced by local or traveling photographers, with clients including merchants, shipowners and municipal agencies - photographs were evidence of "progress" and also insurance and business records. The wet plate process was already popular in the UK at this time, and the dynamic water surface and stationary ships in the harbor image were a big test for the exposure technology.
+Not many of Rosling's works survive, making this port record all the more rare. When looking at this photo, first look for the masts on the water and the buildings on the shore: how the depth of the port is organized by the camera - Swansea's "industrial feel" was still implicit in 1855, but the camera is already bearing witness to it.

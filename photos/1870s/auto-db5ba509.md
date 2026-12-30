@@ -87,13 +87,42 @@ note: '一张 1870 年的东南亚纪实照片：新加坡港（Singapore Harbou
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Schepen en roeiboten in de haven van Singapore Harbour, S.pore》，作者或署名为Rijksmuseum，年代著录为1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1870 and attributed to Rijksmuseum, Schepen en roeiboten in de haven van Singapore Harbour, S.pore
-  uses photographic print to address landscape imagery in the visual culture of Southeast Asia. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Schepen en roeiboten in de haven van Singapore Harbour, S.pore (Rijksmuseum,
-  1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo of Southeast Asia in 1870: ships and sampans in Singapore Harbour. Record from the Rijksmuseum
+  of the Netherlands (no. RP-F-F01197-AE), part of the album "50 Frames from a Travel in Southeast Asia", stamped G.R. Lambert
+  Singapore, negative number "6" on the reverse, and released under CC0.
+
+  The original registration record states: The photo has G.R. Lambert''s Singapore stamp and negative number on the front.
+  It belongs to a 50-frame Southeast Asia travel album; the picture shows ships and sampans in Singapore Harbor. In the 1870s,
+  Singapore was the core port of the Straits S'
+why_here_zh: 《Schepen en roeiboten in de haven van Singapore Har》（Rijksmuseum，1870）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Schepen en roeiboten in de haven van Singapore Harbour, S.pore (Rijksmuseum, 1870) adds a 纪实照片 sample to the
+  东南亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Schepen en roeiboten in de haven van Sin，Rijksmuseum
+- 年代/地区：1870，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Schepen en roeiboten in de haven van Singapore Har — Rijksmuseum'
+- 'Date/region: 1870 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Schepen_en_roeiboten_in_de_haven_van_Singapore_Harbour,_S.pore_(titel_op_object),_RP-F-F01197-AE.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Schepen en roeiboten in de haven van S](https://photo19c.chenhua.net/photos/1870s/auto-db5ba509-33a96638.jpg)
@@ -106,6 +135,6 @@ why_here_en: In the Southeast Asia sequence, Schepen en roeiboten in de haven va
 
 ## English
 
-Dated around 1870 and attributed to Rijksmuseum, Schepen en roeiboten in de haven van Singapore Harbour, S.pore uses photographic print to address landscape imagery in the visual culture of Southeast Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Southeast Asia sequence, Schepen en roeiboten in de haven van Singapore Harbour, S.pore (Rijksmuseum, 1870) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Southeast Asia in 1870: ships and sampans in Singapore Harbour. Record from the Rijksmuseum of the Netherlands (no. RP-F-F01197-AE), part of the album "50 Frames from a Travel in Southeast Asia", stamped G.R. Lambert Singapore, negative number "6" on the reverse, and released under CC0.
+The original registration record states: The photo has G.R. Lambert's Singapore stamp and negative number on the front. It belongs to a 50-frame Southeast Asia travel album; the picture shows ships and sampans in Singapore Harbor. In the 1870s, Singapore was the core port of the Straits Settlements: steamships and local sampans shared the port, where goods, passengers and supplies intersected. Port photos are therefore the entrance to reading the history of trade. Such photos are both records and commodities - the port pictures in travel albums were a common stop on "travel around the world" in that era; the photos are therefore both geographical records and samples of travel culture.
+When looking at this photo, first look for the type of ship: the coexistence of Western-style sailboats, steamboats and sampans; then look at the pier and water surface - the value of port photos lies in preserving the moment when multiple modes of transportation are in the same frame.

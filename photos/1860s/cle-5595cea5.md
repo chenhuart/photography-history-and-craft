@@ -78,12 +78,42 @@ note: '一帧摄于 1866 至 1873 年间的中国风景照片：馆藏题名无�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Untitled (Happy Valley Cemetery, Hong Kong)》，作者或署名为William Pryor Floyd，年代著录为1866–73。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1866 and attributed to William Pryor Floyd, Untitled (Happy Valley Cemetery, Hong Kong) uses
-  photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition,
-  comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1866–73，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of a Chinese landscape taken between 1866 and 1873: Collection title Untitled, with parenthetical
+  note pointing to Happy Valley Cemetery. Record signed as William Pryor Floyd (English, 1834-c.1900), from Cleveland Museum
+  of Art, Collection No. 2020.232, open under CC0.
+
+  The source site does not include a description of the scene. You can refer to this: Most of the foreign photographers active
+  in South China in the 1860s were professional employees of foreign companies, customs, and foreigners traveling in China.
+  Cemeteries, port markets, and suburbs were the most common subjects of'
+why_here_zh: 《Untitled (Happy Valley Cemetery, Hong Kong)》（William Pryor Floyd，1866–73）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866–73) adds a 纪实照片 sample to the 中国 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Untitled (Happy Valley Cemetery, Hong Ko，William Pryor Floyd
+- 年代/地区：1866–73，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Untitled (Happy Valley Cemetery, Hong Kong) — William Pryor Floyd'
+- 'Date/region: 1866–73 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2020.232
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1866–73, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1866–73，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Untitled (Happy Valley Cemetery, Hong Kong)](https://photo19c.chenhua.net/photos/1860s/cle-5595cea5-3ca4068d.jpg)
@@ -98,6 +128,7 @@ why_here_en: In the China sequence, Untitled (Happy Valley Cemetery, Hong Kong) 
 
 ## English
 
-Dated around 1866 and attributed to William Pryor Floyd, Untitled (Happy Valley Cemetery, Hong Kong) uses photographic print to address landscape imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, Untitled (Happy Valley Cemetery, Hong Kong) (William Pryor Floyd, 1866) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a Chinese landscape taken between 1866 and 1873: Collection title Untitled, with parenthetical note pointing to Happy Valley Cemetery. Record signed as William Pryor Floyd (English, 1834-c.1900), from Cleveland Museum of Art, Collection No. 2020.232, open under CC0.
+The source site does not include a description of the scene. You can refer to this: Most of the foreign photographers active in South China in the 1860s were professional employees of foreign companies, customs, and foreigners traveling in China. Cemeteries, port markets, and suburbs were the most common subjects of images at that time. Most of the images of this era were albumen paper-based prints, with warm tones and soft textures. The sizes of early prints were generally small. The specific screen layout must be based on the original film.
+The 1860s was a time when photography moved from craft experiments to travel records: after wet plate glass negatives became popular in the mid-1850s, they were easier to carry and copy than in the collodion era, and images of landscapes and customs began to appear in series. This collection of works is part of a group of 19th-century image archives that the Cleveland Museum of Art has acquired in recent years. CC0 means the image can be downloaded and reused without restrictions, including commercial use.
+When looking at this photo, first distinguish the spatial layers of the cemetery: the stone tablets and walls form the mid-ground, and the vegetation and skylight of South China highlight the distant view—it was a quiet corner on the edge of the treaty port in the 1860s. Then look at the warm tones and corner marks of the image to judge the aging state of the print.

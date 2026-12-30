@@ -89,14 +89,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Maison de la Jeune fille à Merw (Turkêstan) / H[enri] Duval ; [photogr. reprod. 》，作者或署名为Cintract,
   Albert，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Maison de la Jeune fille à Merw (Turkêstan) / H[enri] Duval ; [photogr. reprod. par A. Cin by Cintract, Albert
-  (c. 1900) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected
-  themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents
-  the object.'
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Maison de la Jeune fille à Merw (Turkêstan) / H[enri] Duval ; [photogr. reprod.  (Cintract,
-  Albert, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: '![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour
+  la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
+
+  A black-and-white documentary photo from around 1900 to 1920 of a "Maison de la Jeune fille" (Maison de la Jeune fille)
+  in Merv, Russian Turkestan (now Turkmenistan), signed Henri Duval (photograph) and Albert Cintract (1872–1954, photoprint),
+  for the Société de Geografique (French Geographical Society) géographie), in the collection of the Bibliothèque nationale
+  de France, in the public domai'
+why_here_zh: 《Maison de la Jeune fille à Merw (Turkêstan) / H[en》（Cintract, Albert，1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Maison de la Jeune fille à Merw (Turkêstan) / H[enri] Duval ; [photogr (Cintract, Albert, 1900) adds a 纪实照片 sample
+  to the 中亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maison de la Jeune fille à Merw (Turkêst，Cintract, Albert
+- 年代/地区：1900，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Maison de la Jeune fille à Merw (Turkêstan) / H[en — Cintract, Albert'
+- 'Date/region: 1900 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Maison_de_la_Jeune_fille_%C3%A0_Merw_(Turk%C3%AAstan)_-_H(enri)_Duval_;_(photogr._reprod._par_A._Cintract_pour_la)_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b530284255.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the Central Asia sequence, Maison de la Jeune fille à Merw (Tur
 
 ## English
 
-Maison de la Jeune fille à Merw (Turkêstan) / H[enri] Duval ; [photogr. reprod. par A. Cin by Cintract, Albert (c. 1900) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Central Asia sequence, Maison de la Jeune fille à Merw (Turkêstan) / H[enri] Duval ; [photogr. reprod.  (Cintract, Albert, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
+A black-and-white documentary photo from around 1900 to 1920 of a "Maison de la Jeune fille" (Maison de la Jeune fille) in Merv, Russian Turkestan (now Turkmenistan), signed Henri Duval (photograph) and Albert Cintract (1872–1954, photoprint), for the Société de Geografique (French Geographical Society) géographie), in the collection of the Bibliothèque nationale de France, in the public domain. Source site description indicates subject: Merv (archaeological site) in Russian Turkestan, collection PhoVerre2.
+Merv is one of the oldest oasis cities in Central Asia and the core of the ancient Margiana archaeological zone on the lower reaches of the Murgab River; at the turn of the century, the Russian army had conquered Turkmenistan, and the archeology and documentation of Russian Turkestan was promoted by societies and expeditions. This batch of images from the French Geographical Society is a dual product of academic publishing and geographical recording. Photo is in the public domain via Wikimedia Commons.
+When looking at this photo, first look for the shape of the building: the residential buildings and public buildings in the Central Asian oasis cities are the product of the intersection of desert civilization and nomadic tradition - the title of "Girl's House" itself is an exotic naming.

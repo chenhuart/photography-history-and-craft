@@ -153,6 +153,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. 2/17/1973
+  date_original: between 29 July 1985 and 6 August 1985 date QS:P571,+1985-00-00T00:00:00Z/9,P1319,+1985-07-29T00:00:00Z/11,P1326,+1985-0
+  source_year: 1985
+  license: Public domain
+  object_name: 51F-09-019 - STS-51F - 51F crew activities
+  description: 'The original finding aid described this as: Description: Photographic documentation showing 51F crew activities.
+    View of Mission Specialist (MS) Karl G. Henize on the flight deck (FD). Subject Terms: ASTRONAUTS, CREWS, ONBOARD ACTIVITIES,
+    S'
 ---
 
 ## 中文

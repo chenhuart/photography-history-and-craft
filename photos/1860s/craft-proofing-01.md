@@ -68,13 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 89252bc0ef0470fe64c2a6a52824cf4a1a1ff0bbf220af03246cd91b141538c0
 description_zh: 本页是一件收录于北美图像序列的摄影文献《威士忌酒卡片校样版》，作者或署名为Popular Graphic Arts，年代著录为1864。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg by Popular Graphic Arts (c. 1864)
-  is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme:
-  consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg (Popular
-  Graphic Arts, 1864) serves as a photography example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: 'A photograph of a proof of an 1864 whiskey trade card: entitled "Plate No. 101," a proof of an entire edition
+  of commercial trade cards from the Library of Congress (LCCN2003654189), public domain. A trade card is a promotional card
+  that comes with a product or is posted on the front of a store. It was a common advertising carrier for wine merchants in
+  the 19th century; a proof plate is a verification version that is printed before official printing - check the color, check
+  the version, and check the layout. After confirming that it is correct, it is put into mass production. Proofs are verifi'
+why_here_zh: 《威士忌酒卡片校样版》（Popular Graphic Arts，1864）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189. (Popular Graphic Arts, 1864) adds a 摄影
+  sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：威士忌酒卡片校样版，Popular Graphic Arts
+- 年代/地区：1864，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sheet no. 101 (proof sheet of trade cards for whis — Popular Graphic Arts'
+- 'Date/region: 1864 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sheet_no._101_(proof_sheet_of_trade_cards_for_whiskey)_LCCN2003654189.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +111,5 @@ why_here_en: In the North America sequence, Sheet no. 101 (proof sheet of trade 
 
 ## English
 
-Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg by Popular Graphic Arts (c. 1864) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Sheet no. 101 (proof sheet of trade cards for whiskey) LCCN2003654189.jpg (Popular Graphic Arts, 1864) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of a proof of an 1864 whiskey trade card: entitled "Plate No. 101," a proof of an entire edition of commercial trade cards from the Library of Congress (LCCN2003654189), public domain. A trade card is a promotional card that comes with a product or is posted on the front of a store. It was a common advertising carrier for wine merchants in the 19th century; a proof plate is a verification version that is printed before official printing - check the color, check the version, and check the layout. After confirming that it is correct, it is put into mass production. Proofs are verification before official output: the printed proofs check the color and format, and the artist's own proofs check the quality of the version; the logic of trial printing is the same - before official printing, let the colors fall on the paper for a look. The value of this piece of paper is "-before": if a proof blocks defects on the plate, the loss will be multiplied by ten thousand times after mass production of ten thousand sheets.
+This proof first counts the grid: how many cards are arranged in one page, and how many bleed spaces are left between them - the economy of commercial printing in the 19th century is all in the layout. The proof version has another purpose: it can be sent to distant customers or agents for confirmation. The "remote proofreading" in the printing era relies on it.

@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900)》，作者或署名为Antoin
   Sevruguin (，年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1895 and attributed to Antoin Sevruguin (, Photograph of a young Armenian woman in Tehran by
-  Antoin Sevruguin (1895 - 1900) uses photographic print to address selected themes imagery in the visual culture of West
-  Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin
-  (1895 - 1900) (Antoin Sevruguin (, 1895) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A photograph from around 1895-1900: “Photograph of a young Armenian woman in Tehran”. Record attributed to
+  Antoin Sevruguin, public domain via Wikimedia Commons. The source record states: The photos are from the C.R. Smith archives—a
+  volume of approximately 60 albumen prints (mostly portraits and landscapes of Iran and Iraq), 24 loose pages, and a batch
+  of correspondence notes.
+
+  Sefrukin was the most important photography studio owner in Tehran at the end of the century. His images recorded the cities,
+  people and palaces of Persia at the end of the Qajar Dynasty. Albumen printing was the mainst'
+why_here_zh: 《Photograph of a young Armenian woman in Tehran by 》（Antoin Sevruguin (，1895）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (18 (Antoin Sevruguin (, 1895) adds a 纪实照片
+  sample to the 西亚·北非 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- africa-latinamerica-oceania
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of a young Armenian woman in ，Antoin Sevruguin (
+- 年代/地区：1895，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of a young Armenian woman in Tehran by  — Antoin Sevruguin ('
+- 'Date/region: 1895 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_a_young_Armenian_woman_in_Tehran_by_Antoin_Sevruguin_(1895_-_1900).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of a young Armenian woman i](https://photo19c.chenhua.net/photos/1890s/auto-fc23fbba-d309cdaa.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the West Asia and North Africa sequence, Photograph of a young A
 
 ## English
 
-Dated around 1895 and attributed to Antoin Sevruguin (, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Photograph of a young Armenian woman in Tehran by Antoin Sevruguin (1895 - 1900) (Antoin Sevruguin (, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from around 1895-1900: “Photograph of a young Armenian woman in Tehran”. Record attributed to Antoin Sevruguin, public domain via Wikimedia Commons. The source record states: The photos are from the C.R. Smith archives—a volume of approximately 60 albumen prints (mostly portraits and landscapes of Iran and Iraq), 24 loose pages, and a batch of correspondence notes.
+Sefrukin was the most important photography studio owner in Tehran at the end of the century. His images recorded the cities, people and palaces of Persia at the end of the Qajar Dynasty. Albumen printing was the mainstream technique for portraits at that time, and the images were silvery-brown in color with delicate layers. The Armenian community was active in Persian commerce and crafts, and this portrait belongs to the city's records in the Sefrudin archives.
+When looking at this photo, first pay attention to the arrangement of clothing and gestures: the upright sitting of the studio portrait is a Persian protocol at the end of the century - the pattern of clothing and the way of wrapping the headscarf are both the language of identity, so this photo is also an urban ethnography.

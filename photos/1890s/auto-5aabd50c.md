@@ -86,14 +86,42 @@ note: '一张约 1895 至 1905 年的照片：圣费尔南多谷（San Fernando 
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030)》，作者或署名为作者不详（源站未著录），年代著录为1895。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1895 by the attributed maker, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030)
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1895，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) (the attributed
-  maker, 1895) serves as a photographic print example of landscape imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo of a young olive grove in the northeastern San Fernando Valley, circa 1895-1905. Author unknown (undocumented
+  on the source site), public domain via Wikimedia Commons; numbered CHS-2030, from the collection of the California Historical
+  Society. Description from the source website: The camera looked up along the passage between two rows of olive trees (Olea
+  europaea), taken in the northeastern San Fernando Valley in the Los Angeles countryside.
+
+  The wave of agricultural capitalization in California at the end of the 19th century turned olives from an introduction
+  experiment into an indus'
+why_here_zh: 《Young olive orchard, San Fernando Valley, ca.1900 》（作者不详（源站未著录），1895）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) (作者不详（源站未著录）, 1895) adds a 纪实照片 sample to the 跨地域
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Young olive orchard, San Fernando Valley，作者不详（源站未著录）
+- 年代/地区：1895，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Young olive orchard, San Fernando Valley, ca.1900  — 作者不详（源站未著录）'
+- 'Date/region: 1895 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Young_olive_orchard,_San_Fernando_Valley,_ca.1900_(CHS-2030).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1895, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Young olive orchard, San Fernando Vall](https://photo19c.chenhua.net/photos/1890s/auto-5aabd50c-c727e8df.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the transregional contexts sequence, Young olive orchard, San Fe
 
 ## English
 
-Created around 1895 by the attributed maker, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a landscape image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Young olive orchard, San Fernando Valley, ca.1900 (CHS-2030) (the attributed maker, 1895) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo of a young olive grove in the northeastern San Fernando Valley, circa 1895-1905. Author unknown (undocumented on the source site), public domain via Wikimedia Commons; numbered CHS-2030, from the collection of the California Historical Society. Description from the source website: The camera looked up along the passage between two rows of olive trees (Olea europaea), taken in the northeastern San Fernando Valley in the Los Angeles countryside.
+The wave of agricultural capitalization in California at the end of the 19th century turned olives from an introduction experiment into an industry: olives, grapes and citrus belong to the "triple set of Mediterranean crops", and the alluvial soil and Mediterranean climate of the San Fernando Valley allow them to survive. The photo records a young orchard - the canopy of the trees is not closed and the rows are empty, which is the "infancy" of the new orchard. The camera position looking up from the passage allows the two rows of trees to form a perspective line, which is equivalent to taking a growth file of the orchard. It is a companion to the Vineyard Photograph (CHS-2041) from the same series, creating an image catalog of California agriculture.
+When looking at this photo, first look for the spacing between the tree rows and the thickness of the trunks: the rows of young trees are evidence of planned planting; then look at the ground cover and irrigation traces - whether the olive grove relies on the sky for food or artificial watering can be read from the surface; finally, look for the distant mountains, which are the boundaries of the valley.

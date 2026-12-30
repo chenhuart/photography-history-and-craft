@@ -155,6 +155,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Department of Energy. Lawrence Berkeley National Laboratory. Public Affairs Department. Strategic Resources Office.
+    Photography Services
+  date_original: '1943-05-17'
+  source_year: 1943
+  license: Public domain
+  object_name: George Cedric Wright, Radiation Laboratory photographer and mentor and close friend to Ansel Adams - NARA 22118110
+  description: 'George Cedric Wright, Radiation Laboratory photographer and mentor and close friend to Ansel Adams. Photograph
+    taken May 17, 1943. Principal Investigator/Project: Analog Conversion Project'
 ---
 
 ## 中文

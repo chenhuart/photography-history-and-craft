@@ -84,13 +84,42 @@ note: '一张 1943 年的纪实照片：纽约州布法罗，女工厂工人在�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Women factory workers attending mass 8d28317v》，作者或署名为Marjory Collins，年代著录为1943。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1943 by Marjory Collins, Women factory workers attending mass 8d28317v belongs to the visual
-  tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1943，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Women factory workers attending mass 8d28317v (Marjory Collins, 1943)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A 1943 documentary photo of female factory workers attending mass at nine a.m. in Buffalo, New York—they
+  had just gotten off their third night shift and walked straight into the church in their pantsuits. The record is signed
+  by Marjory Collins and belongs to the U.S. Farm Security Administration (FSA) Documentary Photography Project. The image
+  is collected by the Prints and Photographs Division of the Library of Congress and is open to the public domain through
+  Wikimedia Commons.
+
+  After the Pearl Harbor incident, the United States was involved in the war. The production of arms and ships was m'
+why_here_zh: 《Women factory workers attending mass 8d28317v》（Marjory Collins，1943）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Women factory workers attending mass 8d28317v (Marjory Collins, 1943) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Women factory workers attending mass 8d2，Marjory Collins
+- 年代/地区：1943，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Women factory workers attending mass 8d28317v — Marjory Collins'
+- 'Date/region: 1943 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Women_factory_workers_attending_mass_8d28317v.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1943, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Women factory workers attending mass 8](https://photo20c.chenhua.net/photos/1940s/auto-079e3fc8-4187387c.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Women factory workers atten
 
 ## English
 
-Created around 1943 by Marjory Collins, Women factory workers attending mass 8d28317v belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Women factory workers attending mass 8d28317v (Marjory Collins, 1943) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1943 documentary photo of female factory workers attending mass at nine a.m. in Buffalo, New York—they had just gotten off their third night shift and walked straight into the church in their pantsuits. The record is signed by Marjory Collins and belongs to the U.S. Farm Security Administration (FSA) Documentary Photography Project. The image is collected by the Prints and Photographs Division of the Library of Congress and is open to the public domain through Wikimedia Commons.
+After the Pearl Harbor incident, the United States was involved in the war. The production of arms and ships was maintained by factories working three shifts. A large number of women entered the workshops to fill the positions of men. The three shifts meant that sleep, worship, and housework had to be rescheduled. Collins is a photographer based in New York for the FSA. The images she left behind record not the wartime women in the propaganda posters, but the beliefs and daily routines they still had to uphold after the crisis. The trousers and the church are framed together, which is the most straightforward juxtaposition of the wartime years.
+Let’s first look at their clothes when looking at this photo: the female workers who had just gotten off work wore overalls and entered the church with no buffer to change clothes - the war flattened the time scale, and worship and work shifts were squeezed into the same morning.

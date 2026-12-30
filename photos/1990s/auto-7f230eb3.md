@@ -82,14 +82,42 @@ note: '一帧 1990 年 4 月 24 日的航天影像：「发现号」轨道器（
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B》，作者或署名为NASA，年代著录为1990-04-24。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1990 and attributed to NASA, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC
-  Pad 39B uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read
-  it as part of regional visual tradition, comparing its composition and surface with related works from the same region and
-  period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1990-04-24，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad
-  39B (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'A space image from April 24, 1990: the Discovery orbiter (OV-103) lifted off from launch pad 39B at the Kennedy
+  Space Center, STS-31 mission, number STS031-S-064. The source station record states that the official launch time was 8
+  hours, 33 minutes and 51.0492 seconds (Eastern Daylight Time). It was crewed by five senior astronauts: Shriver, Bolden
+  Jr., McCandless, Sullivan and Hawley. The Hubble Space Telescope was carried on board. The record is signed NASA and is
+  in the public domain.
+
+  The horizontal view of the launch image is a standard record of the orbiter''s onboard camera or ground cam'
+why_here_zh: 《STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts 》（NASA，1990-04-24）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad  (NASA, 1990-04-24) adds a 航天影像 sample
+  to the 太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS-31 Discovery, Orbiter Vehicle (OV) 1，NASA
+- 年代/地区：1990-04-24，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts  — NASA'
+- 'Date/region: 1990-04-24 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS-31_Discovery%2C_Orbiter_Vehicle_%28OV%29_103%2C_lifts_off_from_KSC_LC_Pad_39B.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1990-04-24, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1990-04-24，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B](https://photo20c.chenhua.net/photos/1990s/auto-7f230eb3-31b1a2e1.jpg)
@@ -103,6 +131,7 @@ why_here_en: In the transregional contexts sequence, STS-31 Discovery, Orbiter V
 
 ## English
 
-Dated around 1990 and attributed to NASA, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, STS-31 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC Pad 39B (NASA, 1990) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from April 24, 1990: the Discovery orbiter (OV-103) lifted off from launch pad 39B at the Kennedy Space Center, STS-31 mission, number STS031-S-064. The source station record states that the official launch time was 8 hours, 33 minutes and 51.0492 seconds (Eastern Daylight Time). It was crewed by five senior astronauts: Shriver, Bolden Jr., McCandless, Sullivan and Hawley. The Hubble Space Telescope was carried on board. The record is signed NASA and is in the public domain.
+The horizontal view of the launch image is a standard record of the orbiter's onboard camera or ground camera: departure from the stage, booster throw, and orbit entry, and every second is numbered. The launch time of this frame of image is accurate to four decimal places, which is the character of the aerospace archive - time itself is also regarded as a parameter to be photographed.
+When looking at this image, first look for the tower and smoke of the launch pad: there is a sense of stillness at the moment of leaving the platform—thousands of tons of thrust, but in the picture it is as stable as if it is nailed.
+Supplement: The launch pad tower in the picture is clear, the smoke column is thick, and the fuselage is steadily leaving the stage; frame number STS031-S-064, from NASA archive images.

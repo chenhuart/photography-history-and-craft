@@ -48,6 +48,9 @@ chapters:
     caption: 吉尔伯特与萨利文 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 76
+quality_reviewed: '2026-12-30'
 ---
 
 吉尔伯特与沙利文（Gilbert and Sullivan）指维多利亚时代幽默剧作家威廉·S·吉尔伯特（William S. Gilbert）与英国作曲家阿瑟·萨利文（Arthur Sullivan）的合作。从1871年到1896年长达二十五年的合作中，共同创作了14部轻歌剧，其中最著名的为《皮纳福号军舰》（H.M.S. Pinafore）、《彭赞斯的海盗》（The Pirates of Penzance）和《日本天皇》（The Mikado）。 吉尔伯特负责剧本，喜欢装傻，爱讽刺人，一改过去歌剧严肃的风格，剧中将很多现实中荒诞的一面演得合情合理。沙利文比吉尔伯特年轻7岁，负责编曲，他创作了著名的旋律， 将愉悦和悲伤都演绎得淋漓尽致。

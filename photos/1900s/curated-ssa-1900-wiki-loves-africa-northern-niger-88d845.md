@@ -140,6 +140,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Mr. Snatch
+  date_original: 26-03-2025
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: Wiki Loves Africa Northern Nigeria Edition 02
+  description: Exploring Northern Nigeria rich heritage through the lens of photography.
 ---
 
 ## 中文

@@ -84,12 +84,42 @@ note: '一张约 1850–1900 年间的蛋白印相照片，源站荷兰文题名
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Toegangspoort tot de Taj Mahal in Agra》，作者或署名为Rijksmuseum，年代著录为1850。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Toegangspoort tot de Taj Mahal in Agra by Rijksmuseum (c. 1850) is a photographic print work in the regional
-  visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1850，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Toegangspoort tot de Taj Mahal in Agra (Rijksmuseum, 1850) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print circa 1850–1900, with the Dutch title "Toegangspoort tot de Taj Mahal in Agra" - the entrance
+  gate to the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of
+  the Netherlands (No. RP-F-F02435), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper
+  and cardboard.
+
+  The entrance gate (darwaza) is the starting point of the central axis of the Taj Mahal complex: after passing through it,
+  the mausoleum unfolds at the end of the field of vision - this sequence of "gate first, then tomb" is a clas'
+why_here_zh: 《Toegangspoort tot de Taj Mahal in Agra》（Rijksmuseum，1850）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Toegangspoort tot de Taj Mahal in Agra (Rijksmuseum, 1850) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Toegangspoort tot de Taj Mahal in Agra，Rijksmuseum
+- 年代/地区：1850，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Toegangspoort tot de Taj Mahal in Agra — Rijksmuseum'
+- 'Date/region: 1850 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Toegangspoort_tot_de_Taj_Mahal_in_Agra_Agra-exterior_of_Entrancegate_to_Taj-Mahal_(titel_op_object),_RP-F-F02435.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1850, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Toegangspoort tot de Taj Mahal in Agra](https://photo19c.chenhua.net/photos/1850s/auto-aa9dbaeb-e1d361a9.jpg)
@@ -102,6 +132,6 @@ why_here_en: In the South Asia sequence, Toegangspoort tot de Taj Mahal in Agra 
 
 ## English
 
-Toegangspoort tot de Taj Mahal in Agra by Rijksmuseum (c. 1850) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Toegangspoort tot de Taj Mahal in Agra (Rijksmuseum, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print circa 1850–1900, with the Dutch title "Toegangspoort tot de Taj Mahal in Agra" - the entrance gate to the Taj Mahal. The author is unknown, the shooting location is not recorded, the collection of the Rijksmuseum of the Netherlands (No. RP-F-F02435), open through Wikimedia Commons, CC0; the carrier is an albumen print, mounted on paper and cardboard.
+The entrance gate (darwaza) is the starting point of the central axis of the Taj Mahal complex: after passing through it, the mausoleum unfolds at the end of the field of vision - this sequence of "gate first, then tomb" is a classic approach to Mughal mausoleum design. In the mid-to-late 19th century, this door was repeatedly photographed by European tourists, and it is one of the most common angles in images of the Taj Mahal. This batch of photos in the Rijksmuseum of the Netherlands belongs to the archives of the British Indian period, and the author is anonymous.
+When looking at this photo, first look for the alignment between the door and the dome in the distance: the door frame is the "picture frame", and the dome is the "painting heart" - a photo compresses the architectural sequence into a single frame. When looking at it, you might as well walk this central axis in your mind; the entrance gate appears repeatedly in 19th-century images because it is the "cover" of the Taj Mahal.

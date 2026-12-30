@@ -75,12 +75,42 @@ note: '一张约 1853 年的照片，题名「自画像（负片）」（Self-Po
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Self-Portrait (negative)》，作者或署名为Louis-Rémy Robert，年代著录为c. 1853。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1853 by Louis-Rémy Robert, Self-Portrait (negative) belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为c. 1853，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Self-Portrait (negative) (Louis-Rémy Robert, 1853) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo from about 1853 titled "Self-Portrait, negative": the photographer''s own image, stored in negative
+  form. Record signed Louis-Rémy Robert (1811–1882), French photographer, now in the collection of the Cleveland Museum of
+  Art, number 1998.195, open to CC0; the source site is not attached.
+
+  In the 1850s, photography was still regarded as a vassal of painting and a new scientific toy in France. Photographers like
+  Robert were mostly born in or associated with painters. "Self-portrait" was an exclusive subject of painting before the
+  advent of photography. The photographer pointed the lens at'
+why_here_zh: 《Self-Portrait (negative)》（Louis-Rémy Robert，c. 1853）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Self-Portrait (negative) (Louis-Rémy Robert, c. 1853) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Self-Portrait (negative)，Louis-Rémy Robert
+- 年代/地区：c. 1853，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Self-Portrait (negative) — Louis-Rémy Robert'
+- 'Date/region: c. 1853 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1998.195
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated c. 1853, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1853，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Self-Portrait (negative)](https://photo19c.chenhua.net/photos/1850s/cle-6bf78a4c-fd5f6a81.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Self-Portrait (negative) (L
 
 ## English
 
-Created around 1853 by Louis-Rémy Robert, Self-Portrait (negative) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Self-Portrait (negative) (Louis-Rémy Robert, 1853) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo from about 1853 titled "Self-Portrait, negative": the photographer's own image, stored in negative form. Record signed Louis-Rémy Robert (1811–1882), French photographer, now in the collection of the Cleveland Museum of Art, number 1998.195, open to CC0; the source site is not attached.
+In the 1850s, photography was still regarded as a vassal of painting and a new scientific toy in France. Photographers like Robert were mostly born in or associated with painters. "Self-portrait" was an exclusive subject of painting before the advent of photography. The photographer pointed the lens at himself, which is equivalent to acknowledging that this craft is worthy of the painter's self-examination; and the storage of negatives reminds that this is more like a studio sample - the negatives are used for calibration and archiving, and the positives are only given to customers. In the wet plate era, a negative was the master plate, and there was an endless supply of prints.
+Do one thing first when looking at this negative: turn the light and dark around in your mind. The black and white of the negative is inverted, and reading it requires a little knowledge of the history of technology, which is exactly its value as a document.

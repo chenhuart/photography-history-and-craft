@@ -88,13 +88,42 @@ note: '一张 1900 年的玻璃底片照片：澳大利亚悉尼国王街（King
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Electric trams, King Street, Sydney, 1900》，作者或署名为Powerhouse Museum from Sydney, Australia，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Electric trams, King Street, Sydney, 1900 by Powerhouse Museum from Sydney, Australia (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Electric trams, King Street, Sydney, 1900 (Powerhouse Museum from Sydney, Australia,
-  1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1900 glass plate photograph of trams in King Street, Sydney, Australia, from the Tyrrell Photographic Collection
+  at the Powerhouse Museum. The source notes the format as Glass plate negative. No known publication restrictions. Public
+  domain.
+
+  Around 1900, Sydney''s trams replaced horse-drawn carriages: electrically powered trams ran along major thoroughfares such
+  as King Street, and overhead wires and tracks were new additions to the streetscape. Glass negatives were the mainstream
+  carrier for professional and amateur photography at that time - a glass plate coated with photosensitive emulsion'
+why_here_zh: 《Electric trams, King Street, Sydney, 1900》（Powerhouse Museum from Sydne，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Electric trams, King Street, Sydney, 1900 (Powerhouse Museum from Sydney, Aust, 1900) adds a 纪实照片 sample to the
+  大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Electric trams, King Street, Sydney, 190，Powerhouse Museum from Sydney,
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Electric trams, King Street, Sydney, 1900 — Powerhouse Museum from Sydney, Aust'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Electric_trams,_King_Street,_Sydney,_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Electric trams, King Street, Sydney, 1](https://photo20c.chenhua.net/photos/1900s/auto-7b03bedd-05820684.jpg)
@@ -109,6 +138,7 @@ Powerhouse Museum（-powerhouse 科技博物馆）的收藏以交通与工业影
 
 ## English
 
-Electric trams, King Street, Sydney, 1900 by Powerhouse Museum from Sydney, Australia (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, Electric trams, King Street, Sydney, 1900 (Powerhouse Museum from Sydney, Australia, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 glass plate photograph of trams in King Street, Sydney, Australia, from the Tyrrell Photographic Collection at the Powerhouse Museum. The source notes the format as Glass plate negative. No known publication restrictions. Public domain.
+Around 1900, Sydney's trams replaced horse-drawn carriages: electrically powered trams ran along major thoroughfares such as King Street, and overhead wires and tracks were new additions to the streetscape. Glass negatives were the mainstream carrier for professional and amateur photography at that time - a glass plate coated with photosensitive emulsion was exposed and developed to obtain a negative film, which was then printed into a photo. The glass plate was fragile but had a flat surface and high resolution, making it suitable for large-scale scenes such as street scenes.
+The collection of the Powerhouse Museum (-powerhouse Science and Technology Museum) is famous for its transportation and industrial images. This Tyrrell collection is an important image library for studying the history of Sydney city. Public domain means free copying and reuse.
+Looking at this photo, first look for the relationship between the tram and the overhead line, and then compare the width of the street and the buildings on both sides - electric transportation changes the street, and the street also shapes electric transportation.

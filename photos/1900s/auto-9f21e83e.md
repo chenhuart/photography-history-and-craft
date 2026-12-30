@@ -81,12 +81,42 @@ note: '一张 1900 年的纪实照片：奥克兰的第四新西兰 contingent �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Auckland members of Fourth New Zealand》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Auckland members of Fourth New Zealand belongs to the visual
-  tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Auckland members of Fourth New Zealand (the attributed maker, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph from 1900: members of the 4th New Zealand contingent at camp in Auckland. The source
+  site records retain the original text of the caption - "The Fourth New Zealand contingent Auckland rough riders in Porters
+  Paddock camp". The picture records the camp situation of this group of volunteers before heading to South Africa: their
+  fourth New Zealand contingent and the third division known as the rough riders assembled in Auckland and subsequently participated
+  in the Second Boer War. Record attribution unknown, source Wikimedia Commons, public domain.
+
+  During the Boer War (18'
+why_here_zh: 《Auckland members of Fourth New Zealand》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Auckland members of Fourth New Zealand (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Auckland members of Fourth New Zealand，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Auckland members of Fourth New Zealand — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Auckland_members_of_Fourth_New_Zealand_Contingent.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Auckland members of Fourth New Zealand](https://photo20c.chenhua.net/photos/1900s/auto-9f21e83e-9dd96490.jpg)
@@ -97,6 +127,5 @@ why_here_en: In the Oceania sequence, Auckland members of Fourth New Zealand (th
 
 ## English
 
-Created around 1900 by the attributed maker, Auckland members of Fourth New Zealand belongs to the visual tradition of Oceania and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Oceania sequence, Auckland members of Fourth New Zealand (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph from 1900: members of the 4th New Zealand contingent at camp in Auckland. The source site records retain the original text of the caption - "The Fourth New Zealand contingent Auckland rough riders in Porters Paddock camp". The picture records the camp situation of this group of volunteers before heading to South Africa: their fourth New Zealand contingent and the third division known as the rough riders assembled in Auckland and subsequently participated in the Second Boer War. Record attribution unknown, source Wikimedia Commons, public domain.
+During the Boer War (1899–1902), New Zealand and other colonies spontaneously organized contingents to go to South Africa to assist in the war. Such images were mostly accompanied by the army or shot on the spot. The value of this photo lies in recording the state of the camp before departure: encampment, assembly and refitting, which is an often overlooked segment in the chain of war images. Such camp images are mostly taken by military reporters or local photographers, recording the collective moments of ordinary people facing war. When looking at this photo, first count the number of people and the distribution of horses - the degree of organization of the camp is often reflected in these details; then compare the name of the camp mentioned in the legend to confirm the shooting location and the order of the troops. The value of war images lies in its non-heroic moments: there are no charges and smoke, just a group of ordinary people waiting and getting ready in the camp. Such photos are often digitized from library and archive collections on Wikimedia Commons. Public domain means they can be quoted, reproduced and re-edited at will.

@@ -86,13 +86,42 @@ note: '一张约 1900 年的纪实照片：加利福尼亚州圣费尔南多谷�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Pear tree orchard, ca.1900 (CHS-986)》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Pear tree orchard, ca.1900 (CHS-986) belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Pear tree orchard, ca.1900 (CHS-986) (the attributed maker, 1900) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A circa 1900 documentary photograph of the Anderson pear orchard in Toluca (today''s North Hollywood) in
+  California''s San Fernando Valley. CHS-986. Unknown author. Image is in the public domain via Wikimedia Commons. Source
+  station description: The perspective extends downwards along the open space between two rows of long trees. A man (?) is
+  standing on the right side, and the silhouette of the mountains can be seen in the distance.
+
+  Pears are an important crop in the orchard economy of Southern California, and the San Fernando Valley was famous for its
+  orchards in the late 19th and early 20th'
+why_here_zh: 《Pear tree orchard, ca.1900 (CHS-986)》（作者不详（源站未著录），1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Pear tree orchard, ca.1900 (CHS-986) (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Pear tree orchard, ca.1900 (CHS-986)，作者不详（源站未著录）
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Pear tree orchard, ca.1900 (CHS-986) — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Pear_tree_orchard,_ca.1900_(CHS-986).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Pear tree orchard, ca.1900 (CHS-986)](https://photo20c.chenhua.net/photos/1900s/auto-8ccc790c-fb91b28b.jpg)
@@ -107,6 +136,7 @@ CHS 编号系列出自南加州历史档案系统，与同系列的橄榄园、�
 
 ## English
 
-Created around 1900 by the attributed maker, Pear tree orchard, ca.1900 (CHS-986) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Pear tree orchard, ca.1900 (CHS-986) (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1900 documentary photograph of the Anderson pear orchard in Toluca (today's North Hollywood) in California's San Fernando Valley. CHS-986. Unknown author. Image is in the public domain via Wikimedia Commons. Source station description: The perspective extends downwards along the open space between two rows of long trees. A man (?) is standing on the right side, and the silhouette of the mountains can be seen in the distance.
+Pears are an important crop in the orchard economy of Southern California, and the San Fernando Valley was famous for its orchards in the late 19th and early 20th centuries. The composition of this photo is noteworthy: the photographer is standing in the passage between two rows of trees, the rows of trees are converging into the distance, and the figure stands on the right to provide scale - this is a classic perspective of orchard documentary photos: it not only shows the scale, but also uses the presence of people to calibrate the volume of the trees. The silhouette of mountains in the distance provides geographical depth to the picture.
+The CHS number series comes from the Southern California Historical Archives System, and together with the photos of olive groves and lemon groves in the same series, it forms an image archive of the history of California orchards. Public domain means free research.
+When looking at this photo, first look for the perspective convergence point of the rows of trees, and then look at the person on the right - the scale of the orchard is established by the ratio of people to trees.

@@ -86,14 +86,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. -》，作者或署名为Lewis
   Hine，年代著录为1908。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 52 by Lewis Hine
-  (c. 1908) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens
-  a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source
-  record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1908，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton,
-  N.C. - (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photo from December 21, 1908: A boy works at a warping machine in a cotton mill in Newton,
+  North Carolina. The record is signed by Lewis Hine, sourced from Wikimedia Commons, public domain, and stored in the U.S.
+  National Archives (No. 523143); the source site record retains the record in the title: "Been there 2 years" - he worked
+  here for two years.
+
+  A warping machine is a device that arranges yarn into warps, and its operation requires continuous concentration; Hein''s
+  title directly gives the fact: the boy has been working at this machine for two years-"two years" means that th'
+why_here_zh: 《Boy at warping machine in Newton Cotton Mill. Been》（Lewis Hine，1908）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newt (Lewis Hine, 1908) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Boy at warping machine in Newton Cotton ，Lewis Hine
+- 年代/地区：1908，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Boy at warping machine in Newton Cotton Mill. Been — Lewis Hine'
+- 'Date/region: 1908 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Boy_at_warping_machine_in_Newton_Cotton_Mill._Been_there_2_years._Newton,_N.C._-_NARA_-_523143.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1908, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Boy at warping machine in Newton Cotto](https://photo20c.chenhua.net/photos/1900s/auto-e9e6f688-d5269f9a.jpg)
@@ -108,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Boy at warping machine in N
 
 ## English
 
-Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - NARA - 52 by Lewis Hine (c. 1908) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Boy at warping machine in Newton Cotton Mill. Been there 2 years. Newton, N.C. - (Lewis Hine, 1908) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from December 21, 1908: A boy works at a warping machine in a cotton mill in Newton, North Carolina. The record is signed by Lewis Hine, sourced from Wikimedia Commons, public domain, and stored in the U.S. National Archives (No. 523143); the source site record retains the record in the title: "Been there 2 years" - he worked here for two years.
+A warping machine is a device that arranges yarn into warps, and its operation requires continuous concentration; Hein's title directly gives the fact: the boy has been working at this machine for two years-"two years" means that this is not help, but labor. Hein traveled throughout southern textile factories to document child labor, and his photographs and interviews were the evidence base for child labor legislation. When looking at this photo, first look for the relationship between the boy and the machine: his position, the contact between his hands and the yarn - the real details of labor; then look at the size of the machine: the contrast between the size of the warping machine and the child's body.
+1908 was a time when the issue of child labor was heating up during the Progressive Era; this photo is in the public domain, and the phrase "Two Years" in its title is more accurate than any indictment.
+When looking at this photo, first count the yarns: the warp arrangement on the warping machine is the object of labor; then look at the boy's posture - two years of experience are engraved in the habits of the body.

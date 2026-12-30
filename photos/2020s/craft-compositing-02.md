@@ -72,12 +72,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: ae3cc62ba9bceb2839320c38cd7c836257e1c0959f2907762dfd90a12a6206f8
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《ICM 有意相机移动》，作者或署名为W.carter，年代著录为2023-01-03 14:05:12。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg by W.carter (c. 2023) is a photographic print work
-  in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2023-01-03 14:05:12，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (W.carter, 2023) serves as a photographic
-  print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An ICM photo taken on January 3, 2023: Intentional Camera Movement (ICM) on the Myrstigen Trail in Norway,
+  photographed by W.carter, licensed under CC BY-SA 4.0; the source site title is "ICM Tree on the Myrstigen Trail 2".
+
+  The original note reads "a minimalist form of in-camera synthesis": moving the camera in slow motion to superimpose sharpness
+  and blur into the same frame. Double exposure and intentional camera movement (ICM) are two methods of "single exposure,
+  multiple recordings": the former uses a Splitzer half-masked multi-exposure, and the latter moves the camera in a slow shutter
+  to'
+why_here_zh: 《ICM 有意相机移动》（W.carter，2023-01-03 14:05:12）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (W.carter, 2023-01-03 14:05:12) adds a 彩色照片 sample to the
+  欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：ICM 有意相机移动，W.carter
+- 年代/地区：2023-01-03 14:05:12，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Trees in ICM on Myrstigen hiking trail, Brastad 2. — W.carter'
+- 'Date/region: 2023-01-03 14:05:12 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Trees_in_ICM_on_Myrstigen_hiking_trail,_Brastad_2.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2023-01-03 14:05:12, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +121,7 @@ why_here_en: In the Europe sequence, Trees in ICM on Myrstigen hiking trail, Bra
 
 ## English
 
-Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg by W.carter (c. 2023) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a landscape theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Trees in ICM on Myrstigen hiking trail, Brastad 2.jpg (W.carter, 2023) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+An ICM photo taken on January 3, 2023: Intentional Camera Movement (ICM) on the Myrstigen Trail in Norway, photographed by W.carter, licensed under CC BY-SA 4.0; the source site title is "ICM Tree on the Myrstigen Trail 2".
+The original note reads "a minimalist form of in-camera synthesis": moving the camera in slow motion to superimpose sharpness and blur into the same frame. Double exposure and intentional camera movement (ICM) are two methods of "single exposure, multiple recordings": the former uses a Splitzer half-masked multi-exposure, and the latter moves the camera in a slow shutter to overlap the clear subject and the flowing background. Synthesis is not fake, it is compressing time into a photo.
+The trees on the trail serve as a still reference, which is the easiest subject to read "moving" in ICM exercises - the contrast between the clear subject and the flowing background makes the "time compression" card clear at a glance.
+When looking at this photo, first look for traces of "motion": which edges are blurred by the movement of the camera, and which subjects are still clear - the time in an exposure is superimposed between these two states; the trees on the trail serve as a still reference, which is the easiest subject to read "motion" in ICM exercises.

@@ -82,13 +82,42 @@ note: '一张 1965 年 6 月 3 日的航天档案影像：双子星-泰坦 4 号
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1965 by NASA, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) (NASA, 1965) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An archival spaceflight image from June 3, 1965: A distant view of the Gemini-Titan 4 (GT-4) spacecraft as
+  it lifts off from Launch Pad 19 at Cape Canaveral. Image number S65-29601, recorded attribution NASA, available via Wikimedia
+  Commons, public domain. The source station log states: Launched at 10:16 a.m. Eastern time, Gemini 4 carried Commander McDivitt
+  and pilot White on a four-day, 62-circle mission that lasted a total of 97 hours and 56 minutes.
+
+  This photo captures the moment of launch: the rocket leaves the stage, the tail flame and the smoke plume - the fourth flight
+  of the Gemini pr'
+why_here_zh: 《LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) (NASA, 1965-06-03) adds a 航天影像 sample to the 太空 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S6，NASA
+- 年代/地区：1965-06-03，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) — NASA'
+- 'Date/region: 1965-06-03 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:LIFTOFF_-_GEMINI-TITAN_%28GT%29-4_-_CAPE_%28S65-29601%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601)](https://photo20c.chenhua.net/photos/1960s/auto-33bcbf6e-7c416228.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the transregional contexts sequence, LIFTOFF - GEMINI-TITAN (GT)
 
 ## English
 
-Created around 1965 by NASA, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, LIFTOFF - GEMINI-TITAN (GT)-4 - CAPE (S65-29601) (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An archival spaceflight image from June 3, 1965: A distant view of the Gemini-Titan 4 (GT-4) spacecraft as it lifts off from Launch Pad 19 at Cape Canaveral. Image number S65-29601, recorded attribution NASA, available via Wikimedia Commons, public domain. The source station log states: Launched at 10:16 a.m. Eastern time, Gemini 4 carried Commander McDivitt and pilot White on a four-day, 62-circle mission that lasted a total of 97 hours and 56 minutes.
+This photo captures the moment of launch: the rocket leaves the stage, the tail flame and the smoke plume - the fourth flight of the Gemini program and the first four-day orbital mission of the United States. It was taken from a long-distance camera. Long shots, which bring the proportions of the launch pad and rocket into focus, are the standard perspective for NASA launch archives.
+When looking at this image, first look at the tail flame and smoke plume: the moment the rocket leaves the platform, the scale of the launch pad - all the power of a launch is at the bottom of this frame; the perspective makes the launch of GT-4 a measurable event, and launch files are often recorded with distant views. The tail flame and smoke plume are the most direct evidence of power.

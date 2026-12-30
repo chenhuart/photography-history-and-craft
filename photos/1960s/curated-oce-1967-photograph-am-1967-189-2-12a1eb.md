@@ -141,6 +141,17 @@ audit:
   reason: CC BY 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: ''
+  date_original: 31 Oct 1967; (Mid 19th Century); 1967; Queen Victoria (1837 - 1901)-English reign; (Late 19th Century)
+  source_year: 1967
+  license: CC BY 4.0
+  object_name: Photograph
+  description: Tinted photograph of donor's great grandfather, Francis Bellingham, manager of the Union Bank, Sydney Part
+    of collection associated with family of Robert and Jane Phillips (nee Bellingham) of Matakana, came to NZ in 1861 with
+    children Willi
 ---
 
 ## 中文

@@ -81,12 +81,42 @@ note: '一张约 1900 年的黑白纪实照片：斐济武士（Fijian warrior�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《Fijian warrior》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to the attributed maker, Fijian warrior uses photographic print to address
-  selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition
-  and surface with related works from the same region and period.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, Fijian warrior (the attributed maker, 1900) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A black and white documentary photograph circa 1900: Fijian warrior, author unknown, from Sir Richard John
+  Seddon''s visit to Tonga, Fiji, Savai''i and the Cook Islands, 1900 (Wellington: John Mackay, Government Printing Office),
+  p. 165, public domain.
+
+  This photo is an image record of an official visit: In 1900, New Zealand Prime Minister R. J. Seddon visited Fiji and other
+  places. The accompanying records included official images and local scenes. The publication of the visit record by the Government
+  Printing Office was itself a documentary tradition of colonial administration. The image of Fij'
+why_here_zh: 《Fijian warrior》（作者不详（源站未著录），1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Fijian warrior (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 大洋洲 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- faith
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Fijian warrior，作者不详（源站未著录）
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Fijian warrior — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Fijian_warrior.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Fijian warrior](https://photo20c.chenhua.net/photos/1900s/auto-61890dde-7de0cf6d.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the Oceania sequence, Fijian warrior (the attributed maker, 1900
 
 ## English
 
-Dated around 1900 and attributed to the attributed maker, Fijian warrior uses photographic print to address selected themes imagery in the visual culture of Oceania. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Oceania sequence, Fijian warrior (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black and white documentary photograph circa 1900: Fijian warrior, author unknown, from Sir Richard John Seddon's visit to Tonga, Fiji, Savai'i and the Cook Islands, 1900 (Wellington: John Mackay, Government Printing Office), p. 165, public domain.
+This photo is an image record of an official visit: In 1900, New Zealand Prime Minister R. J. Seddon visited Fiji and other places. The accompanying records included official images and local scenes. The publication of the visit record by the Government Printing Office was itself a documentary tradition of colonial administration. The image of Fijian warriors was often romanticized in the Western perspective at the turn of the century as "the indigenous warriors of the South Pacific." However, this photo is from an officially published interview record - it records the remnants of the warrior class and rituals in Fijian society after colonial contact. When viewing it, you should be wary of the taxonomy behind the lens. Photo is in the public domain via Wikimedia Commons.
+Look at this photo first to look for attire and possessions: a samurai’s equipment was the entire statement of his identity—and in colonial times, this recording was itself an act of classification.

@@ -68,14 +68,39 @@ record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 4e73b1dc41906922d426031b3ca068d2847ed99c29db036a6cda5d68436725a2
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《带束光筒的影室灯》，作者或署名为Tony Webster from Minneapolis, Minnesota，年代著录为Taken on 10 December
   2008, 00:56。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Photography Studio with Lights, Barn Doors (16805857923).jpg by Tony Webster from Minneapolis, Minnesota,
-  United S (c. 2008) is a photographic print work in the regional visual tradition tradition of transregional contexts. The
-  image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how
-  the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为Taken on 10 December 2008, 00:56，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster
-  from Minneapolis, Minnesota, 2008) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo of a studio light set with snoots taken by Tony Webster from Minneapolis on December 10, 2008: Record
+  source Wikimedia Commons, licensed under CC BY 2.0. The picture shows a studio light equipped with barn doors: four beam
+  panels are installed in front of the lamp head to draw out a hard spot. Studio lighting starts with controlling the boundaries
+  of the light: the barn door allows the light to only hit the required area, and does not spread to the background and lens.
+  The "shape" of the light is the language of lighting. The light stand, trigger flash, softbox, and reflector are all i'
+why_here_zh: 《带束光筒的影室灯》（Tony Webster from Minneapoli，Taken on 10 December 2008, 00:56）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster from Minneapolis, Minn, Taken on 10
+  December 2008, 00:56) adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：带束光筒的影室灯，Tony Webster from Minneapolis,
+- 年代/地区：Taken on 10 December 2008, 00:56，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photography Studio with Lights, Barn Doors (168058 — Tony Webster from Minneapolis, Minn'
+- 'Date/region: Taken on 10 December 2008, 00:56 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photography_Studio_with_Lights,_Barn_Doors_(16805857923).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on 10 December 2008, 00:56, for comparison with related works
+  across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Photography Studio with Lig
 
 ## English
 
-Photography Studio with Lights, Barn Doors (16805857923).jpg by Tony Webster from Minneapolis, Minnesota, United S (c. 2008) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Photography Studio with Lights, Barn Doors (16805857923).jpg (Tony Webster from Minneapolis, Minnesota, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a studio light set with snoots taken by Tony Webster from Minneapolis on December 10, 2008: Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows a studio light equipped with barn doors: four beam panels are installed in front of the lamp head to draw out a hard spot. Studio lighting starts with controlling the boundaries of the light: the barn door allows the light to only hit the required area, and does not spread to the background and lens. The "shape" of the light is the language of lighting. The light stand, trigger flash, softbox, and reflector are all in place. Each accessory is a "limiter": limiting the direction, range, softness and hardness of the light. The integrity and return of equipment is the prerequisite for lighting efficiency - if the light stand is not locked and the trigger is not matched, no matter how good the light position is, the light position cannot be placed; most lighting failures are not creative issues, but equipment discipline issues.
+First check that the studio equipment is in good condition: the light stand is locked, the flash trigger is paired, and the accessories are complete - the lighting efficiency is hidden in the equipment discipline; then look at the angle of the beam panel - the boundary of the light spot is the boundary of light control. The opening and closing angle of the beam panel can be adjusted steplessly: the light spot ranges from narrow strips to fully open, and the light control range of one lamp can cover a variety of lighting needs.

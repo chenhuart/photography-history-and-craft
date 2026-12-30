@@ -70,13 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b056dbcaae0ed8e68a6749a9ed51f3a73259eac6014abf7b2fec6be356c06b28
 description_zh: 本页是一件收录于欧洲图像序列的锡版文献《Sarah Bernhardt 锡版肖像》，作者或署名为Anonyme, photographe，年代著录为Entre 1865 et 1870。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1865 and attributed to Anonyme, photographe, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg
-  uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件锡版样本，年代著录为Entre 1865 et 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, 1865) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A tintype portrait of French actress Sarah Bernhardt (1844–1923), taken between 1865 and 1870: attributed
+  to the anonymous photographer, source Wikimedia Commons, CC0. Bernhardt was already a rising star in the Paris theater scene
+  at that time. Portraits of top actors were widely circulated in the form of tintypes and business card portraits (CDV).
+  Fans and theater fans collected cards. Actor portraits were one of the earliest forms of "star peripherals". Almost everyone
+  in Paris had one of her portraits at that time, and stardom began with printed matter. Tintypes are wet-plate collodion
+  posi'
+why_here_zh: 《Sarah Bernhardt 锡版肖像》（Anonyme, photographe，Entre 1865 et 1870）为欧洲序列提供一件锡版样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, Entre 1865 et 1870) adds a 锡版 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sarah Bernhardt 锡版肖像，Anonyme, photographe
+- 年代/地区：Entre 1865 et 1870，欧洲
+- 媒介/来源：锡版，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Portrait de Sarah Bernhardt (1844-1923), PH9023.jp — Anonyme, photographe'
+- 'Date/region: Entre 1865 et 1870 — 欧洲'
+- 'Medium/source: 锡版 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Portrait_de_Sarah_Bernhardt_(1844-1923),_PH9023.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 锡版 sample to the 欧洲 sequence, dated Entre 1865 et 1870, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +114,5 @@ why_here_en: In the Europe sequence, Portrait de Sarah Bernhardt (1844-1923), PH
 
 ## English
 
-Dated around 1865 and attributed to Anonyme, photographe, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, Portrait de Sarah Bernhardt (1844-1923), PH9023.jpg (Anonyme, photographe, 1865) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A tintype portrait of French actress Sarah Bernhardt (1844–1923), taken between 1865 and 1870: attributed to the anonymous photographer, source Wikimedia Commons, CC0. Bernhardt was already a rising star in the Paris theater scene at that time. Portraits of top actors were widely circulated in the form of tintypes and business card portraits (CDV). Fans and theater fans collected cards. Actor portraits were one of the earliest forms of "star peripherals". Almost everyone in Paris had one of her portraits at that time, and stardom began with printed matter. Tintypes are wet-plate collodion positive images on iron sheets. They are cheap, durable, and can be viewed directly without negatives. It is a craft that allows portraits to enter ordinary households. Tintype portraits of the same actor are circulated in salons and ordinary people's pockets at the same time. This is a side of the democratization of photography.
+In this portrait, we first look at the lighting and posture of the face: an actor who has been trained on the stage, the eyes and the angle of the head all bear traces of professionalism - this is the performer's self-management when facing the camera; then look at the silver-gray metal background of the shadow - and then think about how many family living rooms this type of portrait was circulated in that year.

@@ -70,14 +70,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3366367287e4ec9e3bdc456b433bf81418da547a4df74fb8602b68430f0de59f
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《伦琴夫人的手：史上首张医学 X 光》，作者或署名为Wilhelm Röntgen，年代著录为1895-12-22。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jp (Wilhelm Röntgen,
-  c. 1895) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected
-  themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for
-  title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1895-12-22，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 1 (Wilhelm
-  Röntgen, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'One of the first medical X-rays in history: Wilhelm Roentgen photographing the hand of his wife Anna Bertha
+  Ludwig on December 22, 1895: Record source Wikimedia Commons, Public Domain. The bones of the palm are clearly visible in
+  the picture, and the ring on the finger is also clearly visible. After Roentgen discovered X-rays in the laboratory, he
+  immediately used it to photograph his wife''s hand: the soft tissue is translucent, the bones are dense and white, and the
+  metal ring of the ring forms a solid ring on the bone. This frame was the starting point of medical imaging: X-rays penetrated
+  s'
+why_here_zh: 《伦琴夫人的手：史上首张医学 X 光》（Wilhelm Röntgen，1895-12-22）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig' (Wilhelm Röntgen, 1895-12-22) adds a 纪实照片
+  sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：伦琴夫人的手：史上首张医学 X 光，Wilhelm Röntgen
+- 年代/地区：1895-12-22，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: First medical X-ray by Wilhelm Röntgen of his wife — Wilhelm Röntgen'
+- 'Date/region: 1895-12-22 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1895-12-22, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![伦琴夫人的手：史上首张医学 X 光](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -88,6 +113,5 @@ why_here_en: In the Europe sequence, First medical X-ray by Wilhelm Röntgen of 
 
 ## English
 
-First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jp (Wilhelm Röntgen, c. 1895) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 1 (Wilhelm Röntgen, 1895) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+One of the first medical X-rays in history: Wilhelm Roentgen photographing the hand of his wife Anna Bertha Ludwig on December 22, 1895: Record source Wikimedia Commons, Public Domain. The bones of the palm are clearly visible in the picture, and the ring on the finger is also clearly visible. After Roentgen discovered X-rays in the laboratory, he immediately used it to photograph his wife's hand: the soft tissue is translucent, the bones are dense and white, and the metal ring of the ring forms a solid ring on the bone. This frame was the starting point of medical imaging: X-rays penetrated soft tissue to show bones and foreign objects, and since then "seeing inside the body" has become routine. Roentgen won the first Nobel Prize in Physics in 1901, and named X-rays "Roentgen rays" to show that the right to discover them belongs to the public.
+In this picture, first look at the ring: the high absorption of the metal casts a clear ring on the bone shadow - this is the most intuitive proof of the principle of X-ray imaging; then look at the segments of the phalanges - the first medical photo is an introductory diagram of anatomy. Shortly after the photo was published, Roentgen disclosed all the experimental details and negatives without applying for a patent - the name "Roentgen rays" of X-rays belonged to all mankind from then on.

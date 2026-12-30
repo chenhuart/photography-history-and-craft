@@ -82,13 +82,42 @@ note: '一张 1929 年 10 月 24 日的新闻照片：纽约华尔街证券区�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Crowds gathering outside New York Stock Exchange》，作者或署名为Associated Press，年代著录为1929。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1929 and attributed to Associated Press, Crowds gathering outside New York Stock Exchange uses
-  photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1929，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A news photo from October 24, 1929: Crowds gathered in the Securities District on Wall Street in New York.
+  Record attributed to Associated Press, open via Wikimedia Commons, public domain; Source: October 24, 1929 (Black Thursday)
+  Panic crowds erupted in Wall Street as market trading surged.
+
+  October 24, 1929, was the lead-up to the Wall Street Crash: Investors sold off in droves and trading was so crowded that
+  exchange floors struggled to handle it; this photo, recorded by the Associated Press, captures the collective anxiety on
+  the eve of the stock market crash—which would come days later (Oc'
+why_here_zh: 《Crowds gathering outside New York Stock Exchange》（Associated Press，1929）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Crowds gathering outside New York Stock Exchange (Associated Press, 1929) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Crowds gathering outside New York Stock ，Associated Press
+- 年代/地区：1929，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Crowds gathering outside New York Stock Exchange — Associated Press'
+- 'Date/region: 1929 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Crowds_gathering_outside_New_York_Stock_Exchange.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1929, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1929，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Crowds gathering outside New York Stoc](https://photo20c.chenhua.net/photos/1920s/auto-0dcc1a55-b1b9f57a.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the North America sequence, Crowds gathering outside New York St
 
 ## English
 
-Dated around 1929 and attributed to Associated Press, Crowds gathering outside New York Stock Exchange uses photographic print to address selected themes imagery in the visual culture of North America. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the North America sequence, Crowds gathering outside New York Stock Exchange (Associated Press, 1929) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A news photo from October 24, 1929: Crowds gathered in the Securities District on Wall Street in New York. Record attributed to Associated Press, open via Wikimedia Commons, public domain; Source: October 24, 1929 (Black Thursday) Panic crowds erupted in Wall Street as market trading surged.
+October 24, 1929, was the lead-up to the Wall Street Crash: Investors sold off in droves and trading was so crowded that exchange floors struggled to handle it; this photo, recorded by the Associated Press, captures the collective anxiety on the eve of the stock market crash—which would come days later (October 29) to begin the Great Depression. The end of the Jazz Age, marked by a crowd photo.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the density and direction of the crowd: the body language of the crowd gathered outside the exchange is full of waiting and uneasiness - the photo shows the moment of panic, and the real collapse is still to come. This tension of "will collapse but not collapse" is its historical value; pay attention to the clothes and weather, it is Wall Street in autumn.

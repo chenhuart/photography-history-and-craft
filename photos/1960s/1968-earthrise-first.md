@@ -80,12 +80,42 @@ note: '一张 1968 年 12 月 24 日的航天影像：阿波罗 8 号绕到月�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《第一次看见地出》，作者或署名为William Anders，年代著录为1968。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1968 by William Anders, 第一次看见地出 belongs to the visual tradition of transregional contexts
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1968，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 第一次看见地出 (William Anders, 1968) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A space image from December 24, 1968: When Apollo 8 circled the far side of the moon and back again, the
+  Earth rose from the lunar horizon - the first time humans photographed "a rising celestial body where they live." File number
+  AS08-13-2329, attributed to William Anders, image in the public domain via Wikimedia Commons.
+
+  Apollo 8 was the first manned mission around the moon: three astronauts entered lunar orbit and emerged from the back of
+  the moon to capture the moment the Earth rose. Humans have photographed the Earth countless times before, but never from
+  this angle—home is no longer the '
+why_here_zh: 《第一次看见地出》（William Anders，1968）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 第一次看见地出 (William Anders, 1968) adds a 航天影像 sample to the 太空 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- who-paints-anonymous-women
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：第一次看见地出，William Anders
+- 年代/地区：1968，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 第一次看见地出 — William Anders'
+- 'Date/region: 1968 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1968, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1968，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![第一次看见地出](https://photo20c.chenhua.net/photos/1960s/1968-earthrise-first-93eb5406.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the transregional contexts sequence, 第一次看见地出 (Will
 
 ## English
 
-Created around 1968 by William Anders, 第一次看见地出 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 第一次看见地出 (William Anders, 1968) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A space image from December 24, 1968: When Apollo 8 circled the far side of the moon and back again, the Earth rose from the lunar horizon - the first time humans photographed "a rising celestial body where they live." File number AS08-13-2329, attributed to William Anders, image in the public domain via Wikimedia Commons.
+Apollo 8 was the first manned mission around the moon: three astronauts entered lunar orbit and emerged from the back of the moon to capture the moment the Earth rose. Humans have photographed the Earth countless times before, but never from this angle—home is no longer the ground beneath their feet, but a sphere that can be seen rising and falling—for the first time, humans have looked at their home from the outside. All subsequent statements about the whole began almost from this frame.
+When looking at this picture, first look for the position of the Earth: above the moon's horizon, the arc-shaped dusk line, the blue of the Earth and the gray of the moon are in the same frame - a photo that changed the way humans see themselves.

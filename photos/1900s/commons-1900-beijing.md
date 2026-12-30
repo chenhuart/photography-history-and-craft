@@ -75,12 +75,41 @@ note: 一张 1900 年的纪实照片：义和团运动期间的北京城，记�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《1900 年的北京城》，作者或署名为Kasai Torajirō，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Kasai Torajirō, 1900 年的北京城 uses photographic print to address selected
-  themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and
-  surface with related works from the same region and period.
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, 1900 年的北京城 (Kasai Torajirō, 1900) serves as a photographic print example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 1900: Beijing during the Boxer Rebellion, recording scenes of city walls, street
+  intersections and pedestrians. The author is Japanese photographer Kasahara Nakajiro, the source is Wikimedia Commons, public
+  domain. The Japanese description of the source website records the war in the Beijing city. The picture includes the city
+  walls, street intersections and pedestrians in the negative. 1900 was one of the years with the most intensive military
+  and diplomatic activities of the great powers in China. The war and occupation in Beijing were recorded by photographers
+  who a'
+why_here_zh: 《1900 年的北京城》（Kasai Torajirō，1900）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 1900 年的北京城 (Kasai Torajirō, 1900) adds a 纪实照片 sample to the 中国 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- gold-screen-decoration
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1900 年的北京城，Kasai Torajirō
+- 年代/地区：1900，中国
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 1900 年的北京城 — Kasai Torajirō'
+- 'Date/region: 1900 — 中国'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Beijing_Castle_Boxer_Rebellion_1900_FINAL.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1900 年的北京城](https://photo20c.chenhua.net/photos/1900s/commons-1900-beijing-07f10adf.jpg)
@@ -89,6 +118,4 @@ why_here_en: In the China sequence, 1900 年的北京城 (Kasai Torajirō, 1900)
 
 ## English
 
-Dated around 1900 and attributed to Kasai Torajirō, 1900 年的北京城 uses photographic print to address selected themes imagery in the visual culture of China. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the China sequence, 1900 年的北京城 (Kasai Torajirō, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Beijing during the Boxer Rebellion, recording scenes of city walls, street intersections and pedestrians. The author is Japanese photographer Kasahara Nakajiro, the source is Wikimedia Commons, public domain. The Japanese description of the source website records the war in the Beijing city. The picture includes the city walls, street intersections and pedestrians in the negative. 1900 was one of the years with the most intensive military and diplomatic activities of the great powers in China. The war and occupation in Beijing were recorded by photographers who accompanied the army or envoys of many countries. Kasahara Chujiro was a Japanese army photographer. The reason why such photos are scattered in the collections of many countries is precisely because the great powers had similar activities in China at that time. Kasahara Nakajiro's photographic records of the Japanese army are among the few on-site records left by East Asian photographers in this batch of images. When looking at this photo, first look for the outlines of the city walls and buildings, and then pay attention to the activities of the characters in the picture - it is a sense of place in that turbulent era, and it is also one of the early moments when the city was recorded by the camera.

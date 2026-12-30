@@ -144,6 +144,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: 'Drawing: 6th-7th century painter, Kizil caves Photography: Undetermined'
+  date_original: '2020-12-24'
+  source_year: 2020
+  license: Public domain
+  object_name: Devotees in Central Asian clothes, Cave 69, Kizil
+  description: Devotees in Central Asian clothes, Cave 69, Kizil
 ---
 
 ## 中文

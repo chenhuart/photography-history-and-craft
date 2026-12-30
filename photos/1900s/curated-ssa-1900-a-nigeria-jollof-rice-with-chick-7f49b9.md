@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Ei'eke
+  date_original: '2025-04-30 13:32:38'
+  source_year: 2025
+  license: CC BY-SA 4.0
+  object_name: A Nigeria Jollof Rice with chicken
+  description: 'This is an image with the theme " Farm to Plate " from:'
 ---
 
 ## 中文

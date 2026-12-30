@@ -82,14 +82,42 @@ note: '一张约 1890 年的玻璃幻灯正片：猎象场景（Elephant Hunting
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Elephant Hunting, Antique Glass Lantern Slide, c. 1890》，作者或署名为Unsigned，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, c. 1890) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, 1890)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A circa 1890 glass slide slide showing an Elephant Hunting scene. The author of the record is unknown (the
+  source site does not record it), it is open to the public domain through Wikimedia Commons; the source site only indicates
+  "Antique Glass Lantern Slide" and the year, and there is no shooting location or character information.
+
+  The glass lantern slide was a medium for domestic and public presentations at the end of the 19th century: a slide projector
+  projected glass slides onto a white wall, and stories, landscapes and "exotic wonders" were magnified in the darkness. In
+  the image context o'
+why_here_zh: 《Elephant Hunting, Antique Glass Lantern Slide, c. 》（Unsigned，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, 1890) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Elephant Hunting, Antique Glass Lantern ，Unsigned
+- 年代/地区：1890，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Elephant Hunting, Antique Glass Lantern Slide, c.  — Unsigned'
+- 'Date/region: 1890 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Elephant_Hunting,_Antique_Glass_Lantern_Slide,_c._1890.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Elephant Hunting, Antique Glass Lanter](https://photo19c.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Elephant Hunting, Antique G
 
 ## English
 
-Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, c. 1890) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Elephant Hunting, Antique Glass Lantern Slide, c. 1890 (Unsigned, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A circa 1890 glass slide slide showing an Elephant Hunting scene. The author of the record is unknown (the source site does not record it), it is open to the public domain through Wikimedia Commons; the source site only indicates "Antique Glass Lantern Slide" and the year, and there is no shooting location or character information.
+The glass lantern slide was a medium for domestic and public presentations at the end of the 19th century: a slide projector projected glass slides onto a white wall, and stories, landscapes and "exotic wonders" were magnified in the darkness. In the image context of the 19th century, the subject of elephant hunting mostly pointed to colonial hunts in South and Southeast Asia. Sport hunting of royal families and nobles was often recorded by accompanying professional photographers, and then made into slides for people to "see". The author of this frame is unknown and the location is unknown. This is the norm for such circulating slides: the images are copied in large numbers, but the names are obscured.
+When looking at this slide, first look for the relationship between the elephants and people in the picture: hunting, driving or shooting at close range, the action determines the nature of the scene; then look at the terrain and vegetation - hints of tropical jungle or grassland; finally, look for the edge of the glass plate: the cardboard frame and number are the ID of the slide as a commodity, and are also traces of its circulation history.

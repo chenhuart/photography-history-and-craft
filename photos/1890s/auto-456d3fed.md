@@ -83,13 +83,42 @@ note: '一张约 1890 至 1905 年的照片：耶路撒冷雅法门（Jaffa Gate
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Jerusalem Jaffator um 1900》，作者或署名为作者不详（源站未著录），年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to the attributed maker, Jerusalem Jaffator um 1900 uses photographic print
-  to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Jerusalem Jaffator um 1900 (the attributed maker, 1890) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photo of the Jaffa Gate in Jerusalem, circa 1890-1905. The author of the record is unknown (the source
+  site does not record it), it is open to the public domain through Wikimedia Commons; the original photo is deposited in
+  the Prints & Photographs Department of the Library of Congress, digital number ppmsca.02688; the source site description
+  only reads "The Jaffa Gate, Jerusalem".
+
+  The Jaffa Gate is the gateway from the Old City wall to Jaffa (now part of Tel Aviv) in the west. It has been one of the
+  main entrances for pilgrims, caravans and travelers to enter Jerusalem since the Ottoman era;'
+why_here_zh: 《Jerusalem Jaffator um 1900》（作者不详（源站未著录），1890）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jerusalem Jaffator um 1900 (作者不详（源站未著录）, 1890) adds a 纪实照片 sample to the 西亚·北非 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jerusalem Jaffator um 1900，作者不详（源站未著录）
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jerusalem Jaffator um 1900 — 作者不详（源站未著录）'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jerusalem_Jaffator_um_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jerusalem Jaffator um 1900](https://photo19c.chenhua.net/photos/1890s/auto-456d3fed-231d48a9.jpg)
@@ -102,6 +131,6 @@ why_here_en: In the West Asia and North Africa sequence, Jerusalem Jaffator um 1
 
 ## English
 
-Dated around 1890 and attributed to the attributed maker, Jerusalem Jaffator um 1900 uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Jerusalem Jaffator um 1900 (the attributed maker, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Jaffa Gate in Jerusalem, circa 1890-1905. The author of the record is unknown (the source site does not record it), it is open to the public domain through Wikimedia Commons; the original photo is deposited in the Prints & Photographs Department of the Library of Congress, digital number ppmsca.02688; the source site description only reads "The Jaffa Gate, Jerusalem".
+The Jaffa Gate is the gateway from the Old City wall to Jaffa (now part of Tel Aviv) in the west. It has been one of the main entrances for pilgrims, caravans and travelers to enter Jerusalem since the Ottoman era; the name of the gate means "Road to Jaffa". In Jerusalem at the end of the 19th century, dramatic changes were taking place inside and outside the walls of the Old City: new neighborhoods from various European countries grew outside the walls, and pilgrim routes and commercial networks developed around the city gates. This frame is in the collection of the Library of Congress, indicating that it is likely to come from travel photography or survey images at the end of the 19th century - Holy Land landscapes were the most stable subjects in the European and American publishing markets at the time.
+When looking at this photo, first look for the door opening and lintel: the Jaffa Gate is a double-layered defensive structure, and the shape of the tower and arch is the entrance to judge the age; then look at the carriages, horses and pedestrians in front of the door - the city gate is the breathing port of the city, and the direction of the flow of people is the direction of the economy; finally, look at the flags or signs on the city wall, which are visible traces of Ottoman rule.

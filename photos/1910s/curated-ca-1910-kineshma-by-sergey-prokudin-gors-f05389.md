@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sergey Prokudin-Gorsky
+  date_original: '1910'
+  source_year: 1910
+  license: Public domain
+  object_name: Kineshma by Sergey Prokudin-Gorsky 01
+  description: 'С. М. Прокудин-Горский. Вид на г. Кинешму с востока. [1910 год]. Снято от Успенской церкви в Заречье. В перспективе
+    слева-направо: Благовещенская, Воскресенская и Крестовоздвиженская (Казанская) церкви. Слева - Никольский мост через р.
+    Кине'
 ---
 
 ## 中文

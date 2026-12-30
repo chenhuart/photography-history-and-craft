@@ -86,13 +86,42 @@ note: '一张 1900 年的纪实照片：澳大利亚墨尔本（维多利亚州�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《The house "Alton" in Melbourne - SLV H92.200-316》，作者或署名为Mark James Daniel, 1867-1949，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The house "Alton" in Melbourne - SLV H92.200-316 by Mark James Daniel, 1867-1949 (c. 1900) is a photographic
-  print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, The house "Alton" in Melbourne - SLV H92.200-316 (Mark James Daniel, 1867-1949, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from 1900: the house named "Alton" in Melbourne (Victoria), Australia, from the collection
+  of the State Library of Victoria, No. SLV H92.200-316, dated June 11, 1900, by Mark James Daniel (1867-1949), the image
+  is open to the public domain via Wikimedia Commons. Source records indicate that the building is now the site of The Willows
+  restaurant and club in Melbourne.
+
+  Melbourne was one of the wealthiest cities in Australia at the end of the 19th century. Independent houses in the inner
+  city (especially Victorian houses with gardens and porches) were a symbol of middle-class'
+why_here_zh: 《The house "Alton" in Melbourne - SLV H92.200-316》（Mark James Daniel, 1867-1949，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The house "Alton" in Melbourne - SLV H92.200-316 (Mark James Daniel, 1867-1949, 1900) adds a 纪实照片 sample to the
+  大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The house "Alton" in Melbourne - SLV H92，Mark James Daniel, 1867-1949
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The house "Alton" in Melbourne - SLV H92.200-316 — Mark James Daniel, 1867-1949'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_house_%22Alton%22_in_Melbourne_-_SLV_H92.200-316.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The house "Alton" in Melbourne - SLV H](https://photo20c.chenhua.net/photos/1900s/auto-83a29fb1-e7abd7dc.jpg)
@@ -107,6 +136,7 @@ why_here_en: In the Oceania sequence, The house "Alton" in Melbourne - SLV H92.2
 
 ## English
 
-The house "Alton" in Melbourne - SLV H92.200-316 by Mark James Daniel, 1867-1949 (c. 1900) is a photographic print work in the regional visual tradition tradition of Oceania. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Oceania sequence, The house "Alton" in Melbourne - SLV H92.200-316 (Mark James Daniel, 1867-1949, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: the house named "Alton" in Melbourne (Victoria), Australia, from the collection of the State Library of Victoria, No. SLV H92.200-316, dated June 11, 1900, by Mark James Daniel (1867-1949), the image is open to the public domain via Wikimedia Commons. Source records indicate that the building is now the site of The Willows restaurant and club in Melbourne.
+Melbourne was one of the wealthiest cities in Australia at the end of the 19th century. Independent houses in the inner city (especially Victorian houses with gardens and porches) were a symbol of middle-class life. Daniel was an active photographer in Melbourne at the turn of the century. Such residential images were often used for real estate records, architectural archives or publishing purposes. The "Alton" residence has evolved from a private residence to today's restaurant venue, and its functional change itself is a history of urban life.
+The State Library of Victoria's photography collection covers Melbourne's changes over the past century. Public domain means free research.
+Looking at this photo, we first look at the facade, porch and garden layout of the house, and then think about its subsequent identity transformation - a mansion in 1900, and today a different dish is served.

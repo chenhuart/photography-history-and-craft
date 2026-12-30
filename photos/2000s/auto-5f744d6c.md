@@ -84,12 +84,42 @@ note: '一帧 2007 年的影像：「蓝色弹珠」西半球版，源站著录�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Blue Marble Western Hemisphere》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Blue Marble Western Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为2007，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Blue Marble Western Hemisphere (NASA, 2007) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A frame from 2007: "Blue Marble" Western Hemisphere version, source site record states release date October
+  9, 2007, produced by Reto Stöckli of NASA''s Goddard Space Flight Center based on Terra satellite MODIS instrument and NOAA
+  data, record signed NASA, public domain. The description of the source site reads: The clouds of the day, the shape of the
+  land, the living ocean, the city lights as beacons of human existence - this is the fusion of science and art.
+
+  Unlike the "blue marble" casually photographed by Apollo 17 in 1972, this frame is a composite product: a day of Earth is
+  "spelled out"'
+why_here_zh: 《Blue Marble Western Hemisphere》（NASA，2007）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Blue Marble Western Hemisphere (NASA, 2007) adds a 航天影像 sample to the 太空 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Blue Marble Western Hemisphere，NASA
+- 年代/地区：2007，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Blue Marble Western Hemisphere — NASA'
+- 'Date/region: 2007 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Blue_Marble_Western_Hemisphere.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 2007, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2007，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Blue Marble Western Hemisphere](https://photo21c.chenhua.net/photos/2000s/auto-5f744d6c-f0837222.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the transregional contexts sequence, Blue Marble Western Hemisph
 
 ## English
 
-Blue Marble Western Hemisphere (NASA, c. 2007) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Blue Marble Western Hemisphere (NASA, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A frame from 2007: "Blue Marble" Western Hemisphere version, source site record states release date October 9, 2007, produced by Reto Stöckli of NASA's Goddard Space Flight Center based on Terra satellite MODIS instrument and NOAA data, record signed NASA, public domain. The description of the source site reads: The clouds of the day, the shape of the land, the living ocean, the city lights as beacons of human existence - this is the fusion of science and art.
+Unlike the "blue marble" casually photographed by Apollo 17 in 1972, this frame is a composite product: a day of Earth is "spelled out" using a year's worth of satellite data. It’s not a photo, it’s a data visualization—but its audience won’t care about the difference, because it assumes all the emotional functions of the former. The "Blue Marble" in 2007 reminds us that the way of looking at the earth has changed from "photographing" to "calculating".
+When looking at this image, first look for city lights: the Western Hemisphere at night is more honest than during the day - the distribution of lights is the distribution of population.
+Supplement: The picture is the Western Hemisphere version of Blue Marbles, with clouds and city lights forming the main body of the day. When viewing, first look for the distribution of clouds, and then look at the location of city lights.

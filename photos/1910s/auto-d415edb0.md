@@ -83,12 +83,42 @@ note: '一张 1918 年 11 月 11 日的纪实照片：伦敦白金汉宫外的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Armistice Day in London, 11 November 1918 Q47852》，作者或署名为American，年代著录为1918。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Armistice Day in London, 11 November 1918 Q47852 by American (c. 1918) is a photographic print work in the
-  regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1918，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Armistice Day in London, 11 November 1918 Q47852 (American, 1918) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from 11 November 1918: Armistice Day crowds outside Buckingham Palace, London. Recorded
+  attribution to the Official Photographer of the United States, Imperial War Museum (No. Q47852), public domain.
+
+  When the Armistice Agreement came into effect on November 11, 1918, large-scale celebrations broke out in the streets of
+  London; Buckingham Palace, as a symbol of the royal family, gathered a large number of citizens waiting for the news and
+  cheering. This photo was recorded by an official U.S. war photographer, indicating that all the Allied Powers were systematically
+  taking p'
+why_here_zh: 《Armistice Day in London, 11 November 1918 Q47852》（American，1918）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Armistice Day in London, 11 November 1918 Q47852 (American, 1918) adds a 纪实照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Armistice Day in London, 11 November 191，American
+- 年代/地区：1918，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Armistice Day in London, 11 November 1918 Q47852 — American'
+- 'Date/region: 1918 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Armistice_Day_in_London,_11_November_1918_Q47852.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1918, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1918，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Armistice Day in London, 11 November 1](https://photo20c.chenhua.net/photos/1910s/auto-d415edb0-acf9f263.jpg)
@@ -101,6 +131,6 @@ why_here_en: In the Europe sequence, Armistice Day in London, 11 November 1918 Q
 
 ## English
 
-Armistice Day in London, 11 November 1918 Q47852 by American (c. 1918) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Armistice Day in London, 11 November 1918 Q47852 (American, 1918) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 11 November 1918: Armistice Day crowds outside Buckingham Palace, London. Recorded attribution to the Official Photographer of the United States, Imperial War Museum (No. Q47852), public domain.
+When the Armistice Agreement came into effect on November 11, 1918, large-scale celebrations broke out in the streets of London; Buckingham Palace, as a symbol of the royal family, gathered a large number of citizens waiting for the news and cheering. This photo was recorded by an official U.S. war photographer, indicating that all the Allied Powers were systematically taking pictures of the armistice moment - an image of the end of the war. It was completed by photographers from many countries. Armistice Day therefore has a global synchronized visual memory.
+Sourced from the Imperial War Museum's First World War Photographic Archives, public domain. When looking at this photo, first pay attention to the direction and density of the crowd: all eyes are directed towards the palace - the armistice was announced by the royal family. The body language of the crowd (gathering, raising heads, waving) is a direct reflection of the collective emotion at that moment; count the heads in the picture, that is the scale of the cheers.

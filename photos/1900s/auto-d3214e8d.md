@@ -85,13 +85,42 @@ note: '一张 1900 年的明信片：德国巴特克罗伊茨纳赫（Bad Kreuzn
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的明信片文献《Bad-Kreuznach-Stadthaus-Postamt-postcard-1900》，作者或署名为McLeod，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to McLeod, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件明信片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A postcard from 1900 showing the town hall and post office in Bad Kreuznach, Germany. Record signed McLeod,
+  source from Wikimedia Commons, public domain, belongs to the Wolfgang Mohr postcard collection; the source website description
+  only has a location description, and the picture is mainly about the main body of the building.
+
+  Postcards were the most popular graphic medium at the turn of the century: printed cityscapes and architecture with a few
+  lines of handwritten text, sent from small towns to big cities—a card was an instant image. Bad Kreuznach is a spa town
+  in the Rhineland. The town'
+why_here_zh: 《Bad-Kreuznach-Stadthaus-Postamt-postcard-1900》（McLeod，1900）为跨地域序列提供一件明信片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) adds a 明信片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Bad-Kreuznach-Stadthaus-Postamt-postcard，McLeod
+- 年代/地区：1900，跨地域
+- 媒介/来源：明信片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 — McLeod'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 明信片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Bad-Kreuznach-Stadthaus-Postamt-postcard-1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 明信片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Bad-Kreuznach-Stadthaus-Postamt-postca](https://photo20c.chenhua.net/photos/1900s/auto-d3214e8d-c8354850.jpg)
@@ -106,6 +135,7 @@ why_here_en: In the transregional contexts sequence, Bad-Kreuznach-Stadthaus-Pos
 
 ## English
 
-Dated around 1900 and attributed to McLeod, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Bad-Kreuznach-Stadthaus-Postamt-postcard-1900 (McLeod, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A postcard from 1900 showing the town hall and post office in Bad Kreuznach, Germany. Record signed McLeod, source from Wikimedia Commons, public domain, belongs to the Wolfgang Mohr postcard collection; the source website description only has a location description, and the picture is mainly about the main body of the building.
+Postcards were the most popular graphic medium at the turn of the century: printed cityscapes and architecture with a few lines of handwritten text, sent from small towns to big cities—a card was an instant image. Bad Kreuznach is a spa town in the Rhineland. The town hall and post office are in the same frame, which is a typical presentation of the public space of the town: administrative and communication facilities occupy a prominent position in the center of the town. When looking at this postcard, first look for the building facade: the tower of the city hall, the clock face and the postal logo - the German town in 1900 had power and communication engraved on the facade.
+Postcards entered their heyday around 1900, when images of European towns and landscapes were printed and distributed in bulk; this card is preserved in the Wolfgang Mohr Postcard Collection and is in the public domain.
+When looking at this postcard, first look at the face and picture: how much space is occupied by the building and how much handwriting area is left - the layout of a card is its purpose description; then compare the positional relationship between the city hall and the post office: the importance of administration and communication in small town life.

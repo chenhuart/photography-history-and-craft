@@ -47,6 +47,9 @@ chapters:
     caption: 凡妮莎·威廉斯 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 69
+quality_reviewed: '2026-12-30'
 ---
 
 凡妮莎·林恩·威廉姆斯（Vanessa Lynn Williams，1963年3月18日—），美国歌手、演员及模特儿。她在1983年成为美国首位有非裔血统的美国小姐，1988年发行首张个人专辑《The Right Stuff》。曾获格莱美奖、艾美奖、托尼奖提名。 凡妮莎·威廉姆斯曾演唱迪士尼电影《风中奇缘》的主题曲“Colors of the Wind”（中文版本为“风之彩”，由辛晓琪演唱）。而她最广为人知，也是唯一的一首冠军单曲是“Save the Best for Last”，此曲在1992年3月拿下公告牌单曲榜五周冠军，在该年的单曲年终总排行也获得了第四名的佳绩。

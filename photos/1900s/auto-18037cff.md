@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'E》，作者或署名为Brown
   University Library，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by Brown University Library, La Rue des nations, Exposition Universelle 1900 (cropped).
-  Pavillon royal de l''Espagne belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal
-  de l'E (Brown University Library, 1900) serves as a photographic print example of selected themes imagery and a point of
-  comparison with related works from the same region and across regions.
+description_en: 'A documentary photo from around 1900: “La Rue des nations, Exposition Universelle 1900” - the “Rue des Nations”
+  at the 1900 World’s Fair in Paris, showing the Pavillon royal de l’Espagne. Record from Brown University Library (Digital
+  ID 1303846758468752), public domain via Wikimedia Commons. The source station record states: The Rue des Nations is located
+  on the left bank of the Seine, between the Eiffel Tower and the Place des Invalides. It houses most of the foreign pavilions
+  of the exposition and is partly located in the Trocadéro Gardens.
+
+  The 1900 World Expo in Paris was the largest intern'
+why_here_zh: 《La Rue des nations, Exposition Universelle 1900 (c》（Brown University Library，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon ro (Brown University Library, 1900) adds
+  a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：La Rue des nations, Exposition Universel，Brown University Library
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: La Rue des nations, Exposition Universelle 1900 (c — Brown University Library'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:La_Rue_des_nations,_Exposition_Universelle_1900_(cropped)._Pavillon_royal_de_l%27Espagne.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![La Rue des nations, Exposition Univers](https://photo20c.chenhua.net/photos/1900s/auto-18037cff-c2c343b2.jpg)
@@ -107,6 +135,6 @@ why_here_en: In the transregional contexts sequence, La Rue des nations, Exposit
 
 ## English
 
-Created around 1900 by Brown University Library, La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'Espagne belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, La Rue des nations, Exposition Universelle 1900 (cropped). Pavillon royal de l'E (Brown University Library, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from around 1900: “La Rue des nations, Exposition Universelle 1900” - the “Rue des Nations” at the 1900 World’s Fair in Paris, showing the Pavillon royal de l’Espagne. Record from Brown University Library (Digital ID 1303846758468752), public domain via Wikimedia Commons. The source station record states: The Rue des Nations is located on the left bank of the Seine, between the Eiffel Tower and the Place des Invalides. It houses most of the foreign pavilions of the exposition and is partly located in the Trocadéro Gardens.
+The 1900 World Expo in Paris was the largest international exhibition at the turn of the century: the Rue Nationalis lined up foreign pavilions into an "International Exhibition of Architecture" - countries used pavilions to display their national image, and the Royal Palace of Spain was one of them. Such photos belong to the World Expo archives: buildings, streets and people flow constitute the spatial history of a World Expo.
+When looking at this photo, first pay attention to the facade of the Spanish Royal Palace and the perspective of the street: the juxtaposition of pavilions from various countries - the name "National Street" is its curatorial logic; in one photo, half the world is contained in the width of one street.

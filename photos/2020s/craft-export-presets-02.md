@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: f75a01f2210e04457612a09dc950873798508355ca6c4bd7106bbbc28cbfad5c
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《绿色荧光屏上的波形》，作者或署名为Sébastien Pourcel，年代著录为2026-10-15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, c. 2026) is a photographic
-  print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2026-10-15，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo uploaded on October 15, 2026: the waveform interface of the audio sampling software running on the
+  green fluorescent screen, photographed by Sébastien Pourcel, licensed under CC BY-SA 4.0; the title of the source site is
+  "Greengate DS3 Apple II software audio waveform display".
+
+  The reading of the original note is "default solves repetitive labor": the old-school combination of parameter setting and
+  output preview - default solves this kind of repetitive labor. Early editing machines solidified parameters and processes
+  into presets. Today''s exported presets work the same way: save repea'
+why_here_zh: 《绿色荧光屏上的波形》（Sébastien Pourcel，2026-10-15）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026-10-15) adds a 彩色照片 sample
+  to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：绿色荧光屏上的波形，Sébastien Pourcel
+- 年代/地区：2026-10-15，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Greengate DS3 Apple II software audio waveform dis — Sébastien Pourcel'
+- 'Date/region: 2026-10-15 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Greengate_DS3_Apple_II_software_audio_waveform_display.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2026-10-15, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the Europe sequence, Greengate DS3 Apple II software audio wavef
 
 ## English
 
-Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, c. 2026) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Greengate DS3 Apple II software audio waveform display.jpg (Sébastien Pourcel, 2026) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo uploaded on October 15, 2026: the waveform interface of the audio sampling software running on the green fluorescent screen, photographed by Sébastien Pourcel, licensed under CC BY-SA 4.0; the title of the source site is "Greengate DS3 Apple II software audio waveform display".
+The reading of the original note is "default solves repetitive labor": the old-school combination of parameter setting and output preview - default solves this kind of repetitive labor. Early editing machines solidified parameters and processes into presets. Today's exported presets work the same way: save repeated adjustments and recall them with one click next time. But the default is the starting point, not the end point - the light conditions of each picture are different, so you still need to go through it with the naked eye before exporting.
+Early editing machines solidified parameters and processes into presets. Today's exported presets do the same: save repeated adjustments and recall them with one click next time - but the preset is the starting point, not the end point.
+When looking at this green screen, first look for the division of labor between "parameters" and "preview": the waveform is the visualization of the settings, and the interface is the container of the process - the value of the default is to change these two things from manual work to solidification.

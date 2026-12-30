@@ -68,12 +68,38 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3cda2971934df85e5a0976c363a067ca28630f1d5f98060734dc18bf37ecb245
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《骡夫莫兰》，作者或署名为Arriero Moran，年代著录为2019-08-23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Felipe Moran (Arriero Moran).jpg (Arriero Moran, c. 2019) is a photographic print work from North America,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为2019-08-23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of Colombian muleteer Felipe Moran by Arriero Moran on August 23, 2019: Record source Wikimedia Commons,
+  licensed under CC BY-SA 4.0. The picture shows Felipe Moran, a Colombian muleteer: behind a documentary portrait is a mule
+  driving road - the people in the documentary sequence come from different places; "Arriero" means "mule driver" in Spanish:
+  Moran''s daily job is to transport goods by a mule team. The ropes, mule gear and clothing in the portrait are all evidence
+  of occupation, and a person''s professional history is written on his equipment. Documentary sequence practice: Behind'
+why_here_zh: 《骡夫莫兰》（Arriero Moran，2019-08-23）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019-08-23) adds a 彩色照片 sample to the 北美 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：骡夫莫兰，Arriero Moran
+- 年代/地区：2019-08-23，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Felipe Moran (Arriero Moran).jpg — Arriero Moran'
+- 'Date/region: 2019-08-23 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Felipe_Moran_(Arriero_Moran).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2019-08-23, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +111,5 @@ why_here_en: In the North America sequence, Felipe Moran (Arriero Moran).jpg (Ar
 
 ## English
 
-Felipe Moran (Arriero Moran).jpg (Arriero Moran, c. 2019) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Felipe Moran (Arriero Moran).jpg (Arriero Moran, 2019) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of Colombian muleteer Felipe Moran by Arriero Moran on August 23, 2019: Record source Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows Felipe Moran, a Colombian muleteer: behind a documentary portrait is a mule driving road - the people in the documentary sequence come from different places; "Arriero" means "mule driver" in Spanish: Moran's daily job is to transport goods by a mule team. The ropes, mule gear and clothing in the portrait are all evidence of occupation, and a person's professional history is written on his equipment. Documentary sequence practice: Behind a documentary portrait is a mule road, and a wedding has its own level of ceremony, crowds, and details. Documentary is not a single photo, but a sequence—the characters have their origins, and the scenes have their own rhythms; a single photo is a "point," and a sequence is a "line."
+The documentary sequence first looks at where the characters come from: behind the mule driver is the mule drive, behind the wedding is the ritual process - a single photo is a point, and the sequence is the line; then look at Moran's demeanor - professional dignity is in his eyes. The "place of origin" of a documentary portrait also exists outside the photo: Moran's mule drive, his tools, and his daily life constitute the complete context of this portrait.

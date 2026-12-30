@@ -139,6 +139,15 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Luceehope
+  date_original: '2023-07-16'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Lulu's photography a side view
+  description: A beautiful photo of a river in Delta state Nigeria
 ---
 
 ## 中文

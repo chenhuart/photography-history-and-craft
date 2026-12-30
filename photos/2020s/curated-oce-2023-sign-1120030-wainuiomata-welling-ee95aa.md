@@ -140,6 +140,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Wainuio
+  date_original: '2023-11-21 06:43:51'
+  source_year: 2023
+  license: CC BY-SA 4.0
+  object_name: Sign-1120030, Wainuiomata, Wellington, New Zealand
+  description: Māori language sign at the entrance to a housing development in the town, in which 'Te' means 'The', 'Puna'
+    means 'Spring' and 'Wai' means 'Water' in Māori.
 ---
 
 ## 中文

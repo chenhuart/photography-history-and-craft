@@ -75,12 +75,42 @@ note: '一张 1855 年的盐纸照片：题名「大仲马（1802–1870）」�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的盐纸文献《Alexandre Dumas père (1802–1870)》，作者或署名为Nadar，年代著录为1855。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Alexandre Dumas père (1802–1870) (Nadar, c. 1855) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件盐纸样本，年代著录为1855，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Alexandre Dumas père (1802–1870) (Nadar, 1855) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An 1855 salt paper photo: titled "Alexandre Dumas (1802–1870)" (Alexandre Dumas père), the person in the
+  picture is the master of French popular novels and the author of "The Count of Monte Cristo" and "The Three Musketeers".
+  Recorded as Nadar (1820–1910), now in the collection of the Cleveland Museum of Art, no. 1983.198, open to CC0.
+
+  Nadar''s portrait library is the core archive of the cultural history of Paris during the Second Empire: Hugo, Balzac, Baudelaire,
+  and Alexandre Dumas are included one by one. Taking photos of novelists was a part of literary production in the 1850s—newspapers
+  an'
+why_here_zh: 《Alexandre Dumas père (1802–1870)》（Nadar，1855）为跨地域序列提供一件盐纸样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Alexandre Dumas père (1802–1870) (Nadar, 1855) adds a 盐纸 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Alexandre Dumas père (1802–1870)，Nadar
+- 年代/地区：1855，跨地域
+- 媒介/来源：盐纸，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Alexandre Dumas père (1802–1870) — Nadar'
+- 'Date/region: 1855 — 跨地域'
+- 'Medium/source: 盐纸 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1983.198
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 盐纸 sample to the 跨地域 sequence, dated 1855, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1855，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Alexandre Dumas père (1802–1870)](https://photo19c.chenhua.net/photos/1850s/cle-efdf1086-1b23ba51.jpg)
@@ -93,6 +123,6 @@ why_here_en: In the transregional contexts sequence, Alexandre Dumas père (1802
 
 ## English
 
-Alexandre Dumas père (1802–1870) (Nadar, c. 1855) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Alexandre Dumas père (1802–1870) (Nadar, 1855) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1855 salt paper photo: titled "Alexandre Dumas (1802–1870)" (Alexandre Dumas père), the person in the picture is the master of French popular novels and the author of "The Count of Monte Cristo" and "The Three Musketeers". Recorded as Nadar (1820–1910), now in the collection of the Cleveland Museum of Art, no. 1983.198, open to CC0.
+Nadar's portrait library is the core archive of the cultural history of Paris during the Second Empire: Hugo, Balzac, Baudelaire, and Alexandre Dumas are included one by one. Taking photos of novelists was a part of literary production in the 1850s—newspapers and illustrations needed the faces of writers, and photography provided replicable "portraits of literary heroes." Alexandre Dumas was already the best-selling French writer in Europe at that time. His image (curly hair, beard) was copied in countless illustrations in later generations. Nadar's picture provided the benchmark closest to the "original image". The salt paper craft has soft tones and is suitable for newspaper and periodical plate making.
+When looking at this photo, first look for the "performativity" of the face and posture: taking a photo of a novelist is essentially the finalization of a literary image - Nadar's lens and Alexandre Dumas's pen both work on the same "author's myth."

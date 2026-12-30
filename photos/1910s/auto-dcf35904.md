@@ -90,14 +90,42 @@ note: '一张约 1917 至 1918 年的档案照片：莱特兄弟 1903 年的『�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first》，作者或署名为作者不详（源站未著录），年代著录为1917。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight, D (the attributed
-  maker, c. 1917) is a photographic print work from transregional contexts, placed within regional visual tradition and centred
-  on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return
-  to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1917，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk")
-  in first (the attributed maker, 1917) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'An archival photo, circa 1917-1918, of a reproduction of the Wright brothers'' 1903 Kitty Hawk aircraft on
+  its first flight - Orville Wright at the controls, Wilbur Wright on right (12 seconds into first flight). Record without
+  author, National Archives of the United States (NARA 17338962), public domain; Source: Photo courtesy of Orville Wright
+  himself.
+
+  From 1917 to 1918, during the air war of World War I, the U.S. National Archives systematically collected aviation historical
+  materials; this reproduced image of the first flight in 1903 (allegedly provided by Orville Wright) is the product of'
+why_here_zh: 《Airplanes - Historical - Wright Brothers' 1903 Aer》（作者不详（源站未著录），1917）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk" (作者不详（源站未著录）, 1917) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Airplanes - Historical - Wright Brothers，作者不详（源站未著录）
+- 年代/地区：1917，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Airplanes - Historical - Wright Brothers'' 1903 Aer — 作者不详（源站未著录）'
+- 'Date/region: 1917 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Airplanes_-_Historical_-_Wright_Brothers%27_1903_Aeroplane_(%22Kitty_Hawk%22)_in_first_flight,_December_17,_1903_at_Kitty_Hawk,_N.C._Orville_Wright_at_controls._Wilbur_Wright_standing_at_right._(First_flight_was_12_sec(...)_-_NARA_-_17338962.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1917, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1917，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Airplanes - Historical - Wright Brothe](https://photo20c.chenhua.net/photos/1910s/auto-dcf35904-35bccfe6.jpg)
@@ -110,6 +138,6 @@ why_here_en: In the transregional contexts sequence, Airplanes - Historical - Wr
 
 ## English
 
-Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first flight, D (the attributed maker, c. 1917) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Airplanes - Historical - Wright Brothers' 1903 Aeroplane ("Kitty Hawk") in first (the attributed maker, 1917) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An archival photo, circa 1917-1918, of a reproduction of the Wright brothers' 1903 Kitty Hawk aircraft on its first flight - Orville Wright at the controls, Wilbur Wright on right (12 seconds into first flight). Record without author, National Archives of the United States (NARA 17338962), public domain; Source: Photo courtesy of Orville Wright himself.
+From 1917 to 1918, during the air war of World War I, the U.S. National Archives systematically collected aviation historical materials; this reproduced image of the first flight in 1903 (allegedly provided by Orville Wright) is the product of aviation history archiving - the wood-cloth aircraft fourteen years ago has been preserved as a historical document. The first flight turned from an event into history, and the photos turned from records into evidence.
+Sourced from the collection of the U.S. National Archives, public domain. When looking at this photo, first pay attention to the reproduction characteristics of the composition: the attitude of the aircraft in the picture is consistent with the famous historical image, indicating that this is a remake rather than the original negative - the circulation of a reprint is itself a process of "historical images becoming historical artifacts"; pay attention to the loss of clarity in the photo, which is the price of reproduction.

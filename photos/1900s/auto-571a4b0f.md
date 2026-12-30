@@ -82,13 +82,42 @@ note: '一张 1906 年 4 月 20 日的黑白纪实照片：旧金山旧市政厅
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《San Francisco City Hall 1906-04-20》，作者或署名为Walter Curran Mendenhall，年代著录为1906。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1906 by Walter Curran Mendenhall, San Francisco City Hall 1906-04-20 belongs to the visual
-  tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1906，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, San Francisco City Hall 1906-04-20 (Walter Curran Mendenhall, 1906) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A black-and-white documentary photograph of the ruins of San Francisco City Hall, April 20, 1906, attributed
+  to Walter Curran Mendenhall, from the U.S. Geological Survey (USGS) Photographic Library, No. Mendenhall, W.C. 707 (digital
+  file mwc00707), public domain. The source website notes: The photo was taken on April 20, just after the San Francisco earthquake
+  on April 18; the digital file has been processed for perspective correction, noise reduction, and sharpening.
+
+  The San Francisco Earthquake of April 18, 1906, one of the worst natural disasters in American history, was followed by
+  fires t'
+why_here_zh: 《San Francisco City Hall 1906-04-20》（Walter Curran Mendenhall，1906）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: San Francisco City Hall 1906-04-20 (Walter Curran Mendenhall, 1906) adds a 纪实照片 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：San Francisco City Hall 1906-04-20，Walter Curran Mendenhall
+- 年代/地区：1906，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: San Francisco City Hall 1906-04-20 — Walter Curran Mendenhall'
+- 'Date/region: 1906 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_1906-04-20.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1906, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1906，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![San Francisco City Hall 1906-04-20](https://photo20c.chenhua.net/photos/1900s/auto-571a4b0f-1735374c.jpg)
@@ -101,6 +130,6 @@ why_here_en: In the North America sequence, San Francisco City Hall 1906-04-20 (
 
 ## English
 
-Created around 1906 by Walter Curran Mendenhall, San Francisco City Hall 1906-04-20 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, San Francisco City Hall 1906-04-20 (Walter Curran Mendenhall, 1906) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A black-and-white documentary photograph of the ruins of San Francisco City Hall, April 20, 1906, attributed to Walter Curran Mendenhall, from the U.S. Geological Survey (USGS) Photographic Library, No. Mendenhall, W.C. 707 (digital file mwc00707), public domain. The source website notes: The photo was taken on April 20, just after the San Francisco earthquake on April 18; the digital file has been processed for perspective correction, noise reduction, and sharpening.
+The San Francisco Earthquake of April 18, 1906, one of the worst natural disasters in American history, was followed by fires that destroyed much of the city; Old City Hall was one of the few landmarks near the epicenter that survived the earthquake, and its ruins have become one of the most frequently cited images in the disaster record. Mendenhall is a photographer and seismologist with the U.S. Geological Survey, and his negatives serve as both disaster archives and evidence for seismological geological research. Photo is in the public domain via Wikimedia Commons.
+Looking at this photo, first look for the layers of broken walls and rubble: after an earthquake and a fire, the memory of the city is pressed between these layers of broken walls.

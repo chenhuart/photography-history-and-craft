@@ -156,6 +156,18 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Félix Bonfils
+  date_original: '1890-01-01'
+  source_year: 1890
+  license: Public domain
+  object_name: SNOW-COVERED MOUNTAINS (PROBABLY THE HERMON). COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY BY FRENCH PHOTOGRAPHER
+    OF PALESTINE PEOPLE AND PLACES, BONFILS. צילום צ
+  description: SNOW-COVERED MOUNTAINS (PROBABLY THE HERMON). COLOR PHOTO TAKEN IN THE LATE 19TH CENTURY BY FRENCH PHOTOGRAPHER
+    OF PALESTINE PEOPLE AND PLACES, BONFILS. צילום צבע מסוף המאה ה19 של הצלם הצרפתי בונפיס אשר תעד את נופי ארץ ישראל ותושביה.
+    בצילום
 ---
 
 ## 中文

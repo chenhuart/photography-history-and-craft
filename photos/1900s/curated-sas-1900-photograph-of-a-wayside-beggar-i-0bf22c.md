@@ -145,6 +145,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: See description
+  date_original: circa late 19th or early 20th century
+  source_year: null
+  license: Public domain
+  object_name: Photograph of a wayside beggar in Lahore, Punjab, India, by Underwood & Underwood
+  description: 'Photograph of a wayside beggar in Lahore, Punjab, India, by Underwood & Underwood. Image source URL: [1] Collection
+    description: [Title not known] Underwood & Underwood Not Known Object Number 1996.0009.X3587 Date [Date not indicated]
+    Place'
 ---
 
 ## 中文

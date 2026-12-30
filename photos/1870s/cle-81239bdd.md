@@ -76,12 +76,42 @@ note: '一张 1878–80 年间的蛋白印相照片：「Ali Musjid and Surround
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Ali Musjid and Surroundings》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1878 by John Burke, Ali Musjid and Surroundings belongs to the visual tradition of transregional
-  contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Ali Musjid and Surroundings (John Burke, 1878) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: "Ali Musjid and Surroundings" - Ali Mosque and Surroundings. Record signed
+  as John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.p, Open CC0 1.0. The source station
+  is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this
+  batch of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  the Ali Mosque is a fortress on the top of the northern section of the Khyber Pass, and the Burke series reco'
+why_here_zh: 《Ali Musjid and Surroundings》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Ali Musjid and Surroundings (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Ali Musjid and Surroundings，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Ali Musjid and Surroundings — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.p
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Ali Musjid and Surroundings](https://photo19c.chenhua.net/photos/1870s/cle-81239bdd-78f5ff2f.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Ali Musjid and Surroundings
 
 ## English
 
-Created around 1878 by John Burke, Ali Musjid and Surroundings belongs to the visual tradition of transregional contexts and is rendered in albumen print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Ali Musjid and Surroundings (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: "Ali Musjid and Surroundings" - Ali Mosque and Surroundings. Record signed as John Burke (Irish, 1845–1915), Source Cleveland Museum of Art, Collection No. 2024.6.p, Open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: the Ali Mosque is a fortress on the top of the northern section of the Khyber Pass, and the Burke series records it in more than one frame—the title "and surroundings" indicates that the framing is wider than that of a single-frame fortress photo: the relationships between mountain trails, villages, camps, and fortresses are included together, which is equivalent to drawing an image of the topography of this area. This kind of "panoramic" framing is a common operation for surveying and mapping images: one frame explains the pattern of an area. Albumen printing was the mainstream process for photo reproduction at that time, and the picture has a warm silver-brown tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first draw a relationship diagram: the position of the fortress, camp and surrounding villages in the picture - the point of the panoramic image is the "overall pattern": the fortress alone is a frame, and the surroundings together are the terrain; look at the direction of the mountain trail, which connects all the points.

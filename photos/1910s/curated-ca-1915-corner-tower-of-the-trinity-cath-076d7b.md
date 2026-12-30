@@ -146,6 +146,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Sergei Prokudin-Gorskii
+  date_original: '1915'
+  source_year: 1915
+  license: Public domain
+  object_name: Corner tower of the Trinity Cathedral in en-Solovetsky Monastery (Prokudin-Gorsky 20348)
+  description: Uglovai︠a︡ bashni︠a︡ Troit︠s︡kago sobora v Solovet︠s︡kom m-ri︠e︡. Solovet︠s︡kie ostrova. Corner tower of the
+    Trinity Cathedral in en:Solovetsky Monastery in 1915.
 ---
 
 ## 中文

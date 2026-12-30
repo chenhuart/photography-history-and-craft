@@ -47,12 +47,42 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 94528d7a033042b3f68ec9ce394d8f757116727adcde3ec4278b7546eb49a788
 description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 2》，作者或署名为74009，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '英法海底隧道 · 影像 2 by 74009 (c. 1994) is a photography work in the regional visual tradition tradition of the
-  world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised,
-  and how the source record documents the object.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-05-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 英法海底隧道 · 影像 2 (74009, 1994) serves as a photography example of selected themes imagery
-  and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This is a related historical image of the theme of "Channel Tunnel" on May 6, 1994. The image itself is later than the theme:
+  from the file name, it is inferred that it photographed the train at Sandling station - record attribution 74009, source
+  Wikimedia Commons, licensed CC BY-SA 2.0.
+
+  The theme tells about the opening of the Channel Tunnel in 1994; judging from the file name, this frame should record the
+  scene of connecting trains at Mulberry Station after the'
+why_here_zh: 《英法海底隧道 · 影像 2》（74009，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 英法海底隧道 · 影像 2 (74009, 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- garden-still-life-seasons
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：英法海底隧道 · 影像 2，74009
+- 年代/地区：1994-05-06，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 英法海底隧道 · 影像 2 — 74009'
+- 'Date/region: 1994-05-06 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:319008_at_Sandling.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -65,6 +95,7 @@ why_here_en: In the the world sequence, 英法海底隧道 · 影像 2 (74009, 1
 
 ## English
 
-英法海底隧道 · 影像 2 by 74009 (c. 1994) is a photography work in the regional visual tradition tradition of the world. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the the world sequence, 英法海底隧道 · 影像 2 (74009, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image of the theme of "Channel Tunnel" on May 6, 1994. The image itself is later than the theme: from the file name, it is inferred that it photographed the train at Sandling station - record attribution 74009, source Wikimedia Commons, licensed CC BY-SA 2.0.
+The theme tells about the opening of the Channel Tunnel in 1994; judging from the file name, this frame should record the scene of connecting trains at Mulberry Station after the tunnel was opened - Mulberry is located near Folkestone and is an operating point for the marshalling and demarshalling of international trains. Judging from the source file name, the main subject of the picture is a stopped train.
+The relationship between the two is "the operational aspect of the same project": the theme is the tunnel itself, and the image is the train operation after it is opened. When looking at this picture, first look for the train model and platform logo, and then think about the year in the theme - after the tunnel was opened to traffic, such daily connecting trains are the most direct proof of its existence. (Record signatures and permissions are subject to the source website. There may be discrepancies between the image content and the inference. Please refer to the screen when viewing.)

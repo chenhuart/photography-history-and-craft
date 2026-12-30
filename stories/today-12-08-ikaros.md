@@ -43,6 +43,9 @@ chapters:
     caption: IKAROS · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 71
+quality_reviewed: '2026-12-30'
 ---
 
 IKAROS（Interplanetary Kite-craft Accelerated by Radiation Of the Sun，可译为依靠太阳辐射加速的星际风筝）是由日本宇宙航空研究开发机构开发的试验性太空探测器。IKAROS于2010年5月21日以日本的 H-IIA 火箭和破晓号金星气象卫星以及其他四个小卫星一起发射。IKAROS 是世界第一个成功在行星际空间运作的太阳帆。该太阳帆的名字由日本航太工程师森治取名自希腊神话中的人物伊卡洛斯。 2010年12月8日，IKAROS 在距离金星 80,800 公里处飞掠过，并进入延伸任务阶段。

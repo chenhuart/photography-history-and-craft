@@ -69,14 +69,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 8ec94c0a2e48c004b456060fcf1861a43594316f356bbe4d013a8c18dbab1243
 description_zh: 本页是一件收录于北美图像序列的摄影文献《1888年温顿照片印相》，作者或署名为Steamtown NHS Museum Collection，年代著录为1888 date QS:P571,+1888-00-00T00:00:00Z/。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg by Steamtown NHS
-  Museum Collection (c. 1888) is a photography work in the regional visual tradition tradition of North America. The image
-  opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the
-  source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件摄影样本，年代著录为1888 date QS:P571,+1888-00-00T00:00:00Z/，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a52992
-  (Steamtown NHS Museum Collection, 1888) serves as a photography example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'An 1888 albumen print of thirteen workers in uniform, from the collection of the National Historic Site Museum,
+  Steamtown (No. 051888), recorded via Wikimedia Commons, public domain. In the picture, workers are lined up in several rows
+  facing the camera, uniformly dressed and with correct postures - group photos were the most common type of photos of that
+  era: Railway, factory and school workers took photos to record "our presence", and the photos were both archives and identities;
+  the queue for the photo itself was an organizational statement: who was in the front row and who was in the back'
+why_here_zh: 《1888年温顿照片印相》（Steamtown NHS Museum Collect，1888 date QS:P571,+1888-00-00T00:00:00Z/9）为北美序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab (Steamtown NHS Museum Collection, 1888
+  date QS:P571,+1888-00-00T00:00:00Z/9) adds a 摄影 sample to the 北美 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：1888年温顿照片印相，Steamtown NHS Museum Collectio
+- 年代/地区：1888 date QS:P571,+1888-00-00T00:00:00Z/9，北美
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Print, photographic. 051888. Winton (Jessup). (bd2 — Steamtown NHS Museum Collection'
+- 'Date/region: 1888 date QS:P571,+1888-00-00T00:00:00Z/9 — 北美'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Print,_photographic._051888._Winton_(Jessup)._(bd2a4d14-4312-453c-82ab-846a529922cf).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1888 date QS:P571,+1888-00-00T00:00:00Z/9, for comparison with related
+  works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![1888年温顿照片印相](https://upload.wikimedia.org/wikipedia/commons/e/ec/Print%2C_photographic._051888._Winton_%28Jessup%29._%28bd2a4d14-4312-453c-82ab-846a529922cf%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
@@ -87,6 +113,5 @@ why_here_en: In the North America sequence, Print, photographic. 051888. Winton 
 
 ## English
 
-Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a529922cf).jpg by Steamtown NHS Museum Collection (c. 1888) is a photography work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Print, photographic. 051888. Winton (Jessup). (bd2a4d14-4312-453c-82ab-846a52992 (Steamtown NHS Museum Collection, 1888) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1888 albumen print of thirteen workers in uniform, from the collection of the National Historic Site Museum, Steamtown (No. 051888), recorded via Wikimedia Commons, public domain. In the picture, workers are lined up in several rows facing the camera, uniformly dressed and with correct postures - group photos were the most common type of photos of that era: Railway, factory and school workers took photos to record "our presence", and the photos were both archives and identities; the queue for the photo itself was an organizational statement: who was in the front row and who was in the back row was the order of the day. Albumen printing was the mainstream printing process in the mid-to-late 19th century: egg whites and salts were used to coat the paper base, resulting in fine tones and clear highlights. The printings of that era came with white margins - the white space on the paper base was not a waste, but a basis for mounting and preservation. The margins themselves became the formal mark of "this is an albumen print".
+In this photo, we first look at the queue: the distance between the front and back rows and their positions - the organization of the group photo is the map of grades and types of work at that time; then look at the white edges and tone - the warm gray scale of albumen prints.

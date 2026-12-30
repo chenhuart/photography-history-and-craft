@@ -84,12 +84,42 @@ note: '一张 1889 年 5 月 31 日拍摄的摄影影像：瑞典探险家斯文
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Sven Hedin on 31 May 1889》，作者或署名为Gösta Florman，年代著录为1880。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1880 by Gösta Florman, Sven Hedin on 31 May 1889 belongs to the visual tradition of Central
-  Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1880，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Sven Hedin on 31 May 1889 (Gösta Florman, 1880) serves as a photographic print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Photographic image taken on May 31, 1889: Swedish explorer Sven Hedin, documented by Gösta Florman, Central
+  Asia; Source: Wikimedia Commons, public domain, held at the National Library of Norway.
+
+  The source station records explain the characters and background: Hedin was a Swedish explorer who traveled deep into Central
+  Asia through the Pamir and Taklimakan deserts, and later traveled in the Himalayan Plateau, crossing Asia from west to east
+  from 1893 to 1897; this photo was taken on May 31, 1889, and is an image record of his early Central Asian journey. In the
+  late 1880s, Hedin had just comp'
+why_here_zh: 《Sven Hedin on 31 May 1889》（Gösta Florman，1880）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Sven Hedin on 31 May 1889 (Gösta Florman, 1880) adds a 纪实照片 sample to the 中亚 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- body
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Sven Hedin on 31 May 1889，Gösta Florman
+- 年代/地区：1880，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Sven Hedin on 31 May 1889 — Gösta Florman'
+- 'Date/region: 1880 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Sven_Hedin_on_31_May_1889.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1880, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Sven Hedin on 31 May 1889](https://photo19c.chenhua.net/photos/1880s/auto-6c2de181-50af9311.jpg)
@@ -104,6 +134,7 @@ Florman 的署名提示这是一次随队记录。
 
 ## English
 
-Created around 1880 by Gösta Florman, Sven Hedin on 31 May 1889 belongs to the visual tradition of Central Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Central Asia sequence, Sven Hedin on 31 May 1889 (Gösta Florman, 1880) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Photographic image taken on May 31, 1889: Swedish explorer Sven Hedin, documented by Gösta Florman, Central Asia; Source: Wikimedia Commons, public domain, held at the National Library of Norway.
+The source station records explain the characters and background: Hedin was a Swedish explorer who traveled deep into Central Asia through the Pamir and Taklimakan deserts, and later traveled in the Himalayan Plateau, crossing Asia from west to east from 1893 to 1897; this photo was taken on May 31, 1889, and is an image record of his early Central Asian journey. In the late 1880s, Hedin had just completed his first trip to the interior of Asia. Most of the images taken during the expedition were taken by his companions or fellow photographers and are part of the scientific expedition archives.
+Florman's signature suggests this was a team record.
+When looking at this photo, first look at the clothes and equipment of the characters - the details of the adventure image are all in the equipment and outfits; then think about the context of the photo: this is not a studio portrait, but a record of work in the wilderness. Photography along with the team was a standard feature of early scientific expeditions, and the photos were the visual part of the expedition log.

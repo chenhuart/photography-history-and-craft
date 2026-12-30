@@ -87,13 +87,41 @@ note: '一张约 1890 年的照片：一名身份不明的婴儿，身着布尿�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Unidentified baby photograph - DPLA -》，作者或署名为Columbus Metropolitan Library，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Columbus Metropolitan Library, Unidentified baby photograph - DPLA - uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Unidentified baby photograph - DPLA - (Columbus Metropolitan Library,
-  1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo circa 1890 of an unidentified baby wearing a cloth diaper. Record from the Columbus Metropolitan
+  Library, contributed to Wikimedia Commons (DPLA) through a collaborative project, public domain; accession number 2ea045e2514cb5bdc3aa15a95dc44f39.
+  Source site description: Photographs produced by Goble & Wenzel Studio; Henry Wenzel (1863–1925) was photographer at the
+  studio from 1890–1891, worked in Plain City in 1900, died in Columbus in 1925; partner was M. A. Goble.
+
+  In the United States at the end of the 19th century, baby photography was an important business in studios: the baby boom,'
+why_here_zh: 《Unidentified baby photograph - DPLA -》（Columbus Metropolitan Librar，1890）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Unidentified baby photograph - DPLA - (Columbus Metropolitan Library, 1890) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Unidentified baby photograph - DPLA -，Columbus Metropolitan Library
+- 年代/地区：1890，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Unidentified baby photograph - DPLA - — Columbus Metropolitan Library'
+- 'Date/region: 1890 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Unidentified_baby_photograph_-_DPLA_-_2ea045e2514cb5bdc3aa15a95dc44f39.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Unidentified baby photograph - DPLA -](https://photo19c.chenhua.net/photos/1890s/auto-b82d93cd-da7d23d1.jpg)
@@ -106,6 +134,6 @@ why_here_en: In the transregional contexts sequence, Unidentified baby photograp
 
 ## English
 
-Dated around 1890 and attributed to Columbus Metropolitan Library, Unidentified baby photograph - DPLA - uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Unidentified baby photograph - DPLA - (Columbus Metropolitan Library, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo circa 1890 of an unidentified baby wearing a cloth diaper. Record from the Columbus Metropolitan Library, contributed to Wikimedia Commons (DPLA) through a collaborative project, public domain; accession number 2ea045e2514cb5bdc3aa15a95dc44f39. Source site description: Photographs produced by Goble & Wenzel Studio; Henry Wenzel (1863–1925) was photographer at the studio from 1890–1891, worked in Plain City in 1900, died in Columbus in 1925; partner was M. A. Goble.
+In the United States at the end of the 19th century, baby photography was an important business in studios: the baby boom, family commemoration and the democratization of photography made "children's photos" a routine expense for middle-class families. Goble & Wenzel is a local studio in Columbus (Ohio). It records and even traces Wenzel’s birth, death, and career trajectory—an unnamed baby photo therefore has the coordinates of local photography history: the name of the studio, the flow of partners and photographers, constitute a micro-history of the small city’s image economy.
+When looking at this photo, first look for the package and pose: the way cloth diapers are wrapped was the standard syntax for baby photos in the 1890s; then look at the background props: baskets, toys or cloth, which is the "children's corner" of the studio; and finally, look at the studio inscription or back label - the Goble & Wenzel imprint is proof of its identity.

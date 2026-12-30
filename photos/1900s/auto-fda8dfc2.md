@@ -87,14 +87,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于大洋洲图像序列的纪实照片文献《StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River at Hamilton》，作者或署名为State
   Library of Queensland，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River at Hamilton Reach, ca (State Library
-  of Queensland, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on
-  the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the
-  source page for title, medium and collection details.
-why_here_zh: 该条目为大洋洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Oceania sequence, StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River at Hamilton (State
-  Library of Queensland, 1900) serves as a photographic print example of landscape imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1900 of the crew on a sailing ship at Hamilton Reach on the Brisbane River.
+  The record is signed by the State Library of Queensland, Australia, sourced from Wikimedia Commons, public domain, and stored
+  in the John Oxley Library (No. 1 91388); the source site record only has a description of the scene: the crew is on a sailing
+  ship in the Hamilton Ridge section of the Brisbane River.
+
+  The Brisbane River is the mother river of Brisbane: sailing boats and barges were still important means of transportation
+  and leisure on the river at the turn of the century; Hamilton'
+why_here_zh: 《StateLibQld 1 91388 Crew aboard a sailing boat on 》（State Library of Queensland，1900）为大洋洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River a (State Library of Queensland, 1900) adds
+  a 纪实照片 sample to the 大洋洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：StateLibQld 1 91388 Crew aboard a sailin，State Library of Queensland
+- 年代/地区：1900，大洋洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: StateLibQld 1 91388 Crew aboard a sailing boat on  — State Library of Queensland'
+- 'Date/region: 1900 — 大洋洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:StateLibQld_1_91388_Crew_aboard_a_sailing_boat_on_the_Brisbane_River_at_Hamilton_Reach,_ca._1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-oce-1850-young-girl-with-portrait-of-geor-fd6bb5
+- curated-oce-1867-2405-clifton-suspension-bridge-a-05d8b6
+- curated-oce-1871-american-photographic-company-au-852c55
+purpose_en: Adds a 纪实照片 sample to the 大洋洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![StateLibQld 1 91388 Crew aboard a sail](https://photo20c.chenhua.net/photos/1900s/auto-fda8dfc2-bcc7a1e5.jpg)
@@ -109,6 +137,7 @@ why_here_en: In the Oceania sequence, StateLibQld 1 91388 Crew aboard a sailing 
 
 ## English
 
-StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River at Hamilton Reach, ca (State Library of Queensland, c. 1900) is a photographic print work from Oceania, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Oceania sequence, StateLibQld 1 91388 Crew aboard a sailing boat on the Brisbane River at Hamilton (State Library of Queensland, 1900) serves as a photographic print example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900 of the crew on a sailing ship at Hamilton Reach on the Brisbane River. The record is signed by the State Library of Queensland, Australia, sourced from Wikimedia Commons, public domain, and stored in the John Oxley Library (No. 1 91388); the source site record only has a description of the scene: the crew is on a sailing ship in the Hamilton Ridge section of the Brisbane River.
+The Brisbane River is the mother river of Brisbane: sailing boats and barges were still important means of transportation and leisure on the river at the turn of the century; Hamilton Ridge is the section of the river close to the city, and the piers and residences on both sides form the city's waterfront landscape. Looking at this photo, first look for the configuration of the ship and sail: the sailboat's mast, rigging, and the position of the crew; then look at the river surface and both banks—the relationship between the ship and the city.
+Brisbane was undergoing a period of development as a port city around 1900; these photographs are preserved in the public domain by the John Oxley Library of the State Library of Queensland.
+Looking at this photo, first look for the position of the crew: the division of labor and posture of the people on the boat; then look at the relationship between the boat and the river bank - the width of the river and the landscape on both sides of Hamilton Ridge.

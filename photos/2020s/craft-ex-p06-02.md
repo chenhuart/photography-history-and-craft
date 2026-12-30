@@ -71,14 +71,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d26d3aaeaf4f0b930d75d468c884589e4954efdda7dfa848251ee19e0b067eca
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《MZ-30 内置闪光触发》，作者或署名为W.carter，年代著录为2023-01-15 18:18:06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2023 by W.carter, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg belongs to
-  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2023-01-15 18:18:06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter,
-  2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photo taken on the evening of January 15, 2023: The built-in flash of the Pentax MZ-30 is being triggered,
+  photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "The built-in flash of the SLR camera,
+  Pentax MZ-30, is being triggered."
+
+  The original note is read as "the smallest unit of the flash system": the moment the camera top pops up - the fill light
+  is learned from the first light on the camera top. In the practice of flash plus slow door smear, the built-in flash trigger
+  is the smallest unit of the flash system: front curtain synchronization and rear cur'
+why_here_zh: 《MZ-30 内置闪光触发》（W.carter，2023-01-15 18:18:06）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023-01-15 18:18:06) adds a 彩色照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：MZ-30 内置闪光触发，W.carter
+- 年代/地区：2023-01-15 18:18:06，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The built in flash of a SLR camera, Pentax MZ-30,  — W.carter'
+- 'Date/region: 2023-01-15 18:18:06 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_built_in_flash_of_a_SLR_camera,_Pentax_MZ-30,_firing_1.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-01-15 18:18:06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -94,6 +120,7 @@ why_here_en: In the transregional contexts sequence, The built in flash of a SLR
 
 ## English
 
-Created around 2023 by W.carter, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg (W.carter, 2023) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the evening of January 15, 2023: The built-in flash of the Pentax MZ-30 is being triggered, photographed by W.carter, licensed under CC BY-SA 4.0; the title of the source site is "The built-in flash of the SLR camera, Pentax MZ-30, is being triggered."
+The original note is read as "the smallest unit of the flash system": the moment the camera top pops up - the fill light is learned from the first light on the camera top. In the practice of flash plus slow door smear, the built-in flash trigger is the smallest unit of the flash system: front curtain synchronization and rear curtain synchronization determine whether the smear is in front or behind the subject. Although the camera top light is small, the fill light logic has the same origin as the studio light.
+Although the camera-top light is small, the fill light logic is the same as that of the studio light - pop-up, trigger, power-back, and the entire set of actions is the same as the studio light, but the entire flash system is compressed into the camera-top.
+When looking at this photo, first look for the trigger moment: the frame where the flash pops up and is emitting light. The first lesson in fill light starts with this camera-top light: pop-up, trigger, and callback. The whole set of actions has the same origin as the studio light-it is just that the entire flash system is compressed into the camera top.

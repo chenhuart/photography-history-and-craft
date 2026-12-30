@@ -84,12 +84,42 @@ note: '一张 1888 年的官方档案照片：埃菲尔铁塔施工中的状态�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的官方档案文献《铁塔长到一半的时候》，作者或署名为Louis-Emile Durandelle，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: '铁塔长到一半的时候 by Louis-Emile Durandelle (c. 1888) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件官方档案样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) serves as a photographic print example of selected
-  themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An official archival photo from 1888 of the Eiffel Tower under construction, attributed to Louis-Emile Durandelle,
+  from Wikimedia Commons, public domain.
+
+  Durandelle is a project documentation photographer in Paris, and was commissioned by the company to leave a series of photos
+  of the tower construction site - this one belongs to that group: the steel is just a skeleton built up layer by layer, the
+  tower has not yet taken shape, and Paris is living as usual under its feet. The source station account explains the background:
+  The 1889 Universal Exposition was organized by the French government t'
+why_here_zh: 《铁塔长到一半的时候》（Louis-Emile Durandelle，1888）为欧洲序列提供一件官方档案样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) adds a 官方档案 sample to the 欧洲 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：铁塔长到一半的时候，Louis-Emile Durandelle
+- 年代/地区：1888，欧洲
+- 媒介/来源：官方档案，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 铁塔长到一半的时候 — Louis-Emile Durandelle'
+- 'Date/region: 1888 — 欧洲'
+- 'Medium/source: 官方档案 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888,_grayscale.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 官方档案 sample to the 欧洲 sequence, dated 1888, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件官方档案样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![铁塔长到一半的时候](https://photo19c.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg)
@@ -102,6 +132,6 @@ why_here_en: In the Europe sequence, 铁塔长到一半的时候 (Louis-Emile Du
 
 ## English
 
-铁塔长到一半的时候 by Louis-Emile Durandelle (c. 1888) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, 铁塔长到一半的时候 (Louis-Emile Durandelle, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An official archival photo from 1888 of the Eiffel Tower under construction, attributed to Louis-Emile Durandelle, from Wikimedia Commons, public domain.
+Durandelle is a project documentation photographer in Paris, and was commissioned by the company to leave a series of photos of the tower construction site - this one belongs to that group: the steel is just a skeleton built up layer by layer, the tower has not yet taken shape, and Paris is living as usual under its feet. The source station account explains the background: The 1889 Universal Exposition was organized by the French government to commemorate the centenary of the Revolution. The hollow lattice wrought iron tower designed by Gustave Eiffel was selected in the competition as the commemorative building of the Exposition; the tower was about 300 meters (984 feet) high, twice as tall as the dome of St. Peter's Basilica in Rome or the Great Pyramid of Giza - it had never been built before. In the photo it looks more like an unfinished construction site.
+Looking at this photo, first look for the intersection of scaffolding and tower steel frames, and then think about the purpose of the construction photos: they are a log of the project and a preview of the 1889 Exposition.

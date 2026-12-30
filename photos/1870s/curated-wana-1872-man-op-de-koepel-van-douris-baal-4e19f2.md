@@ -154,6 +154,18 @@ audit:
   reason: CC0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Rijksmuseum
+  date_original: circa 1872 date QS:P,+1872-00-00T00:00:00Z/9,P1480,Q5727902
+  source_year: 1872
+  license: CC0
+  object_name: Man op de koepel van Douris, Baalbek (SyrieCoupole de Douris, dans la plaine de la Bekàa - Balbek) Architecture
+    antique Égypte, Grèce, Asie Mineure album de pho
+  description: 'Identificatie Titel(s): Man op de koepel van Douris, Baalbek (Syrie/Coupole de Douris, dans la plaine de la
+    Bekàa - Balbek). Architecture antique : Égypte, Grèce, Asie Mineure : album de photographies (serietitel) Objecttype:
+    foto Objectnum'
 ---
 
 ## 中文

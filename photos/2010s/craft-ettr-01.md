@@ -68,13 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: b2915e5cdde241cdfc36a1ba839de5a384a8ebccfe395a8136e0785e3317b3f4
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《手持测光表实拍》，作者或署名为marsupium photography，年代著录为2011-04-23 16:35:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 2011 and attributed to marsupium photography, Jack and the light meter (5659601382).jpg uses
-  photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of
-  regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2011-04-23 16:35:23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Jack and the light meter (5659601382).jpg (marsupium photography, 2011)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'An actual photo of a handheld light meter taken by marsupium photography on April 23, 2011: Recorded via
+  Wikimedia Commons, licensed under CC BY-SA 2.0. The screen shows the photographer holding a light meter reading to make
+  an exposure plan for shooting - the core of exposure to the right (ETTR) is to first look at the metering and histogram,
+  and then determine the overall exposure; the light meter reads the amount of light, and the histogram reads the distribution.
+  The combination of the two can determine "which way to expose". The light meter is the starting point of the plan, and the
+  histo'
+why_here_zh: 《手持测光表实拍》（marsupium photography，2011-04-23 16:35:23）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jack and the light meter (5659601382).jpg (marsupium photography, 2011-04-23 16:35:23) adds a 彩色照片 sample to
+  the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：手持测光表实拍，marsupium photography
+- 年代/地区：2011-04-23 16:35:23，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jack and the light meter (5659601382).jpg — marsupium photography'
+- 'Date/region: 2011-04-23 16:35:23 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jack_and_the_light_meter_(5659601382).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/2/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2011-04-23 16:35:23, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +112,5 @@ why_here_en: In the transregional contexts sequence, Jack and the light meter (5
 
 ## English
 
-Dated around 2011 and attributed to marsupium photography, Jack and the light meter (5659601382).jpg uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Jack and the light meter (5659601382).jpg (marsupium photography, 2011) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An actual photo of a handheld light meter taken by marsupium photography on April 23, 2011: Recorded via Wikimedia Commons, licensed under CC BY-SA 2.0. The screen shows the photographer holding a light meter reading to make an exposure plan for shooting - the core of exposure to the right (ETTR) is to first look at the metering and histogram, and then determine the overall exposure; the light meter reads the amount of light, and the histogram reads the distribution. The combination of the two can determine "which way to expose". The light meter is the starting point of the plan, and the histogram is the proofreading of the plan. Expose To The Right (ETTR, Expose To The Right): Try to keep the histogram to the right without overexposure, maximizing the signal-to-noise ratio - dark details are recorded by more photons, and the noise is minimal when darkened in the later stage; the incident light meter does not reflect light, and is more stable than the reflective meter in dark scenes and backlights - it reads the light that shines on the subject, not the light reflected back; "To the right" is not "overexposed", and the red line means that the highlights do not overflow.
+For this photo, first look for the reading window of the light meter - the starting point of the exposure plan; then think about the logic of ETTR: it is better to expose to the right than to underexpose, and the histogram to the right maximizes the signal-to-noise ratio.

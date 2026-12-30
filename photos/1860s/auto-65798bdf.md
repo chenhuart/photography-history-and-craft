@@ -84,13 +84,42 @@ note: '一帧 1860 年的纪实照片影像：《安布罗斯·伯恩赛德面�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Face detail, from- Ambrose Burnside (cropped)》，作者或署名为Mathew Benjamin Brady，年代著录为1860。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Face detail, from- Ambrose Burnside (cropped) by Mathew Benjamin Brady (c. 1860) is a photographic print
-  work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1860，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady,
-  1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photographic image from 1860: "Close-up of the Face of Ambrose Burnside" (cropped). Record
+  attributed to Mathew Benjamin Brady, open via Wikimedia Commons, public domain. Source site description: This is "Portrait
+  of Major General Ambrose E. Burnside, Union Army Officer." The negative is a glass wet plate; the digital version is available
+  from the Photographic Prints Division of the Library of Congress under the number cwpb.05368.
+
+  Brady''s "Brady Studio" systematically photographed a large number of portraits of generals and battlefields during the
+  American Civil War, forming the'
+why_here_zh: 《Face detail, from- Ambrose Burnside (cropped)》（Mathew Benjamin Brady，1860）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Face detail, from- Ambrose Burnside (cro，Mathew Benjamin Brady
+- 年代/地区：1860，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Face detail, from- Ambrose Burnside (cropped) — Mathew Benjamin Brady'
+- 'Date/region: 1860 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Face_detail,_from-_Ambrose_Burnside_(cropped).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1860, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1860，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Face detail, from- Ambrose Burnside (cropped)](https://photo19c.chenhua.net/photos/1860s/auto-65798bdf-e94b7ca0.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Face detail, from- Ambrose 
 
 ## English
 
-Face detail, from- Ambrose Burnside (cropped) by Mathew Benjamin Brady (c. 1860) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, Face detail, from- Ambrose Burnside (cropped) (Mathew Benjamin Brady, 1860) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photographic image from 1860: "Close-up of the Face of Ambrose Burnside" (cropped). Record attributed to Mathew Benjamin Brady, open via Wikimedia Commons, public domain. Source site description: This is "Portrait of Major General Ambrose E. Burnside, Union Army Officer." The negative is a glass wet plate; the digital version is available from the Photographic Prints Division of the Library of Congress under the number cwpb.05368.
+Brady's "Brady Studio" systematically photographed a large number of portraits of generals and battlefields during the American Civil War, forming the main body of political image archives at that time. The wet plate collodion process requires that the glass be painted and photographed immediately. Exposure and washing must be completed while the agent is wet. War photographers even used this method to take pictures while on the go. This piece has been cropped so that only the face is retained, which is a common processing method for digitizing collections.
+Let’s look at this photo first and return to the complete portrait: the close-up of the face magnifies the collar and accessories of the military uniform, and also magnifies the question of how the image of the Civil War general was shaped by the studio into the image of the general in public memory.

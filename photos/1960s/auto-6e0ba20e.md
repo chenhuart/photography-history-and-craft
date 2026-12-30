@@ -85,14 +85,42 @@ note: '一张 1961 年 4 月 26 日的航天档案影像：水星飞船模拟舱
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《Mercury capsule mock-up suspended from ship during water egress training (s61-03》，作者或署名为NASA，年代著录为1961。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1961 by NASA, Mercury capsule mock-up suspended from ship during water egress training (s61-03941)
-  belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected
-  themes image within regional visual tradition: begin with composition, light and surface, then check the source page for
-  cataloguing and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1961，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Mercury capsule mock-up suspended from ship during water egress training
-  (s61-03 (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related
-  works from the same region and across regions.
+description_en: 'An archival space flight image from April 26, 1961: A Mercury spacecraft simulator is suspended from the
+  ship for water evacuation training - Photo shows the spacecraft performing emergency water evacuation training: the ship
+  that transported astronauts Grissom and Glenn to the training ground. Image number S61-03941, recorded attribution NASA
+  Johnson Space Center, available via Wikimedia Commons, in the public domain.
+
+  The recovery method of the Mercury spacecraft is scheduled to be a splashdown at sea, and astronauts must practice water
+  evacuation: the simulation cabin is suspended from the s'
+why_here_zh: 《Mercury capsule mock-up suspended from ship during》（NASA，1961）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Mercury capsule mock-up suspended from ship during water egress traini (NASA, 1961) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Mercury capsule mock-up suspended from s，NASA
+- 年代/地区：1961，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Mercury capsule mock-up suspended from ship during — NASA'
+- 'Date/region: 1961 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Mercury_capsule_mock-up_suspended_from_ship_during_water_egress_training_(s61-03941).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1961, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Mercury capsule mock-up suspended from ship during water egress training (s61-03941)](https://photo20c.chenhua.net/photos/1960s/auto-6e0ba20e-43a91e92.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Mercury capsule mock-up sus
 
 ## English
 
-Created around 1961 by NASA, Mercury capsule mock-up suspended from ship during water egress training (s61-03941) belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Mercury capsule mock-up suspended from ship during water egress training (s61-03 (NASA, 1961) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An archival space flight image from April 26, 1961: A Mercury spacecraft simulator is suspended from the ship for water evacuation training - Photo shows the spacecraft performing emergency water evacuation training: the ship that transported astronauts Grissom and Glenn to the training ground. Image number S61-03941, recorded attribution NASA Johnson Space Center, available via Wikimedia Commons, in the public domain.
+The recovery method of the Mercury spacecraft is scheduled to be a splashdown at sea, and astronauts must practice water evacuation: the simulation cabin is suspended from the side of the ship, and they practice the process of escaping from the cabin and boarding a raft. Grissom and Glenn flew on the Mercury-Redstone 4 and Friendship 7 missions respectively, and the training photos are part of the program's standard archives.
+When looking at this image, first look at the suspension simulation cabin: the position of the cabin on the water, the connection to the ship - the insurance of a splash recovery starts with every suspension in training; the only difference between the simulation cabin and the real cabin is that there is no one in it - it is this difference that is used in training. The splash insurance is first gone through in training, and the suspension is a preview.

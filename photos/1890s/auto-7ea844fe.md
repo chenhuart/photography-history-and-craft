@@ -84,14 +84,42 @@ note: '一张 1899 年的照片：南卡罗来纳州奥兰治堡（Orangeburg, S
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Printing with printing presses at Claflin University, Orangeburg, S.C.》，作者或署名为作者不详（源站未著录），年代著录为1899。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (the attributed maker, c. 1899) is
-  a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1899，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Printing with printing presses at Claflin University, Orangeburg, S.C.
-  (the attributed maker, 1899) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'An 1899 photo of the printing shop at Claflin University in Orangeburg, S.C. The author of the record is
+  unknown (the source site is not documented), from the collection of "African American Photographs Assembled for 1900 Paris
+  Exposition" (Library of Congress, No. LCCN93506648), open to the public domain through Wikimedia Commons.
+
+  Claflin University is an African-American university (HBCU) founded in Orangeburg in 1869. Printing and industrial training
+  are an important part of its vocational education; the photos record the labor scenes of students or workers operating in
+  front of the printin'
+why_here_zh: 《Printing with printing presses at Claflin Universi》（作者不详（源站未著录），1899）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Printing with printing presses at Claflin University, Orangeburg, S.C. (作者不详（源站未著录）, 1899) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Printing with printing presses at Clafli，作者不详（源站未著录）
+- 年代/地区：1899，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Printing with printing presses at Claflin Universi — 作者不详（源站未著录）'
+- 'Date/region: 1899 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Printing_with_printing_presses_at_Claflin_University,_Orangeburg,_S.C._LCCN93506648.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1899, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1899，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Printing with printing presses at Claf](https://photo19c.chenhua.net/photos/1890s/auto-7ea844fe-aa822408.jpg)
@@ -104,6 +132,6 @@ why_here_en: In the transregional contexts sequence, Printing with printing pres
 
 ## English
 
-Printing with printing presses at Claflin University, Orangeburg, S.C. (the attributed maker, c. 1899) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Printing with printing presses at Claflin University, Orangeburg, S.C. (the attributed maker, 1899) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1899 photo of the printing shop at Claflin University in Orangeburg, S.C. The author of the record is unknown (the source site is not documented), from the collection of "African American Photographs Assembled for 1900 Paris Exposition" (Library of Congress, No. LCCN93506648), open to the public domain through Wikimedia Commons.
+Claflin University is an African-American university (HBCU) founded in Orangeburg in 1869. Printing and industrial training are an important part of its vocational education; the photos record the labor scenes of students or workers operating in front of the printing press - typesetting, inking and shaking the machine. These photographs were prepared for the 1900 Paris World's Fair: America's participation in the World's Fair was based on a narrative of "African American progress" that demonstrated black education, economics, and civic participation after Reconstruction. Claflin's print shop is the graphic evidence of this narrative: skills and industry were at the core of the self-expression of the black community at that time.
+When looking at this photo, first look for the shape of the printing press: a manual stamping machine and a movable type plate were standard configurations in the 1890s; then look at the operator's posture and division of labor - printing is collaborative labor, and the position is the process; and finally, look for the paper pages and ink - the finished product is the most direct proof of "skill".

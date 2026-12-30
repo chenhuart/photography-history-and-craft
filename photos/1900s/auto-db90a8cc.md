@@ -91,14 +91,43 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par 》，作者或署名为Cintract,
   Albert，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Cintract, Albert, Colonie française d'Askabad (Turkestan) / H[enri] Duval
-  ; [photogr. reprod. par A. Cintrac uses photographic print to address selected themes imagery in the visual culture of Central
-  Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same
-  region and period.
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par  (Cintract,
-  Albert, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works
-  from the same region and across regions.
+description_en: '![Colonie française d''Askabad (Turkestan) / H\[enri\] Duval ; \[photogr.
+
+  A documentary photograph of the French colonial community in Achkhabad (now the capital of Turkmenistan) from 1900 to 1920,
+  signed Henri Duval, plated by Albert Cintract for the Société de géographie, held by the Bibliothèque nationale de France,
+  sourced from Wikimedia Commons, public domain.
+
+  The source site description states the subject: French community in Ashgabat, Russian Turkestan. At the turn of the century,
+  Central Asia was being reshaped by the expansion of Tsarist Russia: in 1881, the Russian army captured Ashga'
+why_here_zh: 《Colonie française d'Askabad (Turkestan) / H[enri] 》（Cintract, Albert，1900）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. re (Cintract, Albert, 1900) adds a 纪实照片 sample
+  to the 中亚 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- renaissance-world
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Colonie française d'Askabad (Turkestan) ，Cintract, Albert
+- 年代/地区：1900，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Colonie française d''Askabad (Turkestan) / H[enri]  — Cintract, Albert'
+- 'Date/region: 1900 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Colonie_fran%C3%A7aise_d%27Askabad_(Turkestan)_-_H(enri)_Duval_;_(photogr._reprod._par_A._Cintract_pour_la)_Soci%C3%A9t%C3%A9_de_g%C3%A9ographie_-_btv1b53028426m.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg)
@@ -113,6 +142,8 @@ why_here_en: In the Central Asia sequence, Colonie française d'Askabad (Turkest
 
 ## English
 
-Dated around 1900 and attributed to Cintract, Albert, Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par A. Cintrac uses photographic print to address selected themes imagery in the visual culture of Central Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Central Asia sequence, Colonie française d'Askabad (Turkestan) / H[enri] Duval ; [photogr. reprod. par  (Cintract, Albert, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr.
+A documentary photograph of the French colonial community in Achkhabad (now the capital of Turkmenistan) from 1900 to 1920, signed Henri Duval, plated by Albert Cintract for the Société de géographie, held by the Bibliothèque nationale de France, sourced from Wikimedia Commons, public domain.
+The source site description states the subject: French community in Ashgabat, Russian Turkestan. At the turn of the century, Central Asia was being reshaped by the expansion of Tsarist Russia: in 1881, the Russian army captured Ashgabat, and the city became the military and administrative center of Russian Central Asia; the photography project of the French Geographical Society (PhoVerre2) recorded various scenes on the Russian border for the use of society members and publications. When looking at this photo, first look for the buildings and people in the picture: images of communities in a colonial context often bring the photographer's perspective of sorting out foreign lands.
+This photograph, plated by Cintract and cataloged by the Bibliothèque nationale de France, is in the public domain; it is one of the images that help understand urban communities in Russian Central Asia.
+When looking at this photo, first look for the architectural form: the coexistence of Russian-style and local architecture is a characteristic of Central Asian cities; then look at the clothes of the characters - the clothes of different ethnic groups can be discerned in the picture.

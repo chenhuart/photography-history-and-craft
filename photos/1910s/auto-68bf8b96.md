@@ -77,14 +77,40 @@ note: 一张约 1912 年拍摄的纪实照片：阿蒙森探险队的狗——�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于极地图像序列的纪实照片文献《Amundsen's expedition at the South Pole》，作者或署名为作者不详（源站未著录），年代著录为1912。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Amundsen's expedition at the South Pole (the attributed maker, c. 1912) is a photographic print work from
-  transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为极地序列补充一件纪实照片样本，年代著录为1912，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo taken around 1912 of Amundsen’s expedition dogs, Fix and Lathesin, recorded as Amundsen’s
+  two favorite sled dogs. Source: Library of Congress, cph.3c01002, open via Wikimedia Commons, public domain. The Amundsen
+  expedition is famous for its dog sledding and skiing tactics. This logistics system was the key to his victory in the race
+  to the South Pole. The selection and training of sled dogs is the core part of expedition preparation. This photo records
+  two of the named dogs. Most of these photos are silver salt prints, which are a common form of expedition records - animals'
+why_here_zh: 《Amundsen's expedition at the South Pole》（作者不详（源站未著录），1912）为极地序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Amundsen's expedition at the South Pole (作者不详（源站未著录）, 1912) adds a 纪实照片 sample to the 极地 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faces
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Amundsen's expedition at the South Pole，作者不详（源站未著录）
+- 年代/地区：1912，极地
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Amundsen''s expedition at the South Pole — 作者不详（源站未著录）'
+- 'Date/region: 1912 — 极地'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3c01002u.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1912, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1912，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Amundsen's expedition at the South Pol](https://photo20c.chenhua.net/photos/1910s/auto-68bf8b96-f208a47d.jpg)
@@ -93,6 +119,4 @@ why_here_en: In the transregional contexts sequence, Amundsen's expedition at th
 
 ## English
 
-Amundsen's expedition at the South Pole (the attributed maker, c. 1912) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Amundsen's expedition at the South Pole (the attributed maker, 1912) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo taken around 1912 of Amundsen’s expedition dogs, Fix and Lathesin, recorded as Amundsen’s two favorite sled dogs. Source: Library of Congress, cph.3c01002, open via Wikimedia Commons, public domain. The Amundsen expedition is famous for its dog sledding and skiing tactics. This logistics system was the key to his victory in the race to the South Pole. The selection and training of sled dogs is the core part of expedition preparation. This photo records two of the named dogs. Most of these photos are silver salt prints, which are a common form of expedition records - animals and people are juxtaposed, with the polar camp in the background. When looking at this photo, first look for the shape and posture of the two dogs, and then look at the camp facilities and sled marks in the background - that is the physical form of cooperation between humans and animals during the Antarctic expedition, and is also an integral part of the expedition's tactical system; the dogs named by the expedition are the individuals remembered in this system.

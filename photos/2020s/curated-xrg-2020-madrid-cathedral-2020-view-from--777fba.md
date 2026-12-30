@@ -141,6 +141,16 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Fernando Pascullo
+  date_original: '2020-07-23 19:55:03'
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: Madrid cathedral 2020 - view from the dome
+  description: View from the dome of the Almudena Cathedral, in Madrid, Spain. Behind the bell towers, the Royal Palace is
+    visible, as well as some of the features of the Madrid's skyline.
 ---
 
 ## 中文

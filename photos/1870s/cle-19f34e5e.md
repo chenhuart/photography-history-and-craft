@@ -76,13 +76,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses》，作者或署名为Lai Fong，年代著录为c.
   1870。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by Lai Fong, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses belongs
-  to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within
-  regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为c. 1870，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses (Lai Fong, 1870) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from about 1870: "Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses" -
+  a man standing among the stone figures and horses in the Xiaoling Tomb of the Ming Dynasty. Recorded signed as Lai Fong
+  (Afang Studio, China, c. 1839–1890), from Cleveland Museum of Art, Collection No. 2026.69, open under CC0 1.0. The source
+  station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions
+  of this batch of photos.
+
+  Lai Fong is Guangzhou''s "Afong" - one of the earliest Chinese photographers near Shisanhang. Her studio is'
+why_here_zh: 《Portrait of a Man at Nanking Tombs/Stone Warriors;》（Lai Fong，c. 1870）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses (Lai Fong, c. 1870) adds a 纪实照片 sample to the
+  中国 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Portrait of a Man at Nanking Tombs/Stone，Lai Fong
+- 年代/地区：c. 1870，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Portrait of a Man at Nanking Tombs/Stone Warriors; — Lai Fong'
+- 'Date/region: c. 1870 — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.69
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated c. 1870, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses](https://photo19c.chenhua.net/photos/1870s/cle-19f34e5e-2b50cb1b.jpg)
@@ -95,6 +124,6 @@ Lai Fong 即广州「阿芳」（Afong）——十三行附近最早的华人摄
 
 ## English
 
-Created around 1870 by Lai Fong, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses (Lai Fong, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from about 1870: "Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses" - a man standing among the stone figures and horses in the Xiaoling Tomb of the Ming Dynasty. Recorded signed as Lai Fong (Afang Studio, China, c. 1839–1890), from Cleveland Museum of Art, Collection No. 2026.69, open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of photos.
+Lai Fong is Guangzhou's "Afong" - one of the earliest Chinese photographers near Shisanhang. Her studio is famous for its landscapes, portraits and city images for export albums. This photo places figures among the Shinto stone carvings of the Xiaoling Mausoleum of the Ming Dynasty in Nanjing: Weng Zhong (stone figure) and stone horses stand in line. It is a relic of the imperial tomb regulations of the Ming Dynasty and a classic type of "Chinese monuments" in the albums of Western tourists in the 19th century. Most of the photos at that time were albumen prints: in silver-brown tones, the weathered surface of the stone carvings contrasted with the dark tones of the clothing.
+When looking at this photo, first count the stone carvings: how the stone figures and horses are arranged in front and behind the figure, and then look at the scale relationship between the figures and the stone carvings - the point of this type of image is that people are put into the queue of history, rather than standing in front of history.

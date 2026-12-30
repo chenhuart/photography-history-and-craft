@@ -84,12 +84,42 @@ note: '一张约 1900 年的纪实照片：马达加斯加东海岸的 tanala �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于撒哈拉以南非洲图像序列的纪实照片文献《Madagascar-Types de femmes tanala》，作者或署名为Paul Couadou，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Madagascar-Types de femmes tanala by Paul Couadou (c. 1900) is a photographic print work in the regional
-  visual tradition tradition of Sub-Saharan Africa. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为撒哈拉以南非洲序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Sub-Saharan Africa sequence, Madagascar-Types de femmes tanala (Paul Couadou, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph circa 1900: Types de femmes tanala on the east coast of Madagascar, by Paul Couadou
+  (1863–1929), from a private collection, image is in the public domain via Wikimedia Commons. The French description of the
+  source site indicates that the shooting location was the east coast of Madagascar (Côté Est), and the theme was "tanala
+  female type".
+
+  The tanala are a group of residents in the central and eastern regions of Madagascar. This photo belongs to the "types de
+  gens" that were popular in the European colonial context at the turn of the century: using clothing, postures an'
+why_here_zh: 《Madagascar-Types de femmes tanala》（Paul Couadou，1900）为撒哈拉以南非洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Madagascar-Types de femmes tanala (Paul Couadou, 1900) adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Madagascar-Types de femmes tanala，Paul Couadou
+- 年代/地区：1900，撒哈拉以南非洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Madagascar-Types de femmes tanala — Paul Couadou'
+- 'Date/region: 1900 — 撒哈拉以南非洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Madagascar-Types_de_femmes_tanala.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ssa-1846-augustus-washington-john-brown-g-954014
+- curated-ssa-1846-john-brown-by-augustus-washingto-63a088
+- curated-ssa-1846-john-brown-by-augustus-washingto-9a3e14
+purpose_en: Adds a 纪实照片 sample to the 撒哈拉以南非洲 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为撒哈拉以南非洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Madagascar-Types de femmes tanala](https://photo20c.chenhua.net/photos/1900s/auto-8d0a9bc0-1fa86b02.jpg)
@@ -104,6 +134,7 @@ tanala 是马达加斯加中东部地区的居民群体，这张照片属于世�
 
 ## English
 
-Madagascar-Types de femmes tanala by Paul Couadou (c. 1900) is a photographic print work in the regional visual tradition tradition of Sub-Saharan Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Sub-Saharan Africa sequence, Madagascar-Types de femmes tanala (Paul Couadou, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: Types de femmes tanala on the east coast of Madagascar, by Paul Couadou (1863–1929), from a private collection, image is in the public domain via Wikimedia Commons. The French description of the source site indicates that the shooting location was the east coast of Madagascar (Côté Est), and the theme was "tanala female type".
+The tanala are a group of residents in the central and eastern regions of Madagascar. This photo belongs to the "types de gens" that were popular in the European colonial context at the turn of the century: using clothing, postures and "typical" characters to record the colonial ethnic style, mostly serving ethnographic exhibitions, published illustrations and colonial administrative references. Viewing this type of image requires a double consciousness: it records real people and costumes, but the classification and naming ("genres") come from an outsider's framework. As a photographer active in Madagascar, Couadou's work is part of the local image archive.
+The digitization of private collections brings them onto shared resource platforms. Public domain means freely available.
+When looking at this photo, first look at the details of clothing and posture, and then think about the weight of the word "type" - photos record people, and classification is the label given to them by the times.

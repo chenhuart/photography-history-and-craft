@@ -80,13 +80,42 @@ note: '一幅约 1890 至 1900 年的 Photochrom（石印彩色）印刷品：�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的彩色印刷文献《The Alps, Berne, Switzerland-LCCN20017》，作者或署名为Photochrom Print Collection，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1890 and attributed to Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017 uses
-  photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为欧洲序列补充一件彩色印刷样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A Photochrom print circa 1890-1900: Alpine scene in the Swiss canton of Bern. Record from Photochrom Print
+  Collection, no. 6663, Library of Congress; cataloged 1905 by the Detroit Publishing Company, now in the public domain via
+  Wikimedia Commons.
+
+  The Bernese Oberland was the engine of Swiss tourism in the 19th century: Jungfraujoch, Lake Thun and Interlaken have been
+  must-see destinations for the "Grand Tour" since the 1830s. The railway and mountain guide industry turned the snow-capped
+  mountains into accessible scenery. After the advent of the Photochrom process, these mountain scenes were'
+why_here_zh: 《The Alps, Berne, Switzerland-LCCN20017》（Photochrom Print Collection，1890）为欧洲序列提供一件彩色印刷样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) adds a 彩色印刷 sample to the 欧洲 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Alps, Berne, Switzerland-LCCN20017，Photochrom Print Collection
+- 年代/地区：1890，欧洲
+- 媒介/来源：彩色印刷，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Alps, Berne, Switzerland-LCCN20017 — Photochrom Print Collection'
+- 'Date/region: 1890 — 欧洲'
+- 'Medium/source: 彩色印刷 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Alps,_Berne,_Switzerland-LCCN2001701105.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色印刷 sample to the 欧洲 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色印刷样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Alps, Berne, Switzerland-LCCN20017](https://photo19c.chenhua.net/photos/1890s/auto-13bd4cec-c1a1f94a.jpg)
@@ -99,6 +128,6 @@ why_here_en: In the Europe sequence, The Alps, Berne, Switzerland-LCCN20017 (Pho
 
 ## English
 
-Dated around 1890 and attributed to Photochrom Print Collection, The Alps, Berne, Switzerland-LCCN20017 uses photographic print to address selected themes imagery in the visual culture of Europe. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the Europe sequence, The Alps, Berne, Switzerland-LCCN20017 (Photochrom Print Collection, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A Photochrom print circa 1890-1900: Alpine scene in the Swiss canton of Bern. Record from Photochrom Print Collection, no. 6663, Library of Congress; cataloged 1905 by the Detroit Publishing Company, now in the public domain via Wikimedia Commons.
+The Bernese Oberland was the engine of Swiss tourism in the 19th century: Jungfraujoch, Lake Thun and Interlaken have been must-see destinations for the "Grand Tour" since the 1830s. The railway and mountain guide industry turned the snow-capped mountains into accessible scenery. After the advent of the Photochrom process, these mountain scenes were reproduced in batches in color - color separation overprinting of black and white negatives, which cost a few cents a piece, a hundred times cheaper than hand-painted watercolors. This frame belongs to the "Swiss Landscape" series, and the serial number and Detroit catalog indicate that it was reprinted through the American publishing system, a record of a Swiss mountain scene entering the living room of American homes.
+When looking at this print, first look for the snow line and cloud belt on the ridge: Photochrom usually uses blue-gray gradients to paint distant mountains, and uses warm colors to paint nearby slopes; then look at whether there are villages and roads at the bottom of the valley - that will indicate that this is not a pure mountain, but a mountain that has been lived in.

@@ -75,12 +75,42 @@ note: '一张 1864 年的南亚纪实照片：克什米尔纳维舍拉（Naveshe
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Temple at Naveshera, Kashmir, India》，作者或署名为Samuel Bourne，年代著录为1864。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1864 and attributed to Samuel Bourne, Temple at Naveshera, Kashmir, India uses photographic print
-  to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing
-  its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1864，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of South Asia from 1864: the temple of Naveshera in Kashmir. Attributed to British
+  photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 1994.186), available under
+  CC0.
+
+  Bourne was a representative of Indian travel photography in the 1860s: his photography in Kashmir mostly focused on temples
+  and towns. These images were later included in travel atlases and were an important window for European readers to understand
+  Kashmir; photos of Kashmir''s temples were a scarce category at that time. The temples in Navishela belong to the'
+why_here_zh: 《Temple at Naveshera, Kashmir, India》（Samuel Bourne，1864）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- faith-visualized
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Temple at Naveshera, Kashmir, India，Samuel Bourne
+- 年代/地区：1864，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Temple at Naveshera, Kashmir, India — Samuel Bourne'
+- 'Date/region: 1864 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/1994.186
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1864, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Temple at Naveshera, Kashmir, India](https://photo19c.chenhua.net/photos/1860s/cle-ecebbcac-ada046b9.jpg)
@@ -93,6 +123,6 @@ Bourne 是 1860 年代印度旅行摄影的代表：他在克什米尔的拍摄�
 
 ## English
 
-Dated around 1864 and attributed to Samuel Bourne, Temple at Naveshera, Kashmir, India uses photographic print to address selected themes imagery in the visual culture of South Asia. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the South Asia sequence, Temple at Naveshera, Kashmir, India (Samuel Bourne, 1864) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of South Asia from 1864: the temple of Naveshera in Kashmir. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 1994.186), available under CC0.
+Bourne was a representative of Indian travel photography in the 1860s: his photography in Kashmir mostly focused on temples and towns. These images were later included in travel atlases and were an important window for European readers to understand Kashmir; photos of Kashmir's temples were a scarce category at that time. The temples in Navishela belong to the local architectural tradition of Kashmir - wooden structures, laminated roofs and carvings, which are different from Hindu stone temples; the source site does not record details, but the 1864 temple photos themselves are an architectural archive: many wooden temples disappeared in subsequent earthquakes and wars, and the photos became the only records.
+When looking at this photo, first look at the number of layers and materials of the roof: the wooden eaves of the Kashmir temple are the key to its shape; then look at the surrounding terrain - temples are often built against mountains, and the environment is the pattern.

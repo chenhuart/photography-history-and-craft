@@ -75,13 +75,42 @@ note: '一张约 1882 至 87 年拍于南亚的照片：纳穆奇（Neemuch）�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Grave of Dr. Falwasser, Neemuch (recto, left)》，作者或署名为Raja Deen Dayal，年代著录为c. 1882–87。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Grave of Dr. Falwasser, Neemuch (recto, left) by Raja Deen Dayal (c. 1882) is a photographic print work in
-  the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject
-  is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为c. 1882–87，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, 1882) serves as a
-  photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A photograph taken in South Asia around 1882-87: the tomb of Dr. Falwasser in Neemuch, from a Dayal album.
+  The suffix 4.2 indicates that it was cut from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the
+  collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of the picture
+  is based on the title.
+
+  Namuchhi is located in the western part of present-day Madhya Pradesh. In the 19th century, it was a garrison and trading
+  town of the Central India Hall of British India. European expatriates-officials, merchants, missionaries'
+why_here_zh: 《Grave of Dr. Falwasser, Neemuch (recto, left)》（Raja Deen Dayal，c. 1882–87）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, c. 1882–87) adds a 纪实照片 sample to the 南亚 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Grave of Dr. Falwasser, Neemuch (recto, ，Raja Deen Dayal
+- 年代/地区：c. 1882–87，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Grave of Dr. Falwasser, Neemuch (recto, left) — Raja Deen Dayal'
+- 'Date/region: c. 1882–87 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2023.121.4.2
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated c. 1882–87, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Grave of Dr. Falwasser, Neemuch (recto, left)](https://photo19c.chenhua.net/photos/1880s/cle-e5adc921-ddc3a212.jpg)
@@ -94,6 +123,6 @@ why_here_en: In the South Asia sequence, Grave of Dr. Falwasser, Neemuch (recto,
 
 ## English
 
-Grave of Dr. Falwasser, Neemuch (recto, left) by Raja Deen Dayal (c. 1882) is a photographic print work in the regional visual tradition tradition of South Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the South Asia sequence, Grave of Dr. Falwasser, Neemuch (recto, left) (Raja Deen Dayal, 1882) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph taken in South Asia around 1882-87: the tomb of Dr. Falwasser in Neemuch, from a Dayal album. The suffix 4.2 indicates that it was cut from the entire album. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art, open under CC0; the source site is not attached, and the content of the picture is based on the title.
+Namuchhi is located in the western part of present-day Madhya Pradesh. In the 19th century, it was a garrison and trading town of the Central India Hall of British India. European expatriates-officials, merchants, missionaries and doctors-settled here. Judging from his surname, Dr. Fulwasser was probably a European doctor in the expatriate community; images of tombstones were a common category of colonial "tomb photography": tombstones were both private memorials and community archives. Dayal included tombs and church interiors on the same album, which is equivalent to establishing a visual topography of the town.
+When looking at this photo, first read the tomb surface: the inscriptions, decorative patterns and degree of weathering are the key to judging the age and craftsmanship; then look at the vegetation and walls around the tomb - the location of the expatriate cemetery often reveals the layout of the community.

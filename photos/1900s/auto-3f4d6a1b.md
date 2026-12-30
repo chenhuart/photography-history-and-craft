@@ -85,14 +85,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900》，作者或署名为Kasai
   Torajirō，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 (Kasai Torajirō, c. 1900)
-  is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme
-  of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source
-  page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako,
-  1900 (Kasai Torajirō, 1900) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A 1900 documentary photo of the wedding of the Japanese Crown Prince Yoshihito (Setsuko Hisamiya) - the Crown
+  Prince and his concubine at a wedding banquet in the presence of Emperor Meiji and other members of the imperial family
+  and guests. Documented by photographs by Kasai Torajirō, held in the Photography and Printmaking Division of the Library
+  of Congress, open to the public domain via Wikimedia Commons.
+
+  The source station records clarify the specifications of the event: the wedding in 1900 was an important ceremony for the
+  Meiji imperial family. The emperor, members of the imperial famil'
+why_here_zh: 《Torajirō Kasai, Wedding of Crown Prince Yoshihito 》（Kasai Torajirō，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sa (Kasai Torajirō, 1900) adds a 纪实照片 sample
+  to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Torajirō Kasai, Wedding of Crown Prince ，Kasai Torajirō
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Torajirō Kasai, Wedding of Crown Prince Yoshihito  — Kasai Torajirō'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Torajir%C5%8D_Kasai,_Wedding_of_Crown_Prince_Yoshihito_and_Princess_Kuj%C5%8D_Sadako,_1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Torajirō Kasai, Wedding of Crown Princ](https://photo20c.chenhua.net/photos/1900s/auto-3f4d6a1b-d51ae7ee.jpg)
@@ -105,6 +133,6 @@ why_here_en: In the transregional contexts sequence, Torajirō Kasai, Wedding of
 
 ## English
 
-Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 (Kasai Torajirō, c. 1900) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Torajirō Kasai, Wedding of Crown Prince Yoshihito and Princess Kujō Sadako, 1900 (Kasai Torajirō, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1900 documentary photo of the wedding of the Japanese Crown Prince Yoshihito (Setsuko Hisamiya) - the Crown Prince and his concubine at a wedding banquet in the presence of Emperor Meiji and other members of the imperial family and guests. Documented by photographs by Kasai Torajirō, held in the Photography and Printmaking Division of the Library of Congress, open to the public domain via Wikimedia Commons.
+The source station records clarify the specifications of the event: the wedding in 1900 was an important ceremony for the Meiji imperial family. The emperor, members of the imperial family and guests were present together; Rintaro Shokaiji was an active commercial photographer during the Meiji period, and his works covered the royal family, news and urban landscapes. Imperial images have a dual function in Meiji Japan: internally, they are proof of the legitimacy of the dynasty, and externally, they are a display of "Japanese modernization" - wedding pomp, costumes and photography techniques are all part of the Meiji national image. Such photos were often taken and circulated by palace-appointed photographers.
+When looking at this photo, first read the hierarchy of the scene: the position of the emperor, the arrangement of the guests, and the residence of the newlyweds; then look at the details of the costumes—how the traditional dress is juxtaposed with Western elements, which is a typical style of the Meiji court.

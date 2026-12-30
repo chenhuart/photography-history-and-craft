@@ -83,12 +83,42 @@ note: '一张 1936 年的纪实照片：Quinaielt 原住民 Johnnie Saux 手持�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Photograph of Quinaielt Indian Johnnie》，作者或署名为作者不详（源站未著录），年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1936 by the attributed maker, Photograph of Quinaielt Indian Johnnie belongs to the visual
-  tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Photograph of Quinaielt Indian Johnnie (the attributed maker, 1936) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1936 documentary photo of Quinaielt Nation Johnnie Saux holding a dog salmon in Taholah, Washington. Image
+  from the U.S. National Archives (NARA 519172); original source description: Johnnie Saux, a Quinaielt, holding a dog salmon,
+  Taholah, Washington. Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main body of the picture is people and fish: the image of Johnnie Saux holding a dog salmon; the photo comes from the
+  archives related to Native American affairs (the same system as the George LaVatta archive), recording the fishing life
+  of the indigenous people on the Pac'
+why_here_zh: 《Photograph of Quinaielt Indian Johnnie》（作者不详（源站未著录），1936）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photograph of Quinaielt Indian Johnnie (作者不详（源站未著录）, 1936) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Photograph of Quinaielt Indian Johnnie，作者不详（源站未著录）
+- 年代/地区：1936，南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photograph of Quinaielt Indian Johnnie — 作者不详（源站未著录）'
+- 'Date/region: 1936 — 南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photograph_of_Quinaielt_Indian_Johnnie_Saux,_1936_-_NARA_-_519172.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Photograph of Quinaielt Indian Johnnie](https://photo20c.chenhua.net/photos/1930s/auto-c61b848f-ba8247fb.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the South Asia sequence, Photograph of Quinaielt Indian Johnnie 
 
 ## English
 
-Created around 1936 by the attributed maker, Photograph of Quinaielt Indian Johnnie belongs to the visual tradition of South Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the South Asia sequence, Photograph of Quinaielt Indian Johnnie (the attributed maker, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1936 documentary photo of Quinaielt Nation Johnnie Saux holding a dog salmon in Taholah, Washington. Image from the U.S. National Archives (NARA 519172); original source description: Johnnie Saux, a Quinaielt, holding a dog salmon, Taholah, Washington. Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is people and fish: the image of Johnnie Saux holding a dog salmon; the photo comes from the archives related to Native American affairs (the same system as the George LaVatta archive), recording the fishing life of the indigenous people on the Pacific Northwest coast - dog salmon (ryindicynchus keta) is an important local catch.
+Taholah, Washington State, was the Quinaielt (Quinault) Aboriginal settlement in 1936; these photos come from the archive system of a federal agency and record the economic life of the Aboriginal community; the naming method of the archives (recorded with individual names) is the object of ethical discussion today, and you need to be aware of its context when viewing it.
+When looking at this photo, first look for the relationship between the characters and the fish—the scale and posture of the catch; the aborigines in this photo are the others under the sight of the federal archives and the masters of their own lives.

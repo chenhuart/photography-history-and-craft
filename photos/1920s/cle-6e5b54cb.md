@@ -78,12 +78,42 @@ note: '一张 1922–1923 年的摄影作品：《睡莲》（Nymphéa）。作�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Nymphéa》，作者或署名为Eugène Atget，年代著录为1922–23。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1922 by Eugène Atget, Nymphéa belongs to the visual tradition of transregional contexts and
-  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1922–23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Nymphéa (Eugène Atget, 1922) serves as a photographic print example of
-  selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph from 1922–1923: Nymphéa. The author, Eugène Atget (1857–1927), is a French photographer who
+  is famous for his systematic recording of old buildings, streets and handicrafts in Paris; this piece is now in the collection
+  of the Cleveland Museum of Art (collection number 2002.69) and is open under CC0. The source site does not have a detailed
+  description. The content is inferred based on the title and the context of the author.
+
+  "Water lilies" is a flower theme: Atget''s lens goes beyond the architecture and touches the natural details; his documentary
+  gaze has a calm physical quality'
+why_here_zh: 《Nymphéa》（Eugène Atget，1922–23）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Nymphéa (Eugène Atget, 1922–23) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and
+  visual conventions.
+story_routes:
+- body-fashion-gaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Nymphéa，Eugène Atget
+- 年代/地区：1922–23，跨地域
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Nymphéa — Eugène Atget'
+- 'Date/region: 1922–23 — 跨地域'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2002.69
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1922–23, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1922–23，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Nymphéa](https://photo20c.chenhua.net/photos/1920s/cle-6e5b54cb-0e50ee9b.jpg)
@@ -98,6 +128,7 @@ Atget 的晚期作品越过建筑，触及花卉与自然细节；「睡莲」�
 
 ## English
 
-Created around 1922 by Eugène Atget, Nymphéa belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Nymphéa (Eugène Atget, 1922) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph from 1922–1923: Nymphéa. The author, Eugène Atget (1857–1927), is a French photographer who is famous for his systematic recording of old buildings, streets and handicrafts in Paris; this piece is now in the collection of the Cleveland Museum of Art (collection number 2002.69) and is open under CC0. The source site does not have a detailed description. The content is inferred based on the title and the context of the author.
+"Water lilies" is a flower theme: Atget's lens goes beyond the architecture and touches the natural details; his documentary gaze has a calm physical quality - he photographs flowers as if they are objects, without a romantic filter, and flowers are objects under the lens rather than a lyrical medium.
+Atget's late works transcend architecture and touch on flowers and natural details; the title "Water Lilies" is reminiscent of Monet, but Atget's images are somewhere between documentation and poetry - which is why he was later recognized by modernists: the photographer shoots a flower in the same way as an archive.
+To see this work, first distinguish whether it is a photo or a sketch: Atget's images are both documents and poems, with blurred boundaries; CC0's openness makes it a sample that can be freely studied, and there is no threshold for viewing, which is the meaning of public collections.

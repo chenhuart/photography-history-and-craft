@@ -81,13 +81,42 @@ note: '一张约 1890 至 1900 年的照片：耶路撒冷的大马士革门（D
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《The Damascus Gate, Jerusalem, Holy Land》，作者或署名为Library of Congress，年代著录为1890。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'The Damascus Gate, Jerusalem, Holy Land by Library of Congress (c. 1890) is a photographic print work in
-  the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1890，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A photo of the Damascus Gate in Jerusalem, circa 1890-1900. The record is from the Library of Congress, No.
+  LCCN2002725014, open through Wikimedia Commons, and in the public domain; the source site only records this sentence, no
+  further description.
+
+  The Damascus Gate is the main gate on the north side of the Old City wall. It is traditionally believed to lead to Damascus
+  (one theory is that it was named after the reservoir next to the gate). It is one of the gateways for pilgrims, caravans
+  and tourists to enter the Old City of Jerusalem. Outside the gate are the streets and markets of the New'
+why_here_zh: 《The Damascus Gate, Jerusalem, Holy Land》（Library of Congress，1890）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890) adds a 纪实照片 sample to the 西亚·北非 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The Damascus Gate, Jerusalem, Holy Land，Library of Congress
+- 年代/地区：1890，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The Damascus Gate, Jerusalem, Holy Land — Library of Congress'
+- 'Date/region: 1890 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_Damascus_Gate,_Jerusalem,_Holy_Land-LCCN2002725014.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1890, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The Damascus Gate, Jerusalem, Holy Lan](https://photo19c.chenhua.net/photos/1890s/auto-b4dee0fb-50230fc8.jpg)
@@ -100,6 +129,6 @@ why_here_en: In the West Asia and North Africa sequence, The Damascus Gate, Jeru
 
 ## English
 
-The Damascus Gate, Jerusalem, Holy Land by Library of Congress (c. 1890) is a photographic print work in the regional visual tradition tradition of West Asia and North Africa. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the West Asia and North Africa sequence, The Damascus Gate, Jerusalem, Holy Land (Library of Congress, 1890) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of the Damascus Gate in Jerusalem, circa 1890-1900. The record is from the Library of Congress, No. LCCN2002725014, open through Wikimedia Commons, and in the public domain; the source site only records this sentence, no further description.
+The Damascus Gate is the main gate on the north side of the Old City wall. It is traditionally believed to lead to Damascus (one theory is that it was named after the reservoir next to the gate). It is one of the gateways for pilgrims, caravans and tourists to enter the Old City of Jerusalem. Outside the gate are the streets and markets of the New City. In Jerusalem at the end of the 19th century, changes were taking place inside and outside the walls of the Old City: new neighborhoods from various European countries grew outside the walls, and the city gates were the suture point between the old and new cities. This frame is in the collection of the Library of Congress and is likely to be from travel photography or survey imagery—Holy Land landscapes were the most stable subject matter in the European and American publishing markets at the time.
+Looking at this photo, first look for the door opening and lintel: the Damascus Gate is a double-layered defensive structure, and the shape of the tower and arch is the entrance to judge the age; then look at the carriages, horses and pedestrians in front of the door - the city gate is the breathing port of the city, and the direction of the flow of people is the direction of the economy; finally, look at the flags or signs on the city wall, which are visible traces of Ottoman rule.

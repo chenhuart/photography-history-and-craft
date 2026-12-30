@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561》，作者或署名为File
   URL IIIF manifest Catalog record，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to File URL IIIF manifest Catalog record, Group portrait (approximately 1900)
-  - DPLA - 8a41e182a6527b39aa6055a1eb25d561 uses photographic print to address selected themes imagery in the visual culture
-  of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related
-  works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561
-  (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point
-  of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900: an indoor group photo. Record from the Digital Public Library Alliance (DPLA)
+  catalog archive, Wikimedia Commons Open, Public Domain. The description on the source site only contains subject words:
+  man, woman, girl, portrait, interior, residence - no name, place or photographer, and even the year is only "about 1900".
+
+  This is a family photo with sparse information: according to the convention of that era, it is most likely from the studio
+  set-up of a photo studio - the curtain, furniture and plant props create a "home" where the whole family gathers for an
+  impor'
+why_here_zh: 《Group portrait (approximately 1900) - DPLA - 8a41e》（File URL IIIF manifest Catal，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1e (File URL IIIF manifest Catalog reco,
+  1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Group portrait (approximately 1900) - DP，File URL IIIF manifest Catalog
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Group portrait (approximately 1900) - DPLA - 8a41e — File URL IIIF manifest Catalog reco'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Group_portrait_(approximately_1900)_-_DPLA_-_8a41e182a6527b39aa6055a1eb25d561.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561](https://photo20c.chenhua.net/photos/1900s/auto-2037a8ec-ace6a817.jpg)
@@ -102,6 +130,6 @@ why_here_en: In the transregional contexts sequence, Group portrait (approximate
 
 ## English
 
-Dated around 1900 and attributed to File URL IIIF manifest Catalog record, Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561 uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Group portrait (approximately 1900) - DPLA - 8a41e182a6527b39aa6055a1eb25d561 (File URL IIIF manifest Catalog record, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900: an indoor group photo. Record from the Digital Public Library Alliance (DPLA) catalog archive, Wikimedia Commons Open, Public Domain. The description on the source site only contains subject words: man, woman, girl, portrait, interior, residence - no name, place or photographer, and even the year is only "about 1900".
+This is a family photo with sparse information: according to the convention of that era, it is most likely from the studio set-up of a photo studio - the curtain, furniture and plant props create a "home" where the whole family gathers for an important photo shoot. DPLA integrates digitized collections from hundreds of libraries, archives and museums across the United States into a unified search portal. Such images of ownerless households are a common category in its collection: because they have no names, they have become samples of "group portraits of the era" - clothing, hairstyles, and interior furnishings are all common styles at the turn of the century.
+When looking at this photo, first read about the clothing and props: who is wearing the most formal clothes and who is the youngest; then think about the fate of the unnamed photo - it flowed from a family photo album into a public archive and became "around 1900" that anyone can search.

@@ -69,12 +69,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c4ce34295f0096ddbabe578e78da51fafa0d9f2de76f73f656ead3697de02d42
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《伞灯影室设置》，作者或署名为Aunt Owwee，年代著录为2008-10-15。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photographic studio setup.jpg (Aunt Owwee, c. 2008) is a photographic print work from Europe, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2008-10-15，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Photographic studio setup.jpg (Aunt Owwee, 2008) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photo of a studio lighting setup taken by Aunt Owwee on October 15, 2008: Record source Wikimedia Commons,
+  licensed under CC BY 2.0. The picture shows a real shot of the studio lighting setup: the main light is directed at the
+  subject through a dark umbrella at 45°, a softbox is used as the fill light, and a contour light is added - an umbrella
+  is a typical example of a light control modifier; a dark umbrella (the umbrella surface is black or dark reflective cloth)
+  is cheaper than a softbox and softer than a naked light. It is a cost-effective choice for outdoor studios. The portability
+  of u'
+why_here_zh: 《伞灯影室设置》（Aunt Owwee，2008-10-15）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photographic studio setup.jpg (Aunt Owwee, 2008-10-15) adds a 彩色照片 sample to the 欧洲 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- fresco-mosaic-manuscript
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：伞灯影室设置，Aunt Owwee
+- 年代/地区：2008-10-15，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photographic studio setup.jpg — Aunt Owwee'
+- 'Date/region: 2008-10-15 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photographic_studio_setup.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/2.0/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2008-10-15, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -86,6 +113,5 @@ why_here_en: In the Europe sequence, Photographic studio setup.jpg (Aunt Owwee, 
 
 ## English
 
-Photographic studio setup.jpg (Aunt Owwee, c. 2008) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Photographic studio setup.jpg (Aunt Owwee, 2008) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo of a studio lighting setup taken by Aunt Owwee on October 15, 2008: Record source Wikimedia Commons, licensed under CC BY 2.0. The picture shows a real shot of the studio lighting setup: the main light is directed at the subject through a dark umbrella at 45°, a softbox is used as the fill light, and a contour light is added - an umbrella is a typical example of a light control modifier; a dark umbrella (the umbrella surface is black or dark reflective cloth) is cheaper than a softbox and softer than a naked light. It is a cost-effective choice for outdoor studios. The portability of umbrellas makes them the first choice for outdoor lighting. The angle of the umbrella light determines the light quality: 45° main light setting, soft box auxiliary light, and contour light separation. Umbrellas are cheaper than soft boxes, have similar effects, and are the first choice for outdoor shooting. The cost-effectiveness of lighting lies in "using cheap accessories to create enough light."
+Calculate the angle of the umbrella light first: 45° is the classic main light incident angle, and the light hits from the side upwards downward; then look at the relative position of the light and the umbrella - the light quality of parachuting (umbrella surface reflection) and direct shooting (umbrella surface transmission) are completely different. The angle and distance of the umbrella light determine the spot size: the closer you are to the subject, the more diffuse the light is, and the farther away you are, the more concentrated the light is - the geometry of lighting is the arithmetic of distance and angle.

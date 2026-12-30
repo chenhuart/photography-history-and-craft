@@ -84,13 +84,42 @@ note: '一张约 1900 年的纪实照片：法属保护国东京（Tonkin，越�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 12》，作者或署名为Uncredited，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 12 by Uncredited (c. 1900) is a photographic print
-  work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how
-  the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 12 (Uncredited, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photograph circa 1900: a social scene in the French Protectorate of Tonkin (North Vietnam),
+  with a theme of Vietnamese architecture. Documented by the undocumented photographer, released via Wikimedia Commons, and
+  in the public domain.
+
+  The source station records explain the context of the source of the images: most of these photos were included in image
+  collections such as "Bắc Kỳ năm 1900" published in France. The same batch also included French bars, Hanoi''s first brewery
+  and official portraits - a panoramic view of "modern life" in the colony. Around 1900, Beiqi was in the per'
+why_here_zh: 《Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi》（Uncredited，1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 12 (Uncredited, 1900) adds a 纪实照片 sample to the 东南亚
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Le Tonkin vers 1900 - Kiến Trúc Việt-Vie，Uncredited
+- 年代/地区：1900，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Archi — Uncredited'
+- 'Date/region: 1900 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Le_Tonkin_vers_1900_-_Ki%E1%BA%BFn_Tr%C3%BAc_Vi%E1%BB%87t-Vietnam_Architecture_12.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Le Tonkin vers 1900 - Kiến Trúc Việt-V](https://photo20c.chenhua.net/photos/1900s/auto-321ef1f0-f395ca38.jpg)
@@ -103,6 +132,6 @@ why_here_en: In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc 
 
 ## English
 
-Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 12 by Uncredited (c. 1900) is a photographic print work in the regional visual tradition tradition of Southeast Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Southeast Asia sequence, Le Tonkin vers 1900 - Kiến Trúc Việt-Vietnam Architecture 12 (Uncredited, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph circa 1900: a social scene in the French Protectorate of Tonkin (North Vietnam), with a theme of Vietnamese architecture. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public domain.
+The source station records explain the context of the source of the images: most of these photos were included in image collections such as "Bắc Kỳ năm 1900" published in France. The same batch also included French bars, Hanoi's first brewery and official portraits - a panoramic view of "modern life" in the colony. Around 1900, Beiqi was in the period of colonial administrative construction after the Sino-French War (1884–85): railways, docks, banks, and churches were built one after another. French photographers recorded the coexistence of Europeanization and localism in this city as the "prosperity of a protected area."
+When looking at this photo, first look for the mixed characteristics of the building: Chinese-style wooden structure, French-style facades and decorations - the architecture of the colonial city itself is a negotiation site between the two traditions; then look at the clothes of pedestrians on the street, which is another layer of cultural layering.

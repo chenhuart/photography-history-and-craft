@@ -84,14 +84,42 @@ note: '一张 1909 年 1 月的纪实照片：佐治亚州一家棉纺厂里的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《A little spinner in a Georgia Cotton Mill. - NARA - 523157》，作者或署名为Lewis Hine，年代著录为1909。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, c. 1909) is a photographic print work
-  from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first
-  at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1909，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine,
-  1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A documentary photo from January 1909 of a little spinner at a cotton mill in Georgia. Record signed by Lewis
+  Hine, source Wikimedia Commons, public domain, held in the U.S. National Archives (No. 523157).
+
+  Hine was a photographic witness of the child labor movement: between 1908 and 1912, he visited Southern cotton mills for
+  the National Committee on Child Labor, documenting with his camera children working among the machines. The "little" in
+  the title of this photo, taken in January 1909, is the central fact behind Hein''s lens: a child''s hands working on a cotton
+  mill machine, and the proport'
+why_here_zh: 《A little spinner in a Georgia Cotton Mill. - NARA 》（Lewis Hine，1909）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, 1909) adds a 纪实照片 sample to the 跨地域 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：A little spinner in a Georgia Cotton Mil，Lewis Hine
+- 年代/地区：1909，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: A little spinner in a Georgia Cotton Mill. - NARA  — Lewis Hine'
+- 'Date/region: 1909 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_little_spinner_in_a_Georgia_Cotton_Mill._-_NARA_-_523157.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1909, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1909，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![A little spinner in a Georgia Cotton M](https://photo20c.chenhua.net/photos/1900s/auto-dd3553cd-1e3a6080.jpg)
@@ -106,6 +134,7 @@ why_here_en: In the transregional contexts sequence, A little spinner in a Georg
 
 ## English
 
-A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, c. 1909) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, A little spinner in a Georgia Cotton Mill. - NARA - 523157 (Lewis Hine, 1909) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from January 1909 of a little spinner at a cotton mill in Georgia. Record signed by Lewis Hine, source Wikimedia Commons, public domain, held in the U.S. National Archives (No. 523157).
+Hine was a photographic witness of the child labor movement: between 1908 and 1912, he visited Southern cotton mills for the National Committee on Child Labor, documenting with his camera children working among the machines. The "little" in the title of this photo, taken in January 1909, is the central fact behind Hein's lens: a child's hands working on a cotton mill machine, and the proportions of the body to the machine are an indictment in themselves. When looking at this photo, first look at the position of the child and the work on his hands: the spinning process requires continuous concentration - the concentration in the picture and the rhythm of the machine together constitute the reality of child labor.
+1909 was the high-water mark of the Progressive Era: President Roosevelt convened a governor's conference that year to discuss child labor, and Hine's photographs and records are the most important evidence of the movement. This photo is in the public domain.
+When looking at this photo, first measure the ratio of children to machines—all the arguments for child labor are in this ratio; then look for spindles and spools: the sound and dust of the spinning mill are left as static evidence in the photo.

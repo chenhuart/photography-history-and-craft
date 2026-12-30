@@ -142,6 +142,17 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Philip Adolphe Klier
+  date_original: 1895 date QS:P571,+1895-00-00T00:00:00Z/9
+  source_year: 1895
+  license: Public domain
+  object_name: Burmese man
+  description: Photograph of a Burmese man, Burma (Myanmar), taken by Philip Adolphe Klier in the 1890s. In this full-length
+    studio portrait the man is shown posed with hand on hip holding a cigar in his left hand, against a painted backdrop of
+    a woodland
 ---
 
 ## 中文

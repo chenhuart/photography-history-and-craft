@@ -154,6 +154,16 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Russell Lee
+  date_original: 4 July 1946 date QS:P571,+1946-07-04T00:00:00Z/11
+  source_year: 1946
+  license: Public domain
+  object_name: Gordon Creek Consolidated school serves the children of the Sweet and McGowan Mines in the community. This
+    school has modern sanitary facilities. Carbon County,
+  description: ''
 ---
 
 ## 中文

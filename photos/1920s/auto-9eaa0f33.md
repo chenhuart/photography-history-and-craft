@@ -84,12 +84,42 @@ note: '一张 1925 年的纪实照片：堪萨斯大学电台（KFKU）的直播
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《KFKU radio station studio (1925)》，作者或署名为None listed，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: KFKU radio station studio (1925) (None listed, c. 1925) is a photographic print work from transregional contexts,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, KFKU radio station studio (1925) (None listed, 1925) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1925 documentary photo of members of the KFKU radio program committee in the broadcast room of the University
+  of Kansas Radio (KFKU). The image comes from the article "Listening In on KFKU" on page 13 of "The Graduate magazine of
+  the University of Kansas" in January 1925. It records the unnamed author and is open to the public domain through Wikimedia
+  Commons.
+
+  The picture is an indoor group portrait: the committee members are seated in the live broadcast room, and the microphones
+  and transmitting equipment in the room form the background. The photos are published in the school magazine artic'
+why_here_zh: 《KFKU radio station studio (1925)》（None listed，1925）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: KFKU radio station studio (1925) (None listed, 1925) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：KFKU radio station studio (1925)，None listed
+- 年代/地区：1925，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: KFKU radio station studio (1925) — None listed'
+- 'Date/region: 1925 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:KFKU_radio_station_studio_(1925).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1925, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![KFKU radio station studio (1925)](https://photo20c.chenhua.net/photos/1920s/auto-9eaa0f33-d71b9a17.jpg)
@@ -104,6 +134,7 @@ why_here_en: In the transregional contexts sequence, KFKU radio station studio (
 
 ## English
 
-KFKU radio station studio (1925) (None listed, c. 1925) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, KFKU radio station studio (1925) (None listed, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1925 documentary photo of members of the KFKU radio program committee in the broadcast room of the University of Kansas Radio (KFKU). The image comes from the article "Listening In on KFKU" on page 13 of "The Graduate magazine of the University of Kansas" in January 1925. It records the unnamed author and is open to the public domain through Wikimedia Commons.
+The picture is an indoor group portrait: the committee members are seated in the live broadcast room, and the microphones and transmitting equipment in the room form the background. The photos are published in the school magazine articles, and the images and text bear witness to each other. This is the standard production method of institutional images.
+American campus radio was booming in the mid-1920s: KFKU was one of the early university radio stations. Photos of the live broadcast room were often published together with school magazine reports. It was the original archive of media history - it recorded not only the room, but also the organizational form and personnel structure of an emerging media.
+Looking at this photo, first look for the layout of the microphones and equipment in the room, and then think about how these committee members decided on the sound of a campus radio station: Early broadcasting did not have a mixer, and a table and a microphone were the technological form of the era.

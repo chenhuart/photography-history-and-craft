@@ -71,12 +71,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: d685637f550701fed0aa9ba494b7414a5026e915020b871a063c80331d6c9aed
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《Maria Fyodorovna 皇太后肖像》，作者或署名为A. Pasetti, St. Petersburg，年代著录为circa 1898 date QS:P571,+1898-00-00T00:0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, c. 1898) is a photography work from Europe,
-  placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the
-  picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为circa 1898 date QS:P571,+1898-00-00T00:0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, 1898) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A portrait of the Russian Empress Dowager Maria Feodorovna, circa 1898, taken by St. Petersburg photographer
+  A. Pasetti: Record source Wikimedia Commons, Public Domain. In the picture, the empress dowager is dressed in rich clothes
+  and accessories, with a dignified manner. Palace portraits were the most formal image type in the Tsarist Russia era: clothing,
+  jewelry and gestures are all codes of identity. The portrait in the studio must "resemble" a title rather than just a person.
+  When such photos flow into the public, they are the empire''s "image project." The portrait fashion of the late 19t'
+why_here_zh: 《Maria Fyodorovna 皇太后肖像》（A. Pasetti, St. Petersburg，circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Maria Fyodorovna 皇太后肖像，A. Pasetti, St. Petersburg
+- 年代/地区：circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Dowager Empress Maria Fyodorovna.jpg — A. Pasetti, St. Petersburg'
+- 'Date/region: circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Dowager_Empress_Maria_Fyodorovna.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Public_domain
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -88,6 +115,5 @@ why_here_en: In the Europe sequence, Dowager Empress Maria Fyodorovna.jpg (A. Pa
 
 ## English
 
-Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, c. 1898) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Dowager Empress Maria Fyodorovna.jpg (A. Pasetti, St. Petersburg, 1898) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A portrait of the Russian Empress Dowager Maria Feodorovna, circa 1898, taken by St. Petersburg photographer A. Pasetti: Record source Wikimedia Commons, Public Domain. In the picture, the empress dowager is dressed in rich clothes and accessories, with a dignified manner. Palace portraits were the most formal image type in the Tsarist Russia era: clothing, jewelry and gestures are all codes of identity. The portrait in the studio must "resemble" a title rather than just a person. When such photos flow into the public, they are the empire's "image project." The portrait fashion of the late 19th century also influenced court photography: soft-edged vignettes naturally darkened the edges and drew the eye toward the center, making the face the only clear presence in the frame. The San Carlos Apache Women and Lincoln's CDV were influenced by this. Soft-edged vignettes were the common grammar of all classes at the time.
+In this portrait, we first look at the edge processing: how the soft fade makes the gorgeous clothes disappear into the dark parts; then look at the details of the accessories - the jewelry and embroidery of the palace portrait are miniature power maps.

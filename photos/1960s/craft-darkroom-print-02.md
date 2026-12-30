@@ -68,14 +68,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: dbf43748c01dd664681abd84ab50e9380c925dadd652b722e2c09c4e9de0c7b9
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《班戈的摄影暗房》，作者或署名为Geoff Charles，年代著录为1 December 1969 date QS:P571,+1969-12-01。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, c. 1969) is
-  a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look
-  first at the organisation of the picture and the handling of materials, then return to the source page for title, medium
-  and collection details.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为1 December 1969 date QS:P571,+1969-12-01，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff
-  Charles, 1969) serves as a photography example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A photograph of the Photographic Darkroom in Bangor, England, December 1, 1969: Attribution to Geoff Charles
+  (1923–2005), from the Britannia Gallery (No. 1532104), from Wikimedia Commons, licensed under CC BY-SA 4.0. The picture
+  shows the standard configuration of a darkroom: the enlarger, developing disk and safe light all have their own places -
+  Charles is a geologist and amateur photographer, and his darkroom is the epitome of post-war amateur photography. The standard
+  configuration of an amateur darkroom is not luxurious, but the optical path of the enlarger, the order of chemical solution'
+why_here_zh: 《班戈的摄影暗房》（Geoff Charles，1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532 (Geoff Charles, 1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：班戈的摄影暗房，Geoff Charles
+- 年代/地区：1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Photographic darkroom, probably Geoff Charles''s da — Geoff Charles'
+- 'Date/region: 1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Photographic_darkroom,_probably_Geoff_Charles%27s_darkroom,_Bangor_(1532104).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1 December 1969 date QS:P571,+1969-12-01T00:00:00Z/11, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -87,6 +112,5 @@ why_here_en: In the Europe sequence, Photographic darkroom, probably Geoff Charl
 
 ## English
 
-Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, c. 1969) is a photography work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Photographic darkroom, probably Geoff Charles's darkroom, Bangor (1532104).jpg (Geoff Charles, 1969) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of the Photographic Darkroom in Bangor, England, December 1, 1969: Attribution to Geoff Charles (1923–2005), from the Britannia Gallery (No. 1532104), from Wikimedia Commons, licensed under CC BY-SA 4.0. The picture shows the standard configuration of a darkroom: the enlarger, developing disk and safe light all have their own places - Charles is a geologist and amateur photographer, and his darkroom is the epitome of post-war amateur photography. The standard configuration of an amateur darkroom is not luxurious, but the optical path of the enlarger, the order of chemical solutions, and the wavelength of the safe light are all correct. The darkroom is the other half of photography: developing, stopping development, fixing, and washing. The temperature and time of each step determine the tone; from newspaper photos to personal darkrooms, the darkroom is both a technique and a ritual—the process of photos slowly emerging from the potion is a rare "waiting" in the digital age.
+In this photo, first look for the safelight: the developing plate under the red light - the optical discipline of the darkroom; then look at the light path of the enlarger - a straight line from the negative to the photographic paper. The wavelength selection of the safe light is also particular: the orange-red light used for photographic paper is different from the dark red light used for film. Each light has its own "forbidden zone" in the darkroom.

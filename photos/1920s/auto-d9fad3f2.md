@@ -84,13 +84,42 @@ note: '一张 1925 年 7 月 5 日的新闻照片：纽约最新广播电台 WRN
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《WRNY, New York's Latest Broadcaster, 1925》，作者或署名为The New York Times，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1925 by The New York Times, WRNY, New York''s Latest Broadcaster, 1925 belongs to the visual
-  tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A press photo from July 5, 1925: New York''s newest radio station, WRNY. The New York Times reported that
+  day: The 500-watt transmitter is located on top of the Roosevelt Building and has a wavelength of 258.5 meters. Image is
+  in the public domain via Wikimedia Commons.
+
+  The picture records the connection between the launch facility and the building: the photo was published in the Times, and
+  the image and accompanying text bear witness to each other, forming a complete news archive unit; the technical parameters
+  (500 watts, 258.5 meters) are completed by the newspaper text, so the photo is an ea'
+why_here_zh: 《WRNY, New York's Latest Broadcaster, 1925》（The New York Times，1925）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) adds a 纪实照片 sample to the 北美 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：WRNY, New York's Latest Broadcaster, 192，The New York Times
+- 年代/地区：1925，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: WRNY, New York''s Latest Broadcaster, 1925 — The New York Times'
+- 'Date/region: 1925 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:WRNY,_New_York%27s_Latest_Broadcaster,_1925.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1925, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![WRNY, New York's Latest Broadcaster, 1](https://photo20c.chenhua.net/photos/1920s/auto-d9fad3f2-79536b1e.jpg)
@@ -105,6 +134,7 @@ why_here_en: In the North America sequence, WRNY, New York's Latest Broadcaster,
 
 ## English
 
-Created around 1925 by The New York Times, WRNY, New York's Latest Broadcaster, 1925 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, WRNY, New York's Latest Broadcaster, 1925 (The New York Times, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A press photo from July 5, 1925: New York's newest radio station, WRNY. The New York Times reported that day: The 500-watt transmitter is located on top of the Roosevelt Building and has a wavelength of 258.5 meters. Image is in the public domain via Wikimedia Commons.
+The picture records the connection between the launch facility and the building: the photo was published in the Times, and the image and accompanying text bear witness to each other, forming a complete news archive unit; the technical parameters (500 watts, 258.5 meters) are completed by the newspaper text, so the photo is an early sample of "technical news."
+1925 was the eve of commercial broadcasting in the United States: New York's major newspapers and radio stations borrowed from each other, and the Times's photographic records were both news and industry archives; WRNY later became a well-known New York radio station, and this photo is its early image, recording the beginning of the city's broadcast industry.
+When looking at this photo, first look for the connection between the top of the building and the transmitting facility - installing a transmitter on the top of a skyscraper was a romantic imagination of urban technology in the 1920s, and it was also a real engineering challenge; the antenna in this photo supported the start of an industry.

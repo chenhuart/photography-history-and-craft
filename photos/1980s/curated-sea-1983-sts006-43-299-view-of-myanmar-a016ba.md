@@ -142,6 +142,15 @@ audit:
   reason: Public domain；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Earth Science and Remote Sensing Unit, NASA Johnson Space Center
+  date_original: between 4 April 1983 and 9 April 1983 date QS:P,+1983-04-00T00:00:00Z/10,P1319,+1983-04-04T00:00:00Z/11,P1326,+1983-04-0
+  source_year: 1983
+  license: Public domain
+  object_name: STS006-43-299 - View of Myanmar
+  description: View of Myanmar taken during STS-6.
 ---
 
 ## 中文

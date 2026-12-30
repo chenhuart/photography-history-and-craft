@@ -41,6 +41,9 @@ chapters:
     caption: 中国台湾桃园国际机场 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
+quality_grade: B
+quality_score: 80
+quality_reviewed: '2026-12-30'
 ---
 
 中国台湾桃园国际机场（英语译名：Taoyuan International Airport, Taiwan, China，IATA代码：TPE；ICAO代码：RCTP），通称桃园国际机场、桃园机场、桃机，旧称中正国际机场（英语译名：Chiang Kai-shek International Airport），是位于中国台湾桃园市大园区的国际机场，为中国台湾地区国际航空枢纽，现由桃园国际机场公司经营。2019年度的总旅客吞吐量超过4,868万人次，无论面积或运量上，均是中国台湾地区最大的民航机场。 桃园机场面积约1,249公顷，拥有3座航站楼、4座货运集散站、2条跑道及52条滑行道，并拥有联外之高速公路及捷运系统；在运量快速攀升的同时，目前正在兴建三号航站楼及第三跑道以满足庞大的旅运需求。做为中国台湾地区最主要的民航机场，桃园机场可起降A380、747-8及AN-225等世界上最大型的飞机。

@@ -83,12 +83,42 @@ note: '一帧 2007 年的航天影像：「发现号」航天飞机与 STS-120 �
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的航天影像文献《STS120LaunchHiRes-edit1》，作者或署名为NASA，年代著录为2007。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: STS120LaunchHiRes-edit1 (NASA, c. 2007) is a photographic print work from transregional contexts, placed within
-  regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and
-  the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件航天影像样本，年代著录为2007，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, STS120LaunchHiRes-edit1 (NASA, 2007) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 2007 aerospace image: The space shuttle Discovery and the seven-person crew of STS-120 lifted off and headed
+  for the International Space Station to rendezvous. The source station record stated that the launch was from launch pad
+  39A at the Kennedy Space Center at 11:38 minutes and 19 seconds Eastern Daylight Time. The record is attributed to NASA;
+  this version has been tilted by Wikimedia Commons user jjron and is in the public domain.
+
+  STS-120 transports the "harmony" node module and crew. The mission itself is a routine part of the space station''s supply
+  - but the launch images are never di'
+why_here_zh: 《STS120LaunchHiRes-edit1》（NASA，2007）为跨地域序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: STS120LaunchHiRes-edit1 (NASA, 2007) adds a 航天影像 sample to the 跨地域 sequence for comparison across periods, media
+  and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：STS120LaunchHiRes-edit1，NASA
+- 年代/地区：2007，跨地域
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: STS120LaunchHiRes-edit1 — NASA'
+- 'Date/region: 2007 — 跨地域'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 跨地域 sequence, dated 2007, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件航天影像样本，年代著录为2007，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![STS120LaunchHiRes-edit1](https://photo21c.chenhua.net/photos/2000s/auto-b578d8b9-9c9e3337.jpg)
@@ -103,6 +133,7 @@ STS-120 任务运送的和谐号节点舱为国际空间站提供了额外的对
 
 ## English
 
-STS120LaunchHiRes-edit1 (NASA, c. 2007) is a photographic print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, STS120LaunchHiRes-edit1 (NASA, 2007) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 2007 aerospace image: The space shuttle Discovery and the seven-person crew of STS-120 lifted off and headed for the International Space Station to rendezvous. The source station record stated that the launch was from launch pad 39A at the Kennedy Space Center at 11:38 minutes and 19 seconds Eastern Daylight Time. The record is attributed to NASA; this version has been tilted by Wikimedia Commons user jjron and is in the public domain.
+STS-120 transports the "harmony" node module and crew. The mission itself is a routine part of the space station's supply - but the launch images are never dimmed due to routine: tail flames, smoke, and departure from the station, all using the same visual language every time. The "corrected tilt" version of this image explains: Even the launch photos will be sorted out by the community - agencies take the original photos, and volunteers edit the look and feel, and the two sets of labor coexist.
+The Harmony node module transported by the STS-120 mission provides additional docking ports and living space for the International Space Station. It is a key step in the expansion of the space station from a "small laboratory" to a "multi-node base."
+When looking at this image, first look for the angle between the launch pad's smoke cloud and the fuselage: after correcting the tilt, the image is stable - but what is stable is the composition, not the thrust.

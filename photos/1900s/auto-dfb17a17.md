@@ -80,12 +80,42 @@ note: '一张约 1900 年的纪实照片：加拿大新斯科舍省悉尼（Sydn
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《SydneySteel(Rolling)MillCa1900》，作者或署名为C. W. Vernon，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'SydneySteel(Rolling)MillCa1900 by C. W. Vernon (c. 1900) is a photographic print work in the regional visual
-  tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is
-  framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1900 of the Rolling Mill in Sydney, Nova Scotia, Canada. Attribution to C. W. Vernon,
+  from Wikimedia Commons, Public Domain; the source site notes that the image is reproduced from Cape Breton at the Beginning
+  of the Twentieth Century, 1903, Nation Publishing, Toronto.
+
+  Sydney, Nova Scotia, is the industrial center of Cape Breton Island: coal, steel and railways supported the city''s economy
+  at the turn of the century. The steel rolling mill is the core facility of the steel industry: billets are rolled between
+  rollers into plates and profiles. High temperatures, heavy'
+why_here_zh: 《SydneySteel(Rolling)MillCa1900》（C. W. Vernon，1900）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- material
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：SydneySteel(Rolling)MillCa1900，C. W. Vernon
+- 年代/地区：1900，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: SydneySteel(Rolling)MillCa1900 — C. W. Vernon'
+- 'Date/region: 1900 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:SydneySteel(Rolling)MillCa1900.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![SydneySteel(Rolling)MillCa1900](https://photo20c.chenhua.net/photos/1900s/auto-dfb17a17-798b7401.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the transregional contexts sequence, SydneySteel(Rolling)MillCa1
 
 ## English
 
-SydneySteel(Rolling)MillCa1900 by C. W. Vernon (c. 1900) is a photographic print work in the regional visual tradition tradition of transregional contexts. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the transregional contexts sequence, SydneySteel(Rolling)MillCa1900 (C. W. Vernon, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1900 of the Rolling Mill in Sydney, Nova Scotia, Canada. Attribution to C. W. Vernon, from Wikimedia Commons, Public Domain; the source site notes that the image is reproduced from Cape Breton at the Beginning of the Twentieth Century, 1903, Nation Publishing, Toronto.
+Sydney, Nova Scotia, is the industrial center of Cape Breton Island: coal, steel and railways supported the city's economy at the turn of the century. The steel rolling mill is the core facility of the steel industry: billets are rolled between rollers into plates and profiles. High temperatures, heavy hammers, and steam constitute the daily routine of the workshop. When looking at this photo, first look for the steel frame and chimney of the factory building: the spatial scale of heavy industrial buildings is the scale of production; then look at the relationship between equipment and workers - in the steel rolling workshop, machines are always more conspicuous than people.
+This photograph, reprinted from a local publication in 1903, is part of the Cape Breton Industrial History Image Archive; it documents the early days of Canada's steel industry. Looking at this photo, first look for the rollers and transmission mechanism: that's where the name "Rolling Mill" comes from; then look at the lighting of the factory - heavy industrial workshops at the turn of the century were illuminated by skylights and torches.

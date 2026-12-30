@@ -145,6 +145,17 @@ audit:
   reason: CC BY 2.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Jim G from Silicon Valley, CA, USA
+  date_original: Taken on 21 April 2012, 10:55
+  source_year: 2012
+  license: CC BY 2.0
+  object_name: Turnbull Wine Cellars, Oakville, California, USA (7680519848)
+  description: Turnbull Wine Cellars, Oakville, California, USA TURNBULL WINE CELLARS The Turnbull name goes back to the early
+    1300’s, when Scottish King Robert The Bruce was hunting in the Great Caledon Wood, near Sterling, with a group of his
+    closest an
 ---
 
 ## 中文

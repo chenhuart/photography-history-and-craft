@@ -82,14 +82,42 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Wright brothers first successful flight Kill Devil Hills North Carolina December》，作者或署名为John
   T. Daniels，年代著录为1903。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1903 by John T. Daniels, Wright brothers first successful flight Kill Devil Hills North Carolina
-  December 1903 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as
-  a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source
-  page for cataloguing and rights.'
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1903，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Wright brothers first successful flight Kill Devil Hills North Carolina December
-  (John T. Daniels, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with
-  related works from the same region and across regions.
+description_en: 'A 1903 documentary photo: The Wright Brothers'' first successful flight, Kill Devil Hills, North Carolina,
+  December 17, 1903. Attribution of record to John T. Daniels from Kill Devil Hills Lifesaving Station, public domain via
+  Wikimedia Commons.
+
+  The original recording revealed the scene: Orville Wright was controlling the plane, and his brother Wilbur Wright was running
+  beside the wingtips. This was the first powered, controllable flight in human history, and was witnessed only by five people
+  at the lifesaving station and one of the two photographers, John T. Daniels. The blur and brevity of th'
+why_here_zh: 《Wright brothers first successful flight Kill Devil》（John T. Daniels，1903）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Wright brothers first successful flight Kill Devil Hills North Carolin (John T. Daniels, 1903) adds a 纪实照片 sample
+  to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Wright brothers first successful flight ，John T. Daniels
+- 年代/地区：1903，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Wright brothers first successful flight Kill Devil — John T. Daniels'
+- 'Date/region: 1903 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Wright_brothers_first_successful_flight_Kill_Devil_Hills_North_Carolina_December_1903.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1903, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Wright brothers first successful fligh](https://photo20c.chenhua.net/photos/1900s/auto-cb2a8c27-7aeaf688.jpg)
@@ -100,6 +128,5 @@ why_here_en: In the North America sequence, Wright brothers first successful fli
 
 ## English
 
-Created around 1903 by John T. Daniels, Wright brothers first successful flight Kill Devil Hills North Carolina December 1903 belongs to the visual tradition of North America and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the North America sequence, Wright brothers first successful flight Kill Devil Hills North Carolina December (John T. Daniels, 1903) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1903 documentary photo: The Wright Brothers' first successful flight, Kill Devil Hills, North Carolina, December 17, 1903. Attribution of record to John T. Daniels from Kill Devil Hills Lifesaving Station, public domain via Wikimedia Commons.
+The original recording revealed the scene: Orville Wright was controlling the plane, and his brother Wilbur Wright was running beside the wingtips. This was the first powered, controllable flight in human history, and was witnessed only by five people at the lifesaving station and one of the two photographers, John T. Daniels. The blur and brevity of the photo prove its worth: the flight lasted only 12 seconds. When looking at this photo, first pay attention to the relative position of the aircraft and the people, and then think about the shooting conditions - 12 seconds of flight, sandy ground, cold wind, every frame is captured under extreme conditions. Daniels was a lookout at the lifesaving station at the time. He pressed the shutter at the moment of the flight, and the photo became one of the only image records of man's first powered flight. The blurry fuselage and the sandy background are the irreproducible evidence of this moment.

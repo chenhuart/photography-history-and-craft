@@ -67,13 +67,39 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 10123eab600eb31e257201df14dffdac642f971c83e8d65b02bca53022392201
 description_zh: 本页是一件收录于北美图像序列的彩色照片文献《博物馆的收藏盒》，作者或署名为Unknown author Unknown author，年代著录为19 th century date QS:P571,+1850-00-00T0。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Brooklyn Museum 2000.38.5 Storage Box (2).jpg by Unknown author Unknown author (c. 1850) is a photographic
-  print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider
-  how the main subject is framed, how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为北美序列补充一件彩色照片样本，年代著录为19 th century date QS:P571,+1850-00-00T0，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Brooklyn Museum 2000.38.5 Storage Box (2).jpg (Unknown author Unknown author,
-  1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A color photograph of a storage box from the Brooklyn Museum collection: The box is dated to the 19th century
+  (recorded around 1850). The box bears the collection number 2000.38.5. The photo is signed by an unknown author. Source:
+  Wikimedia Commons, licensed under CC BY 3.0. Storage boxes are the "residence" of collections: most museum collections are
+  stored instead of displayed. The numbers are written on the outside of the boxes, which is the identity of the objects in
+  the collection system. Retrieval, borrowing, and inventory all rely on numbers rather than memory. Boxes correspond to numbe'
+why_here_zh: 《博物馆的收藏盒》（Unknown author Unknown autho，19 th century date QS:P571,+1850-00-00T00:00:00Z/7）为北美序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Brooklyn Museum 2000.38.5 Storage Box (2).jpg (Unknown author Unknown author, 19 th century date QS:P571,+1850-00-00T00:00:00Z/7)
+  adds a 彩色照片 sample to the 北美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- children-mothers-family
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：博物馆的收藏盒，Unknown author Unknown author
+- 年代/地区：19 th century date QS:P571,+1850-00-00T00:00:00Z/7，北美
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Brooklyn Museum 2000.38.5 Storage Box (2).jpg — Unknown author Unknown author'
+- 'Date/region: 19 th century date QS:P571,+1850-00-00T00:00:00Z/7 — 北美'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_2000.38.5_Storage_Box_(2).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by/3.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 19 th century date QS:P571,+1850-00-00T00:00:00Z/7, for comparison
+  with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -85,6 +111,5 @@ why_here_en: In the North America sequence, Brooklyn Museum 2000.38.5 Storage Bo
 
 ## English
 
-Brooklyn Museum 2000.38.5 Storage Box (2).jpg by Unknown author Unknown author (c. 1850) is a photographic print work in the regional visual tradition tradition of North America. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the North America sequence, Brooklyn Museum 2000.38.5 Storage Box (2).jpg (Unknown author Unknown author, 1850) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A color photograph of a storage box from the Brooklyn Museum collection: The box is dated to the 19th century (recorded around 1850). The box bears the collection number 2000.38.5. The photo is signed by an unknown author. Source: Wikimedia Commons, licensed under CC BY 3.0. Storage boxes are the "residence" of collections: most museum collections are stored instead of displayed. The numbers are written on the outside of the boxes, which is the identity of the objects in the collection system. Retrieval, borrowing, and inventory all rely on numbers rather than memory. Boxes correspond to numbers one by one, and there is no room for mistakes or confusion. Archive preservation is about three things: environment, container, and numbering—a warehouse processing environment with constant temperature and humidity, acid-free boxes and polyester sleeves for handling containers, and a searchable numbering system for handling procedures. If any of the three is missing, the carrier will gradually deteriorate. This numbering discipline deserves to be copied directly in private collections: number and register each photo, and then the collection truly becomes a collection - a collection without numbers is just a pile.
+In this photo, first look for the number on the box: a string of numbers is the entrance to the entire collection system, and is also a sign that an item has changed from "thing" to "collection".

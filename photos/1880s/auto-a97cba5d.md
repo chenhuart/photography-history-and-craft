@@ -90,13 +90,40 @@ note: '一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《Frances Benjamin Johnston on a balcony》，作者或署名为Library of Congress，年代著录为1888。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1888 and attributed to Library of Congress, Frances Benjamin Johnston on a balcony uses photographic
-  print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual
-  tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1888，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Frances Benjamin Johnston on a balcony (Library of Congress, 1888) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'An 1888 cyanotype of Frances Benjamin Johnston operating a tripod camera on an unidentified man on the terrace
+  of a building; from the Library of Congress (LOC 5890981208); from Wikimedia Commons, marked "No known copyright restrictions"
+  (source statement, not licensed).
+
+  The source station description explains the images and craftsmanship: the title was drafted by the Librarian of Congress;
+  the photo was printed using the cyanide process - cyanide was a printing process widely used in the 19th century. The image
+  has a Prussian blue tone, is light-resistant and low-cost, and is often used in ca'
+why_here_zh: 《Frances Benjamin Johnston on a balcony》（Library of Congress，1888）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Frances Benjamin Johnston on a balcony (Library of Congress, 1888) adds a 纪实照片 sample to the 跨地域 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- cave-tomb-temple
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Frances Benjamin Johnston on a balcony，Library of Congress
+- 年代/地区：1888，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Frances Benjamin Johnston on a balcony — Library of Congress'
+- 'Date/region: 1888 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Frances_Benjamin_Johnston_on_a_balcony_of_the_State,_War_and_Navy_Building_with_a_tripod-mounted_camera,_photographing_an_unidentified_man_LOC_5890981208.jpg
+- title: License / rights reference
+  url: https://www.flickr.com/commons/usage/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1888, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Frances Benjamin Johnston on a balcony](https://photo19c.chenhua.net/photos/1880s/auto-a97cba5d-285cc45f.jpg)
@@ -111,6 +138,7 @@ why_here_en: In the transregional contexts sequence, Frances Benjamin Johnston o
 
 ## English
 
-Dated around 1888 and attributed to Library of Congress, Frances Benjamin Johnston on a balcony uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, Frances Benjamin Johnston on a balcony (Library of Congress, 1888) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An 1888 cyanotype of Frances Benjamin Johnston operating a tripod camera on an unidentified man on the terrace of a building; from the Library of Congress (LOC 5890981208); from Wikimedia Commons, marked "No known copyright restrictions" (source statement, not licensed).
+The source station description explains the images and craftsmanship: the title was drafted by the Librarian of Congress; the photo was printed using the cyanide process - cyanide was a printing process widely used in the 19th century. The image has a Prussian blue tone, is light-resistant and low-cost, and is often used in catalogs and archival reproductions. Johnston was one of the early professional female photographers in the United States. This photo records the scene of "the photographer taking the picture" - the act of shooting itself becomes the subject matter, and it is a reflexive record in the history of photography.
+Washington, 1888. The State, War and Navy Building is an important building for the federal government.
+When looking at this photo, first look for the tripod and camera, and then look at the terrace and building facade - the appearance of the "photographer" in the photo is the highlight of this type of reflexive image.

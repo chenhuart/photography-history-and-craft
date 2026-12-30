@@ -79,13 +79,42 @@ note: '一张 1900 年的纪实照片：摄影师 [Lewis Larsson] 在大金字�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于西亚·北非图像序列的纪实照片文献《Egyptian views; The pyramids of Gizeh.》，作者或署名为Matson Collection，年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1900 and attributed to Matson Collection, Egyptian views; The pyramids of Gizeh. uses photographic
-  print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional
-  visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为西亚·北非序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900)
-  serves as a photographic print example of selected themes imagery and a point of comparison with related works from the
-  same region and across regions.
+description_en: 'A documentary photo from 1900: Photographer [Lewis Larsson] near the top of the Great Pyramid. Record from
+  the G. Eric and Edith Matson Photograph Collection, Library of Congress, matpc.01497, public domain.
+
+  The source account explains the scene: the photographer (source account is Lewis Larsson) was located near the top of the
+  Great Pyramid. This kind of "photographer in the mirror" photos has its own meta-narrative: not only recording the pyramids,
+  but also recording the "photographing of the pyramids" itself. In Giza tourism at the turn of the century, climbing to the
+  top of the pyramids wa'
+why_here_zh: 《Egyptian views; The pyramids of Gizeh.》（Matson Collection，1900）为西亚·北非序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900) adds a 纪实照片 sample to the 西亚·北非 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Egyptian views; The pyramids of Gizeh.，Matson Collection
+- 年代/地区：1900，西亚·北非
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Egyptian views; The pyramids of Gizeh. — Matson Collection'
+- 'Date/region: 1900 — 西亚·北非'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Egyptian_views;_The_pyramids_of_Gizeh._Photographer_(Lewis_Larsson)_near_top_of_Great_Pyramid_LOC_matpc.01497.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-ibsamboul-colosse-medial-enfoui-du-speos-d-1849
+- aic-karnak-propylone-du-temple-de-khons-thebes-1849
+- aic-le-sphynx-vu-de-face-egypte-moyenne-plate-1849
+purpose_en: Adds a 纪实照片 sample to the 西亚·北非 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Egyptian views; The pyramids of Gizeh.](https://photo20c.chenhua.net/photos/1900s/auto-c6c7641f-c9a9efb7.jpg)
@@ -96,6 +125,5 @@ why_here_en: In the West Asia and North Africa sequence, Egyptian views; The pyr
 
 ## English
 
-Dated around 1900 and attributed to Matson Collection, Egyptian views; The pyramids of Gizeh. uses photographic print to address selected themes imagery in the visual culture of West Asia and North Africa. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the West Asia and North Africa sequence, Egyptian views; The pyramids of Gizeh. (Matson Collection, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from 1900: Photographer [Lewis Larsson] near the top of the Great Pyramid. Record from the G. Eric and Edith Matson Photograph Collection, Library of Congress, matpc.01497, public domain.
+The source account explains the scene: the photographer (source account is Lewis Larsson) was located near the top of the Great Pyramid. This kind of "photographer in the mirror" photos has its own meta-narrative: not only recording the pyramids, but also recording the "photographing of the pyramids" itself. In Giza tourism at the turn of the century, climbing to the top of the pyramids was the pinnacle of adventure, and the photographer's personal account was the most convincing advertisement. When looking at this photo, first pay attention to the photographer's position on the pyramid, and then think about the mutual corroborating relationship between him and the tourists' pyramid climbing narrative. Having the photographer in the frame was a common publicity tactic at the time: visitors saw the photographer standing at the top, proving the feasibility of the climb. Such photos are therefore also archives of the history of pyramid tourism - how the landscape was "photographed" step by step into a public attraction. The photographer's photograph is a kind of self-proof in the history of tourism: the photographer standing at the top is equivalent to telling the viewer that this place can be reached. Such photos and images of tourists climbing the pyramids corroborate each other, turning the pyramid into a public attraction.

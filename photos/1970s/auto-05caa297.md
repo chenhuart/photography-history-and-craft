@@ -83,13 +83,42 @@ note: '一帧 1974 年 6 月的航天影像：阿波罗-联盟测试计划（AST
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)》，作者或署名为NASA，年代著录为1974-06。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dated around 1974 and attributed to NASA, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)
-  uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part
-  of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1974-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA,
-  1974) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A June 1974 aerospace image: Four Apollo-Soyuz Test Program (ASTP) crew members stand next to the Soyuz spacecraft
+  trainer, taken at the Gagarin Cosmonaut Training Center (Star City) near Moscow, No. S74-25259, NASA work, public domain.
+  The source site directory lists the characters: American docking module pilot Donald Slayton and Soviet crew engineer Valery
+  Kubasov, among others.
+
+  ASTP is the first joint space mission between the United States and the Soviet Union, which was docked in July 1975; joint
+  training has been carried out in the Soviet Union since 1974 - astronauts training together,'
+why_here_zh: 《TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCO》（NASA，1974-06）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA, 1974-06) adds a 航天影像 sample to the 太空
+  sequence for comparison across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：TRAINING - APOLLO-SOYUZ TEST PROJECT (AS，NASA
+- 年代/地区：1974-06，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCO — NASA'
+- 'Date/region: 1974-06 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:TRAINING_-_APOLLO-SOYUZ_TEST_PROJECT_%28ASTP%29_%28MOSCOW%29_%28S74-25259%29.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1974-06, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1974-06，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259)](https://photo20c.chenhua.net/photos/1970s/auto-05caa297-2f2dca51.jpg)
@@ -103,6 +132,7 @@ ASTP 是美苏首次联合太空任务，1975 年 7 月实现对接；联合训�
 
 ## English
 
-Dated around 1974 and attributed to NASA, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) uses photographic print to address selected themes imagery in the visual culture of transregional contexts. Read it as part of regional visual tradition, comparing its composition and surface with related works from the same region and period.
-
-In the transregional contexts sequence, TRAINING - APOLLO-SOYUZ TEST PROJECT (ASTP) (MOSCOW) (S74-25259) (NASA, 1974) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A June 1974 aerospace image: Four Apollo-Soyuz Test Program (ASTP) crew members stand next to the Soyuz spacecraft trainer, taken at the Gagarin Cosmonaut Training Center (Star City) near Moscow, No. S74-25259, NASA work, public domain. The source site directory lists the characters: American docking module pilot Donald Slayton and Soviet crew engineer Valery Kubasov, among others.
+ASTP is the first joint space mission between the United States and the Soviet Union, which was docked in July 1975; joint training has been carried out in the Soviet Union since 1974 - astronauts training together, language training, and mutual inspection of equipment. The most un-Cold War-like work routine during the Cold War was captured on camera. The appearance of the training device is almost the same as that of the real spaceship, and the training device is a "real replica".
+When looking at this image, first look for the positional relationship between the four people standing: two sets of space suits and two kinds of badges standing next to the same trainer - the photo itself is diplomacy.
+Supplement: Four people stand in two rows, the trainer canopy is open, and the indoor lighting is even; the frame is from NASA file number S74-25259.

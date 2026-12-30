@@ -81,12 +81,42 @@ note: '一张约 1870 年代的摄影影像，题名《Jade Belt Bridge, Beijing
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中国图像序列的纪实照片文献《Jade Belt Bridge, Beijing》，作者或署名为Thomas Child，年代著录为1870s。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1870 by Thomas Child, Jade Belt Bridge, Beijing belongs to the visual tradition of China and
-  is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with
-  composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中国序列补充一件纪实照片样本，年代著录为1870s，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 1870) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photographic image from about the 1870s, titled "Jade Belt Bridge, Beijing" (Beijing Jade Belt Bridge),
+  by the British photographer Thomas Child (1841–1898); source is the Cleveland Museum of Art (collection number 2026.65),
+  open to CC0 1.0.
+
+  The source site does not provide a description of the scene. The confirmable information comes from the title and author:
+  Child is a Western photographer who has lived in China for a long time and is famous for his Chinese architecture, landscapes
+  and social images. The Jade Belt Bridge is located on Kunming Lake in the Summer Palace in Beijing. It is na'
+why_here_zh: 《Jade Belt Bridge, Beijing》（Thomas Child，1870s）为中国序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jade Belt Bridge, Beijing (Thomas Child, 1870s) adds a 纪实照片 sample to the 中国 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jade Belt Bridge, Beijing，Thomas Child
+- 年代/地区：1870s，中国
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Jade Belt Bridge, Beijing — Thomas Child'
+- 'Date/region: 1870s — 中国'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2026.65
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- curated-chn-1900-a-cantonese-boat-girl-john-thoms-649d5c
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1870s, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为1870s，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jade Belt Bridge, Beijing](https://photo19c.chenhua.net/photos/1870s/cle-de6e8e17-27d22ff0.jpg)
@@ -103,6 +133,8 @@ why_here_en: In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 187
 
 ## English
 
-Created around 1870 by Thomas Child, Jade Belt Bridge, Beijing belongs to the visual tradition of China and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the China sequence, Jade Belt Bridge, Beijing (Thomas Child, 1870) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photographic image from about the 1870s, titled "Jade Belt Bridge, Beijing" (Beijing Jade Belt Bridge), by the British photographer Thomas Child (1841–1898); source is the Cleveland Museum of Art (collection number 2026.65), open to CC0 1.0.
+The source site does not provide a description of the scene. The confirmable information comes from the title and author: Child is a Western photographer who has lived in China for a long time and is famous for his Chinese architecture, landscapes and social images. The Jade Belt Bridge is located on Kunming Lake in the Summer Palace in Beijing. It is named for its high arch and jade belt-like bridge body, which is one of the symbols of the royal garden waterscape. Kunming Lake in the 1870s had not yet been renovated after it was burned down in 1860. The photos should record the bridge scenery and lake surface at that time.
+In the 1870s, images of Chinese gardens were mostly targeted at both Chinese and foreign viewers, and they were among the early bulk of Chinese landscape photography.
+Child's works are circulated with serial numbers, and this photo should belong to one of his China series.
+When looking at this photo, first look at the curvature of the bridge arch and the reflection on the water, then look at the willow line on the shore and the distant mountains - the key to the theme of the Yudai Bridge lies in the echo between the water and the bridge.

@@ -76,12 +76,42 @@ note: '一张 1878–80 年间的蛋白印相照片：「Jellalabad, Pipers Hill
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的蛋白印相文献《Jellalabad, Pipers Hill》，作者或署名为John Burke，年代著录为1878–80。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Jellalabad, Pipers Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为跨地域序列补充一件蛋白印相样本，年代著录为1878–80，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Jellalabad, Pipers Hill (John Burke, 1878) serves as a albumen print
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An albumen print from 1878–80: "Jellalabad, Pipers Hill" - Pipers Hill, Jellalabad. Recorded signed as John
+  Burke (Irish, 1845–1915), from Cleveland Museum of Art, collection number 2024.6.kk, open CC0 1.0. The source station is
+  recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch
+  of images.
+
+  Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880:
+  Jalalabad is an important town in eastern Afghanistan. The British army crossed the Khyber Pass here after their'
+why_here_zh: 《Jellalabad, Pipers Hill》（John Burke，1878–80）为跨地域序列提供一件蛋白印相样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jellalabad, Pipers Hill (John Burke, 1878–80) adds a 蛋白印相 sample to the 跨地域 sequence for comparison across periods,
+  media and visual conventions.
+story_routes:
+- baroque-global
+technique_tags:
+- albumen_print
+key_facts_zh:
+- 题名/署名：Jellalabad, Pipers Hill，John Burke
+- 年代/地区：1878–80，跨地域
+- 媒介/来源：蛋白印相，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Jellalabad, Pipers Hill — John Burke'
+- 'Date/region: 1878–80 — 跨地域'
+- 'Medium/source: 蛋白印相 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.6.kk
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 蛋白印相 sample to the 跨地域 sequence, dated 1878–80, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jellalabad, Pipers Hill](https://photo19c.chenhua.net/photos/1870s/cle-297f8ec9-e585593f.jpg)
@@ -94,6 +124,6 @@ why_here_en: In the transregional contexts sequence, Jellalabad, Pipers Hill (Jo
 
 ## English
 
-Jellalabad, Pipers Hill (John Burke, c. 1878) is a albumen print work from transregional contexts, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the transregional contexts sequence, Jellalabad, Pipers Hill (John Burke, 1878) serves as a albumen print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An albumen print from 1878–80: "Jellalabad, Pipers Hill" - Pipers Hill, Jellalabad. Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, collection number 2024.6.kk, open CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
+Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: Jalalabad is an important town in eastern Afghanistan. The British army crossed the Khyber Pass here after their defeat in the First Anglo-Afghan War in 1842. The name "Pipers Mountain" comes from the tradition of the garrison band there - a place name that often carries this kind of military memory in terrain images. Albumen printing was the mainstream photo reproduction process at that time: egg whites and salt-toned photosensitive paper were used for contact printing in separate plates, which was suitable for batch circulation. The picture showed a warm silver-brown tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
+When looking at this photo, first read the terrain: how the slope of the mountain and the distribution of towns at the foot of the mountain explain the pattern of Geralabad - the place name is just the entrance, the terrain is what this type of image really records; then look at the direction of the light, which determines the light and dark boundaries of the ridge.

@@ -145,6 +145,17 @@ audit:
   reason: CC BY-SA 4.0；题名、作者、年代、收藏与来源可追溯；file page checked 2026-12-29
   checks_passed: 6
   checks_applicable: 6
+commons_verification:
+  checked_at: '2026-12-30'
+  method: commons_api_extmetadata
+  artist: Dietmar Rabich
+  date_original: Taken on 3 May 2024, 21:33
+  source_year: 2024
+  license: CC BY-SA 4.0
+  object_name: Duisburg, Landschaftspark Duisburg-Nord, Hochofen 5, Ausblick -- 2024 -- 4241
+  description: View from blast furnace 5 of the Thyssen-Krupp steelworks in the Landschaftspark Duisburg-Nord , Duisburg ,
+    North Rhine-Westphalia , Germany The Landschaftspark Duisburg-Nord (also known as “LaPaNo” or “LaPaDu” for short) is a
+    landscape par
 ---
 
 ## 中文

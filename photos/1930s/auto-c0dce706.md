@@ -87,14 +87,41 @@ note: '一张 1936 年的布宜诺斯艾利斯街景照片：Rivadavia 与 Misio
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纪实照片文献《Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones》，作者或署名为Horacio Coppola，年代著录为1936。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1936 by Horacio Coppola, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones belongs
-  to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为中南美序列补充一件纪实照片样本，年代著录为1936，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones (Horacio Coppola,
-  1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A 1936 photo of a Buenos Aires street scene: Bar en la esquina on the corner of Rivadavia and Misiones. Photography
+  by Horacio Coppola; video from Buenos Aires 1936: visión fotográfica por Horacio Coppola (published by the Municipality
+  of Buenos Aires, 1936, edited to commemorate the 400th anniversary of the city’s founding). Open domain via Wikimedia Commons.
+
+  The main theme of the picture is a corner bar: the bars, pedestrians and vehicles at the intersection of Rivadavia and Misiones
+  constitute the scene; Coppola''s photography collection is a milestone in the urban image of Buenos Aires - a'
+why_here_zh: 《Horacio Coppola - Buenos Aires 1936 - Rivadavia y 》（Horacio Coppola，1936）为中南美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones (Horacio Coppola, 1936) adds a 纪实照片 sample to the
+  中南美 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- continuous-narrative
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Horacio Coppola - Buenos Aires 1936 - Ri，Horacio Coppola
+- 年代/地区：1936，中南美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Horacio Coppola - Buenos Aires 1936 - Rivadavia y  — Horacio Coppola'
+- 'Date/region: 1936 — 中南美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Horacio_Coppola_-_Buenos_Aires_1936_-_Rivadavia_y_Misiones.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 中南美 sequence, dated 1936, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones](https://photo20c.chenhua.net/photos/1930s/auto-c0dce706-3d07d7a3.jpg)
@@ -109,6 +136,7 @@ why_here_en: In the transregional contexts sequence, Horacio Coppola - Buenos Ai
 
 ## English
 
-Created around 1936 by Horacio Coppola, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Horacio Coppola - Buenos Aires 1936 - Rivadavia y Misiones (Horacio Coppola, 1936) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1936 photo of a Buenos Aires street scene: Bar en la esquina on the corner of Rivadavia and Misiones. Photography by Horacio Coppola; video from Buenos Aires 1936: visión fotográfica por Horacio Coppola (published by the Municipality of Buenos Aires, 1936, edited to commemorate the 400th anniversary of the city’s founding). Open domain via Wikimedia Commons.
+The main theme of the picture is a corner bar: the bars, pedestrians and vehicles at the intersection of Rivadavia and Misiones constitute the scene; Coppola's photography collection is a milestone in the urban image of Buenos Aires - a visual record produced for the 400th anniversary of the founding of the city, and this photo is a frame of the Once neighborhood.
+In Buenos Aires in 1936, the street corner bar (boliche) was the core of community life; Coppola (1906–2012) was a pioneer of modern photography in Argentina. This photo album documents the city from a new perspective, and this photo is therefore a dual archive of urban history and the history of photography.
+The street corner bar (boliche) in Buenos Aires in 1936 was at the heart of community life; this image by Coppola (1906–2012), a pioneer of modern photography in Argentina, is one of the frames in a collection compiled for the city’s 400th anniversary that documents the city in a new light. When looking at this photo, first look for the spatial form of the street corner—the social role of the intersection bar; the street corner in a photo is the stage of South American urban life.

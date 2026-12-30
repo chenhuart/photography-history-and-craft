@@ -81,14 +81,42 @@ note: '一张 1965 年 6 月 3 日的航天影像：双子星 4 号宇航员的�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于太空图像序列的航天影像文献《The families of Gemini 4 astronauts in Mission Control in Houston》，作者或署名为NASA，年代著录为1965-06-03。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1965 by NASA, The families of Gemini 4 astronauts in Mission Control in Houston belongs to
-  the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes
-  image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing
-  and rights.'
-why_here_zh: 该条目为太空序列补充一件航天影像样本，年代著录为1965-06-03，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, The families of Gemini 4 astronauts in Mission Control in Houston (NASA,
-  1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from
-  the same region and across regions.
+description_en: 'A June 3, 1965, space image: Gemini 4 astronaut families visit Mission Control Center in Houston - from right
+  to left are McDivitt''s wife Patricia, White''s family member Bonnie White, White''s wife Patricia White, flight director
+  Christopher Kraft and Edward White. Record attribution NASA, image available via Wikimedia Commons, public domain. The source
+  station record states: Each family member spoke to the astronauts as the spacecraft flew over the United States.
+
+  During the four-day orbital flight of Gemini 4, family members were allowed to enter the mission control center and talk
+  to the astr'
+why_here_zh: 《The families of Gemini 4 astronauts in Mission Con》（NASA，1965-06-03）为太空序列提供一件航天影像样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: The families of Gemini 4 astronauts in Mission Control in Houston (NASA, 1965-06-03) adds a 航天影像 sample to the
+  太空 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：The families of Gemini 4 astronauts in M，NASA
+- 年代/地区：1965-06-03，太空
+- 媒介/来源：航天影像，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: The families of Gemini 4 astronauts in Mission Con — NASA'
+- 'Date/region: 1965-06-03 — 太空'
+- 'Medium/source: 航天影像 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:The_families_of_Gemini_4_astronauts_in_Mission_Control_in_Houston.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1965-06-03, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1965-06-03，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![The families of Gemini 4 astronauts in Mission Control in Houston](https://photo20c.chenhua.net/photos/1960s/auto-d39734fc-4b1553a7.jpg)
@@ -101,6 +129,6 @@ why_here_en: In the transregional contexts sequence, The families of Gemini 4 as
 
 ## English
 
-Created around 1965 by NASA, The families of Gemini 4 astronauts in Mission Control in Houston belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, The families of Gemini 4 astronauts in Mission Control in Houston (NASA, 1965) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A June 3, 1965, space image: Gemini 4 astronaut families visit Mission Control Center in Houston - from right to left are McDivitt's wife Patricia, White's family member Bonnie White, White's wife Patricia White, flight director Christopher Kraft and Edward White. Record attribution NASA, image available via Wikimedia Commons, public domain. The source station record states: Each family member spoke to the astronauts as the spacecraft flew over the United States.
+During the four-day orbital flight of Gemini 4, family members were allowed to enter the mission control center and talk to the astronauts through the communication window. Mission control is not only the engineering center, but also the connection point between people; every time the spacecraft flies over the United States, it is a communication window.
+When looking at this image, first look at the control center: the location of the family and the flight director, and the communication equipment - a call during the four-day flight is a human moment in the history of aerospace; a domestic scene appeared in the engineering center.

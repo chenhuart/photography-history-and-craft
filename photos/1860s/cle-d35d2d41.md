@@ -76,12 +76,42 @@ note: '一张 1863 至 1870 年间拍摄的南亚纪实照片：西姆拉（Shim
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于南亚图像序列的纪实照片文献《Shimla. View North of Mount Jakko》，作者或署名为Samuel Bourne，年代著录为1863–70。它来自克利夫兰艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Shimla. View North of Mount Jakko (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed
-  within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture
-  and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为南亚序列补充一件纪实照片样本，年代著录为1863–70，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the South Asia sequence, Shimla. View North of Mount Jakko (Samuel Bourne, 1863) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photograph of South Asia taken between 1863 and 1870: a landscape north of Jakko Hill in Shimla.
+  Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No.
+  2024.5.12), open under CC0.
+
+  Bourne was a representative figure in Indian travel photography in the 1860s: he and his companions trekked into the Himalayas
+  carrying a full set of equipment, and captured the mountain landscapes, towns and people into sellable albums. Shimla was
+  a summer resort for British colonial officials. Mountain landscape photos were both geograph'
+why_here_zh: 《Shimla. View North of Mount Jakko》（Samuel Bourne，1863–70）为南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Shimla. View North of Mount Jakko (Samuel Bourne, 1863–70) adds a 纪实照片 sample to the 南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- mountains-landscape
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Shimla. View North of Mount Jakko，Samuel Bourne
+- 年代/地区：1863–70，南亚
+- 媒介/来源：纪实照片，Cleveland Museum of Art
+key_facts_en:
+- 'Title/creator: Shimla. View North of Mount Jakko — Samuel Bourne'
+- 'Date/region: 1863–70 — 南亚'
+- 'Medium/source: 纪实照片 — Cleveland Museum of Art'
+sources_extra:
+- title: Cleveland Museum of Art source page
+  url: https://www.clevelandart.org/art/2024.5.12
+- title: License / rights reference
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+related:
+- aic-darjeeling-india-1860
+- cma-bullock-cart-delhi-1863
+- cma-shimla-and-the-taj-mahal-1860
+purpose_en: Adds a 纪实照片 sample to the 南亚 sequence, dated 1863–70, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Shimla. View North of Mount Jakko](https://photo19c.chenhua.net/photos/1860s/cle-d35d2d41-0d342646.jpg)
@@ -94,6 +124,6 @@ Bourne 是 1860 年代印度旅行摄影的代表人物：与同伴携带整套�
 
 ## English
 
-Shimla. View North of Mount Jakko (Samuel Bourne, c. 1863) is a photographic print work from South Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the South Asia sequence, Shimla. View North of Mount Jakko (Samuel Bourne, 1863) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photograph of South Asia taken between 1863 and 1870: a landscape north of Jakko Hill in Shimla. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.12), open under CC0.
+Bourne was a representative figure in Indian travel photography in the 1860s: he and his companions trekked into the Himalayas carrying a full set of equipment, and captured the mountain landscapes, towns and people into sellable albums. Shimla was a summer resort for British colonial officials. Mountain landscape photos were both geographical records and self-presentations of colonial society. Such images were mostly distributed to the British local market and were the main product of "paper travel" in that era. Shimla was founded not long ago in the 1860s, so the mountain photographs document the hill town in its youth.
+When looking at this photo, first look for the relationship between the ridgeline and the clouds: the depth of field in the Himalayas is widened by aerial perspective, with distant mountains being lighter and closer mountains being deeper; then look at whether there are people in the picture - in Bourne's mountain landscape photos, people are often the details that best illustrate the times.

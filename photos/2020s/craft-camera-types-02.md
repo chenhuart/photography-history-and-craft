@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 6551569d9ba978e4d9cb2c86660e2ce4dc275df9a361cafe06db68cf960e16c1
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《徕卡 M6 旁轴》，作者或署名为Drican26，年代著录为2020-12-27 16:36:30。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Leica M6 "Classic" black.jpg by Drican26 (c. 2020) is a photographic print work in the regional visual tradition
-  tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour
-  are organised, and how the source record documents the object.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2020-12-27 16:36:30，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Leica M6 "Classic" black.jpg (Drican26, 2020) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A rangefinder camera photo taken on December 27, 2020: Leica M6 Classic Black Edition, photographed by Drican26,
+  licensed under CC BY-SA 4.0; the title of the source site is "Leica M6 Classic Black".
+
+  The original note reads "rangefinder viewfinder logic": rangefinder viewfinder does not have a mirror, and the field of
+  view logic of yellow field focusing is completely different from that of a DSLR or mirrorless camera. The differences in
+  form between SLR, mirrorless, rangefinder, and medium format precede the parameters: the mirror box determines the viewing
+  method, the flange distance determin'
+why_here_zh: 《徕卡 M6 旁轴》（Drican26，2020-12-27 16:36:30）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Leica M6 "Classic" black.jpg (Drican26, 2020-12-27 16:36:30) adds a 彩色照片 sample to the 欧洲 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- city-architecture
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：徕卡 M6 旁轴，Drican26
+- 年代/地区：2020-12-27 16:36:30，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Leica M6 "Classic" black.jpg — Drican26'
+- 'Date/region: 2020-12-27 16:36:30 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Leica_M6_%22Classic%22_black.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2020-12-27 16:36:30, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ M6 的机械快门与黄场对焦在数码时代已不常见，但它代表的�
 
 ## English
 
-Leica M6 "Classic" black.jpg by Drican26 (c. 2020) is a photographic print work in the regional visual tradition tradition of Europe. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Europe sequence, Leica M6 "Classic" black.jpg (Drican26, 2020) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A rangefinder camera photo taken on December 27, 2020: Leica M6 Classic Black Edition, photographed by Drican26, licensed under CC BY-SA 4.0; the title of the source site is "Leica M6 Classic Black".
+The original note reads "rangefinder viewfinder logic": rangefinder viewfinder does not have a mirror, and the field of view logic of yellow field focusing is completely different from that of a DSLR or mirrorless camera. The differences in form between SLR, mirrorless, rangefinder, and medium format precede the parameters: the mirror box determines the viewing method, the flange distance determines the freedom of lens design, and the format determines the trade-off between image quality and volume. The M6 ​​is a classic mechanical rangefinder released in 1984. There is a parallax between the field of view of the yellow field focusing frame and the actual field of view of the lens. This is a unique viewing method of the rangefinder.
+The M6's mechanical shutter and yellow field focus are no longer common in the digital age, but the rangefinder logic it represents—the separation of framing and imaging optical paths, and the existence of parallax in the field of view—is still a classic case for understanding the differences in camera form.
+When looking at this M6, first look for the viewfinder window and the yellow field frame: there is no reflector box for rangefinder viewfinder, and the viewfinder and imaging light paths are separated - the difference in form is written in the position of the viewfinder window.

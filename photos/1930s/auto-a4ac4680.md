@@ -83,13 +83,42 @@ note: '一张约 1930 年的时尚摄影照片：无题时尚模特。摄影出�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《O027261 Untitled fashion model Te Papa》，作者或署名为Gordon Burt (，年代著录为1930。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1930 by Gordon Burt (, O027261 Untitled fashion model Te Papa belongs to the visual tradition
-  of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1930，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A fashion photography photo circa 1930: Untitled Fashion Model. Photography by Gordon Burt; image from the
+  collection of Te Papa, New Zealand (No. O027261/592853). Open domain via Wikimedia Commons.
+
+  The main subject of the picture is a model: Source Station Recording - a woman is posing in a studio scene, leaning back
+  to the left, arms raised, hands close to shoulders; there is a low stool on the left side of the background with two cushions
+  on top; there is a table lamp in the center and right side. These recorded details recreate the studio setting: the cushions,
+  lamps and poses of the model'
+why_here_zh: 《O027261 Untitled fashion model Te Papa》（Gordon Burt (，1930）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) adds a 纪实照片 sample to the 跨地域 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- feast-chess-market
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：O027261 Untitled fashion model Te Papa，Gordon Burt (
+- 年代/地区：1930，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: O027261 Untitled fashion model Te Papa — Gordon Burt ('
+- 'Date/region: 1930 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:O027261_Untitled_fashion_model_Te_Papa_592853_82902.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1930, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![O027261 Untitled fashion model Te Papa](https://photo20c.chenhua.net/photos/1930s/auto-a4ac4680-eb04a18d.jpg)
@@ -104,6 +133,7 @@ why_here_en: In the transregional contexts sequence, O027261 Untitled fashion mo
 
 ## English
 
-Created around 1930 by Gordon Burt (, O027261 Untitled fashion model Te Papa belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, O027261 Untitled fashion model Te Papa (Gordon Burt (, 1930) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A fashion photography photo circa 1930: Untitled Fashion Model. Photography by Gordon Burt; image from the collection of Te Papa, New Zealand (No. O027261/592853). Open domain via Wikimedia Commons.
+The main subject of the picture is a model: Source Station Recording - a woman is posing in a studio scene, leaning back to the left, arms raised, hands close to shoulders; there is a low stool on the left side of the background with two cushions on top; there is a table lamp in the center and right side. These recorded details recreate the studio setting: the cushions, lamps and poses of the models constitute the fashion photography layout of the early 1930s.
+Fashion photography around 1930 was dominated by studio posing, with props (cushions, table lamps) and posture design as standard configurations; Te Papa's collection makes this photo an archive of New Zealand's fashion and photography history, and Gordon Burt is a local photography practitioner.
+When looking at this photo, first look for the relationship between props and gestures - how cushions and table lamps serve fashion narratives; the studio in a photo is the set theory of fashion photography.

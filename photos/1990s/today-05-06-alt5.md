@@ -40,7 +40,7 @@ note: '这是 1994 年 5 月 6 日「英法海底隧道」主题的相关历史�
 
 
   两者的关系是「检索误配」：主题是英法隧道，图像是纹章素材。看这帧图先确认画面内容与隧道的关系——从文件名判断并无关联，属于检索噪声，观看时不必把它当成隧道的历史影像。（记录署名与许可以源站著录为准，图像内容与推断可能存在出入，观看时请以画面为准。）'
-record_class: artwork_reproduction
+record_class: photograph
 record_class_confidence: medium
 record_class_basis: Stage0B round24 ai keyword heuristic (not human verified)
 event_group_topic: 英法海底隧道
@@ -48,12 +48,41 @@ event_group_size: 6
 event_audit_review_status: ai_heuristic
 image_sha256: 718cbed653140aff2eed4dbfaa98e0b2c81cdd98bf7e672130bf60a7759ac3d1
 description_zh: 本页是一件收录于世界图像序列的摄影文献《英法海底隧道 · 影像 5》，作者或署名为The original uploader was Tambo at Hunga，年代著录为1994-05-06。它来自Commons，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1994 by The original uploader was Tambo at Hungarian Wikip, 英法海底隧道 · 影像 5 belongs to the visual
-  tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual
-  tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为世界序列补充一件摄影样本，年代著录为1994-05-06，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the the world sequence, 英法海底隧道 · 影像 5 (The original uploader was Tambo at Hunga, 1994) serves as a photography
-  example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical
+  clue from the same day.
+
+  This is a related historical image on the theme of "Championship Tunnel" on May 6, 1994. The image itself is not directly
+  related to the theme: inferred from the file name, the picture is a coat of arms or heraldic scene recorded in Hungarian
+  - record signature Tambo (Hungarian Wikipedia uploader), sourced from Wikimedia Commons, licensed CC BY-SA 3.0.
+
+  The theme is about the Channel Tunnel; judging from the file name, the title of this frame is in Hungarian, and'
+why_here_zh: 《英法海底隧道 · 影像 5》（The original uploader was Ta，1994-05-06）为世界序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 英法海底隧道 · 影像 5 (The original uploader was Tambo at , 1994-05-06) adds a 摄影 sample to the 世界 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- death-afterlife-dream
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：英法海底隧道 · 影像 5，The original uploader was Tamb
+- 年代/地区：1994-05-06，世界
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: 英法海底隧道 · 影像 5 — The original uploader was Tambo at '
+- 'Date/region: 1994-05-06 — 世界'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:A_déli_pajzs_a_keresztezőkamrában.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/3.0/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。
@@ -66,6 +95,7 @@ why_here_en: In the the world sequence, 英法海底隧道 · 影像 5 (The orig
 
 ## English
 
-Created around 1994 by The original uploader was Tambo at Hungarian Wikip, 英法海底隧道 · 影像 5 belongs to the visual tradition of the world and is rendered in photography. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the the world sequence, 英法海底隧道 · 影像 5 (The original uploader was Tambo at Hunga, 1994) serves as a photography example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+Historical images related to the Channel Tunnel. Source: Wikimedia Commons. Second theme: Another historical clue from the same day.
+This is a related historical image on the theme of "Championship Tunnel" on May 6, 1994. The image itself is not directly related to the theme: inferred from the file name, the picture is a coat of arms or heraldic scene recorded in Hungarian - record signature Tambo (Hungarian Wikipedia uploader), sourced from Wikimedia Commons, licensed CC BY-SA 3.0.
+The theme is about the Channel Tunnel; judging from the file name, the title of this frame is in Hungarian, and the subject of the picture is related to a coat of arms or a coat of arms, and has no direct connection with the Channel Tunnel. This type of material often enters the entry due to accidental matching of search keywords. Judging from the source file name, the main body of the picture is a heraldic graphic.
+The relationship between the two is a "retrieval mismatch": the subject is the Channel Tunnel, and the image is heraldic material. When looking at this picture, first confirm the relationship between the picture content and the tunnel - judging from the file name, there is no correlation, it is retrieval noise, and you do not need to regard it as a historical image of the tunnel when viewing it. (Record signatures and permissions are subject to the source website. There may be discrepancies between the image content and the inference. Please refer to the screen when viewing.)

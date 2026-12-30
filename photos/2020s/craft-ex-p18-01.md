@@ -71,13 +71,41 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 141f2f12ae78b59341573da8fd530dd9ab64df72af561b14d6f0882d6b93dfd1
 description_zh: 本页是一件收录于欧洲图像序列的摄影文献《田野的黑白影调》，作者或署名为Dietmar Rabich，年代著录为Taken on 16 April 2021, 16:47。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, c. 2021) is a photography
-  work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件摄影样本，年代著录为Taken on 16 April 2021, 16:47，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, 2021)
-  serves as a photography example of landscape imagery and a point of comparison with related works from the same region and
-  across regions.
+description_en: 'A photo taken on the afternoon of April 16, 2021: a black and white version of Dülmen''s fields, photographed
+  by Dietmar Rabich, licensed under CC BY-SA 4.0; the title of the source site is "Dülmann, Kirchspiel, Fields and Meadows
+  2024 (Black and White)".
+
+  The original note reads "the partial power of the darkroom": the sky is darkened, the foreground is brightened, and the
+  weight of the tones all depends on the hand - a landscape scroll for practicing adding and subtracting light. Local addition
+  and subtraction exercises: partial occlusion or extra exposure when zooming in, darkening the sky or'
+why_here_zh: 《田野的黑白影调》（Dietmar Rabich，Taken on 16 April 2021, 16:47）为欧洲序列提供一件摄影样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, Taken on 16 April 2021, 16:47)
+  adds a 摄影 sample to the 欧洲 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-court
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：田野的黑白影调，Dietmar Rabich
+- 年代/地区：Taken on 16 April 2021, 16:47，欧洲
+- 媒介/来源：摄影，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7 — Dietmar Rabich'
+- 'Date/region: Taken on 16 April 2021, 16:47 — 欧洲'
+- 'Medium/source: 摄影 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Felder_und_Wiesen_--_2021_--_7415_(bw).jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 16 April 2021, 16:47, for comparison with related works across
+  periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -93,6 +121,7 @@ why_here_en: In the Europe sequence, Dülmen, Kirchspiel, Felder und Wiesen -- 2
 
 ## English
 
-Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, c. 2021) is a photography work from Europe, placed within regional visual tradition and centred on the theme of landscape. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Dülmen, Kirchspiel, Felder und Wiesen -- 2021 -- 7415 (bw).jpg (Dietmar Rabich, 2021) serves as a photography example of landscape imagery and a point of comparison with related works from the same region and across regions.
+A photo taken on the afternoon of April 16, 2021: a black and white version of Dülmen's fields, photographed by Dietmar Rabich, licensed under CC BY-SA 4.0; the title of the source site is "Dülmann, Kirchspiel, Fields and Meadows 2024 (Black and White)".
+The original note reads "the partial power of the darkroom": the sky is darkened, the foreground is brightened, and the weight of the tones all depends on the hand - a landscape scroll for practicing adding and subtracting light. Local addition and subtraction exercises: partial occlusion or extra exposure when zooming in, darkening the sky or brightening the subject; dimming and adding light are the local powers of the darkroom. In the black and white version of the field, the sky is darkened to make the layers of clouds more prominent, and the foreground is brightened to make the texture of the field clearer - the same negative, two distributions of power.
+In the black and white version of the field, the sky is darkened to make the layers of clouds more prominent, and the foreground is brightened to make the texture of the field clearer - the same negative, two distributions of power, this is the darkroom technique of adding and subtracting light.
+When looking at this black and white picture, first look for the traces of "hand": whether the distribution of light and dark in the sky and fields is natural - the addition and subtraction of light are done well, and you can't see the addition or subtraction, only the more correct levels.

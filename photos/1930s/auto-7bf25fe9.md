@@ -83,14 +83,42 @@ note: '一张 1934 年 9 月 27 日的纪实照片：从亚利桑那侧望向 Ne
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于北美图像序列的纪实照片文献《Construction Intake Towers Hoover Dam 1934》，作者或署名为U.S. National Archives，年代著录为1934。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, c. 1934) is a photographic print work
-  from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the
-  organisation of the picture and the handling of materials, then return to the source page for title, medium and collection
-  details.
-why_here_zh: 该条目为北美序列补充一件纪实照片样本，年代著录为1934，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the North America sequence, Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) serves
-  as a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo from September 27, 1934: Looking from the Arizona side to the Nevada side, all four intake
+  towers, three cranes, Boulder Dam on the left and Nevada spillway on the right are visible. Image from the U.S. National
+  Archives (No. 31-al21-154), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
+
+  The main body of the picture is the hydraulic construction complex: four water inlet towers, cranes, dams and spillways
+  are in the same frame; the recorded orientation label (looking from the Arizona side to the Nevada side) illustrates the
+  nature of the p'
+why_here_zh: 《Construction Intake Towers Hoover Dam 1934》（U.S. National Archives，1934）为北美序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) adds a 纪实照片 sample to the 北美 sequence
+  for comparison across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Construction Intake Towers Hoover Dam 19，U.S. National Archives
+- 年代/地区：1934，北美
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Construction Intake Towers Hoover Dam 1934 — U.S. National Archives'
+- 'Date/region: 1934 — 北美'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Construction_Intake_Towers_Hoover_Dam_1934.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1934, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1934，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Construction Intake Towers Hoover Dam 1934](https://photo20c.chenhua.net/photos/1930s/auto-7bf25fe9-e6d68d39.jpg)
@@ -105,6 +133,7 @@ why_here_en: In the North America sequence, Construction Intake Towers Hoover Da
 
 ## English
 
-Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, c. 1934) is a photographic print work from North America, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the North America sequence, Construction Intake Towers Hoover Dam 1934 (U.S. National Archives, 1934) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo from September 27, 1934: Looking from the Arizona side to the Nevada side, all four intake towers, three cranes, Boulder Dam on the left and Nevada spillway on the right are visible. Image from the U.S. National Archives (No. 31-al21-154), Boulder Canyon. Unattributed record, released via Wikimedia Commons, public domain.
+The main body of the picture is the hydraulic construction complex: four water inlet towers, cranes, dams and spillways are in the same frame; the recorded orientation label (looking from the Arizona side to the Nevada side) illustrates the nature of the photo's engineering record - the shooting location, objects and quantities are all registered, and it is the image part of the construction log.
+During the peak construction period of the Hoover Dam in 1934, the intake tower and spillway were constructed simultaneously; the precise description (location, object, quantity) of the National Archives photo series makes it a reliable material for the study of engineering history - a photo is an engineering brief.
+Looking at this photo, first count the water towers and cranes - the layout of four towers and three cranes; the hydraulic group in one photo is the spatial logic of the concrete age.

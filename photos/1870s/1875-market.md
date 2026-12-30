@@ -78,12 +78,42 @@ note: '一张 1875 年的影像：危地马拉城墙外的集市日。记录出�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中南美图像序列的纸品实物文献《城墙外的集市日》，作者或署名为作者不详（源站未著录），年代著录为1875。它来自史密森尼 美国艺术博物馆，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1875 by the attributed maker, 城墙外的集市日 belongs to the visual tradition of transregional contexts
-  and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin
-  with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为中南美序列补充一件纸品实物样本，年代著录为1875，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, 城墙外的集市日 (the attributed maker, 1875) serves as a photographic print example
-  of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'An image from 1875: Market day outside the walls of Guatemala. Record from the Smithsonian American Art Museum,
+  author unknown, open under CC0.
+
+  The source station description only gives the title, and the details of the picture need to be verified. In Central America
+  in the 1870s, the market was still the most important public place in local society: stalls were placed along the walls,
+  and goods, bargaining, and chatting constituted the daily rhythm. Such photos were not common in the 1870s. Most local images
+  captured scenic spots and events, and ordinary markets were left behind, indicating t'
+why_here_zh: 《城墙外的集市日》（作者不详（源站未著录），1875）为中南美序列提供一件纸品实物样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: 城墙外的集市日 (作者不详（源站未著录）, 1875) adds a 纸品实物 sample to the 中南美 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- myth-epic-fable
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：城墙外的集市日，作者不详（源站未著录）
+- 年代/地区：1875，中南美
+- '媒介/来源：纸品实物，Smithsonian American Art '
+key_facts_en:
+- 'Title/creator: 城墙外的集市日 — 作者不详（源站未著录）'
+- 'Date/region: 1875 — 中南美'
+- 'Medium/source: 纸品实物 — Smithsonian American Art '
+sources_extra:
+- title: Smithsonian American Art Museum source page
+  url: https://www.si.edu/openaccess
+- title: License / rights reference
+  url: https://n2t.net/ark:/65665/vk71d35e123-d251-4425-a14e-69db479921e0
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纸品实物 sample to the 中南美 sequence, dated 1875, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中南美图像序列补充一件纸品实物样本，年代著录为1875，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![城墙外的集市日](https://photo19c.chenhua.net/photos/1870s/1875-market-ccd9e2c6.jpg)
@@ -96,6 +126,6 @@ why_here_en: In the transregional contexts sequence, 城墙外的集市日 (the 
 
 ## English
 
-Created around 1875 by the attributed maker, 城墙外的集市日 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, 城墙外的集市日 (the attributed maker, 1875) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+An image from 1875: Market day outside the walls of Guatemala. Record from the Smithsonian American Art Museum, author unknown, open under CC0.
+The source station description only gives the title, and the details of the picture need to be verified. In Central America in the 1870s, the market was still the most important public place in local society: stalls were placed along the walls, and goods, bargaining, and chatting constituted the daily rhythm. Such photos were not common in the 1870s. Most local images captured scenic spots and events, and ordinary markets were left behind, indicating that the photographers focused on daily life itself. The value of this photo lies in its "eventlessness" - it records not a festival or a riot, but an ordinary day. Put this kind of picture on the same axis as war and the moon landing, and the appearance of the human world will be complete: most days, there is no title.
+When looking at this photo, first look for the distribution of stalls: linear arrangement along the wall or enclosed square pattern; then look at the people - those picking things, those standing talking, the value of market photos is hidden in these calm gestures.

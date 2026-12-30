@@ -83,12 +83,42 @@ note: '一张 1921 年的影像：撒马尔罕的沙-伊-津达（Shah-i-Zinda�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于中亚图像序列的纪实照片文献《Petrov-Vodkin. Shah-i-Zinda》，作者或署名为Kuzma Petrov-Vodkin，年代著录为1921。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Petrov-Vodkin. Shah-i-Zinda by Kuzma Petrov-Vodkin (c. 1921) is a photographic print work in the regional
-  visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed,
-  how space and colour are organised, and how the source record documents the object.'
-why_here_zh: 该条目为中亚序列补充一件纪实照片样本，年代著录为1921，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Central Asia sequence, Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A 1921 image of the Shah-i-Zinda shrine complex in Samarkand. The picture is associated with the description
+  of the painter Kuzma Petrov-Vodkin, published in Petrov-Vodkin: Letters, Articles, Speeches, Documents (Moscow: Soviet Artists
+  Publishing House, 1991, p. 220). Recorded via Wikimedia Commons and in the public domain.
+
+  The main body of the picture is the architectural complex of Shah-i-Zinda: blue tile domes, arches and brick facades constitute
+  a typical Central Asian Islamic architectural landscape. The preservation of buildings in images is part of the painter''s
+  travel record, so the ph'
+why_here_zh: 《Petrov-Vodkin. Shah-i-Zinda》（Kuzma Petrov-Vodkin，1921）为中亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) adds a 纪实照片 sample to the 中亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- nature
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Petrov-Vodkin. Shah-i-Zinda，Kuzma Petrov-Vodkin
+- 年代/地区：1921，中亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Petrov-Vodkin. Shah-i-Zinda — Kuzma Petrov-Vodkin'
+- 'Date/region: 1921 — 中亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Petrov-Vodkin._Shah-i-Zinda.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-ca-1865-saddle-gear-of-central-asians-wd-a4c8b4
+- curated-ca-1865-types-of-nationalities-in-the-tu-1887df
+- curated-ca-1865-types-of-nationalities-in-the-tu-52c08b
+purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1921, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1921，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Petrov-Vodkin. Shah-i-Zinda](https://photo20c.chenhua.net/photos/1920s/auto-a13cd7d7-73aabe97.jpg)
@@ -103,6 +133,7 @@ why_here_en: In the Central Asia sequence, Petrov-Vodkin. Shah-i-Zinda (Kuzma Pe
 
 ## English
 
-Petrov-Vodkin. Shah-i-Zinda by Kuzma Petrov-Vodkin (c. 1921) is a photographic print work in the regional visual tradition tradition of Central Asia. The image opens a selected themes theme: consider how the main subject is framed, how space and colour are organised, and how the source record documents the object.
-
-In the Central Asia sequence, Petrov-Vodkin. Shah-i-Zinda (Kuzma Petrov-Vodkin, 1921) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A 1921 image of the Shah-i-Zinda shrine complex in Samarkand. The picture is associated with the description of the painter Kuzma Petrov-Vodkin, published in Petrov-Vodkin: Letters, Articles, Speeches, Documents (Moscow: Soviet Artists Publishing House, 1991, p. 220). Recorded via Wikimedia Commons and in the public domain.
+The main body of the picture is the architectural complex of Shah-i-Zinda: blue tile domes, arches and brick facades constitute a typical Central Asian Islamic architectural landscape. The preservation of buildings in images is part of the painter's travel record, so the photos have the dual status of documents and materials.
+1921 was the early days of Soviet Russia, and the Islamic architectural complexes in Central Asia were ready-made "oriental" themes for Russian artists. Therefore, such images often appeared in the painter's collection of documents, becoming circumstantial evidence for studying his travels and creations.
+When looking at this image, first look at the geometric order of the blue tile dome and arches - that is the signature language of Central Asian architecture since the Timurid Dynasty. The formula of paint, light and shadow is still a research topic; the architecture in the photo is more silent and complete than in the text.

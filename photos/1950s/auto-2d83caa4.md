@@ -80,12 +80,42 @@ note: '一张 1953 年 10 月 13 日的东京纪实照片：法国指挥家让·
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东亚图像序列的纪实照片文献《Jean Martinon Conducts in NHK Symphony》，作者或署名为作者不详（源站未著录），年代著录为1953。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Jean Martinon Conducts in NHK Symphony (the attributed maker, c. 1953) is a photographic print work from East
-  Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation
-  of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为东亚序列补充一件纪实照片样本，年代著录为1953，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the East Asia sequence, Jean Martinon Conducts in NHK Symphony (the attributed maker, 1953) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo of Tokyo on October 13, 1953: French conductor Jean Martinon conducts the NHK Symphony
+  Orchestra to perform in Tokyo. The author of the record is unknown (the source site is not recorded). The image comes from
+  the oral illustration page of "Fifty Years of the NHK Symphony Orchestra" (1977) compiled by the NHK Symphony Orchestra.
+  It is open to the public domain through Wikimedia Commons.
+
+  Tokyo in 1953 was in the midst of postwar reconstruction, and classical music performances were an important part of cultural
+  reconstruction: the NHK Symphony Orchestra (founded in 1926) was'
+why_here_zh: 《Jean Martinon Conducts in NHK Symphony》（作者不详（源站未著录），1953）为东亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Jean Martinon Conducts in NHK Symphony (作者不详（源站未著录）, 1953) adds a 纪实照片 sample to the 东亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- light
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Jean Martinon Conducts in NHK Symphony，作者不详（源站未著录）
+- 年代/地区：1953，东亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Jean Martinon Conducts in NHK Symphony — 作者不详（源站未著录）'
+- 'Date/region: 1953 — 东亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Jean_Martinon_Conducts_in_NHK_Symphony_Orchestra,_Tokyo_Oct._13_1953_IMG_20190606_0018.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-articles-of-china-1843
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1953, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1953，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Jean Martinon Conducts in NHK Symphony](https://photo20c.chenhua.net/photos/1950s/auto-2d83caa4-1a51f9bc.jpg)
@@ -98,6 +128,6 @@ why_here_en: In the East Asia sequence, Jean Martinon Conducts in NHK Symphony (
 
 ## English
 
-Jean Martinon Conducts in NHK Symphony (the attributed maker, c. 1953) is a photographic print work from East Asia, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the East Asia sequence, Jean Martinon Conducts in NHK Symphony (the attributed maker, 1953) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo of Tokyo on October 13, 1953: French conductor Jean Martinon conducts the NHK Symphony Orchestra to perform in Tokyo. The author of the record is unknown (the source site is not recorded). The image comes from the oral illustration page of "Fifty Years of the NHK Symphony Orchestra" (1977) compiled by the NHK Symphony Orchestra. It is open to the public domain through Wikimedia Commons.
+Tokyo in 1953 was in the midst of postwar reconstruction, and classical music performances were an important part of cultural reconstruction: the NHK Symphony Orchestra (founded in 1926) was one of the earliest symphony orchestras in Japan, and Martinon was an internationally renowned French conductor at the time. His visiting performance was an early record of postwar cultural exchanges between Japan and Europe. In Tokyo in 1953, a city that had just emerged from the reconstruction era was sitting in the concert hall. This photo is included in the band's history and is part of the institution's archives.
+When looking at this photo, first look at the stage: the conductor’s posture, the arrangement of the orchestra’s seats—a concert in 1953 is a slice of postwar Tokyo’s cultural life. The back of the conductor’s podium is the focus. Tokyo in 1953 was the first time such a close contact with a European conductor.

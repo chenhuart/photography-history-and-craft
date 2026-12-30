@@ -70,12 +70,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: c8592b01b2f9be62a687a71107e7ae95b8d59c2ca3752605e97b79954d026c91
 description_zh: 本页是一件收录于欧洲图像序列的彩色照片文献《手绘故事板》，作者或署名为Iván López Fuente，年代著录为2021-12-10。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2021 by Iván López Fuente, Storyboard - Iván López Fuente.jpg belongs to the visual tradition
-  of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为欧洲序列补充一件彩色照片样本，年代著录为2021-12-10，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A hand-drawn storyboard photo taken on December 10, 2021, photographed by Iván López Fuente, licensed under
+  CC BY-SA 4.0; the title of the source site is "Storyboard - Iván López Fuente".
+
+  The original note reads as "a visual version of the shot list": the shots are drawn out in advance, frame by frame - and
+  executed according to priority on set. The shooting list is a priority list of the picture: a hand-drawn storyboard pre-draws
+  the shots one by one, and executes them according to priority on set; the list does not limit creativity, but arranges creativity
+  in advance - leaving room for on-si'
+why_here_zh: 《手绘故事板》（Iván López Fuente，2021-12-10）为欧洲序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021-12-10) adds a 彩色照片 sample to the 欧洲 sequence for
+  comparison across periods, media and visual conventions.
+story_routes:
+- war-disaster-witness
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：手绘故事板，Iván López Fuente
+- 年代/地区：2021-12-10，欧洲
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Storyboard - Iván López Fuente.jpg — Iván López Fuente'
+- 'Date/region: 2021-12-10 — 欧洲'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2021-12-10, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 
@@ -91,6 +119,7 @@ why_here_en: In the Europe sequence, Storyboard - Iván López Fuente.jpg (Iván
 
 ## English
 
-Created around 2021 by Iván López Fuente, Storyboard - Iván López Fuente.jpg belongs to the visual tradition of Europe and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Europe sequence, Storyboard - Iván López Fuente.jpg (Iván López Fuente, 2021) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A hand-drawn storyboard photo taken on December 10, 2021, photographed by Iván López Fuente, licensed under CC BY-SA 4.0; the title of the source site is "Storyboard - Iván López Fuente".
+The original note reads as "a visual version of the shot list": the shots are drawn out in advance, frame by frame - and executed according to priority on set. The shooting list is a priority list of the picture: a hand-drawn storyboard pre-draws the shots one by one, and executes them according to priority on set; the list does not limit creativity, but arranges creativity in advance - leaving room for on-site improvisation for real surprises.
+Look at this storyboard and prioritize it first: which frame must be photographed and which frame can be discarded - what is drawn one by one is the sequence of on-site execution; the list arranges the ideas so that there is room for surprise; each frame of the hand-drawn storyboard is a script for on-site execution. Only after the priorities are arranged, the photographer has room to focus on the real scene.
+The storyboards are arranged one by one, and hand-drawn lines and composition lines coexist - the visual priority list is directly recorded, and the shape of the script executed on-site is clear at a glance.

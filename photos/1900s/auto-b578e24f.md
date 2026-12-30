@@ -80,13 +80,42 @@ note: '一张约 1900 年的纪实照片：菲律宾马尼拉街头的一群送�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于东南亚图像序列的纪实照片文献《Group of milkmen on a street in Manila》，作者或署名为作者不详（源站未著录），年代著录为1900。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1900 by the attributed maker, Group of milkmen on a street in Manila belongs to the visual
-  tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional
-  visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为东南亚序列补充一件纪实照片样本，年代著录为1900，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Southeast Asia sequence, Group of milkmen on a street in Manila (the attributed maker, 1900) serves as
-  a photographic print example of selected themes imagery and a point of comparison with related works from the same region
-  and across regions.
+description_en: 'A documentary photo, circa 1900, of a group of milkmen on the streets of Manila, Philippines. Record attribution
+  unknown, Source: Wikimedia Commons, Public Domain, accession number CHS-1579.
+
+  The source recording describes the scene: the milkman is standing near a hut on the left, using a wooden pole on his shoulder
+  to carry cans and kettles to fill the milk. People are all barefoot. Manila was a port city during the Spanish-American
+  period at the turn of the century, and dairy delivery was a daily part of urban life - the method of delivering milk on
+  a load was very common in tropical cities a'
+why_here_zh: 《Group of milkmen on a street in Manila》（作者不详（源站未著录），1900）为东南亚序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Group of milkmen on a street in Manila (作者不详（源站未著录）, 1900) adds a 纪实照片 sample to the 东南亚 sequence for comparison
+  across periods, media and visual conventions.
+story_routes:
+- rock-to-canvas
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Group of milkmen on a street in Manila，作者不详（源站未著录）
+- 年代/地区：1900，东南亚
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Group of milkmen on a street in Manila — 作者不详（源站未著录）'
+- 'Date/region: 1900 — 东南亚'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Group_of_milkmen_on_a_street_in_Manila,_Philippines,_ca.1900_(CHS-1579).jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- curated-sea-1860-samurai-with-sword-e86821
+- curated-sea-1890-burmese-paddy-boat-photograph-by-980b33
+- curated-sea-1895-burmese-man-fbe393
+purpose_en: Adds a 纪实照片 sample to the 东南亚 sequence, dated 1900, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为东南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Group of milkmen on a street in Manila](https://photo20c.chenhua.net/photos/1900s/auto-b578e24f-20b88d7d.jpg)
@@ -97,6 +126,5 @@ why_here_en: In the Southeast Asia sequence, Group of milkmen on a street in Man
 
 ## English
 
-Created around 1900 by the attributed maker, Group of milkmen on a street in Manila belongs to the visual tradition of Southeast Asia and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the Southeast Asia sequence, Group of milkmen on a street in Manila (the attributed maker, 1900) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo, circa 1900, of a group of milkmen on the streets of Manila, Philippines. Record attribution unknown, Source: Wikimedia Commons, Public Domain, accession number CHS-1579.
+The source recording describes the scene: the milkman is standing near a hut on the left, using a wooden pole on his shoulder to carry cans and kettles to fill the milk. People are all barefoot. Manila was a port city during the Spanish-American period at the turn of the century, and dairy delivery was a daily part of urban life - the method of delivering milk on a load was very common in tropical cities at the time. When looking at this photo, first pay attention to the structure of the burden and the number of pots, and then look for the street background - images of daily labor often illustrate the rhythm of urban life better than rituals. Carrying milk on a load was a way of delivering milk in tropical cities in the pre-industrial era: ceramic jars kept cold, wooden poles shared the weight, and barefoot was a daily routine for laborers. This batch of photos records the municipal details of Manila on the eve of modernization - the last mile of the milk supply chain.

@@ -76,14 +76,40 @@ record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 image_sha256: 3f318ed7c3528b3a04b91a9f9ddca4282224d69fb3701043f033cfdcd0ccbac9
 description_zh: 本页是一件收录于跨地域图像序列的彩色照片文献《小窗光肖像》，作者或署名为Tobias ToMar Maier，年代著录为2025-05-10 12:04:23。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 2025 by Tobias ToMar Maier, Window light portrait using a small window that raises the contrast
-  - taken in the Strecke belongs to the visual tradition of transregional contexts and is rendered in photographic print.
-  It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then
-  check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件彩色照片样本，年代著录为2025-05-10 12:04:23，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, Window light portrait using a small window that raises the contrast -
-  taken in t (Tobias ToMar Maier, 2025) serves as a photographic print example of selected themes imagery and a point of comparison
-  with related works from the same region and across regions.
+description_en: 'A photo taken at noon on May 10, 2025, in the small town of Feucht, Germany: small window light portrait,
+  photographed by Tobias ToMar Maier, licensed under CC BY-SA 4.0; the title of the source site records the shooting location
+  - the window of the Streckenwärterhaus, and states that "the small window improves the contrast."
+
+  The reading of the original note is "the relationship between window openings and light quality": the smaller the window
+  opening, the harder the light and the higher the contrast - move the character further away and move the window wider, and
+  the light quality will chang'
+why_here_zh: 《小窗光肖像》（Tobias ToMar Maier，2025-05-10 12:04:23）为跨地域序列提供一件彩色照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Window light portrait using a small window that raises the contrast -  (Tobias ToMar Maier, 2025-05-10 12:04:23)
+  adds a 彩色照片 sample to the 跨地域 sequence for comparison across periods, media and visual conventions.
+story_routes:
+- orientalism-countergaze
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：小窗光肖像，Tobias ToMar Maier
+- 年代/地区：2025-05-10 12:04:23，跨地域
+- 媒介/来源：彩色照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Window light portrait using a small window that ra — Tobias ToMar Maier'
+- 'Date/region: 2025-05-10 12:04:23 — 跨地域'
+- 'Medium/source: 彩色照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg
+- title: License / rights reference
+  url: https://creativecommons.org/licenses/by-sa/4/
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-05-10 12:04:23, for comparison with related works across periods.
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![小窗光肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg/1920px-Window_light_portrait_using_a_small_window_that_raises_the_contrast_-_taken_in_the_Streckenw%C3%A4rterhaus_in_the_market_town_of_Feucht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -98,6 +124,7 @@ why_here_en: In the transregional contexts sequence, Window light portrait using
 
 ## English
 
-Created around 2025 by Tobias ToMar Maier, Window light portrait using a small window that raises the contrast - taken in the Strecke belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, Window light portrait using a small window that raises the contrast - taken in t (Tobias ToMar Maier, 2025) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photo taken at noon on May 10, 2025, in the small town of Feucht, Germany: small window light portrait, photographed by Tobias ToMar Maier, licensed under CC BY-SA 4.0; the title of the source site records the shooting location - the window of the Streckenwärterhaus, and states that "the small window improves the contrast."
+The reading of the original note is "the relationship between window openings and light quality": the smaller the window opening, the harder the light and the higher the contrast - move the character further away and move the window wider, and the light quality will change. Window light is the most commonly used light source in ambient light portraits: a small window is equivalent to the reverse side of a small diffuser, with a large light ratio and solid shadows; the light from a large window or a cloudy window is much softer. Light quality is not a fixed attribute, but a variable determined by the size and distance of the window opening.
+Light quality is not a fixed attribute. It is a variable determined by the size and distance of the window opening. The smaller the window opening, the harder the light and the higher the contrast. If the character is moved farther away or the window is moved larger, the light quality will change.
+When looking at this portrait, first look for the light ratio: the contrast between the bright side and the dark side is determined by the size of the window opening - move further away, move the window wider, and the light quality will change. This is the geometry of light.

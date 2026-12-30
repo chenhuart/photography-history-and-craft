@@ -81,12 +81,43 @@ note: '一张约 1925 年的柏林城市照片：柏林城市宫（Berliner Schl
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于欧洲图像序列的纪实照片文献《Berlin, — Schloß》，作者或署名为PSB，年代著录为1925。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: Berlin, — Schloß (PSB, c. 1925) is a photographic print work from Europe, placed within regional visual tradition
-  and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials,
-  then return to the source page for title, medium and collection details.
-why_here_zh: 该条目为欧洲序列补充一件纪实照片样本，年代著录为1925，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the Europe sequence, Berlin, — Schloß (PSB, 1925) serves as a photographic print example of selected themes
-  imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A photograph of Berlin circa 1925: Berliner Schloss (Old Palace) and the Spree River. Image from a private
+  collection, attributed to PSB, circa 1925, made public domain via Wikimedia Commons.
+
+  The main body of the picture is palaces and rivers: the volume of the Berlin City Palace and the direction of the Spree
+  River form the skeleton of the urban landscape; the photo was published digitally in a private collection, the title and
+  signature information are concise, and the details of the picture are all the evidence.
+
+  In the mid-1920s, Berlin was the capital of the Weimar Republic, and the combin'
+why_here_zh: 《Berlin, — Schloß》（PSB，1925）为欧洲序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: Berlin, — Schloß (PSB, 1925) adds a 纪实照片 sample to the 欧洲 sequence for comparison across periods, media and visual
+  conventions.
+story_routes:
+- landscape-empire-survey
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：Berlin, — Schloß，PSB
+- 年代/地区：1925，欧洲
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: Berlin, — Schloß — PSB'
+- 'Date/region: 1925 — 欧洲'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:Berlin,_%E2%80%94_Schlo%C3%9F.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- aic-composition-au-chapeau-1837
+- aic-portrait-of-talbot-s-wife-constance-or-hal-1837
+- aic-the-chess-players-1838
+purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1925, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1925，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![Berlin, — Schloß](https://photo20c.chenhua.net/photos/1920s/auto-da7bee83-cb92650f.jpg)
@@ -101,6 +132,7 @@ why_here_en: In the Europe sequence, Berlin, — Schloß (PSB, 1925) serves as a
 
 ## English
 
-Berlin, — Schloß (PSB, c. 1925) is a photographic print work from Europe, placed within regional visual tradition and centred on the theme of selected themes. Look first at the organisation of the picture and the handling of materials, then return to the source page for title, medium and collection details.
-
-In the Europe sequence, Berlin, — Schloß (PSB, 1925) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A photograph of Berlin circa 1925: Berliner Schloss (Old Palace) and the Spree River. Image from a private collection, attributed to PSB, circa 1925, made public domain via Wikimedia Commons.
+The main body of the picture is palaces and rivers: the volume of the Berlin City Palace and the direction of the Spree River form the skeleton of the urban landscape; the photo was published digitally in a private collection, the title and signature information are concise, and the details of the picture are all the evidence.
+In the mid-1920s, Berlin was the capital of the Weimar Republic, and the combination of the City Palace and the Spree River was the city's calling card. The palace was demolished by East Germany in 1950, so this photo has even more archival value - the building it recorded is no longer there, and the photo has become a negative of the city's memory, and viewing it means paying homage.
+When looking at this photo, first look at the proportional relationship between the river bank and the palace - before it was demolished, Berlin's skyline was missing the most important thing; the cruelty of city photos is that they always testify to disappearance.

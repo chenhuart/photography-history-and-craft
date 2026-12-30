@@ -81,12 +81,42 @@ note: '一张约 1920 年的纪实照片：古巴圣安东尼奥（Oriente 省�
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
 description_zh: 本页是一件收录于跨地域图像序列的纪实照片文献《SanAntonioCubaCasaTecho1920》，作者或署名为O. E. Meinzer，年代著录为1920。它来自维基共享资源，页面保留原题名、分类与许可信息，便于按地区、年代与题材检索，并与同序列作品对读。
-description_en: 'Created around 1920 by O. E. Meinzer, SanAntonioCubaCasaTecho1920 belongs to the visual tradition of transregional
-  contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition:
-  begin with composition, light and surface, then check the source page for cataloguing and rights.'
-why_here_zh: 该条目为跨地域序列补充一件纪实照片样本，年代著录为1920，可与同地区及跨时段条目对照阅读，观察图像传统在不同媒介与历史阶段的延续。
-why_here_en: In the transregional contexts sequence, SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) serves as a photographic
-  print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+description_en: 'A documentary photo circa 1920 of a thatched farmhouse in San Antonio (Oriente Province), Cuba. Record signed
+  O. E. Meinzer, from the U.S. Geological Survey photo collection, open to the public domain via Wikimedia Commons; source
+  text: "Typical house in San Antonio, Province of Oriente, Cuba".
+
+  The U.S. Geological Survey conducted geological and resource surveys in Latin America at the beginning of the 20th century,
+  and the team took a large number of photos of local scenery; these photos recorded the rural architecture and lifestyle
+  of eastern Cuba in the name of scientific expedition. Thatch'
+why_here_zh: 《SanAntonioCubaCasaTecho1920》（O. E. Meinzer，1920）为跨地域序列提供一件纪实照片样本，可与同地区及跨时段条目对读，观察图像传统在媒介、题材与观看方式上的延续。
+why_here_en: SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) adds a 纪实照片 sample to the 跨地域 sequence for comparison across
+  periods, media and visual conventions.
+story_routes:
+- pilgrimage-trade-colonization
+technique_tags:
+- gelatin_silver
+key_facts_zh:
+- 题名/署名：SanAntonioCubaCasaTecho1920，O. E. Meinzer
+- 年代/地区：1920，跨地域
+- 媒介/来源：纪实照片，Wikimedia Commons
+key_facts_en:
+- 'Title/creator: SanAntonioCubaCasaTecho1920 — O. E. Meinzer'
+- 'Date/region: 1920 — 跨地域'
+- 'Medium/source: 纪实照片 — Wikimedia Commons'
+sources_extra:
+- title: Wikimedia Commons source page
+  url: https://commons.wikimedia.org/wiki/File:SanAntonioCubaCasaTecho1920.jpg
+- title: License / rights reference
+  url: https://commons.wikimedia.org/wiki/Commons:Licensing
+related:
+- cma-monks-outside-temple-ceylon-1880
+- curated-xrg-1900-an-alley-in-dublin-55653103134-613250
+- curated-xrg-1900-at-istanbul-wikimedia-hackathon--0d7a81
+purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1920, for comparison with related works across periods.
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
+translation_status: full_en
+translation_method: google_translate_gtx_2026-12-30
 ---
 
 ![SanAntonioCubaCasaTecho1920](https://photo20c.chenhua.net/photos/1920s/auto-6ac0bdeb-60756613.jpg)
@@ -99,6 +129,6 @@ why_here_en: In the transregional contexts sequence, SanAntonioCubaCasaTecho1920
 
 ## English
 
-Created around 1920 by O. E. Meinzer, SanAntonioCubaCasaTecho1920 belongs to the visual tradition of transregional contexts and is rendered in photographic print. It can be read as a selected themes image within regional visual tradition: begin with composition, light and surface, then check the source page for cataloguing and rights.
-
-In the transregional contexts sequence, SanAntonioCubaCasaTecho1920 (O. E. Meinzer, 1920) serves as a photographic print example of selected themes imagery and a point of comparison with related works from the same region and across regions.
+A documentary photo circa 1920 of a thatched farmhouse in San Antonio (Oriente Province), Cuba. Record signed O. E. Meinzer, from the U.S. Geological Survey photo collection, open to the public domain via Wikimedia Commons; source text: "Typical house in San Antonio, Province of Oriente, Cuba".
+The U.S. Geological Survey conducted geological and resource surveys in Latin America at the beginning of the 20th century, and the team took a large number of photos of local scenery; these photos recorded the rural architecture and lifestyle of eastern Cuba in the name of scientific expedition. Thatched-roof houses have been a typical architectural form in the Caribbean since the colonial period - the lens of scientific investigation unexpectedly preserved the appearance of traditional architecture.
+Source is Wikimedia Commons, public domain. When looking at this photo, first pay attention to the thatch layer and architectural structure of the roof: This roofing technology is adapted to the tropical climate. Although the recording purpose of the photo is archival, it also unexpectedly preserves a disappearing architectural tradition; pay attention to the relationship between the house and the vegetation, which is the ecological context of rural life.
