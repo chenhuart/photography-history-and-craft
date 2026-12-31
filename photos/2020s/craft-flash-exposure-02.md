@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Professionelle_Produktfotografie_im_Fotostudio.jpg/1920px-Professionelle_Produktfotografie_im_Fotostudio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-flash-exposure-02-a264d278.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Professionelle_Produktfotografie_im_Fotostudio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 2 月 26 日拍摄的影室照片：影室里的产品摄影现场，Klaus Ohlenschläger 摄，CC BY-SA 4.0 授权；源站题名即「影室里的专业产品摄影」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 26.Februar 2026, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1266
+image_bytes: 340254
+image_original_sha256: 9df401a9d3941f5e4bd5c7f2083db4c44f09d1854001ab0257c5dc5d7d86878c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为26.Februar 2026，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

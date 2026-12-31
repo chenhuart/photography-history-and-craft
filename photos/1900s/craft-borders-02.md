@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1900s/craft-borders-02-2ce01561.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6e/Postcard%2C_photographic_print_%28BM_Am%2CB59.60%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张约 1900 年的照片明信片：斯夸米什（Squaxin）领袖的肖像，印制边距围着画面，记录署名作者不详，来源维基共享资源，公有领域。画面中领袖以传统服饰与佩饰入镜，正面构图——这类肖像是 19 世纪末美国对原住民的「记录」出版浪潮的一部分：肖像被印在明信片上流通，图像成为大众消费品。明信片的印制边距是最早的大众化设计语言：画面被边距围住，正反面各有一个功能分区——图与信各占一半；边距不是浪费，是给书写与装订留的位置，也是「这是一张明信片」的身份标记。
 
@@ -101,6 +101,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1900 date Q
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1048
+image_height: 1600
+image_bytes: 487650
+image_original_sha256: 649563891ab06228deb29a8b234f1817af6c58f9f5ae7af5450c583ae359c09d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为circa 1900 date QS:P571,+1900-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

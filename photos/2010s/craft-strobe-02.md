@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Photo_studio_equipment_-_flash_and_reflectors.jpg/1920px-Photo_studio_equipment_-_flash_and_reflectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-strobe-02-092618f6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Photo_studio_equipment_-_flash_and_reflectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 4 月 16 日拍摄的影室器材照片：闪光灯头与金属反光罩，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「影室器材——闪光与反光罩」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-04-16, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1598
+image_height: 1600
+image_bytes: 668166
+image_original_sha256: 24b3342ea84db21e04b5d5082fbc57d6d7d5c3f3fc83cf013ab451d89a727183
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-04-16，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

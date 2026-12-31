@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg/1920px-Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1890s/craft-view-camera-02-726aac24.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f2/Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张汉堡肖像摄影师鲁道夫·迪尔科普（Rudolf Dührkoop）工作室拍摄的两位女孩 CDV 肖像，约 1890 年代：记录署名由澳大利亚悉尼的 pellethepoet 上传，来源维基共享资源，授权 CC BY 2.0。画面中两名女孩并肩入镜、着装整洁——工作室肖像是当时中产家庭的标准影像消费：座机影棚、背景布与柔和的正面光是「一张正式照片」的标配；CDV
   名片式肖像让小卡片流通于亲友之间，孩子的肖像是家庭最愿意花钱的类型。座机相机靠皮腔与毛玻璃对焦，玻璃干版感光——迪尔科普后来成为德国画意摄影的代表人物，早期工作室作品正是他练手的场地；从写实到画意，他的路径是 19 世纪末摄影「艺术化」的缩影。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1890-01-01 00:00, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 979
+image_height: 1600
+image_bytes: 339573
+image_original_sha256: 79a6689f6ad460ae81ae23708624545048783aa2d9a0b87bc4b796f46a8bb2d2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1890-01-01 00:00，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Dührkoop 工作室双女孩 CDV](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg/1920px-Portrait_of_two_young_girls_by_Rudolf_D%C3%BChrkoop_%28c.1890s%29_%286934902469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

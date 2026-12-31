@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%27Composition%27_by_Piet_Mondrian%2C_1929%2C_Solomon_R._Guggenheim_Museum.JPG/1280px-%27Composition%27_by_Piet_Mondrian%2C_1929%2C_Solomon_R._Guggenheim_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/today-10-21-alt2-c83b216c.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:'Composition'_by_Piet_Mondrian,_1929,_Solomon_R._Guggenheim_Museum.JPG
@@ -85,6 +85,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 1272
+image_bytes: 174898
+image_original_sha256: b686d9c2fa70abe5c480e2680eee49bdb68087e9c93015e2bc9200caa955f869
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: NASA
+  date_original: '2002-10-14 19:02:28'
+  source_year: 2002
+  license: Public domain
+  object_name: Central North Island, New Zealand, looking southwest (STS112-E-5611)
+  description: View of the North Island of New Zealand from STS-112
 ---
 
 ## 中文

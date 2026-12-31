@@ -116,6 +116,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2026-04-06，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![猎户座上的「地落」](https://photo21c.chenhua.net/photos/2020s/2026-earthset-4336f8b2.jpg)

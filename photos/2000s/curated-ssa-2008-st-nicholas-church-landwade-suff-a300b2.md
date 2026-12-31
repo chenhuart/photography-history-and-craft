@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: David from Colorado Springs, United States
+  date_original: 2008-09-26 09:55
+  source_year: 2008
+  license: CC BY 2.0
+  object_name: St Nicholas church Landwade Suffolk (2921705228)
+  description: 'HDR. AEB +/-3 total of 7 exposures processed with Photomatix. Landwade was probably not originally formally
+    a separate parish, but it came to be accepted as one from the mid 15th century, perhaps through having its own church;
+    it never had '
 ---
 
 ## 中文

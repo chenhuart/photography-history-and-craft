@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG/1920px-Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-panorama-02-b9cd5f67.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Dyrh%C3%B3laey%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_149-151_PAN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 8 月 17 日傍晚拍摄的全景照片：冰岛 Dyrhólaey 海蚀拱门的接片全景，Diego Delso 摄，CC BY-SA 4.0 授权；源站编号含「PAN」——即全景接片。
 
@@ -106,6 +106,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 17
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 423
+image_bytes: 171956
+image_original_sha256: 2743b9c92a47d9d44e73a0274fa45c6ae955551959ce5803d442847a1ca8dd8a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 17 August 2014, 18:07:50，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -121,7 +133,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A panoramic photo taken on the evening of August 17, 2014: a spliced ​​panorama of the Dyrhólaey sea arch in Iceland, photographed by Diego Delso, licensed under CC BY-SA 4.0; the source site number contains "PAN" - that is, a panoramic splice.
+A panoramic photo taken on the evening of August 17, 2014: a spliced panorama of the Dyrhólaey sea arch in Iceland, photographed by Diego Delso, licensed under CC BY-SA 4.0; the source site number contains "PAN" - that is, a panoramic splice.
 The original note is read as "the difficulty of joining the film": multiple frames are combined and perspective correction is performed, so that the curvature of the coastline can be seen at a glance. Panoramic splicing uses multiple frames to create a wide picture. The difficulty lies in the alignment of the overlapping area to be consistent with the perspective - the node rotation is not adjusted properly, and the resulting horizon is a broken horizon. Dyrhólaey on the south coast of Iceland is famous for its sea arches, and the ultra-wide angle of view is the right way to open it: the curvature of the coastline can only be unfolded by a banner, and a single frame cannot fit it.
 When looking at this panoramic view, first check the horizon: whether the arch and the coastline are connected - the seam is hidden in the overlapping area, and the quality of the joint is on this line; then check whether the perspective is consistent. If the perspective is correct, the arc will be round.
 The sea-eroded arch occupies one side of the picture in the banner, and the coastline extends in a complete arc—a scene that cannot fit in a single frame is spread out in the joint. The continuity between the arch and the coast is the yardstick for testing the quality of the joints.

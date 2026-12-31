@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg/1920px-Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://pre19century.chenhua.net/photos/1790s/craft-soft-proof-02-f5e40d8a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/Print%2C_Trial_Proof_for_a_Flower_Chintz%2C_1790%E2%80%931800_%28CH_18102903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1790 至 1800 年花卉印花布试印样张的照片：画面为郁金香与牵牛花的缠枝纹样试印，记录署名作者不详，藏于维多利亚与阿尔伯特博物馆（编号 CH 18102903），来源维基共享资源，公有领域。chintz 是印花棉布，18
   世纪末是欧洲最畅销的民用面料之一；试印样张（trial proof）是正式量产前打出的样本——雕版工与印工用它核对颜色、对版与纹样密度，等于出厂前的软打样，不合格就重刻重调。今天的软打样成了屏幕上的操作：用打印机的 ICC 特性文件在显示器上预览成品效果，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1790
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1790–1800, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1344
+image_height: 1600
+image_bytes: 599832
+image_original_sha256: 4e96db7d49243cfd2087108de7f6980166bf6d6ef7f26c5df58d40140068997d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1790–1800，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1843–1847，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![James Nasmyth (1808-1890)](https://photo19c.chenhua.net/photos/1840s/cle-4b56ce58-eb85f894.jpg)
@@ -124,6 +127,6 @@ Hill 本是爱丁堡的历史画家，1843 年起与卡尔通·巴盖特合作�
 
 ## English
 
-A photo from 1843–47: Source title "James Nasmyth (1808–1890)" - a portrait of the British engineer and inventor James Nasmyth. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1987.19), open to CC0.
+A photo from 1843–47: Source title "James Nasmyth (1808–1890)" - a portrait of the British engineer and inventor James Nasmyth. Recorded as David Octavius Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1987.19), open to CC0.
 Hill was originally a history painter from Edinburgh. In 1843, he collaborated with Carlton Baggett and used Daguerre-Hill collodion negatives (predecessors of wet plates) to take group portraits of more than 400 contracted pastors of the "Protestant Church of Scotland". This is regarded as the beginning of portrait photography. Nasmyth is a well-known figure in the world of steam hammers and engineering. Taking photos of him belongs to the trend of that era of "recording the intellectual world through lenses" - engineers, writers, artists, pastors, the same camera, the same Edinburgh studio. The photos are documentary photos. Most of Hill's early works were daguerreotypes or wax paper prints. The source site does not indicate this process.
 When looking at this photo, first look for the gestures and background of the characters: most of the portraits in the 1840s were half-length and had a plain background, like a "business card" engraved by light - Nasmyth's identity is not in the title, but in the stable sitting posture in front of the camera.

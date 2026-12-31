@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1845，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Newhaven Fishwives, Jeanie Wilson and Annie Linton](https://photo19c.chenhua.net/photos/1840s/cle-f127afde-47e8d167.jpg)
@@ -124,6 +127,6 @@ Newhaven 是苏格兰费夫的渔港。Hill 与巴盖特不仅拍牧师，也拍
 
 ## English
 
-A photo from 1845: The source site is titled "Newhaven Fishwives, Jeanie Wilson and Annie Linton" - two fisherwomen in New Haven, Jeanie Wilson and Annie Linton. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1987.18), open to CC0.
+A photo from 1845: The source site is titled "Newhaven Fishwives, Jeanie Wilson and Annie Linton" - two fisherwomen in New Haven, Jeanie Wilson and Annie Linton. Recorded as David Octavius Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1987.18), open to CC0.
 Newhaven is a fishing port in Fife, Scotland. Hill and Baggett not only photographed priests, but also fishermen, boatmen, and street people. This portrait of the two fisherwomen is one of the representative images of "working women" in 19th-century documentary photography: their names are recorded, indicating that they are not nameless masses, but individuals who are taken seriously as subjects. The photos are in the documentary category. In this issue, Hill mostly used daguerreotype and early collodion wet plate techniques. Exposure for tens of seconds, the two fisherwomen's ability to maintain this posture in the wind is a sign of patience beyond labor discipline.
 When looking at this photo, we first look at the clothes and background of the two fisherwomen: coarse cloth coats and daily life in the sea breeze - when viewed side by side with the Edinburgh Salon portrait, the same photographer's lens captures two kinds of Scotland at the same time. This is the width of a batch of good photos.

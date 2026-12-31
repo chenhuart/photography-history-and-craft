@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Didier Descouens
+  date_original: Taken on 4 August 2021
+  source_year: 2021
+  license: Public domain
+  object_name: (Albi) Portrait de femme nue - Georges Bottini
+  description: ''
 ---
 
 ## 中文

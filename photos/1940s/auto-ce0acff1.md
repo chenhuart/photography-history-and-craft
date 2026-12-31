@@ -67,13 +67,13 @@ audit:
 image: https://photo20c.chenhua.net/photos/1940s/auto-ce0acff1-9e316678.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR%2C_1947_%288183697984%29.jpg/960px-A_cat_sitting_in_the_fairlead_of_the_barque_PAMIR%2C_1947_%288183697984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: d17c59b3c39752ac13c1ee72d673ae39b14339b6bfef1f8829213520893897e9
-image_width: 960
-image_height: 781
-image_bytes: 180241
+image_width: 1355
+image_height: 1102
+image_bytes: 237086
 image_century: 20century
 image_repo: 20century
-image_original_sha256: 22cef411a74bede23fe8a78eb5e81b137e198285b140462cf0a555b4b324a2b6
-image_processing: long-edge-1600-q82
+image_original_sha256: 9e316678016864fc5c544358129c9c403495a2de8136c464314fe90a1b6825b6
+image_processing: long-edge-1600-q85
 note: '一张 1947 年的纪实照片：三桅帆船「帕米尔号」（PAMIR）的系缆孔（fairlead）里坐着一只猫。源站著录写明：1900 至 1950 年代间，悉尼摄影师山姆·胡德（Sam Hood）为到访悉尼的船只与船员拍摄了数百张照片，供船员留念或寄回家中；这张照片拍的就是当时世界航线上最大的商船之一的船猫——谷物货舱是它的捕猎场。记录出自澳大利亚国家海事博物馆的
   Commons 项目，经维基共享资源开放，无已知版权限制。
 
@@ -119,6 +119,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 中亚 sequence, dated 1947, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![A cat sitting in the fairlead of the b](https://photo20c.chenhua.net/photos/1940s/auto-ce0acff1-22cef411.jpg)

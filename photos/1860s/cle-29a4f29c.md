@@ -115,6 +115,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![The Upper Himmalayahs. View of the Mountain of Bunderpoonch with the J](https://photo19c.chenhua.net/photos/1860s/cle-29a4f29c-897393ef.jpg)
@@ -129,6 +132,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photograph from 1863–70: Upper Himalayas: Bandepur and Jumunotri, 20,458 feet. Recorded as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.24), open CC0. There is no description attached to the source site, and the picture is based on the title.
-Born was one of the first photographers to move a camera to high-altitude mountains in the 19th century: he and Hill took photos of their Himalayan journeys (1863–70) over mountain passes and mapping peak lines, and these photos also served as geographical records. The title directly gives the altitude (20,458 feet, approximately 6236 meters) - in the history of photography, the recording method of "elevation + peak name" shows that the image has been included in the scientific geography system. Jumunotri Peak belongs to the glacier area of ​​the upper reaches of the Ganges River and is a dual landmark for pilgrimage and surveying.
+Born was one of the first photographers to move a camera to high-altitude mountains in the 19th century: he and Hill took photos of their Himalayan journeys (1863–70) over mountain passes and mapping peak lines, and these photos also served as geographical records. The title directly gives the altitude (20,458 feet, approximately 6236 meters) - in the history of photography, the recording method of "elevation + peak name" shows that the image has been included in the scientific geography system. Jumunotri Peak belongs to the glacier area of the upper reaches of the Ganges River and is a dual landmark for pilgrimage and surveying.
 When looking at this photo, first look for the level of the peak line: the overlapping of the foreground ridge and the distant ice slope is the composition convention of the Born Mountain landscape; the numbers (elevation) and the picture confirm each other, and the image becomes a product of measurement.
 Supplement: The picture shows Bandepur Peak and Jumunotri Peak, with snow-capped mountains forming the main body. When viewing, first look for the relative position of the two peaks, and then look at the direction of the mountain.

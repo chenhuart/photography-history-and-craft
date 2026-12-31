@@ -117,6 +117,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件木刻插图样本，年代著录为1883，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![The Deadly Stampede on the Brooklyn Bridge](https://photo19c.chenhua.net/photos/1880s/auto-f42bbd37-2bf8cdd6.png)

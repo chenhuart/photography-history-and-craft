@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/LFP_Color_Management_Charts.jpg/1920px-LFP_Color_Management_Charts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-icc-profile-02-5027b4e5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6f/LFP_Color_Management_Charts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 5 月 20 日拍摄的色标组照片：喷墨输出的色彩管理色标，Smokeonthewater 摄，CC BY-SA 4.0 授权；源站题名即「色彩管理色标」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-05-20 11:58:02, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1063
+image_height: 1600
+image_bytes: 285092
+image_original_sha256: eeb41b668ec8369b735abbae9c5d56d1e778ec8a21b6f28d42070dcaf4531479
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-05-20 11:58:02，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

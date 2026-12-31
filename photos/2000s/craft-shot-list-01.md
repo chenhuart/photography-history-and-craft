@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-shot-list-01-96d8d093.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2004 年 10 月 4 日由 Don Ramey Logan 拍摄的 SpaceShipOne 飞行 17P 中 Brian Binnie 在舱内执行发射前检查单的照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现飞行员在舱内对照检查单——Brian
   Binnie 是 SpaceShipOne 的试飞员，这张照片拍的是他在飞行前逐项核对清单：清单不是官僚流程，是极端环境下的保命程序；每一项「确认」都是一道保险，太空飞行没有第二次机会。检查单文化的源头在航空业：1935 年波音 B-17
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2004-10-04 05:35:19, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1336
+image_bytes: 201038
+image_original_sha256: 4e70d5fcb3d79872e298244686d6607033a7ab4721f4eed7a550f56c6fb210ac
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2004-10-04 05:35:19，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![太空船发射前检查单](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg/1920px-Brian_Binnie_runs_his_Prelaunch_Checklist_inside_SpaceShipOne_flight_17P_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

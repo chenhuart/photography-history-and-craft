@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beneath_the_Milky_Way.jpg/1920px-Beneath_the_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-night-sky-02-0b3dfca0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/Beneath_the_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2016 年 3 月 28 日清晨拍摄的银河照片：ESO 天文台摄影，记录署名 ESO／Luis Calçada／Herbert Zodet，CC BY 4.0 授权；源站题名即「银河之下」。
 
@@ -108,6 +108,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2016-03-28 06:00:00, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 363489
+image_original_sha256: c5c0260b48963501f3786436d8bd8d8e83375c9d1c69996658347b53ada6f2f8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2016-03-28 06:00:00，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

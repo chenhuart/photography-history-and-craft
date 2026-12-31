@@ -123,6 +123,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件彩色印刷样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![South Branch of the Chicago River at 1](https://photo20c.chenhua.net/photos/1900s/auto-4585ebab-53c0fc70.jpg)
@@ -136,5 +139,5 @@ coloro chrom（photochrom）是世纪之交最精美的彩色印刷工艺：以�
 ## English
 
 A 1900 photochrom print of the South Branch of the Chicago River looking north along 14th Street. Record from Detroit Publishing Co., color print, held in the Library of Congress, open to the public domain via Wikimedia Commons. The source standing record highlights elements of the scene: the Iowa and the two grain elevator towers of Rock Island A and Rock Island B are visible; this section of the river was later filled in during the river straightening project of 1927–29.
-Coloro chrom (photochrom) was the most exquisite color printing process at the turn of the century: color separation with stone plates and then hand-overprinting. The colors were saturated and delicate. The Detroit Publishing Company used it to publish "Color America" ​​in batches. The Chicago River Grain Elevator was the hub of agriculture in the Midwestern United States at the end of the 19th century: grain entered the lake on ships, and the height of the elevator was the throughput of commercial grain.
+Coloro chrom (photochrom) was the most exquisite color printing process at the turn of the century: color separation with stone plates and then hand-overprinting. The colors were saturated and delicate. The Detroit Publishing Company used it to publish "Color America" in batches. The Chicago River Grain Elevator was the hub of agriculture in the Midwestern United States at the end of the 19th century: grain entered the lake on ships, and the height of the elevator was the throughput of commercial grain.
 Looking at this photo, first look for the outline and color of the elevator complex - the skyline of the grain trade; then think about the fate of the river: this stretch of river water in 1900 was filled into the city's skeleton twenty-seven years later.

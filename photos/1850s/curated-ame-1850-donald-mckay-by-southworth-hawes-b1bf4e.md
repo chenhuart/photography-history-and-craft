@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Southworth & Hawes
+  date_original: between circa 1850 and circa 1855 date QS:P,+1850-00-00T00:00:00Z/8,P1319,+1850-00-00T00:00:00Z/9,P1326,+1855-00-00T00:0
+  source_year: 1850
+  license: Public domain
+  object_name: Donald McKay by Southworth & Hawes, c1850-1855
+  description: Donald McKay
 ---
 
 ## 中文

@@ -147,8 +147,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Jon Gudorf Photography
+  date_original: Taken on 5 January 2011, 17:05
+  source_year: 2011
+  license: CC BY-SA 2.0
+  object_name: Buddhist Monks in wooden canoe crossing in front. - Inle Lake, Burma (36029278616)
+  description: Buddhist Monks in wooden canoe crossing in front. - Inle Lake, Burma
 ---
 
 ## 中文

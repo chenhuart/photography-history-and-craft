@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2013-08-14_23-15-05-startrails-malsaucy.jpg/1920px-2013-08-14_23-15-05-startrails-malsaucy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-low-light-02-51bb557b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/2013-08-14_23-15-05-startrails-malsaucy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 8 月 14 日深夜 23 时 15 分拍摄的星轨照片：法国马尔索的星轨长曝，Thomas Bresson 摄，CC BY 3.0 授权；源站编号即「startrails-malsaucy」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-08-14 23:15:05, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1063
+image_bytes: 235073
+image_original_sha256: ade596d91e3cb0366d90d4d5733396c3c085d373fa830eb8a9c93161cbf8f1f4
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2013-08-14 23:15:05，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

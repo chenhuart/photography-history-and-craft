@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg/1920px-Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1900s/craft-stereograph-02-53bb99e4.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/55/Niagara_Falls_by_Underwood_and_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1903 年由 Underwood & Underwood 出版的尼亚加拉瀑布立体照片：记录来源维基共享资源，公有领域。画面呈现瀑布与峡谷的立体视图——尼亚加拉是 19 世纪美国最著名的风景圣地，立体照片让无法亲至的观众在自家客厅「看见」瀑布的深度；水雾的纵深、崖壁的层次在立体镜里获得前所未有的临场感，「云游」在
   1903 年是字面意义的。Underwood & Underwood 是当时最大的立体照片公司，出版了数万种风景、事件与名胜的立体视图，把美国风景卖向全世界的客厅；立体照片是它的核心产品，公司本身就是一个「图像发行网络」。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1903, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 811
+image_bytes: 362646
+image_original_sha256: 6c0a807335b0ba03e5df814baabdcd1972ce308429b4e3931c1950b445bdea14
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

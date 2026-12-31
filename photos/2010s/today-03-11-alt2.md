@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2011_Earthquake_and_Tsunami_near_Sendai%2C_Japan.jpg/1280px-2011_Earthquake_and_Tsunami_near_Sendai%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/today-03-11-alt2-af31c09a.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:2011_Earthquake_and_Tsunami_near_Sendai,_Japan.jpg
@@ -87,6 +87,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 612
+image_height: 1600
+image_bytes: 291613
+image_original_sha256: 5a2fd3c1363f8ddeb91bdacdf201b5f6e862b813d9c826f12dd657dd5bda5f82
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

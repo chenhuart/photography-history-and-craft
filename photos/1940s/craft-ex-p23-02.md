@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/6/6c/Feature._Printing_a_Book_BAnQ_P48S1P13332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1940s/craft-ex-p23-02-1d6581b3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6c/Feature._Printing_a_Book_BAnQ_P48S1P13332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1946 年 4 月 5 日魁北克图书馆印书专题的照片：记录署名康拉德·普瓦里耶（Conrad Poirier），藏于魁北克图书馆与档案馆（编号 BAnQ P48S1P13332），来源维基共享资源，公有领域。画面呈现印刷现场的印书工序——从页面到成册：排版、上机、印刷、装订，图片书的最后一百米是把一页页纸变成一本可阅读的书；魁北克图书馆的这组专题照片记录了战后印刷业的现场，是「照片成书」工艺链的一手档案，机器的节拍与工人的配合都在画面里。把照片编进册子的最早形态——排序与编号从那时就是书的语言；1861
   年瑞典要塞相册与 1946 年的印书现场，都是「照片成书」的工艺现场：从册页到印刷机，载体在变，「排序」这个动作没变。
@@ -102,6 +102,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 5 April 1946 date
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 960
+image_height: 714
+image_bytes: 86237
+image_original_sha256: 57395340c00c4ba5e080df0d73959bed468cadbe35889c3187cf67cc3e9443a6
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为5 April 1946 date QS:P571,+1946-04-05T00:00:00Z/11，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kazakh_ethnic_portrait_studio_1.jpg/1920px-Kazakh_ethnic_portrait_studio_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-skin-tone-01-5e13c1d0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Kazakh_ethnic_portrait_studio_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 1 月 24 日凌晨拍摄的影室肖像照片：影室里的哈萨克族肖像，Aktanbay 摄，CC BY-SA 4.0 授权；源站题名即「哈萨克民族影室肖像 1」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 中亚 sequence, dated 2026-01-24 00:18:11, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1067
+image_height: 1600
+image_bytes: 361860
+image_original_sha256: 27d763c6b9f7c97161b556391718650022734600a4188b00e578e54d9b3836dd
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为中亚图像序列补充一件彩色照片样本，年代著录为2026-01-24 00:18:11，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

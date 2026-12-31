@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg/1920px-West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-tilt-shift-04-0cb1e384.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/West_front_of_Bristol_Cathedral_tilted_up_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2011 年 4 月 26 日拍摄的英国建筑照片：布里斯托大教堂西立面，用 upward shift 拍摄——NotFromUtrecht 摄，CC BY-SA 3.0 授权；源站题名即「布里斯托大教堂西立面，上仰视角」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2011-04-26, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1497
+image_height: 1600
+image_bytes: 501819
+image_original_sha256: f2fb82c7fa6d7567215613096685cb61ef752e4fe389500849772d94a069e683
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2011-04-26，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

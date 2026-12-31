@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Augustus Washington
+  date_original: between 1846 and 1847 date QS:P571,+1846-00-00T00:00:00Z/8,P1319,+1846-00-00T00:00:00Z/9,P1326,+1847-00-00T00:00:00Z/9
+  source_year: 1846
+  license: Public domain
+  object_name: Augustus Washington - John Brown - Google Art Project
+  description: ''
 ---
 
 ## 中文

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odd_Paraphernalia_%28262284947%29.jpeg/1920px-Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-wide-angle-03-01a97481.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Odd_Paraphernalia_%28262284947%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 6 月 14 日夜间拍摄的器材杂项照片，Alex Stargazer 摄，CC BY-SA 3.0 授权；源站题名即「Odd Paraphernalia」——一些奇怪的器材收藏。
 
@@ -105,6 +105,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 14 June 
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1068
+image_bytes: 338136
+image_original_sha256: 086dd596d4ea2d7f4136610822d8c6d57d9e4f8bbe7a977dd80cbc6b29d8cbf1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为14 June 2018, 21:21:56 (UTC)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

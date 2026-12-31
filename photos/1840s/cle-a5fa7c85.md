@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1846，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![St. Andrews Castle, from the Southeast](https://photo19c.chenhua.net/photos/1840s/cle-a5fa7c85-aae63cc8.jpg)
@@ -124,6 +127,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-An 1846 photo: Source title "St. Andrews Castle, from the Southeast" - St. Andrews Castle viewed from the southeast. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.145), open to CC0.
+An 1846 photo: Source title "St. Andrews Castle, from the Southeast" - St. Andrews Castle viewed from the southeast. Recorded as David Octavius Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.145), open to CC0.
 St. Andrews Castle is located on the east coast of Scotland. It was an archbishop's palace in the Middle Ages and gradually fell into ruins after the Reformation. The 1840s were the years when it was visited by painters and photographers as a "romantic ruin" - Romanticism turned the ruins into aesthetic objects, and the camera followed up and fixed this vision into an image. Hill and Baggett have been shooting around Edinburgh all year round. This castle image belongs to the same line as their landscape series: in the seventh year of the birth of photography, ruins have become an independent shooting subject, as equal to portraits.
 When looking at this photo, first look for the relationship between the ruined tower and the coastline: the outline of the broken wall outlines a shape in the sky - the ruins are photographed as a "landscape" rather than an "accident scene". This view itself is a product of the 19th century - the ruins are not objects to be destroyed, but objects to be viewed. This is the first time a photo has "corrected its name" for it.

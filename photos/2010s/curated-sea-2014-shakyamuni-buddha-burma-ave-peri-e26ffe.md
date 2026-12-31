@@ -155,8 +155,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Daderot
+  date_original: '2014-09-13 05:53:53'
+  source_year: 2014
+  license: CC0
+  object_name: Shakyamuni Buddha, Burma, Ave period, 17th century AD, alabaster with traces of pigments and gilding - Östasiatiska
+    museet, Stockholm - DSC09289
+  description: 'This is a photo of an artwork at the Museum of Ethnography in Sweden with the identifier:'
 ---
 
 ## 中文

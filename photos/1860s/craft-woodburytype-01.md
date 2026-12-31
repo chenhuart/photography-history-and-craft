@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1860s/craft-woodburytype-01-1d5e46b7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张法国摄影师艾蒂安·卡尔雅约 1862 年拍摄的夏尔·波德莱尔肖像（woodburytype 版）：记录来源维基共享资源，公有领域。画面中波德莱尔侧身而坐、目光斜出，神情阴郁而敏锐——这张脸后来成为《恶之花》诗人的标准形象，是摄影史上最著名的文人肖像之一；卡尔雅是
   19 世纪巴黎文坛的「造像师」，为他同时代的诗人与画家拍了大量肖像，摄影第一次成了文学圈的公共记忆机器。woodburytype（伍德伯里型）是 1860–1870 年代质量最高的照相制版印相工艺：以明胶浮雕版转印油墨，影调连续、没有网点，能忠实还原底片的每一级灰阶——用它印诗人肖像，等于用当时最精细的语言为文学留影。
@@ -103,6 +103,18 @@ purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated circa 1862 dat
   comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1267
+image_height: 1600
+image_bytes: 195040
+image_original_sha256: 37d5f12c087a06a73c325e2dc9cbcd2386411a4320a9d0aaf2a37345683a32aa
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为circa 1862 date QS:P571,+1862-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![波德莱尔 woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg/1920px-%C3%89tienne_Carjat%2C_Portrait_of_Charles_Baudelaire%2C_circa_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

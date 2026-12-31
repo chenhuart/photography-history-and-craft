@@ -111,6 +111,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1841–42，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Winter Trees Reflected in a Pond](https://photo19c.chenhua.net/photos/1840s/cle-af3c7c10-20c15599.jpg)

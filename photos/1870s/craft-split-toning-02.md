@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1870s/craft-split-toning-02-6003db15.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张法国摄影师艾蒂安·卡尔雅 1876 年为维克多·雨果拍摄的肖像照片：记录来源维基共享资源，公有领域。画面中雨果以标志性的长发与须髯入镜——晚年雨果的形象早已凝固成国民记忆，卡尔雅这次拍摄是巴黎文坛的一次标准「造像」。照片呈现银盐照片的棕调气质，说明「单色调」本身就是调色选择而非物理必然：银盐影像可以在定影前后经金、铬、硒等药液处理，把银影转成棕、蓝、黑等色调，影调与耐久性同时改变。分离调色则更进一步：暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来。棕调是银盐照片的经典气质：卡尔雅为雨果拍的肖像与卡弗肖像的棕调修复版，都在说同一件事——色调是情绪，不是装饰。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1876, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1301
+image_height: 1600
+image_bytes: 307334
+image_original_sha256: 499145fedfcd089db94f090b6024e6e9c828b1a5ddb3df4e4fce85c7eb662dba
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1876，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

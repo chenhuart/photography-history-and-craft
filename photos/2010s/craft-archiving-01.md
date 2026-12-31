@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/General_view_of_the_box_storage_area%2C_London_Museum_Stores.jpg/1920px-General_view_of_the_box_storage_area%2C_London_Museum_Stores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-archiving-01-01962751.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/General_view_of_the_box_storage_area%2C_London_Museum_Stores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2011 年 3 月 5 日由 Maggie Jones 拍摄的伦敦博物馆库房（London Museum Stores）盒藏区照片：记录来源维基共享资源，公有领域。画面呈现成排的档案盒在受控环境里存放——伦敦博物馆的藏品库房：纸质载体与照片的长期保存正是靠这样的空间与制度；档案盒按架位排列，每一盒都有编号与标签，调阅靠检索系统而非记忆，库房是博物馆的「幕后前台」。档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉；照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套——库房不是仓库，是时间的暂停键。
 
@@ -99,6 +99,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2011-03-05 11:55:32, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 361796
+image_original_sha256: 691ad62f775cf3627cd138a3f63626aa7b198b49ca95be97c6219eba31d2e0c2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为2011-03-05 11:55:32，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

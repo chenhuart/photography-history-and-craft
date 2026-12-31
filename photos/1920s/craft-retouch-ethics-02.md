@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1920s/craft-retouch-ethics-02-70f7c21a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/16/Zelda_Fitzgerald_%281923_Portrait%29_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1923 年 5 月塞尔达·菲茨杰拉德肖像的修复版照片：由阿尔弗雷德·钱尼·约翰斯顿摄，记录来源维基共享资源，公有领域。画面呈现塞尔达的肖像：老照片修复版——修复者去除霉斑、折痕与化学变色，让图像恢复可读；塞尔达是「爵士时代」的标志性人物，她的肖像被修复与传播，本身就是图像生命的一部分。老照片修复是还原还是重写，边界由用途与告知决定：去除霉斑是还原，重塑面部是重写——同一项技术，意图不同就走向伦理的两端；关键不是技术上能不能，而是观众知不知道。修版与改画从古典时代就难分彼此：C2RMF
   的修复版蒙娜丽莎、菲茨杰拉德肖像的修复版，都在问同一个问题——修复与篡改的边界在哪；伦理讨论古已有之，技术只是让边界更模糊。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1923-05, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1036
+image_height: 1224
+image_bytes: 110845
+image_original_sha256: 6027454fb17e4308cc9508dde8a29793885d0e7312101a0fb75b215cb3dae33c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1923-05，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

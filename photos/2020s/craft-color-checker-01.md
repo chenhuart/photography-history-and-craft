@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg/1920px-2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-color-checker-01-60a3bd2a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b9/2024_X-Rite_ColorChecker_Passport_Photo_2_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 11 月 8 日傍晚拍摄的色卡照片：2024 款 X-Rite ColorChecker Passport Photo 2，Jacek Halicki 摄，CC BY-SA 4.0 授权；源站题名即「2024
   X-Rite ColorChecker Passport Photo 2」。
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-11-08 17:08:25, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1230
+image_bytes: 226841
+image_original_sha256: 84e4328cfa23f4c44fe615b12812a55a192914eb6815944d57c8a791922e0767
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-11-08 17:08:25，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

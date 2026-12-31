@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2020s/craft-editioning-01-af839891.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fine_Art_Print_1-3_%E2%80%94_Light_and_Relic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年上传的限量微喷照片：概念艺术项目《光与遗物》的限量艺术微喷，SebastianBlumeArt 摄，CC BY 4.0 授权；源站题名即「Fine Art Print 1-3——Light and Relic」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2025, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1066
+image_height: 1600
+image_bytes: 127779
+image_original_sha256: c241c57f0a65fbf1d821f3b8ab2523772ecb6b88d837d5a3a0213d8bb28201c5
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2025，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

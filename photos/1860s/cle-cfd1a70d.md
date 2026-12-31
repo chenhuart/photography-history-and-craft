@@ -114,6 +114,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1864–66，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![La Belle Jardinère: le magasin de la rue de la Cité pendant sa demolit](https://photo19c.chenhua.net/photos/1860s/cle-cfd1a70d-d5369fb2.jpg)

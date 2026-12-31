@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: King of Hearts
+  date_original: Taken on 21 November 2017, 19:58:37
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Sun and Moon Pagodas Guilin November 2017 HDR
+  description: Sun and Moon Pagodas, Shanhu Lake, Guilin . HDR composed of three exposures of 1/2, 2, and 8 sec at f/11.
 ---
 
 ## 中文

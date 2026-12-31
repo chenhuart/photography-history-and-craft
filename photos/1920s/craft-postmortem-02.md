@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg/1920px-Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1920s/craft-postmortem-02-a1fbed11.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/Notes_et_plans_pour_Rel%C3%A2che_%28manuscrit_autographe%29_-_btv1b108791600_%2810_of_13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1924 年埃里克·萨蒂为戏剧《Relâche》写的手稿笔记与计划照片：记录署名萨蒂（Erik Satie，1866–1925），藏于法国国家图书馆数字馆藏（btv1b108791600 第 10 页，共 13 页），来源维基共享资源，公有领域。画面呈现手稿页：笔迹涂改、批注与计划并置——《Relâche》是萨蒂与让·科克托合作的达达戏剧，手稿里有排练安排、舞台方案与修改指令；作曲家的排练笔记说明，复盘的记录方式古已有之：想法在纸上被推翻、重写、再推翻，手稿就是思考的现场直播。复盘是进步的阶梯：素描本上的涂改与批注、手稿里的规划与推翻，都是「当时怎么想的」的记录——画家的笔记与作曲家的手稿证明，创作不是一次成型，是反复修改的结果。
 
@@ -101,6 +101,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1924 date QS:P571
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1290
+image_height: 1600
+image_bytes: 312110
+image_original_sha256: 7d9f8200e65f53816d417deb8497ef41c9b516b069e200a0b83e9cd1b7c28521
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1924 date QS:P571,+1924-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

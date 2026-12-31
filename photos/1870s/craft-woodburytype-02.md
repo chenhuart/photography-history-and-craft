@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://openaccess-cdn.clevelandart.org/2019.51/2019.51_web.jpg
+image: https://photo19c.chenhua.net/photos/1870s/craft-woodburytype-02-dd30c147.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.51/2019.51_full.tif
 note: '一张 1877 年伦敦七岔街（Seven Dials）旧衣店的 woodburytype 照片：记录署名苏格兰摄影家约翰·汤姆逊（1837–1921），克利夫兰艺术博物馆藏（编号 2019.51），CC0。画面呈现旧衣店的门面与街景——七岔街是伦敦最拥挤的贫民街区之一，汤姆逊
   1877 年的《伦敦街景》系列把镜头对准穷街旧巷、卖花女与洗衣妇，是维多利亚社会纪实摄影的先声；他让底层劳动者第一次以「主角」的身份进入画册，摄影成了社会学的证人。woodburytype 是 1860–1890 年代的照相机械制版工艺：用明胶浮雕转印油墨，影调连续无网点，最适合复制影调丰富的照片；汤姆逊的七岔街旧衣店与
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1877, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 711
+image_height: 900
+image_bytes: 128612
+image_original_sha256: 2ab74078a11ae419939569c89d488e9f8edf79378de064d903a87f1ae96876f5
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为1877，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

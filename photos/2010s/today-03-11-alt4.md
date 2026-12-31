@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Anti_nuclear_rally_in_Tokyo_on_Sunday_27_March_2011.JPG/1280px-Anti_nuclear_rally_in_Tokyo_on_Sunday_27_March_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/today-03-11-alt4-46392949.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Anti_nuclear_rally_in_Tokyo_on_Sunday_27_March_2011.JPG
@@ -86,6 +86,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2010-03-11, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1280
+image_height: 960
+image_bytes: 300801
+image_original_sha256: ecd539369062d24d9e734b5a106a96477aa1dacaabef5f46ff0bd71278243479
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2010-03-11，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「2011年日本東北地方太平洋近海地震」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

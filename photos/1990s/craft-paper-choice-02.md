@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg/1920px-Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/craft-paper-choice-02-4e6e1105.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a0/Elektrostal._Street_Bolnichny_proezd._Photographic_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1993 年由 Dmitry Makeev 拍摄、后人扫描的相纸样品照片：记录题为「相纸样品」，藏于维基共享资源，授权 CC BY-SA 4.0。画面呈现 300×210 毫米的纸样一沓——相纸样品是暗房的选择工具：每张小样印出同一段影像在不同纸上的效果，光面、亚光、绒面、纤维基的反差与质感差异并排可见；纸的差别要在同纸同光下比，样品是选择的起点，也是暗房的「试衣间」。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO
   与依尔福的样张册是暗房的选择依据——同一段影像，换一种纸就是换一种气质；选纸就是选「这张照片想被怎么看」。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 1993, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1118
+image_bytes: 421237
+image_original_sha256: 240ec3767b23c908bde79754a5c168eeeccb071ca02851aeee06c705edca9af6
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为1993，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1940s/craft-darkroom-print-01-767e983b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/05/Ida_Wyman_in_the_ACME_Darkroom_%281943_ACME_press_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1943 年 6 月 25 日由 ACME 新闻图片社拍摄的艾达·怀曼在暗房工作的照片：记录来源维基共享资源，公有领域。画面呈现怀曼在暗房里操作——她后来成为《时尚》（Vogue）的传奇摄影师，早年从世界博览会买来第一台相机，从助理做到摄影团队的一员；暗房是那个年代照片的出生地：每一张报纸与杂志照片都经显影、停显、定影、水洗的流程，温度与时间决定影调。暗房是摄影的另一半：显影、停显、定影、水洗，每一步的温度与时间决定影调；从报纸照片到个人暗房，暗房既是技术也是仪式——照片在药水里慢慢浮现的过程，是数字时代稀缺的「等待」。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1943-06-25, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1050
+image_height: 1354
+image_bytes: 162927
+image_original_sha256: 5b951bdf04a76d4a9e6f3aa31c87df63e55d7749d6caf5915c5f86aea18402b9
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1943-06-25，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

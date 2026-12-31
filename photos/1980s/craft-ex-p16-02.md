@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bush_Contact_Sheet_P07296.jpg/1920px-Bush_Contact_Sheet_P07296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1980s/craft-ex-p16-02-439d9946.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/02/Bush_Contact_Sheet_P07296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1989 年 10 月 19 日白宫新闻处的接触样张照片：属于乔治·H·W·布什总统照片档案（1989 年 1 月 20 日至 1993 年 1 月 20 日），记录来自美国国会图书馆，来源维基共享资源，公有领域。画面呈现整卷缩略排成网格的接触样张——总统行程的一卷底片被接触印相成网格，候选与废弃一目了然；政治纪实的选片现场就是这样：摄影师在几百帧里挑出能发表的十帧，编辑在样张上做最终决定。接触样张练习：整卷缩略排成网格，候选与废弃一目了然——选片的桌面形态；布什总统样张是机构档案的接触印相，编号与排序就是编目纪律。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1989-10-19, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1121
+image_height: 1600
+image_bytes: 411930
+image_original_sha256: 2db002cf60ae9db376d4523fc41950ed26268bbeca4a441ce45f38051e5d2447
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1989-10-19，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

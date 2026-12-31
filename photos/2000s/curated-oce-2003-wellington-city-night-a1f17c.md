@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Donovan Govan.
+  date_original: Images created 25 July 2003 (9:39-9:46 pm; stitched 7 May 2005).
+  source_year: 2003
+  license: CC BY-SA 3.0
+  object_name: Wellington City Night
+  description: This is a panorama of central Wellington , in New Zealand . It was taken from the summit of Mount Victoria
+    at night.
 ---
 
 ## 中文

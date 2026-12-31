@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1850s/craft-ex-p21-02-10123eab.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/Brooklyn_Museum_2000.38.5_Storage_Box_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张布鲁克林博物馆藏品收纳盒的彩色照片：盒具断代为 19 世纪（记录作约 1850 年），盒上写着馆藏编号 2000.38.5，照片署名作者不详，来源维基共享资源，授权 CC BY 3.0。收纳盒是藏品的「住所」：博物馆藏品大多入库而非陈列，编号写在盒外，就是物件在馆藏体系里的身份——调阅、借展、清点都靠编号而非记忆，盒与号一一对应，错不得也乱不得。档案保存是三件事：环境、容器、编号——恒温恒湿的库房解决环境，无酸盒与聚酯套解决容器，可检索的编号体系解决秩序，三者缺一都会让载体慢慢坏掉。这种编号纪律值得私人收藏直接照抄：给每张照片编号、登记，收藏才真正成为收藏——没有编号的收藏只是堆放。
 
@@ -100,6 +100,18 @@ purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 19 th centu
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1536
+image_height: 1204
+image_bytes: 140892
+image_original_sha256: f91f19b688eb1f920b89891228b85168cfd9b788b9439e34780ad0c45c3deab7
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为19 th century date QS:P571,+1850-00-00T00:00:00Z/7，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

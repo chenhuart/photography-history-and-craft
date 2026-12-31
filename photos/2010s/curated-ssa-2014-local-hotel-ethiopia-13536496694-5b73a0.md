@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Rod Waddington from Kergunyah, Australia
+  date_original: 2014-03-31 23:31
+  source_year: 2014
+  license: CC BY-SA 2.0
+  object_name: Local Hotel, Ethiopia (13536496694)
+  description: Debark, Simien Mtns
 ---
 
 ## 中文

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Example_of_contact_sheet_print.jpg/1920px-Example_of_contact_sheet_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p16-01-91a33dfc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3c/Example_of_contact_sheet_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 6 月 20 日的接触样张（contact sheet）示例照片，Ggia 摄，CC BY-SA 3.0 授权；源站题名即「接触样张印放的示例」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-06-20, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1280
+image_bytes: 486644
+image_original_sha256: 84da67f871b5889593abe44e595dfc89b610fb61b194d7b363c0d54558febea9
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-06-20，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

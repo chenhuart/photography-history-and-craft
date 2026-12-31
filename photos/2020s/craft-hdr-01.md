@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Felsenegg_sunrise_HDR_20200115.jpg/1920px-Felsenegg_sunrise_HDR_20200115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-hdr-01-fca3b215.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e5/Felsenegg_sunrise_HDR_20200115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 1 月 15 日早晨 7 时 40 分拍摄的照片：瑞士 Felsenegg 日出 HDR，Daniel Kraft 摄，CC BY-SA 3.0 授权；源站题名即「Felsenegg 日出 HDR 20200115」。
 
@@ -107,6 +107,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 15
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 941
+image_bytes: 150568
+image_original_sha256: 0cf5c7c64619f8b1ea404d9a4f62f620bad24d505b4b2d191ab1145fe1683575
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 15 January 2020, 07:40:24，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

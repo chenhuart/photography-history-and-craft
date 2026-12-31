@@ -132,6 +132,9 @@ collection_tier: core
 purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Mosquée d'Anaou près d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-9598da5c-85868bc0.jpg)
@@ -146,7 +149,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-![Mosquée d'Anaou près d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-9598da5c-85868bc0.jpg)
+![Mosquée d'Anaou près d'Askabad (Turkestan) / H\[enri\] Duval; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-9598da5c-85868bc0.jpg)
 A documentary photograph taken between 1900 and 1920: the mosque at Askabad near Anau in Central Asia (now in the Mary region of Turkmenistan), by Henri Duval, reproduced by A. Cintract (1872-1954) for the Société de géographie, in the Bibliothèque nationale de France, no. btv1b53028419j, open via Wikimedia Commons, public domain. The source site's theme is marked as "Turkestan Russe".
 Anau is one of the oldest settlement sites in Central Asia, located in present-day Turkmenistan. At the end of the 19th century and the beginning of the 20th century, Russian Central Asia had frequent expeditions, and organizations such as the French Geographical Society funded or cooperated with the publication of a large number of images of Central Asia. This photo has a complete chain of description: it was taken by Duval, plated by Cintract, and published by the Geographical Society—the complete production process of a photographic work can be seen in the nineteen-character signature. Glass negatives (PhoVerre series) were the archival carrier of the time.
 The collection of the Bibliotheque Nationale de France makes it a globally searchable source on the history of Central Asia. Public domain means free to quote.

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg/1920px-Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1890s/craft-view-camera-03-e5c9e222.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Luigi_nono%2C_contadinella_%28studio_per_il_funerale_di_un_bambino%29%2C_1895-97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张意大利摄影师路易吉·诺诺（Luigi Nono）的工作室研究肖像，1895 至 1897 年间拍摄：记录题为「年轻农女（为婴儿葬礼壁画所做的习作）」，来源维基共享资源，公有领域。画面中一位年轻农女端坐入镜——这张照片不是成品肖像，而是壁画《婴儿葬礼》的习作：画家先让模特在工作室里摆出姿态、光线与表情，画稿再据此完成；研究肖像是
   19 世纪学院传统的一部分，摄影在世纪末开始参与绘画的准备工作——照片成了画家的「素材库」。座机相机、影棚布光与大画幅玻璃干版是当时工作室研究的配置：每一帧都是一次「为图像而拍摄」的实验，模特的手位、头的角度都是可调的参数。
@@ -103,6 +103,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1895 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1046
+image_height: 1600
+image_bytes: 292217
+image_original_sha256: f65943c9e281a7df2b04c0f944e230b64d54464f7f57580a04e87f1f991c3ed5
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为between 1895 and 1897 date QS:P571,+1895-00-00T00:00:00Z/8,P，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

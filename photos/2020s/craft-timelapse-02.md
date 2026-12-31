@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg/1920px-Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-timelapse-02-26907d2f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0a/Circumpolar_stars_in_star_trails_over_antennas_in_Tuntorp%2C_Brastad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 9 月 6 日夜间拍摄的照片：瑞典 Tuntorp 天线上空的拱极星轨，W.carter 摄，CC BY-SA 4.0 授权；源站题名即「瑞典 Tuntorp 天线上空的拱极星轨」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-09-06 22:26:44, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 241712
+image_original_sha256: 20025f3ac60e0281253666f18f89374bf1bfbf8d015e57631f5cc1987031fe8d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2024-09-06 22:26:44，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

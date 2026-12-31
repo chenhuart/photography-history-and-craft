@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Strand bij Colombo (Ceylon) met palmen](https://photo20c.chenhua.net/photos/1900s/auto-68b032ba-a8a02b29.jpg)

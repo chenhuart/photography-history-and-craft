@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Digital_studio_flash._Energy_600_j.jpg/1920px-Digital_studio_flash._Energy_600_j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-strobe-01-1f193bf5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c8/Digital_studio_flash._Energy_600_j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 2 月 12 日傍晚拍摄的影室闪光灯头正面照片，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名著录了「600J」——即这只灯头的能量级别。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-02-12 18:47:53, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1514
+image_bytes: 205407
+image_original_sha256: cf19ec1713ce9ad4f2816325591c31a094c6331b472c88247c338b657c78eb85
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-02-12 18:47:53，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

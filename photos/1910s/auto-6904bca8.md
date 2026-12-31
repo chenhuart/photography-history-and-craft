@@ -111,6 +111,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![StateLibQld 1 188723 Children playing in their backyard, 1910-1920](https://photo20c.chenhua.net/photos/1910s/auto-6904bca8-ea083c66.jpg)

@@ -111,6 +111,9 @@ collection_tier: core
 purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1854，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Tomb of the Virgin, Jerusalem](https://photo19c.chenhua.net/photos/1850s/cle-79bc30a7-2d135077.jpg)

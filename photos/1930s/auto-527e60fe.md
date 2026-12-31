@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1930，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Kasumigaseki](https://photo20c.chenhua.net/photos/1930s/auto-527e60fe-674c3479.jpg)
@@ -134,5 +137,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 A 1930 Tokyo street photo: Kasumigaseki, left. Image from "Grand Tokyo Photo Post" (1930). Unattributed record, released via Wikimedia Commons, public domain.
 The main part of the picture is streets and buildings: a street view of government agencies in the Kasumigaseki area; Kasumigaseki was already a gathering place for bureaucracy in the early 1930s, so the streets recorded in the photos have a political and geographical meaning - although the picture itself may be just an ordinary street scene.
-In 1930, the Kasumigaseki area of ​​Tokyo was the center of central government offices; the "Greater Tokyo Photo Post" systematically registered various districts in the city. Therefore, Kasumigaseki photos are urban archives of administrative spaces, contrasting with photos of commercial and cultural districts such as Ginza and Jimbocho.
+In 1930, the Kasumigaseki area of Tokyo was the center of central government offices; the "Greater Tokyo Photo Post" systematically registered various districts in the city. Therefore, Kasumigaseki photos are urban archives of administrative spaces, contrasting with photos of commercial and cultural districts such as Ginza and Jimbocho.
 The government buildings in the Kasumigaseki area had already begun to take shape in the early 1930s, and the streets were more regular than those in the commercial district. The editorial intention of the photo post was to register each district as a city archive. The photos of Kasumigaseki were compared with those of Ginza and Jimbocho to form a map of Tokyo's zoning. When looking at this photo, first look at the building facades and street scales - the streets in the official district are more regular than those in the commercial district; Kasumigaseki in this photo is the starting point of Tokyo's power geography.

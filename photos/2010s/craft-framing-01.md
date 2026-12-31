@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-framing-01-4aeb456f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Frame_styles_at_Alacrity_Frame_%2834945184885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 5 月 28 日拍摄于美国纽约州特洛伊的画框工坊照片，Henry Bellagnome 摄，CC BY-SA 2.0 授权；源站题名即「Alacrity Frame 的框样」，原注称奥尔巴尼的画框工坊。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2017-05-28 09:57, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 918
+image_height: 969
+image_bytes: 247641
+image_original_sha256: 68c5e6bd11f91cc9fc1d1569fd88ab4649e86f55f378cdd35e98ec19203022a0
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2017-05-28 09:57，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/1920px-Adams_The_Tetons_and_the_Snake_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1940s/craft-bw-conversion-01-83ef4afc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Adams_The_Tetons_and_the_Snake_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张安塞尔·亚当斯 1942 年拍摄的特顿山与蛇河黑白照片：记录来源维基共享资源，公有领域。画面呈现特顿山脉的尖锐山脊与蛇河的蜿蜒水面——这是亚当斯最著名的作品之一：1942 年他从直升机上俯拍，山脊的棱线与河流的曲线构成罕见的几何构图；区域曝光法把黑白影调分级推到极致，是黑白转换的标杆。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略——天空的蓝变多深、云的高光保留多少，都是算出来的。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1942, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1281
+image_bytes: 396297
+image_original_sha256: da9e2f054a9b2907971245d3d6152366fc6dc4e4b97753fa47ffb19e41956f9d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1942，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

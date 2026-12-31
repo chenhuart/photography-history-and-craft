@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg/1920px-Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-common-errors-02-3a931563.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8b/Person_holds_a_modern_camera_while_preparing_to_capture_moments_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2023 年 4 月 22 日下午拍摄的照片：举起相机准备拍摄前的检查姿态，Shixart1985 摄，CC BY 2.0 授权；源站题名即「在舒适室内准备捕捉瞬间的人拿着现代相机」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-04-22 13:31:01, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1068
+image_bytes: 116234
+image_original_sha256: 2ae1ef054d0215a0d2b835811627ebeadffeb2b7815f36dedb58bf0e02ac2823
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-04-22 13:31:01，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

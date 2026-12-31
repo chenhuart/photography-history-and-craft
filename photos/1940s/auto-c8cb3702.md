@@ -119,6 +119,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1949，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Stanley Kubrick - Steelworker with mol](https://photo20c.chenhua.net/photos/1940s/auto-c8cb3702-10330c1a.jpg)

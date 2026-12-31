@@ -69,13 +69,13 @@ audit:
 image: https://photo19c.chenhua.net/photos/1880s/auto-a97cba5d-74f2db13.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Frances_Benjamin_Johnston_on_a_balcony_of_the_State%2C_War_and_Navy_Building_with_a_tripod-mounted_camera%2C_photographing_an_unidentified_man_LOC_5890981208.jpg/960px-Frances_Benjamin_Johnston_on_a_balcony_of_the_State%2C_War_and_Navy_Building_with_a_tripod-mounted_camera%2C_photographing_an_unidentified_man_LOC_5890981208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: c0127f001e0d5a11a4e654d0518709c0060fc5b958c69e4582d3700c195fd646
-image_width: 960
-image_height: 742
-image_bytes: 196508
+image_width: 1024
+image_height: 791
+image_bytes: 209493
 image_century: 19century
 image_repo: 19century
-image_original_sha256: 285cc45fe2503330471226ab46f097d15c8570c22c898bbefe986875f7858ff6
-image_processing: long-edge-1600-q82
+image_original_sha256: 74f2db1378e970dcfce85a4006918ff096707c4a6e7226965e66b8f4fc455d3b
+image_processing: long-edge-1600-q85
 note: '一张 1888 年的氰蓝照片（cyanotype）：弗朗西丝·本杰明·约翰斯顿（Frances Benjamin Johnston）在一座建筑的露台上操作三脚架相机，拍摄一名身份不明的男子；地点出自美国国会图书馆藏（编号 LOC
   5890981208）；来源维基共享资源，标注为「无已知版权限制」（来源声明，非许可）。
 
@@ -124,6 +124,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1888, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Frances Benjamin Johnston on a balcony](https://photo19c.chenhua.net/photos/1880s/auto-a97cba5d-285cc45f.jpg)

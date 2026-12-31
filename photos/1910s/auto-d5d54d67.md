@@ -116,6 +116,9 @@ collection_tier: core
 purpose_zh: 为极地图像序列补充一件纪实照片样本，年代著录为1913，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![To the South Pole. Captain Scott's own](https://photo20c.chenhua.net/photos/1910s/auto-d5d54d67-e7a5f5c0.jpg)

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Argus_Sandmar_100mm_Telephoto_Lens.jpg/1920px-Argus_Sandmar_100mm_Telephoto_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-telephoto-03-9c037a1e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Argus_Sandmar_100mm_Telephoto_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2023 年 10 月 3 日拍摄的镜头照片：Argus Sandmar 100mm 长焦镜头，记录署名 책읽는달팽，CC BY-SA 4.0 授权；源站题名即「Argus Sandmar 100mm 长焦镜头」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2023-10-03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1200
+image_height: 1600
+image_bytes: 336470
+image_original_sha256: 38c09df5c8bb435896344a85417524328d34b36cfd371bea5d239fbcd59ae524
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2023-10-03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

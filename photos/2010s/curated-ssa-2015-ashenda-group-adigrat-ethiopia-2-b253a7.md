@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Rod Waddington
+  date_original: '2015-10-28 00:03:01'
+  source_year: 2015
+  license: CC BY-SA 2.0
+  object_name: Ashenda Group, Adigrat, Ethiopia (21896422223)
+  description: Girls are making music in the streets of city Adigrat - portraits Black & White Street Photography Ethiopia
 ---
 
 ## 中文

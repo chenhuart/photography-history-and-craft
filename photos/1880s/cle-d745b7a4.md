@@ -108,6 +108,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1886，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Poling the Marsh Hay](https://photo19c.chenhua.net/photos/1880s/cle-d745b7a4-d15523f1.jpg)
@@ -119,4 +122,4 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 An 1886 photo, "Poling the Marsh Hay," showing the work of hauling marsh hay on long poles. Recorded as Peter Henry Emerson (1856–1936); now in the collection of the Cleveland Museum of Art (No. 1997.245), open to CC0.
-Harvesting and transporting hay in the marshland has been a work method in Norwich for thousands of years. Emerson described it in 1880. The era made it the subject of photography - pole transporting grass, rowing, and harvesting. These "disappearing daily tasks" gained the dignity of painting in his lens - labor was photographed solemnly for the first time, and gestures were narratives; he is a representative figure of the "naturalistic photography" theory, advocating that photography should present nature and labor truthfully, and workers are not backgrounds but protagonists - postures are narratives, poles and rowing have rhythm. When looking at this photo, first look for the angle between the pole and the water - the movement of the labor image is all in the posture of the body, and the posture is the narrative. The pole, rowing, and harvesting all have rhythm. Emerson makes the farmers become the heroes of the picture: the posture is the narrative, labor is dignity, and the schedule of pole pole, rowing, and harvesting is all in this body.
+Harvesting and transporting hay in the marshland has been a work method in Norwich for thousands of years. Emerson described it in 1880. The era made it the subject of photography - pole transporting grass, rowing, and harvesting. These "disappearing daily tasks" gained the dignity of painting in his lens - labor was photographed solemnly for the first time, and gestures were narratives; he is a representative figure of the "naturalistic photography" theory, advocating that photography should present nature and labor truthfully, and workers are not backgrounds but protagonists - postures are narratives, poles and rowing have rhythm. When looking at this photo, first look for the angle between the pole and the water - the movement of the labor image is all in the posture of the body, and the posture is the narrative. The pole, rowing, and harvesting all have rhythm. Emerson makes the farmers become the heroes of the picture: the posture is the narrative, labor is dignity, and the schedule of pole, rowing, and harvesting is all in this body.

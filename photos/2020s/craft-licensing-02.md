@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/1/14/Book_still_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2020s/craft-licensing-02-b6d51dc5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/14/Book_still_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2023 年 12 月 17 日拍摄的照片：一桌摊开的摄影书，Praveenapraviii 摄，CC0 授权；源站题名即「静物·摄影书」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-12-17, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1280
+image_height: 853
+image_bytes: 78470
+image_original_sha256: 7107061a801d9f73ba671ab353e25ce100bd11de2ed58c534acbf7931cb9ca09
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-12-17，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

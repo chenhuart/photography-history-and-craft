@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1901，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![View of E Street, S.W., North side, lo](https://photo20c.chenhua.net/photos/1900s/auto-5d99d3fc-47183835.jpg)
@@ -138,5 +141,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A 1901 glass plate photograph of a corner grocery store looking east from Delaware Avenue to the north side of E Street S.W., LCCN2016647106, Library of Congress, glass plate 13 × 18 cm (5 × 7 inch format), public domain. The source site description gives the link and title of the collection.
-The source site record does not name the city, but the block pattern where E Street Southwest intersects with Delaware Avenue points to Washington, D.C.—The Southwest District was a mixed area of ​​African-American communities and businesses at the turn of the century; the corner grocery store was the daily economic unit of the neighborhood and the social node of the neighborhood. Glass negatives were the standard carrier for commercial and archival photography in that era, and 5×7-inch negatives were mostly used for city records, insurance surveys, and real estate files. Photo is in the public domain via Wikimedia Commons.
+The source site record does not name the city, but the block pattern where E Street Southwest intersects with Delaware Avenue points to Washington, D.C.—The Southwest District was a mixed area of African-American communities and businesses at the turn of the century; the corner grocery store was the daily economic unit of the neighborhood and the social node of the neighborhood. Glass negatives were the standard carrier for commercial and archival photography in that era, and 5×7-inch negatives were mostly used for city records, insurance surveys, and real estate files. Photo is in the public domain via Wikimedia Commons.
 When looking at this photo, first look for the facade of the corner store and the boxes on the sidewalk: the corner economy of American cities at the turn of the century is written on the sign of a grocery store - the street corner is the smallest economic unit of the neighborhood and also its social center.

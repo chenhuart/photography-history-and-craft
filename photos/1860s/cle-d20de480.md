@@ -113,6 +113,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为mid-1860s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Untitled (French Military Heroes and Political Leaders)](https://photo19c.chenhua.net/photos/1860s/cle-d20de480-a7a292ac.jpg)
@@ -126,5 +129,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photograph of Europe from the mid-1860s: a group portrait of French military heroes and political figures. Attributed to French photographer André Adolphe-Eugène Disdéri (1819–1889), now in the collection of the Cleveland Museum of Art (No. 2017.12), available under CC0.
-The source station description only gives the title, and the details of the picture need to be verified. In France during the Second Empire, military victories and political figures were the biggest demand for public images: newspapers, prints, and photo albums all needed human images. Disdéri's business card photo business happened to meet this demand - taking generals and politicians into small, circulated photos was a typical practice in the imaging industry of that era. The value of this photo lies in its "list" nature: who is in the picture and in what posture is itself an image archive of the French power structure in the 1860s; for today's readers, it is a who's who who can be identified one by one.
+The source station description only gives the title, and the details of the picture need to be verified. In France during the Second Empire, military victories and political figures were the biggest demand for public images: newspapers, prints, and photo albums all needed human images. Disdéri's business card photo business happened to meet this demand - taking generals and politicians into small, circulated photos was a typical practice in the imaging industry of that era. The value of this photo lies in its "list" nature: who is in the picture and in what posture is itself an image archive of the French power structure in the 1860s; for today's readers, it is a who's who can be identified one by one.
 When looking at this photo, first identify the person: the badges, ribbons, and job marks of the military uniform are the main clues to determine the identity; then look at the arrangement - the order of the group photo is often more revealing than the faces.

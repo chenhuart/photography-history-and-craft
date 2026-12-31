@@ -143,8 +143,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Charles J. Sharp
+  date_original: '2017-12-23 14:38:22'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Painted lady (Vanessa cardui) underside Ethiopia
+  description: Painted lady ( Vanessa cardui ), Bale Mountains, Ethiopia
 ---
 
 ## 中文

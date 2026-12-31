@@ -69,7 +69,7 @@ image_bytes: 98729
 image_century: 20century
 image_repo: 20century
 image_original_sha256: 1b5e51d1a770a247e61f5f400ee920dc1bc302f3640c5853d553e786f677aab3
-image_processing: long-edge-1600-q82
+image_processing: long-edge-1600-q85
 note: '一帧 1998 年 12 月 6 日的航天影像：「曙光号」功能货舱（FGB/Zarya）的画面，由接近国际空间站的 STS-88 轨道器拍摄。源站著录写明：STS-88 乘组携带「统一号」舱段，把两个舱段连接到一起——这是建造国际空间站的第一步在轨组装。影像编号
   sts088-305-028，记录署名 NASA，无版权限制。
 
@@ -115,6 +115,9 @@ related:
 purpose_en: Adds a 航天影像 sample to the 太空 sequence, dated 1998-12-06, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Zarya Module - International Space Station](https://photo20c.chenhua.net/photos/1990s/auto-30bebf40-1b5e51d1.jpg)

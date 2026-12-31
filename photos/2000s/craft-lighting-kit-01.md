@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-lighting-kit-01-4e73b1dc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ad/Photography_Studio_with_Lights%2C_Barn_Doors_%2816805857923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 12 月 10 日由 Tony Webster from Minneapolis 拍摄的带束光筒的影室灯组照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现装束光筒（barn doors）的影室灯：灯头前加装四片束光板，收出硬光斑——影室布光从控制光的边界开始：束光筒让光只打在需要的区域，不洒向背景与镜头，光的「形状」就是布光的语言。灯架、引闪、柔光箱、反光罩各就各位，每件附件都是一个「限制器」：限制光的方向、范围与软硬。器材的完好与归位是布光效率的前提——灯架不锁紧、引闪不配对，再好的光位也摆不出来；布光的失败大多不是创意问题，是器材纪律问题。
 
@@ -101,6 +101,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1200
+image_height: 1600
+image_bytes: 375852
+image_original_sha256: 82d4d3dfaa0cbb352c4970a073119a2db7a40eb2c065b7da181d406782d1048e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 10 December 2008, 00:56，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

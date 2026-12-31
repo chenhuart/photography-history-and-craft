@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-soft-proof-01-c19b2c4b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Color_proof_of_Alley_beer_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张约 1880 年的 Alley 啤酒广告彩色打样照片：记录由 Boston Public Library (BPL) 上传，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Alley 啤酒广告的彩色打样——印刷前的色彩确认：打样的逻辑从石版印刷时代就存在，屏幕只是新载体；打样师在正式量产前用样张核对颜色、对版与细节，错误在样张上暴露，成本只有一张纸，这笔「学费」永远比量产后的返工便宜。软打样是屏幕上的模拟输出：用打印机的
   ICC 特性文件在屏幕上预览成品效果，正式打印前先在屏幕上「打」一遍，省纸省墨省等待；但屏幕永远不等于纸，最终验证还得靠试印——1880 年的石版打样与今天的软打样，逻辑完全一致：先让颜色落在纸上，再决定量产。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 2007-09-27 12:05:18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 913
+image_height: 1200
+image_bytes: 176399
+image_original_sha256: f3ec4f295a94e7851fe5f2474e01d7de3fb12111212f1566314637440fd0863d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为2007-09-27 12:05:18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p09-02-aec827ae.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Jay_Rowden_creative_wedding_reportage_photography_London-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 3 月 27 日拍摄的伦敦婚礼纪实照片：Jay Rowden 镜头下的仪式现场——记录署名 Jayrowden，来源维基共享资源，CC BY-SA 4.0 授权，是作者「创意婚礼纪实」系列中的一帧。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2010-03-27 21:38:28, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1500
+image_height: 1000
+image_bytes: 170091
+image_original_sha256: 200e91eaa9afc34c220733d5800bb485db4f2f51996f9a05b7486f31d2571209
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2010-03-27 21:38:28，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

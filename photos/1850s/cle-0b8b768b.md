@@ -111,6 +111,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1852，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Amiens, Northern Façade of the Transept](https://photo19c.chenhua.net/photos/1850s/cle-0b8b768b-241d35b6.jpg)
@@ -125,4 +128,4 @@ translation_method: google_translate_gtx_2026-12-30
 
 A photo from 1852, titled "Amiens, Northern Façade of the Transept" - the transept of the north facade of Amiens Cathedral. Record signed Henri Le Secq (French, 1818–1882), one of the "mission photographers" commissioned to photograph French monuments in 1851–52, now in the collection of the Cleveland Museum of Art (no. 1996.253), open CC0.
 In 1851, the French government commissioned Marville, Le Sec, Baldus, Du Camp and others to use a camera system to record "important monuments in France" - this was the first time that the country used photography to document cultural heritage. The photos later became the basis for restoration and research. The Gothic facade of Amiens Cathedral is an important stop; Le Sec's photographs of historic sites are known for their rigorous composition, and this transept facade is an early example of "architectural archival photography". The photos are documentary photos, and the specific printing process is not documented on the source site.
-When looking at this photo, first look for the vertical lines and carvings on the facade: a photo transforms the "height" of Gothic architecture into the tension of the composition - architectural photography in 1852 is already the ancestor of all subsequent heritage photos - the idea of ​​the state hiring photographers to take pictures of monuments is more advanced than the photo itself.
+When looking at this photo, first look for the vertical lines and carvings on the facade: a photo transforms the "height" of Gothic architecture into the tension of the composition - architectural photography in 1852 is already the ancestor of all subsequent heritage photos - the idea of the state hiring photographers to take pictures of monuments is more advanced than the photo itself.

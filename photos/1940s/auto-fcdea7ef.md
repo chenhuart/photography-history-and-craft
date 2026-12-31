@@ -61,14 +61,14 @@ audit:
   checks_applicable: 10
 image: https://photo20c.chenhua.net/photos/1940s/auto-fcdea7ef-eb1d170c.png
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_center_part_of_the_Hond%C5%8Dri_street_Hiroshima_City_scattered_corpses_-_7_August_1945_-_Kishida_Mitsugi.png/960px-The_center_part_of_the_Hond%C5%8Dri_street_Hiroshima_City_scattered_corpses_-_7_August_1945_-_Kishida_Mitsugi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-image_sha256: 9897f3f5452d73bf484ccee27049bffa9817747244f082ff7f3e493a7449bcc1
+image_sha256: 272c3076ae212d123258b56c2756d4d53c033ebc9d60b89ce1e5b374e553f0dd
 image_width: 960
 image_height: 707
-image_bytes: 387454
+image_bytes: 387463
 image_century: 20century
 image_repo: 20century
 image_original_sha256: eb1d170c85eec8980e88692973ff563f6076aec4bdedd1c2728ca65cb0138da9
-image_processing: long-edge-1600-q82
+image_processing: long-edge-1600-q85
 title_original: 'The center part of the Hondōri street '
 title_note: 按源站描述补全题名
 record_class: photograph
@@ -104,6 +104,12 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1945, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
+note: 《广岛本通街中心区域散落的遗体——1945年8月7日》，岸田贡（Kishida Mitsugi）摄。1945年8月6日上午，原子弹在广岛市中心上空爆炸；次日，摄影师在本通（Hondōri）商业街残存的瓦砾之间拍下这幅画面。作为广岛原爆最直接的影像证据之一，它长期被用于战争史教育、和平运动与核裁军讨论。它也引出关于灾难影像传播伦理的持续争论：遇难者的尊严、遗属的感受与公众知情权之间应当如何平衡，是观看这类照片时绕不开的问题。本条目依据维基共享资源文件页著录，文件属公有领域，可供历史研究与教学使用；展示与引用时请保持克制，并以敬重逝者为先。原照为黑白照片，拍摄于1945年8月7日，正值日本宣布无条件投降前夕。此后数十年间，本通街一带重建为和平纪念长廊，原爆圆顶馆被列入世界文化遗产名录。通过同一地点今日与当年的对照，人们更能理解这幅影像所承载的城市创伤与记忆。照片中街道两侧建筑物尽毁，仅余钢筋与瓦砾，本通街昔日是广岛最繁华的商业街之一。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![The center part of the Hondōri street Hiroshima City scattered corpses - 7 August 1945 - Kishida Mitsugi](https://photo20c.chenhua.net/photos/1940s/auto-fcdea7ef-eb1d170c.png)

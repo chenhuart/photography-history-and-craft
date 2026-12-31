@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://openaccess-cdn.clevelandart.org/1995.78/1995.78_web.jpg
+image: https://photo19c.chenhua.net/photos/1860s/craft-wet-plate-03-31e2aa6b.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1995.78/1995.78_full.tif
 note: '一张 1864 年优胜美地 Cathedral Rocks（主教岩）与水中倒影的照片：记录署名查尔斯·利安德·威德（1824–1903），湿版负片蛋白印相，克利夫兰艺术博物馆藏（编号 1995.78），CC0。画面呈现花岗岩巨岩与静水倒影的对称结构——1860
   年代威德是首批在优胜美地拍照的摄影家之一，这批风景照把「发现」了的 Yosemite 推向东部乃至世界的视野。工艺链条是典型的湿版组合：玻璃湿版负片在野外完成拍摄（浇版、曝光、显影约十分钟），回暗房用蛋白印相放大——蛋白由蛋清与盐类制成，影调细腻、高光清透，是那个年代高端印相的标配。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 蛋白印相 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 695
+image_height: 893
+image_bytes: 141875
+image_original_sha256: 1663ded2e34f40efd89f17745accd88fbda8447656e8f7738f38708b6dd75a9f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件蛋白印相样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

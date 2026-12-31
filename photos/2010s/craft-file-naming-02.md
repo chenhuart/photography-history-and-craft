@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg/1920px-Overhead_desktop_workspace_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-file-naming-02-d0b68faf.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 5 月 30 日发布的俯拍桌面工作区照片，Jeff Sheldon（ugmonk）摄，CC0 授权，经维基共享资源以 Unsplash 来源上传。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-30, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1028
+image_bytes: 201795
+image_original_sha256: 935ebd74a5040a6a22dc084c392630ed06c3de5d19896838b6e29adc31af10dc
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-05-30，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

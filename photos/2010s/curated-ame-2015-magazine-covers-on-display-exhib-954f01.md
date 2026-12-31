@@ -147,8 +147,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Merinda Campbell (State Library of NSW)
+  date_original: '2015-10-16'
+  source_year: 2015
+  license: Public domain
+  object_name: Magazine covers on display. Exhibition, What a Life – State Library NSW
+  description: Magazine covers on display. Exhibition, What a Life
 ---
 
 ## 中文

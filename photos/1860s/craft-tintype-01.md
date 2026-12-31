@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg/1920px-Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1860s/craft-tintype-01-44eb8cf9.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bf/Sgt._Samuel_Smith%2C_African_American_soldier_in_Union_uniform_with_wife_and_two_daughters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1863 至 1865 年间拍摄的联邦军非裔美国士兵塞缪尔·史密斯与妻女的锡版肖像：记录署名不详，来源维基共享资源，公有领域。画面中史密斯身着联邦军制服，与妻子和两个女儿一起入镜——内战时期，锡版照是士兵与家人留影的主要形式：便宜、耐用、便于携带。锡版工艺是在薄铁皮上涂湿版火棉胶、当场曝光显影，得到可直接观看的正像，无需底片；它是
   1850–1900 年代的大众肖像工艺，被称为「平民的湿版」。对一名内战中的非裔士兵来说，在战火间隙留下一张与家人的正式合影，本身就是家庭身份与尊严的宣告。
@@ -104,6 +104,18 @@ purpose_en: Adds a 锡版 sample to the 北美 sequence, dated between 1863 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 1359
+image_bytes: 631765
+image_original_sha256: 70cfed3ab70e250b7282ebd1c630ce907a190b3ec5986bcb6464de1ea8a24820
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件锡版样本，年代著录为between 1863 and 1865 date QS:P571,+1863-00-00T00:00:00Z/8,P，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

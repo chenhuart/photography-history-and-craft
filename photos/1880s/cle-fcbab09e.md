@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1885–95，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Panorama dalla Cupola di S. Pietro, Rome](https://photo19c.chenhua.net/photos/1880s/cle-fcbab09e-6a7134f1.jpg)
@@ -125,5 +128,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photograph circa 1885-95: Panorama dalla Cupola di S. Pietro, Rome, titled Panorama dalla Cupola di S. Pietro, Rome, panoramic image of the cupola in Rome, Italy. Record author unknown (original site not documented), now in the collection of the Cleveland Museum of Art, no. 2016.542, open under CC0.
-The dome of St. Peter's Basilica was designed by Michelangelo and completed in 1590. Climbing to the top to overlook Rome has been a repertoire of the "Grand Tour" since the 17th century. Visitors can identify the recognizable outline of the city on the dome cloister. During the Papal States, the dome was the city-state's commanding height. In the second half of the 19th century, this type of panorama was taken over by photography: the panoramic view of Rome taken from the dome is not only a landscape photo, but also a display of "the power of perspective" - ​​the higher you stand, the more the city looks like a model. The date of this frame is 1885–95, which was during the transition period from wet plates to dry plates and the popularity of portable cameras, making panoramic stitching or wide-angle splicing possible.
+The dome of St. Peter's Basilica was designed by Michelangelo and completed in 1590. Climbing to the top to overlook Rome has been a repertoire of the "Grand Tour" since the 17th century. Visitors can identify the recognizable outline of the city on the dome cloister. During the Papal States, the dome was the city-state's commanding height. In the second half of the 19th century, this type of panorama was taken over by photography: the panoramic view of Rome taken from the dome is not only a landscape photo, but also a display of "the power of perspective" - the higher you stand, the more the city looks like a model. The date of this frame is 1885–95, which was during the transition period from wet plates to dry plates and the popularity of portable cameras, making panoramic stitching or wide-angle splicing possible.
 When looking at this photo, first look for the landmarks on the horizon: the arrangement of Castel Sant'Angelo, ancient Roman ruins and the dome of the square, which are landmarks to identify the direction of the panorama; then look at the edges of the picture to see if there are any seams or distortions - that will reveal whether it is a joint or a single wide angle.

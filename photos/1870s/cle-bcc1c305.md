@@ -117,6 +117,9 @@ collection_tier: core
 purpose_zh: 为中国图像序列补充一件纪实照片样本，年代著录为c. 1870，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Heavenly Peace Street in Guanzhou](https://photo19c.chenhua.net/photos/1870s/cle-bcc1c305-c7a83287.jpg)

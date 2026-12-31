@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Oklahoman boy during the Dust Bowl era](https://photo20c.chenhua.net/photos/1930s/auto-1c8b5c60-597df043.jpg)
@@ -136,5 +139,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 An April 1936 documentary photo of a farm son in Cimarron County, Oklahoma, during the Dust Bowl. Photograph by Arthur Rothstein, Farm Security Administration (FSA), image number fsa.8b38282, Library of Congress, Prints and Photographs Division. Open domain via Wikimedia Commons.
 The subject of the picture is people: a portrait of a peasant child in the Dust Bowl era; compared with Rothstein's Dust Bowl landscape photos, the portrait restores the disaster to the individual - the shooting logic of the FSA project is exactly "people in disasters", so the photos have dual properties of records and portraits.
-Cimarron County, Oklahoma, was the core area of ​​the Great Dust Bowl in 1936; the Farm Security Administration systematically photographed rural life from 1935 to 1940, and the images of crops and people by photographers such as Rothstein and Lang constitute a visual archive of the Great Depression. The ethical issues of photographing people (documentation or intervention) are still a research topic today.
+Cimarron County, Oklahoma, was the core area of the Great Dust Bowl in 1936; the Farm Security Administration systematically photographed rural life from 1935 to 1940, and the images of crops and people by photographers such as Rothstein and Lang constitute a visual archive of the Great Depression. The ethical issues of photographing people (documentation or intervention) are still a research topic today.
 When looking at this photo, first look at the child's face and background - the disaster in the portrait is not in the picture, but outside the photo; the value of the FSA photo lies in its ability to make people the opposite of data.

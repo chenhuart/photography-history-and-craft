@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1923，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![1910 Fra Kongsvinger - no-nb digifoto 20150803 00232 bldsa PK28445](https://photo20c.chenhua.net/photos/1920s/auto-dd7b1aa1-eb8db551.jpg)

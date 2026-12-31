@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/3/30/Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1950s/craft-washing-01-e56019d0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/30/Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1951 年 4 月 18 日朝鲜战地印相水洗的照片：记录署名美国陆军通信兵（US Army Signal Corps），藏于美国陆军军事历史研究所，来源维基共享资源，公有领域。画面呈现第 4 通信营实验室技术员在朝鲜战地用河水漂洗照片——战时条件下的印相：没有自来水与暗房设备，技术员就地取河水漂洗定影后的照片。定影后的漂洗不足会留下残银，让照片日后变黄——水洗是印相的最后一步，也是最容易被战场条件牺牲的一步：流动水漂洗越充分，残银越少，照片的寿命越长。战地印相的完整流程是：底片在野外冲显，照片在临时暗房印放，水洗靠就近水源；每一张图都是「可用就好」的妥协。
 
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1951-04-18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1320
+image_height: 1014
+image_bytes: 158505
+image_original_sha256: afee2857d18fd2792d5d0acde5ffd91b989ae3036dcc42d9ceeb3d9f03430c41
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1951-04-18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![战地河水漂片](https://upload.wikimedia.org/wikipedia/commons/3/30/Army_lab_tech_washing_prints_in_Korean_river_army.mil-2008-06-16-120235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

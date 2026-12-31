@@ -128,6 +128,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Waldo David Frank by Alfred Stieglitz, c. 1920, gelatin silver print, from the National Portrait Gallery - NPG-S-NPG 95 393 (cropped)](https://photo20c.chenhua.net/photos/1920s/auto-948a1c7e-ff2d8aa7.jpg)

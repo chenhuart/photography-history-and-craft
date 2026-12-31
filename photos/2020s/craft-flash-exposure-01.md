@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg/1920px-Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-flash-exposure-01-229d4b37.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c2/Germany_Squad_343rd_MPAD_practices_Flash_Photography_%288053054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2023 年 9 月 26 日拍摄的照片：德国陆军预备役摄影兵练习外场闪光，SpC. William Kuang 摄，公有领域；源站题名即「德国 343rd MPAD 小组练习闪光摄影」。
 
@@ -107,6 +107,18 @@ purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated Taken on 26
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 247197
+image_original_sha256: c06807bbeee3a67a808ccaa8ca1bf97e731de9066995014ca11cf4b9c155b50e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为Taken on 26 September 2023，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

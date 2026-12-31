@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Focus_stacking_Tachinid_fly.jpg/1920px-Focus_stacking_Tachinid_fly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-focus-stacking-02-19f1064f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/59/Focus_stacking_Tachinid_fly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2009 年 3 月由 Muhammad Mahdi Karim 拍摄的焦点堆栈寄生蝇照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现复眼、刚毛到足尖逐层清晰的寄生蝇——微距摄影里单张最大光圈也换不来的全景深，靠的是焦点堆栈：多张不同焦点的照片合成一张全景深影像，每一层都对上焦再合并，软件把每张照片最清晰的部分挑出来拼成「全清楚」。焦点堆栈的意义在于突破光学极限：微距下景深只有毫米级，复眼到足尖不可能同时清晰；逐层拍摄、软件合成，让「每一层都清晰」从不可能变成常规；堆栈是数字时代给微距的礼物。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 533
+image_bytes: 178453
+image_original_sha256: d1085b259fc7e6990a8f80581277359ef104406aa7bbc0653d4faea6c5c0a345
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1903，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Wright brothers first successful fligh](https://photo20c.chenhua.net/photos/1900s/auto-cb2a8c27-7aeaf688.jpg)

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg/1920px-Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-panorama-01-1ac78811.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a2/Badlands_from_Zabriskie_Point%2C_panorama%2C_Death_Valley_National_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 4 月 25 日中午拍摄的照片：死亡谷扎布里斯基角的接片全景，Christian David 摄，CC BY-SA 4.0 授权；源站题名完整著录：加州死亡谷国家公园、扎布里斯基角全景。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2026-04-25 12:10:20, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 320
+image_bytes: 126273
+image_original_sha256: 988835ab3e53ddfabaf121af04bbd3ecc923451475e118343b41165317c450e6
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2026-04-25 12:10:20，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -121,6 +133,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo taken at noon on April 25, 2026: a panoramic view of Zabriskie Point in Death Valley, photographed by Christian David, licensed under CC BY-SA 4.0; the source site title is fully documented: Death Valley National Park, California, Zabriskie Point panorama.
-The original note reads "The layers of the wasteland can only be unfolded in the banner": multiple frames spell out a wide-angle view. Panoramic splicing uses multiple frames to synthesize a wide picture - the wasteland of Death Valley and the sea arches of Iceland both require ultra-wide viewing angles; the difficulty of splicing is that the overlap area is aligned with the perspective. If the node rotation is not adjusted properly, the spliced ​​horizon will be broken.
+The original note reads "The layers of the wasteland can only be unfolded in the banner": multiple frames spell out a wide-angle view. Panoramic splicing uses multiple frames to synthesize a wide picture - the wasteland of Death Valley and the sea arches of Iceland both require ultra-wide viewing angles; the difficulty of splicing is that the overlap area is aligned with the perspective. If the node rotation is not adjusted properly, the spliced horizon will be broken.
 When looking at this panoramic view, first check the horizon: whether the layers of the wasteland are coherent - a broken horizon is a sign of failed splicing; what can be unfolded in the banner is the wasteland that cannot be contained in a single frame; the wasteland at Zabriski Point is layered on top of each other, and the layers in the banner are what it really looks like - splicing flattens the "invisible" scene into a single painting.
 The layers of terraces of the wasteland are unfolded in sequence in the banner, and the color transitions from warm brown to blue gray - the splice flattens the "invisible" scene into a single painting, and the narrative advantage of the banner is directly visible.

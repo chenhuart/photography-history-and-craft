@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2020s/craft-output-sharpening-02-9fa82e1e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 12 月 8 日拍摄的微距照片：印度花苞上觅食的蚂蚁，AswinMaheswaran 摄，CC BY-SA 4.0 授权；源站题名即「在花苞上觅食的蚂蚁微距」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2025-12-08, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1563
+image_height: 1585
+image_bytes: 366059
+image_original_sha256: b4af14dcb436ede8b4d259e60f1ff01f92d8b2c2acb397317f9a08a7190b8dea
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为2025-12-08，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1910s/craft-underwater-photography-01-3d04e098.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1910 年由雅各布·埃尔斯沃思·赖哈德在水下拍摄的鱼产卵记录照片：记录题为「产卵中的杜父鱼：雌鱼直立，雄鱼尚未完成抱对」，来源维基共享资源，公有领域。画面呈现水下鱼类的繁殖行为——赖哈德是密歇根大学的动物学家，长期在密歇根湖进行水下摄影实验：他设计了水下相机外壳与防水装置，把「水下观察」从猜测变成影像证据，这类科学影像是早期水下摄影的代表。在
   1910 年，水下拍照需要解决的第一个问题是光线与折射——水对红光的吸收让水下影像偏蓝，摄影师要靠人工照明或浮标定位；第二个问题是运动——鱼群的瞬间动作需要高速快门。
@@ -107,6 +107,18 @@ purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910 date Q
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1122
+image_height: 594
+image_bytes: 47062
+image_original_sha256: 7b2053341266f0d56ce4649a1e7e1f55de54d02620e00e89ae561f02a7b0259b
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![水下拍摄产卵的杜父鱼](https://upload.wikimedia.org/wikipedia/commons/7/7f/FMIB_42287_Photograph_of_adace_in_the_act_of_spawning_The_female_is_in_the_upright_position_The_male_has_either_not_completed_his_embrace.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

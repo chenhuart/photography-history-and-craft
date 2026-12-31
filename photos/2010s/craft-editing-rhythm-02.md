@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/a/a8/Photography_Day_in_the_Picture_Desk_of_Iranian_News_Agencies_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-editing-rhythm-02-4d10bd01.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a8/Photography_Day_in_the_Picture_Desk_of_Iranian_News_Agencies_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 8 月 19 日由 Asghar Khamseh 拍摄的伊朗新闻机构图片社编辑台照片：记录来源维基共享资源，授权 CC BY 4.0。画面呈现图片社的编辑台：照片在桌面上排开——伊朗新闻机构图片社（如 Meher、ISNA）的摄影节活动现场，编辑在桌面上把照片排开，顺序与呼吸感在桌面上先于屏幕上形成；这是传统编辑的「桌面法」：照片摊开，编辑用手比划顺序，选片与排序同时进行，桌面是纸时代的屏幕。编辑节奏：选片不是一次性决定，而是多轮收敛——先粗筛去废片，再细挑比较，最后排序成序列；接触印相的网格帮你看全局，图片社的编辑台帮你看流程：好照片是选出来的，不是拍出来的。
 
@@ -99,6 +99,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2018-08-19, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1000
+image_height: 667
+image_bytes: 144532
+image_original_sha256: 058442212e11df4100db76f7639dc575188a924bedbf4c700af5c73af99fb9ca
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为2018-08-19，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

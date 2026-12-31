@@ -117,6 +117,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1975-07-24，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![The ASTP Apollo Command Module nears a touchdown in the Central Pacific Ocean](https://photo20c.chenhua.net/photos/1970s/auto-36af7e7b-5ef704cc.jpg)

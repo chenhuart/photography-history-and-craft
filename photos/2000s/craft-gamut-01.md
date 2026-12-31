@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nuancier_Pantone_2.jpg/1920px-Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-gamut-01-ad7a7d71.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/21/Nuancier_Pantone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2005 年 7 月 25 日拍摄的潘通色卡样本册（nuancier）照片：记录署名作者不详，来源维基共享资源，授权 CC BY-SA 3.0。样本册把颜色摊平成一套编号系统：每一种专色都有固定编号与配方，印刷厂按编号调墨，而不是凭感觉——潘通的色卡是专色系统的字母表，翻开就是颜色目录。这是现代色彩还原的基础设施：屏幕说
   RGB，印刷说 CMYK，潘通这类专色则绕开混合、直接指定「这个红就是哪个红」。色域是颜色能覆盖的空间范围：屏幕的 sRGB、印刷的 CMYK、专色的潘通，各自的色域不同；每一种专色都是一个坐标，色域就是这些坐标能覆盖的空间——超出色域的颜色，设备只能放弃或近似。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2005-07-25 16:36:02, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 416739
+image_original_sha256: 9d6a27d5121fb9774be672a5e607aac1e0cecb27ff9789277a7a71f954a23ad1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2005-07-25 16:36:02，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

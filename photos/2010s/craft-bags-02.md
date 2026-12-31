@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Camera_FKD_13x30._Bag.jpg/1920px-Camera_FKD_13x30._Bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-bags-02-9ec40096.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0e/Camera_FKD_13x30._Bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 5 月 2 日由 Dmitry Makeev 拍摄的相机内胆包（FKD 13x30）照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现相机内胆包——软包中包，把机身与镜头分隔缓冲：FKD 13x30
   是俄产摄影包的经典型号，内胆包（insert）是大包里的「包中之包」，把器材按隔层分好，大包里的秩序靠它维持；没有内胆的包是一个口袋，有内胆的包才是一套系统。摄影包的背负系统决定一天拍摄的手感：重心贴背、取放顺手、隔层缓冲；双机双镜加灯加电脑的重量全压在肩带上，好的分配让重量落在胯而不是肩——背负的舒适是持久拍摄的前提，肩膀疼的人拍不动好照片。内胆包是包中之包，把机身与镜头分隔缓冲，大包里的秩序靠它维持；到了酒店把内胆整包拎出，器材一次到位。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-05-02 09:07:24, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1594
+image_height: 1600
+image_bytes: 544975
+image_original_sha256: da752434e30260b1c135fd6a11c221014d8fab2ea42969d020a060d7a4a39f3d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-05-02 09:07:24，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

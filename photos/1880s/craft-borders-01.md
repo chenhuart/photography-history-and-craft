@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Print%2C_photographic._051888._Winton_%28Jessup%29._%28bd2a4d14-4312-453c-82ab-846a529922cf%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1880s/craft-borders-01-8ec94c0a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Print%2C_photographic._051888._Winton_%28Jessup%29._%28bd2a4d14-4312-453c-82ab-846a529922cf%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1888 年的蛋白印相照片：十三名工人着装的合影，出自 Steamtown 国家历史遗址博物馆藏品（编号 051888），记录来源维基共享资源，公有领域。画面里工人排成几排面对镜头，衣饰统一、姿态端正——集体合影是那个年代最常见的照片类型：铁路、工厂与学校的工人以合影记录「我们在场」，照片既是档案也是身份；合影的队列本身就是一种组织声明：谁在前排、谁在后排，都是当时的秩序。蛋白印相是
   19 世纪中后期的主流印相工艺：蛋清与盐类涂布纸基，影调细腻、高光清透；那个年代的印相自带白边——纸基留白不是浪费，是装裱与保存的依托，边距本身成为「这是一张蛋白照片」的形制标记。
@@ -103,6 +103,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1888 date QS:P571
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 1182
+image_bytes: 601203
+image_original_sha256: 15634410ce6ec920dc8c3f72ed9e1405887d8ec7b3a2de0adbb1b088ed170907
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1888 date QS:P571,+1888-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![1888年温顿照片印相](https://upload.wikimedia.org/wikipedia/commons/e/ec/Print%2C_photographic._051888._Winton_%28Jessup%29._%28bd2a4d14-4312-453c-82ab-846a529922cf%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

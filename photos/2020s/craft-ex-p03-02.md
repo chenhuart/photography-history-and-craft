@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg/1920px-Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p03-02-07df866c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/Tranquil_White_Blossoms_in_Soft_Focus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 12 月 1 日上午拍摄的柔焦花卉照片：柔焦里的白色花簇，Derk29 摄，CC BY-SA 4.0 授权；源站题名即「柔焦中的白色花朵」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-12-01 10:36:04, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1200
+image_height: 1600
+image_bytes: 153932
+image_original_sha256: 65e39a4c72708ffea4dfb18b9ad6feb71880e29dc377e2997fb2c91ca4b90ad8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2025-12-01 10:36:04，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

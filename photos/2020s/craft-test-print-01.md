@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photographic_printing_BW_645.jpg/1920px-Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-test-print-01-ed92471a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Photographic_printing_BW_645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 10 月 2 日拍摄的照片：中画幅黑白试印——用美能达 645 中画幅相机拍摄、依尔福 HP5 冲洗，ArildV 摄，CC BY-SA 4.0 授权；源站题名即「黑白摄影印相 645」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 跨地域 sequence, dated 2025-10-02, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 391222
+image_original_sha256: a76d0f8005e43d98d54945206bc77292eeec9bc1a5c0a57d26feededf4ebfaf2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件摄影样本，年代著录为2025-10-02，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

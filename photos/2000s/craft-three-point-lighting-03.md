@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with_three-point_lighting%2C_by_James_Jeffrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-three-point-lighting-03-35d4e72a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8d/Example_portrait_with_three-point_lighting%2C_by_James_Jeffrey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2007 年 10 月 23 日由 James Jeffrey 拍摄的三点布光人像样张照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现三点布光的示例人像——原图说明记录了配置：300 瓦主光加 150 瓦轮廓光；主光定调、辅光补暗、轮廓光分离背景：主光与辅光的光比决定反差，轮廓光把主体从背景里拎出来，三盏灯各司其职，缺一盏画面就塌一角。这是人像布光的最小完整方案，从背面与正面两个视角看灯位关系一目了然——布光的学习方式就是「看灯位图、看样张」交替进行，灯是原因，影是结果。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-10-23 22:19:51, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 197195
+image_original_sha256: a59ef93fe5a08eeee1046b7cfbac731f7ef06dba576d1b7ee3c75efd86d2c1b4
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2007-10-23 22:19:51，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

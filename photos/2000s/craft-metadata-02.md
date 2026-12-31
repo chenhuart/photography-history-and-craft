@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-metadata-02-ac0e02ea.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a4/LCD_TFT_Screen_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 12 月 1 日（依据 Exif 数据）由 Edward Xuereb 拍摄的 TFT 屏幕特写照片：记录来源维基共享资源，公有领域。画面呈现 LCD TFT 屏幕的像素特写——像素点阵在近距离下现形；元数据住在文件头里，屏幕是读取它的第一现场：拍摄参数、时间、地点、版权信息都在文件头；没有元数据，照片的时间地点全靠猜，一张照片的「身份」全靠这层看不见的档案。文件重命名、EXIF
   清洗都会让元数据丢失——元数据是照片的身份档案，丢了它照片就成了无名氏；社交平台的转发压缩也会洗掉一部分元数据，身份在传播中一层层掉。
@@ -101,6 +101,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 1 Decemb
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 999
+image_height: 670
+image_bytes: 200101
+image_original_sha256: a026b6fc5ccd019ab7bf1c49f882bd37a81a42a32125e40f8bc35f9fb49f0453
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为1 December 2008, 17:14:25 (according to Exif data)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -112,5 +124,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A close-up photo of a TFT screen taken by Edward Xuereb on December 1, 2008 (according to Exif data): Record source Wikimedia Commons, Public Domain. The picture shows a close-up of the pixels of the LCD TFT screen - the pixel matrix is ​​revealed at a close distance; metadata lives in the file header, and the screen is the first place to read it: shooting parameters, time, location, and copyright information are all in the file header; without metadata, the time and place of the photo are all guesswork, and the "identity" of a photo depends entirely on this layer of invisible files. File renaming and EXIF ​​cleaning will cause metadata to be lost - metadata is the identity file of the photo, and if it is lost, the photo will become anonymous; forwarding and compression on social platforms will also wash away part of the metadata, and the identity will be lost layer by layer during the communication.
+A close-up photo of a TFT screen taken by Edward Xuereb on December 1, 2008 (according to Exif data): Record source Wikimedia Commons, Public Domain. The picture shows a close-up of the pixels of the LCD TFT screen - the pixel matrix is revealed at a close distance; metadata lives in the file header, and the screen is the first place to read it: shooting parameters, time, location, and copyright information are all in the file header; without metadata, the time and place of the photo are all guesswork, and the "identity" of a photo depends entirely on this layer of invisible files. File renaming and EXIF cleaning will cause metadata to be lost - metadata is the identity file of the photo, and if it is lost, the photo will become anonymous; forwarding and compression on social platforms will also wash away part of the metadata, and the identity will be lost layer by layer during the communication.
 For photos, first check the file header: shooting parameters, time, copyright - metadata is the identity file of the photo; then look at the pixel matrix of the screen - the display device itself is a window for "reading metadata": every pixel on the screen is driven by the data in the file header. The integrity of metadata also affects the archival value of photos: Institutional collections require that each photo carry complete shooting information and copyright status, and the file header is the "birth certificate."

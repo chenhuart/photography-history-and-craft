@@ -122,6 +122,9 @@ collection_tier: core
 purpose_zh: 为中南美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Viña del señor Germán Colm, Mendoza, A](https://photo20c.chenhua.net/photos/1900s/auto-19db3bda-16e6564c.jpg)
@@ -135,5 +138,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo from around 1900: an escena de cosecha (harvest scene) in Germán Colm’s vineyard in Mendoza, Argentina. Documented by the undocumented photographer, released via Wikimedia Commons, and in the public domain.
-The source account connects the photo to a documentary archive: it is included in the photographic material in le rapport de Bialet-Masse, a collection of images from the biallet-masse project; the report spans approximately 1900 to 1960. Mendoza is located at the foothills of the Andes and is the core area of ​​Argentina's wine industry. The turn of the century coincided with the expansion of grape planting and winemaking. The improvements brought about by European immigrants and technology allowed Mendoza's wine to spread throughout the country. Colm’s vineyards are photographed with harvest scenes, indicating that the function of the photos is biased towards industrial records: the rows in the orchards and the labor of harvesting are all visual evidence of this business.
+The source account connects the photo to a documentary archive: it is included in the photographic material in le rapport de Bialet-Masse, a collection of images from the biallet-masse project; the report spans approximately 1900 to 1960. Mendoza is located at the foothills of the Andes and is the core area of Argentina's wine industry. The turn of the century coincided with the expansion of grape planting and winemaking. The improvements brought about by European immigrants and technology allowed Mendoza's wine to spread throughout the country. Colm’s vineyards are photographed with harvest scenes, indicating that the function of the photos is biased towards industrial records: the rows in the orchards and the labor of harvesting are all visual evidence of this business.
 When looking at this photo, first look for the row spacing and topography of the grapevines—how the orchards are arranged in the foothills; and then look at the postures and tools of the harvesters: Grape harvesting at the end of the 19th century was still dominated by human labor, and every bunch of fruit in the picture is an accumulation of labor.

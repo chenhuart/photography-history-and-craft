@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg/1920px-Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-snow-sand-02-45b26fcd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/Formby_Beach_sand_dunes_-_geograph.org.uk_-_7042888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2009 年 6 月 30 日由 Lauren 拍摄的英国福比海滩（Formby Beach）沙丘照片：记录来自 geograph.org.uk，来源维基共享资源，授权 CC BY-SA 2.0。画面呈现浅色沙面与沙丘——福比海滩位于英国默西塞德郡，以大面积沙丘著称；浅色沙面同样推高反射率：沙滩摄影的曝光补偿逻辑与雪地一致——大面积反光会把测光表骗向「中灰」，机身测光会欠曝，白成一片的场景在测光表眼里都是「太亮」。雪地拍摄必须加曝光补偿（+1
   到 +2 档），或者用入射式测光——白色不等于错误曝光；沙滩同理：浅色的沙在测光表眼里是「太亮」，自动曝光会把画面拍灰，加补偿才能把白还回来。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2009-06-30, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1172
+image_bytes: 474155
+image_original_sha256: 955c179fbbb67e713bd542e763fa4377d54576f88df89d14feb0a4750f2bcf0a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2009-06-30，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -112,5 +124,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A photo of the dunes at Formby Beach, England, taken by Lauren on 30 June 2009: Recorded from geograph.org.uk, via Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows light-colored sand and dunes - Forby Beach is located in Merseyside, England, and is famous for its large area of ​​sand dunes; the light-colored sand also drives up the reflectivity: the exposure compensation logic of beach photography is the same as that of snow - large areas of reflection will trick the light meter into "middle gray", and the camera's metering will be underexposed. The white scene will be "too bright" in the eyes of the light meter. When shooting in the snow, you must add exposure compensation (+1 to +2 stops), or use incident metering - white does not mean wrong exposure; the same goes for beaches: light-colored sand is "too bright" in the eyes of the meter, and automatic exposure will make the picture gray. Only by adding compensation can the whiteness be restored.
+A photo of the dunes at Formby Beach, England, taken by Lauren on 30 June 2009: Recorded from geograph.org.uk, via Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows light-colored sand and dunes - Forby Beach is located in Merseyside, England, and is famous for its large area of sand dunes; the light-colored sand also drives up the reflectivity: the exposure compensation logic of beach photography is the same as that of snow - large areas of reflection will trick the light meter into "middle gray", and the camera's metering will be underexposed. The white scene will be "too bright" in the eyes of the light meter. When shooting in the snow, you must add exposure compensation (+1 to +2 stops), or use incident metering - white does not mean wrong exposure; the same goes for beaches: light-colored sand is "too bright" in the eyes of the meter, and automatic exposure will make the picture gray. Only by adding compensation can the whiteness be restored.
 In this photo, first think about the metering trap: the high reflectivity of the sand surface will make the camera think the scene is too bright and automatically reduce the light; then look at the layers of the sand dunes - the transition between shadows and highlights is the touchstone of exposure compensation. The light-colored surface of the sand dunes is extremely reflective under noon light. The metering compensation is the same as in the snow: the exposure of the white scene needs to be "reverse", and the camera will automatically deceive you.

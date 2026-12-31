@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg/1920px-International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-low-light-01-769e806f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 4 月 5 日从国际空间站拍摄的星轨照片，NASA 唐·佩蒂特（Don Pettit）摄，公有领域；源站编号 JSC2012E039800 为 NASA 影像档案号。
 
@@ -108,6 +108,18 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 2012-04-05, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1065
+image_bytes: 340032
+image_original_sha256: 66b1d33de2b0725a15ca124320b47e6657faa6d1c8d93416ad6782570fe3dd28
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为2012-04-05，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

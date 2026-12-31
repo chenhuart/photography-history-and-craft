@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1908，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Hine, Lewis, Adolescent Girl, a Spinne](https://photo20c.chenhua.net/photos/1900s/auto-6d48cac4-16a84efd.jpg)
@@ -133,5 +136,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A 1908 black and white documentary photograph of a teenage spinner in a Carolina cotton mill, signed Lewis W. Hine (American, 1874–1940), gelatin silver print, frame 19.2 × 24.2 cm, page 20.3 × 25.3 cm, donated anonymously to the Princeton University Art Museum (x1973-29), public domain.
-In 1908, Hein went deep into southern textile factories for the National Committee on Child Labor. The core issue of these images was child labor: teenage spinners were the most common child labor position in cotton spinning mills - they tended spindles and spliced ​​broken ends in the spinning machines. The working hours and labor intensity far exceeded the common sense of "children's work" at the time. The wage system of textile mills allowed entire families to work in the factory, and child labor was only one part of it. This Princeton print is a museum version of Hein's original negative, and the print size and page information are its archival identity. Photo is in the public domain via Wikimedia Commons.
+In 1908, Hein went deep into southern textile factories for the National Committee on Child Labor. The core issue of these images was child labor: teenage spinners were the most common child labor position in cotton spinning mills - they tended spindles and spliced broken ends in the spinning machines. The working hours and labor intensity far exceeded the common sense of "children's work" at the time. The wage system of textile mills allowed entire families to work in the factory, and child labor was only one part of it. This Princeton print is a museum version of Hein's original negative, and the print size and page information are its archival identity. Photo is in the public domain via Wikimedia Commons.
 When looking at this photo, first look for the relative position of the spinning machine and the girl: child laborers are not the background, they are the parts of the machine - all of Hein's images say this.

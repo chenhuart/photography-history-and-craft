@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG/1920px-PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-softbox-03-c32828c5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f9/PhotoSEL_LS21E52_Softbox_Studio_Lighting_Kit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 9 月 13 日拍摄的器材照片：一套完整的柔光箱灯光设备（PhotoSEL LS21E52 灯光套组），Katie Chan 摄，CC BY-SA 3.0 授权。
 
@@ -110,6 +110,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-09-13 12:16:47, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 749
+image_height: 1600
+image_bytes: 90938
+image_original_sha256: 13599467bdf208dde71092b3e85362c6bdd5f1c3455d9fd7c586f09d68041b46
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-09-13 12:16:47，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -128,7 +140,7 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A gear photo taken on September 13, 2013: a complete softbox lighting rig (PhotoSEL LS21E52 Lighting Kit), photo by Katie Chan, licensed under CC BY-SA 3.0.
-原注的读法是「便携布光」：含灯架、柔光箱与灯头，适合外拍人像的便携布光。 The soft box turns the hard light of the flash into a large area of ​​soft light: the larger the light source area, the softer the shadow; the round light-emitting surface forms a round eye light in the eyes, and the square light-emitting surface forms a square eye light - the soft box is the most commonly used modification method for studio portraits.
-整套设备摆开的样子，就是一套灯光系统的完整清单：从灯头到出光面，每一件都参与决定光的软硬与方向。
-看这套设备先数件数：灯架、灯头、柔光箱、引闪各一件——外拍布光的便携性，就藏在件数与收纳体积里。
+The original note calls it a “portable lighting kit”: it includes a light stand, softbox and lamp head, a portable setup for outdoor portraits. The soft box turns the hard light of the flash into a large area of soft light: the larger the light source area, the softer the shadow; the round light-emitting surface forms a round eye light in the eyes, and the square light-emitting surface forms a square eye light - the soft box is the most commonly used modification method for studio portraits.
+Laid out as a whole, the kit is a complete checklist of a lighting system: from lamp head to light-emitting surface, every piece helps decide how soft or hard the light is and which direction it travels.
+To read this kit, count the pieces first: one light stand, one lamp head, one softbox and one trigger — the portability of an outdoor kit lies in its piece count and its packed volume.
 The light stand, lamp head and soft box are arranged in sets, and the number of pieces and storage form are clearly identifiable - the complete list of portable lighting arrangements is directly recorded, and the material basis of the outdoor shooting configuration is clear at a glance.

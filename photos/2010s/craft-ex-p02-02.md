@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg/1920px-Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p02-02-3a189ee7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ef/Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 6 月 21 日由 Joe Haupt from USA 拍摄的美能达 SR-T 101 单反相机照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现美能达 SR-T 101 单反与配套镜头（MC
   Rokkor-PF 58mm f/1.4、35mm f/2.8、135mm f/2.8）——取景器内 TTL 测光：测光表住进了相机里，读数随视线可见，分区判断在现场完成；SR-T 101 是 1960 年代的经典机身，「TTL 取景器测光」让它成为测光与取景合一的先驱之一——取景器里的指针与刻度让「所见即所测」从口号变成日常，摄影师低头看取景器就能完成曝光判断，测光表从此可以留在三脚架旁。
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-06-21 05:15, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1050
+image_bytes: 311331
+image_original_sha256: b65e1151bccc19cbca6ca38787e5d36714fa5f22f0b0fbee5bda5f92dab49824
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-06-21 05:15，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![美能达 SR-T 101](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg/1920px-Vintage_Minolta_SR-T_101_35mm_SLR_Camera_with_MC_Rokkor%2C_PF_1-14%2C_f_%3D_58_Minolta_Lens%2C_Also_35mm_F2.8_and_135mm_F2.8_Lens_%289102234387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

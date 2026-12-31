@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-softbox-04-a94fdb90.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f5/Photo_studio_flash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 4 月 16 日拍摄的器材照片：方形柔光箱（squarebox）与影室灯头，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「影室闪光」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2019-04-16, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 996
+image_height: 1600
+image_bytes: 71573
+image_original_sha256: cc606e0f6574e0ce392595d22358fad38c8d24521e92668de7cd0b8598cba74a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2019-04-16，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -124,7 +136,7 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo of the equipment taken on April 16, 2019: a square softbox and a studio light head, photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is "Studio Flash".
-The original note reads "Characteristics of a square light-emitting surface": Square softbox and studio lamp head - a square light-emitting surface is more likely to create a square eye light in the eye than a round one. The soft light box turns the hard light of the flash into a large area of ​​soft light: the larger the light source area, the softer the shadow; round eyes light round, square eyes light square - the face of light is written in the eyes of the subject.
+The original note reads "Characteristics of a square light-emitting surface": Square softbox and studio lamp head - a square light-emitting surface is more likely to create a square eye light in the eye than a round one. The soft light box turns the hard light of the flash into a large area of soft light: the larger the light source area, the softer the shadow; round eyes light round, square eyes light square - the face of light is written in the eyes of the subject.
 Comparing it with the recording of the circular softbox from the same day, it is a teaching aid for "shape determines the eye": the principle of the two boxes is the same, the only difference is the geometry of the light-emitting surface.
 When looking at this square softbox, first look for the four corners: the edges of the square light-emitting surface are more defined, and the eye light will also be square-the shape is the signature of the light.
 The combination of the four corners of the square box and the lamp head is clearly discernible - the contrasting relationship with the round soft box of the same day is established outside the picture, and the teaching aids whose shape determines the eyes are thus paired.

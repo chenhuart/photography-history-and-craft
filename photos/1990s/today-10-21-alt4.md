@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fernand_L%C3%A9ger%2C_1911-1912%2C_Les_Fumeurs_%28The_Smokers%29%2C_oil_on_canvas%2C_129.2_x_96.5_cm%2C_Solomon_R._Guggenheim_Museum%2C_New_York..jpg/1280px-Fernand_L%C3%A9ger%2C_1911-1912%2C_Les_Fumeurs_%28The_Smokers%29%2C_oil_on_canvas%2C_129.2_x_96.5_cm%2C_Solomon_R._Guggenheim_Museum%2C_New_York..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/today-10-21-alt4-0cca749b.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Fernand_Léger,_1911-1912,_Les_Fumeurs_(The_Smokers),_oil_on_canvas,_129.2_x_96.5_cm,_Solomon_R._Guggenheim_Museum,_New_York..jpg
@@ -85,6 +85,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1185
+image_height: 1600
+image_bytes: 634257
+image_original_sha256: 8924dc4f70cd2504adccd1a392b43dde51f0318fa29707a3e74e5981cfe165c6
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

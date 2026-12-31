@@ -111,6 +111,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Calcutta. Old Court House Street](https://photo19c.chenhua.net/photos/1860s/cle-fe8a5b75-e1bf5933.jpg)
@@ -124,5 +127,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photograph of South Asia taken between 1863 and 1870: Old Court House Street, Calcutta. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.48), open under CC0.
-The source station description only gives the title, and the details of the picture need to be verified. Kolkata is the most important port city in British India. Old Court Street is the administrative and commercial center: banks, business stores and office buildings facing the street form the core area of ​​the colonial city: administration, commerce and residence are overlapped here. Bourne's images of Indian cities record the appearance of South Asian cities in the 1860s - streets, buildings, pedestrians and vehicles. They are first-hand materials for understanding colonial urban space: the value of street photos lies in preserving the surface of urban operation, as well as the hierarchy and order beneath the surface.
+The source station description only gives the title, and the details of the picture need to be verified. Kolkata is the most important port city in British India. Old Court Street is the administrative and commercial center: banks, business stores and office buildings facing the street form the core area of the colonial city: administration, commerce and residence are overlapped here. Bourne's images of Indian cities record the appearance of South Asian cities in the 1860s - streets, buildings, pedestrians and vehicles. They are first-hand materials for understanding colonial urban space: the value of street photos lies in preserving the surface of urban operation, as well as the hierarchy and order beneath the surface.
 When looking at this photo, first look for the facade of the building: the rhythm of the colonnades, windows and signboards are the basic clues for reading the commercial street; then look at the vehicles and pedestrians on the street - the value of urban photos lies in preserving the appearance of daily flow.

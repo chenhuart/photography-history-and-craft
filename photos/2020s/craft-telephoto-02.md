@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg/1920px-Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-telephoto-02-96924dbd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/Carl_Zeiss_Jena_Triotar_135_mm_fr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2022 年 9 月 11 日下午拍摄的镜头照片：卡尔·蔡司·延那 Triotar 135mm 中远摄镜头，Alexey V. Kurochkin 摄，CC BY-SA 4.0 授权；源站题名即「Carl Zeiss Jena
   Triotar 135 mm」。
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2022-09-11 14:15:45, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1599
+image_bytes: 498531
+image_original_sha256: 6216948bf3549e87d1446a2e50031bcd89ca40e8d59d27aff0422d42456b4f7e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2022-09-11 14:15:45，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg/1920px-A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1900s/craft-toning-01-32cea88f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f6/A_Jicarilla_Man%2C_1904%2C_Edward_S._Curtis_%28sepia_restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 Edward S. Curtis 约 1904 年拍摄的 Jicarilla（希卡里拉）男子肖像照片：为棕调（sepia）修复版，记录来源维基共享资源，公有领域。画面中男子以传统饰件与面部纹样入镜——Curtis 的《北美印第安人》图录以数百位各族人物的肖像著称，这批照片既是人类学档案也是时代肖像；棕调是照片印相最普遍的调色工艺：把银影转化为更耐久的色调，既延缓慢化又改变气质，档案的寿命与图像的温度同时被调色改变。调色不只为了美观，还为了档案保存：硒调银盐照片的耐光年限翻倍；棕调、蓝调、硒调各有化学路径与性格，卡尔雅
   1876 年为雨果拍的肖像，棕调气质是那个年代的签名——棕调是 19 世纪末照片的「标准肤色」。
@@ -103,6 +103,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1904 date Q
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1095
+image_height: 1600
+image_bytes: 218507
+image_original_sha256: 6aecc4214118ffdfbbe01cd8d881c21889cb8424680a57b9d7beb3950ec6b5f9
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为circa 1904 date QS:P571,+1904-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

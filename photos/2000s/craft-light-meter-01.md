@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Sekonic_L-358_Flash_Master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-light-meter-01-ce2ec0f0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Sekonic_L-358_Flash_Master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 11 月 16 日由 Charles Lanteigne 拍摄的世光（Sekonic）L-358 Flash Master 闪光测光表照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 L-358
   测光表——引闪闪光的瞬间读数，闪光曝光不靠估计靠测量；闪光测光表读的是闪光的累积光量，配合 GN 值换算距离与光圈，把「凭感觉闪」变成「按表闪」。测光表是曝光的外置眼睛：入射式读照向被摄体的光，反射式读被摄体反射的光；点测允许你对画面某一小块读数——暗场景与逆光下，测光表比机身测光更稳。L-358
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2008-11-16 16:48:21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1017
+image_height: 1600
+image_bytes: 146864
+image_original_sha256: 284eb14196ef5f2198cdf2df0aef8d210abfb25e335189a9f5040828ad67544c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2008-11-16 16:48:21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -113,5 +125,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A photo of a Sekonic L-358 Flash Master flash meter taken by Charles Lanteigne on November 16, 2008: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows the L-358 light meter - the instantaneous reading of the flash. The flash exposure does not rely on estimation but measurement. The flash meter reads the accumulated light amount of the flash. It converts the distance and aperture with the GN value, turning "flash by feeling" into "flash by meter". The light meter is an external eye for exposure: the incident type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot measurement allows you to read a small area of ​​the screen - in dark scenes and backlights, a light meter is more stable than body metering. L-358 is a classic in flash metering: the conversion of flash output (GN) to distance and aperture is clear at a glance, and the mathematical problem of flash exposure is solved by a small watch.
+A photo of a Sekonic L-358 Flash Master flash meter taken by Charles Lanteigne on November 16, 2008: Record source Wikimedia Commons, licensed under CC BY-SA 3.0. The screen shows the L-358 light meter - the instantaneous reading of the flash. The flash exposure does not rely on estimation but measurement. The flash meter reads the accumulated light amount of the flash. It converts the distance and aperture with the GN value, turning "flash by feeling" into "flash by meter". The light meter is an external eye for exposure: the incident type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot measurement allows you to read a small area of the screen - in dark scenes and backlights, a light meter is more stable than body metering. L-358 is a classic in flash metering: the conversion of flash output (GN) to distance and aperture is clear at a glance, and the mathematical problem of flash exposure is solved by a small watch.
 The light meter is first divided into incident reflection: the incident cover reads the light that shines on the subject, and the reflection window reads the light that bounces off the subject - incident for dark scenes, and spot measurement for backlighting; then look at the flash synchronization interface - the triggering method of flash exposure. The watch is the most reliable witness.

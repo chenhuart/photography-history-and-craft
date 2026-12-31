@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_AC1992.197.58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1890s/craft-straight-photography-02-062c1818.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/A_Brown_Study_LACMA_AC1992.197.58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1895 年的画意派风格摄影作品《A Brown Study》的照片：记录署名 Dallet Fuguet（1868–1933），洛杉矶郡艺术博物馆藏（编号 AC1992.197.58），来源维基共享资源，公有领域。画面呈褐色调性、柔焦处理与手工印相痕迹——画意派（Photo-Secession）追求绘画般的氛围，柔焦、棕调、划痕与手工修饰都是刻意的美学：摄影要像画，就得动手「加工」。它与纯粹摄影的主张恰成对照：直拍（straight
   photography）要求不 manipulation、不合成，尊重相机的记录能力——一方要柔焦与手工印相，一方要锐利与直接，这场争论定义了现代摄影的两条腿。但这幅作品的褐色调性恰好说明：直拍不等于客观，色调与构图仍然是选择——哪怕镜头如实记录，纸面与调色早已参与决定「看见什么」。
@@ -103,6 +103,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1895 date QS:P571
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1125
+image_height: 1600
+image_bytes: 269714
+image_original_sha256: 538a231cb41f5434e686b0e1bfe1f8bcd2b1cf84096a388be6c7ff6589c15b88
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1895 date QS:P571,+1895-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

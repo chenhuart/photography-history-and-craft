@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p15-01-96075a46.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/Friends_-_Bergen%2C_Norway_-_Black_and_white_street_photography_%2821278482230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2015 年 8 月 13 日傍晚拍摄于挪威卑尔根的黑白街头照片：街头的朋友，来自里斯本的 Giuseppe Milo 摄，CC BY 2.0 授权；源站题名著明「黑白街头摄影」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2015-08-13 19:35, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1066
+image_height: 1600
+image_bytes: 449922
+image_original_sha256: 6cb37549fc7a5b665652a56b8531adf3ef2d835bde1e0b090e5911798cd1eb46
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为2015-08-13 19:35，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

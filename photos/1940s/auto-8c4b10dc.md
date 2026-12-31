@@ -124,6 +124,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1940，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Holland House library after an air rai](https://photo20c.chenhua.net/photos/1940s/auto-8c4b10dc-6610aa21.jpg)
@@ -137,5 +140,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo of London in 1940: Holland House, the historic 17th-century residence of Lord Ilchester, was badly burned after an air raid: an incendiary bomb caught fire in the tower, Molotoff breadbasket and incendiary bombs rained down on the building, but firefighters saved the east wing from being completely destroyed, and the library was also affected. The record was created by Harrison of Fox Photos. The negatives were later acquired by the Hulton Archive and purchased by Getty Images. The images are in the public domain via Wikimedia Commons.
-Holland Palace is a historical building in Kensington. It was used as a library and cultural venue around 1900. During the British bombing in the 1940s, many aristocratic residences and public buildings were burned down. Such losses included both material and cultural memories. The photos were recorded and circulated by commercial photo agencies, indicating that wartime damage reporting had formed a professional news photography industry.
+Holland House is a historic building in Kensington. It was used as a library and cultural venue around 1900. During the British bombing in the 1940s, many aristocratic residences and public buildings were burned down. Such losses included both material and cultural memories. The photos were recorded and circulated by commercial photo agencies, indicating that wartime damage reporting had formed a professional news photography industry.
 Looking at this photo, we first look at the building after the fire: the damage to the tower, the state of preservation of the east wing and the library - the scene of the fire in a seventeenth-century mansion is a live record of the war on cultural property.

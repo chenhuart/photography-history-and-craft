@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Three_point_lighting_front.jpg/1920px-Three_point_lighting_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-three-point-lighting-02-3a1ab018.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/49/Three_point_lighting_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 1 月 23 日中午拍摄的布光设置照片：同一三点布光设置的正面视角，SweetCanadianMullet 摄，CC BY-SA 4.0 授权；源站题名即「三点布光 正面」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23 12:43:06, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 419838
+image_original_sha256: f5947b058dcab121c89a81f2b6d0717a0b84ffc0f8d74d7ba44fac66cdbd7eea
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-23 12:43:06，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

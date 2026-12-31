@@ -122,6 +122,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1969，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module (as11-40-5902)](https://photo20c.chenhua.net/photos/1960s/auto-88aae275-7d136c02.jpg)

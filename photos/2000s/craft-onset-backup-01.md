@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-onset-backup-01-748a7af1.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/bb/Acer_Aspire_One_Netbook_first_impressions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2009 年 1 月 21 日由 Ryan McFarland 拍摄的 Acer Aspire One 上网本照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现一台 Acer Aspire One 上网本——外拍现场的工作站：轻便、省电、能跑备份软件，现场三件套里最常被忽略的一件；2009
   年的上网本是「第二台电脑」的雏形：比笔记本轻、比手机能干活，外拍时用来整理照片、跑备份软件、做现场编辑，「拍完当场备份」从理想变成可能。外拍现场的工作流：上网本与高速存储卡是两个时代的备份节点——CFexpress 的高速让 RAW 连拍不卡顿，但现场备份的纪律不变：拍一张备一张，卡里不留原件；卡是消耗品，备份才是保险。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-01-21 17:49:03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1280
+image_height: 1024
+image_bytes: 201464
+image_original_sha256: 81a43ead559aad7d3af00017542584caef7e133ac57359e8d1c81d25632bbc8c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-01-21 17:49:03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

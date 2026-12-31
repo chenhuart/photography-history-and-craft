@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://pre19century.chenhua.net/photos/1500s/craft-retouch-ethics-01-bc7e67bc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张法国博物馆修复研究中心（C2RMF）修复版蒙娜丽莎的摄影影像，原画约作于 1503 至 1506 年间，记录署名列奥纳多·达·芬奇，来源维基共享资源，公有领域。画面呈现的是卢浮宫藏蒙娜丽莎经修复清理后的样貌——清除了发黄的旧光油与后世重绘层，图像比修复前的版本更明亮通透。修版与改画从古典时代就难分彼此：清理可以除去数世纪的油污与清漆，但越过某条线就成了改画——C2RMF
   的修复版蒙娜丽莎与菲茨杰拉德肖像的修复版，都在问同一个问题：修复与篡改的边界在哪。伦理讨论古已有之，技术只是让边界更模糊——当算法能一键完成「修复」，意图与告知的分量反而更重。
@@ -102,6 +102,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1503 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1074
+image_height: 1600
+image_bytes: 526928
+image_original_sha256: ad434a66c87576024d809d77f6984025b2889c98cc1f9810367c99b1874a2d63
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为between 1503 and 1506 date QS:P,+1503-00-00T00:00:00Z/8,P131，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

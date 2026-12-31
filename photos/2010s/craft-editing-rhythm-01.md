@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Contact_sheet_Honeybucket_play.jpg/1920px-Contact_sheet_Honeybucket_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-editing-rhythm-01-80ad297a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Contact_sheet_Honeybucket_play.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 11 月 13 日由 Nancy Wong 拍摄的剧社演出接触印相照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现 1970 年代旧金山亚裔剧社的演出接触印相：第 12A 格是主角——排片与节奏在印相网上先成型，编号是顺序的语言；演出摄影的接触印相里，每一格对应一个舞台瞬间，编辑按叙事顺序挑格、编号，印相页就是演出的「分镜表」，一场戏的起承转合在网格里排好。编辑节奏：选片不是一次性决定，而是多轮收敛——先粗筛去废片，再细挑比较，最后排序成序列；接触印相的网格帮你看全局，图片社的编辑台帮你看流程：好照片是选出来的，不是拍出来的。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 2019-11-13 01:21:31, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1247
+image_height: 1600
+image_bytes: 433838
+image_original_sha256: 816f21c8aaf23816b10b3194b30ec19b3b6ec59dc381d52e65c58cd7432467ae
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为2019-11-13 01:21:31，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

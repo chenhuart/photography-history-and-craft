@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg/1920px-Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-zoom-lens-01-2901efa3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2a/Canon_Zoom-Lens_EF_70-200_F2.8L_IS_II_USM-01a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2015 年 3 月 5 日拍摄的镜头器材照片：Canon EF 70-200mm f/2.8L IS II USM 远摄变焦镜头，CEphoto, Uwe Aranas 摄，CC BY-SA 3.0 授权；源站题名完整著录了型号。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-05, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1143
+image_bytes: 178363
+image_original_sha256: a054fc67262cd02128aad07db4e4485ff14d6339ff95f5efcfa76118af1ad40e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-03-05，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

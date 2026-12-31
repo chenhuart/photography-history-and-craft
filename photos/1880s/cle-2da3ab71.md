@@ -108,6 +108,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. late 1880s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Hell's Half Acre, Prismatic Springs](https://photo19c.chenhua.net/photos/1880s/cle-2da3ab71-284344ac.jpg)
@@ -119,4 +122,4 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 An American landscape photo from around the late 1880s, “Hell’s Half Acre, Prismatic Springs”: Landscape of “Hell’s Half Acre” and Prismatic Springs in the Yellowstone region. Attribution to Frank Jay Haynes (1853–1921), one of America’s most famous national park photographers, now in the collection of the Cleveland Museum of Art (no. 1992.242), open to CC0.
-By the 1880s, Yellowstone was considered a national wonder, and Haynes operated a camera car and studio around the park, selling landscape photos to tourists; he would later become the first officially licensed park photographer, and his images would define Yellowstone in the public eye. Colorful Springs, a concentric ring of color caused by algae deposits, and Hell’s Half Acre, an area of ​​geyser slough—both were must-see spots in tourist brochures at the time. When looking at this photo, first look for the color ring and spring mouth on the ground: the moment the natural landscape is "authenticated" by the camera, the image history of American national parks truly begins - landscape photos shape people's imagination of nature. Landscape photographs shaped the public imagination of nature—Yellowstone’s color rings and sloughs became images ever since.
+By the 1880s, Yellowstone was considered a national wonder, and Haynes operated a camera car and studio around the park, selling landscape photos to tourists; he would later become the first officially licensed park photographer, and his images would define Yellowstone in the public eye. Colorful Springs, a concentric ring of color caused by algae deposits, and Hell’s Half Acre, an area of geyser slough—both were must-see spots in tourist brochures at the time. When looking at this photo, first look for the color ring and spring mouth on the ground: the moment the natural landscape is "authenticated" by the camera, the image history of American national parks truly begins - landscape photos shape people's imagination of nature. Landscape photographs shaped the public imagination of nature—Yellowstone’s color rings and sloughs became images ever since.

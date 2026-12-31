@@ -149,8 +149,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Sir Mohinder Dhillon
+  date_original: '2016-11-16 11:29:42'
+  source_year: 2016
+  license: CC BY-SA 4.0
+  object_name: Sir Mohinder Dhillon with Head of KBC English Service Billie Odidi at Broadcasting House Nairobi 2016
+  description: Sir Mohinder Dhillon with Head of KBC English Service Billie Odidi at Broadcasting House Nairobi 2016
 ---
 
 ## 中文

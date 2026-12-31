@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Dancers_in_Green_and_Yellow_by_Edgar_Degas%2C_c._1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1990s/today-10-21-alt1-e430a087.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Dancers_in_Green_and_Yellow_by_Edgar_Degas,_c._1903.jpg
@@ -85,6 +85,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 980
+image_height: 1364
+image_bytes: 373236
+image_original_sha256: 8af811e221c73a44f50c0185cf72347a13ccbce05f4bf69b70f961b2ff5dcb56
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

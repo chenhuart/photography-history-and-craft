@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://openaccess-cdn.clevelandart.org/1992.236/1992.236_web.jpg
+image: https://photo19c.chenhua.net/photos/1850s/craft-wet-plate-02-80c1ea17.jpg
 source_image: https://openaccess-cdn.clevelandart.org/1992.236/1992.236_full.tif
 note: '一张 1857 年拍摄的埃及卢克索拉美西姆寝庙倒伏巨像照片：记录署名英国摄影家弗朗西斯·弗里思（1822–1898）与威廉·麦肯齐，湿版负片蛋白印相，克利夫兰艺术博物馆藏（编号 1992.236），经维基共享资源开放，CC0。巨像是庙门前倾颓的拉美西斯二世雕像，19
   世纪中叶是到访埃及的摄影者争相记录的题材。湿版火棉胶是 1850–1900 年代的主流工艺：从浇版、感光到曝光、显影，全程必须在版干涸前完成（约十分钟），所以叫「湿版」；摄影师要在野外搭起暗帐篷，把整条工序就地完成。玻璃干版是湿版的改进版，但影调与表面特征仍带湿版的痕迹。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 蛋白印相 sample to the 西亚·北非 sequence, dated 1857, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1122
+image_height: 893
+image_bytes: 160993
+image_original_sha256: a7fa52ab3178244503f3bccfb50514cfc7645246b44ede0c6ce88241270d2f38
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为西亚·北非图像序列补充一件蛋白印相样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

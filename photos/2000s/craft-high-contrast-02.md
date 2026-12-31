@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/War_Eagle_Bridge_in_silhouette.jpg/1920px-War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-high-contrast-02-b5c12fcb.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/War_Eagle_Bridge_in_silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2007 年 4 月 21 日由 Alejandro Forero Cuervo from Zurich 拍摄的 War Eagle 桥剪影照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现晨雾中的桥梁剪影——强逆光把人物与建筑压成纯黑轮廓，测光对亮部还是暗部，决定剪影还是细节：对亮部测光则暗部全黑（剪影），对暗部测光则亮部过曝（细节）；高反差场景的曝光决策从这里开始，没有「全要」的选项，只有「要什么」的取舍。剪影是极端的影调简化：去掉细节，只留形状；晨雾中的桥梁剪影同理——雾是天然柔光罩，黑白把层次让给轮廓；形状是剪影的全部语言。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2007-04-21 20:34, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 448922
+image_original_sha256: bf6f0d8964f5cc379761e48b2adf915572e52dcc955d9b61ec663405c3297e6f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2007-04-21 20:34，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

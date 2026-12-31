@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-spot-meter-02-d419b44e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b5/My_Weston_Master_V_%283912298288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2009 年 9 月 12 日由 George Rex from London 拍摄的 Sangamo Weston Master V 测光表照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Weston
   Master V 测光表——硒光电池供电，无需电池即可工作，是胶片时代的经典工具；硒光电池把光能直接转为电流，不依赖电池，缺点是对弱光响应有限，但「永远不会没电」是它的卖点，测光表在关键时刻掉链子是摄影者最深的恐惧。点测光允许你对画面某一小块读数：1%
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2009-09-12 12:44, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1214
+image_height: 1600
+image_bytes: 222559
+image_original_sha256: 81cc170488f9b0d511106bb4d283618779d8122056a735c4b02d06c6d14222cc
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2009-09-12 12:44，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -114,5 +126,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A photo of the Sangamo Weston Master V light meter taken by George Rex from London on 12 September 2009: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Weston Master V light meter - powered by a selenium photovoltaic cell, it can work without batteries. It is a classic tool in the film era. The selenium photovoltaic cell converts light energy directly into current and does not rely on batteries. Its disadvantage is that it has limited response to low light, but "never runs out of power" is its selling point. The light meter losing its chain at critical moments is the photographer's deepest fear. Spot metering allows you to read a small area of ​​the picture: 1% or 5% of the spot metering area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light mask and reflective metering window coexisting is the all-round form of the light meter - one meter tube allows two reading methods, an all-round tool in the film era.
+A photo of the Sangamo Weston Master V light meter taken by George Rex from London on 12 September 2009: Record source Wikimedia Commons, licensed under CC BY-SA 2.0. The picture shows the Weston Master V light meter - powered by a selenium photovoltaic cell, it can work without batteries. It is a classic tool in the film era. The selenium photovoltaic cell converts light energy directly into current and does not rely on batteries. Its disadvantage is that it has limited response to low light, but "never runs out of power" is its selling point. The light meter losing its chain at critical moments is the photographer's deepest fear. Spot metering allows you to read a small area of the picture: 1% or 5% of the spot metering area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light mask and reflective metering window coexisting is the all-round form of the light meter - one meter tube allows two reading methods, an all-round tool in the film era.
 Which part do you want to read first in spot testing: 1% spot testing on faces, 5% spot testing on scenes - the accuracy of spot testing depends on how small you make the aperture; then look at the selenium photovoltaic window - a feature of the era without battery power supply. The dial of Weston Master V is printed with the dual standards of ASA and DIN. The sensitivity conversion in the film era relied on it - the "omnipotence" of the tool is a product of the times.

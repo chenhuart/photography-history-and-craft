@@ -142,8 +142,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Robin Taylor
+  date_original: '2004-07-17 17:19:14'
+  source_year: 2004
+  license: CC BY 2.0
+  object_name: Malick Sidibe's studio
+  description: Photography studio of the Malian photographer Malick Sidibe in Bamako, the capital of Mali
 ---
 
 ## 中文

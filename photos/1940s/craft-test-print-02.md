@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1920px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1940s/craft-test-print-02-9aba0441.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1947 年 1 月 13 日福特·鲍尔斯在陶氏化学摄影实验室印相的照片：记录署名陶氏化学公司（Dow Chemical Company），经数字公共图书馆（DPLA）收入维基共享资源，公有领域。画面呈现工业实验室的印相间——鲍尔斯在放大机前操作，试条就放在手边；量产照片的年代，试印是流水线的第一道工序：先用小条试出曝光与显影时间，再上正式相纸，工业纪律把暗房的「手感」变成了可复制的流程。放大曝光从试条开始是暗房的铁律——同一张底片，不同相纸、不同药液、不同光源都要重新试；工业实验室的纪律让这种「试错成本最低化」成为标准流程：试条几便士，整版相纸贵几十倍，先试后印是算术不是仪式。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1947-Jan-13, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1274
+image_height: 1600
+image_bytes: 390720
+image_original_sha256: b7b9e5bc91d3a64f5f627e64440b41e62f681ddf6fa26b45243cac2802947666
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1947-Jan-13，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![工业实验室的印相师](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1920px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

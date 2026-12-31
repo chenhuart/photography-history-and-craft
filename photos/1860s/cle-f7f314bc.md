@@ -110,6 +110,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Shimla. Houses of European Residents, Looking East](https://photo19c.chenhua.net/photos/1860s/cle-f7f314bc-e7497079.jpg)
@@ -122,6 +125,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A documentary photograph of South Asia taken between 1863 and 1870: European residential area of ​​Shimla looking east. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.3), open under CC0.
+A documentary photograph of South Asia taken between 1863 and 1870: European residential area of Shimla looking east. Attributed to British photographer Samuel Bourne (1834–1912), now in the collection of the Cleveland Museum of Art (No. 2024.5.3), open under CC0.
 The source station description only gives the title, and the details of the picture need to be verified. Shimla's European residential areas were the core of colonial mountain society: houses were built along the slopes, roads and gardens formed public spaces, and residential photographs recorded a kind of British life transplanted to the mountains - climate, slope and materials all tested this transplant. Bourne's images of Shimla include a large proportion of residential and street photos - they do not capture events, but "settlement": how British officials built a city on the side of the Himalayas and turned a foreign land into home.
 Looking at this photo, first look for the relationship between the house and the slope: how the foundation takes advantage of the situation, and how the steps and walls organize the height difference; then look at the vegetation - the trees and flowers in European residential areas are evidence that "foreign lands" have been planted in the mountains.

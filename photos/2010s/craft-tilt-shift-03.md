@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-tilt-shift-03-00100f61.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Hartblei_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2015 年 5 月 18 日拍摄的镜头器材照片：Hartblei 80mm f/2.8 TS-PC Super-Rotator 移轴旋转镜头，记录署名 Opiumus，CC BY-SA 4.0 授权；源站题名即「Hartblei」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2015-05-18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1000
+image_height: 667
+image_bytes: 49186
+image_original_sha256: e80677e50e85ac41a7bafcec6b301288720c8e05d66eaae55c64364f1a642b90
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2015-05-18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

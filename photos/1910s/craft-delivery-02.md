@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/EGG_PACKAGING_LCCN2016865122.jpg/1920px-EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1910s/craft-delivery-02-e264ea79.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6a/EGG_PACKAGING_LCCN2016865122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1915 年的鸡蛋包装玻璃底片照片：记录署名哈里斯-尤因摄影室，藏于美国国会图书馆（编号 LCCN2016865122），公有领域。画面呈现鸡蛋包装的作业场景——易碎品的包装与寄送是交付环节最操心的事：蛋托、木箱与缓冲层保护每一枚蛋穿越运输；蛋托的凹槽把每枚蛋独立隔开，冲击被分散到整个结构——1915
   年的包装工程已经懂得「结构抗冲击」的原理。玻璃底片时代的工业摄影把这种日常流程变成档案，也是印刷品广告与商品史的一手材料：包装怎么改、运输怎么省，都在照片里可见。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1915, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1186
+image_height: 1600
+image_bytes: 253557
+image_original_sha256: 914faa756c07a44adc836c96b9c2b90d29a27334268978d8d5a5fcf9f8d5aeec
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

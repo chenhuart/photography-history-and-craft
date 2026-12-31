@@ -113,6 +113,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![View of Rome](https://photo19c.chenhua.net/photos/1860s/cle-7e4c527e-b0335221.jpg)

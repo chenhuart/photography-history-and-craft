@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg/1920px-Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-filters-01-be7f7be3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/46/Wu_Kai_Sha_Serenity_%286-sec_ND400_LE%29_-_SML.20130416.6D.00721.SQ_%288653839299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 4 月 16 日拍摄的长曝光照片：ND400 减 13 档镜下的六秒长曝，来自香港的 See-ming Lee 摄，CC BY 2.0 授权；源站编号里的「6-sec ND400」即记录了这次曝光的滤镜与时长。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2013-04-16 15:11, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1600
+image_bytes: 364105
+image_original_sha256: 27c884f408a524b0865d59bfec75630aeb354b7fddfb9285e57aedb55bb4342c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2013-04-16 15:11，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

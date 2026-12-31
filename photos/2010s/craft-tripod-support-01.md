@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tripod_with_Camera.jpg/1920px-Tripod_with_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-tripod-support-01-6620ff7e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/15/Tripod_with_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 4 月 25 日（依 EXIF 数据著录）拍摄的器材照片：相机架在三脚架上，Bert_Niehaus 摄，CC BY-SA 3.0 授权；源站题名即「三脚架与相机」。
 
@@ -105,6 +105,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 25 April
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 900
+image_bytes: 453756
+image_original_sha256: 6d7259d245168cf110ae7d84a8446a1a314caffb560dc0984ea6619e5a8368f8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为25 April 2018 (according to Exif data)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -120,7 +132,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-An equipment photo taken on April 25, 2018 (recorded according to EXIF ​​data): the camera is mounted on a tripod, photographed by Bert_Niehaus, licensed under CC BY-SA 3.0; the title of the source site is "Tripod and Camera".
+An equipment photo taken on April 25, 2018 (recorded according to EXIF data): the camera is mounted on a tripod, photographed by Bert_Niehaus, licensed under CC BY-SA 3.0; the title of the source site is "Tripod and Camera".
 The original note reads "the foundation of the support system": the camera is mounted on a tripod - the foundation for long exposure and time-lapse. The platform's damping and central axis locking determine the accuracy of the composition. A tripod is the foundation for long exposures and time-lapses: the damping of the head determines the accuracy of fine-tuning, and the central axis locking determines stability; photographers carrying cameras and tripods carry a complete support system - if the support is unstable, no matter how long the exposure is, it will be in vain. The tripod and head together form a complete support system: if any link is loose, the screen will take care of it for you.
 When looking at this photo, first check the locking: gimbal damping, central axis locking, leg angle - the support is unstable, long exposure will result in blurred exposure, and every lock of the tripod is the insurance of the picture.
 The combination of camera and tripod is directly recorded - the foundation properties of the support system are clearly visible in this equipment photo, and the details of the locking structure are visible.

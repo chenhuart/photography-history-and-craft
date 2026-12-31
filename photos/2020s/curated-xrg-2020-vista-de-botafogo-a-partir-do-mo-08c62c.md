@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Núcleo de digitalização / IMS
+  date_original: '2022-11-09 14:16:33'
+  source_year: 2022
+  license: Public domain
+  object_name: Vista de Botafogo a partir do Morro da Urca (007 IMG 2020)
+  description: Obra que integra o acervo do Instituto Moreira Salles . Coleção Instituto Moreira Salles.
 ---
 
 ## 中文

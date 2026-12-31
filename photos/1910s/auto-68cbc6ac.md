@@ -109,6 +109,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1910，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Guantanamo Bay - Boxing match, U.S. Na](https://photo20c.chenhua.net/photos/1910s/auto-68cbc6ac-9ec86979.jpg)
@@ -117,4 +120,4 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A circa 1910 postcard of a boxing match at the U.S. Naval Base at Guantánamo Bay, mechanically printed postcard, split-back style. Author: H.H. Stratton, Source: Wikimedia Commons, Public Domain. Guantánamo Bay is a naval base in southeastern Cuba. The United States has leased land and established a naval station here since 1903. This postcard depicts the sports activities at the base and is a common theme for records of naval life at the time. Split-back postcards were the standard format of the early 20th century: an image on the front and two columns on the back, with an address on the left and a message on the right. They were cheap and popular. Most of these postcards are photolithographic or photocopying processes. The tone of the picture is hard but the details are still there. When looking at this postcard, first look at the image on the front: the layout of the boxing ring and the surrounding area of ​​the audience, which were the daily form of sports entertainment in the early twentieth century and a record of the internal life of the naval base; then look at the column lines on the back - that is the identity of this card.
+A circa 1910 postcard of a boxing match at the U.S. Naval Base at Guantánamo Bay, mechanically printed postcard, split-back style. Author: H.H. Stratton, Source: Wikimedia Commons, Public Domain. Guantánamo Bay is a naval base in southeastern Cuba. The United States has leased land and established a naval station here since 1903. This postcard depicts the sports activities at the base and is a common theme for records of naval life at the time. Split-back postcards were the standard format of the early 20th century: an image on the front and two columns on the back, with an address on the left and a message on the right. They were cheap and popular. Most of these postcards are photolithographic or photocopying processes. The tone of the picture is hard but the details are still there. When looking at this postcard, first look at the image on the front: the layout of the boxing ring and the surrounding area of the audience, which were the daily form of sports entertainment in the early twentieth century and a record of the internal life of the naval base; then look at the column lines on the back - that is the identity of this card.

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sekonic_Speedmaster_L-858D.jpg/1920px-Sekonic_Speedmaster_L-858D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-light-meter-02-f005479b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/52/Sekonic_Speedmaster_L-858D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 8 月 23 日中午拍摄的照片：世光（Sekonic）Speedmaster L-858D 旗舰测光表，记录署名 DYVER，CC BY-SA 4.0 授权；源站题名即「Sekonic Speedmaster
   L-858D」。
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-08-23 12:35:02, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 161209
+image_original_sha256: 9101044c95c28d31e96fb38f18964737cf5c15fbd06ee29cda16ee8f46810237
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-08-23 12:35:02，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -121,6 +133,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo taken at noon on August 23, 2024: Sekonic Speedmaster L-858D flagship light meter, recorded signed DYVER, licensed under CC BY-SA 4.0; the title of the source site is "Sekonic Speedmaster L-858D".
-The reading of the original note is "the reading center of studio lighting": the incident and reflection dual modes, spot measurement and flash ratio are all covered by one table. The light meter is an external eye for exposure: the incident type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot measurement allows you to read a small area of ​​the screen - in dark scenes and backlights, a light meter is more stable than body metering.
+The reading of the original note is "the reading center of studio lighting": the incident and reflection dual modes, spot measurement and flash ratio are all covered by one table. The light meter is an external eye for exposure: the incident type reads the light directed towards the subject, and the reflective type reads the light reflected by the subject; spot measurement allows you to read a small area of the screen - in dark scenes and backlights, a light meter is more stable than body metering.
 When looking at this watch, we first divide it into incident reflection: the incident cover reads the light that shines on the subject, and the reflective window reads the light that bounces back from the subject—incident is used for dark scenes, and spot measurement is used for backlighting. One watch and two modes are its value; the flagship positioning of the Speedmaster series is to integrate the ratio of incident, reflection, spot measurement, and flash into one watch—the reading center of the studio lighting is supported by this all-round form.
 The front of the watch body faces the lens, and the white incident cover and watch body scales are clearly visible - the all-round form of the Speedmaster series flagship can be read from this watch body.

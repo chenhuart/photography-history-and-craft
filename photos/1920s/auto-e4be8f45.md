@@ -123,6 +123,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Children on stairway portrait, Toledo, Ohio (approximately 1920) - DPLA - 046d2889890dcec74d5e811ba59ee305](https://photo20c.chenhua.net/photos/1920s/auto-e4be8f45-cd8efd91.jpg)

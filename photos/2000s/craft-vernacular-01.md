@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-vernacular-01-b94c76c0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e4/WorldsLargestRedwoodTreeServiceStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2007 年 11 月 19 日由 Binksternet（英文维基百科）拍摄的加州 Ukiah「世界最大红杉树」旁路边服务站照片：记录来源维基共享资源，公有领域。画面呈现路边服务站与红杉树——加州 Ukiah 附近的路边服务站（service
   station）旁，「世界最大红杉树」的招牌与加油站、便利店同框：民用影像不为艺术，而为记录——路边 Americana 的典型样本；巨树与加油站的并置是美国路边文化的核心意象：自然地标被商业包裹，旅行者在两者之间停车。这类照片没有作者署名、没有参展意图，却是时代日常最诚实的证据。民间摄影（vernacular
@@ -107,6 +107,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 19 November 2007 
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1024
+image_height: 768
+image_bytes: 177804
+image_original_sha256: 80f61d493e93c0671f6485a1dc07afc17631e659c69dd7171c6d6b4b443ac1b7
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为19 November 2007 (original upload date)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-paper-choice-01-488fd8f1.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d7/Fotopapier-orwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2006 年 3 月 23 日由 Marcela（推定）拍摄的 ORWO 相纸包装照片：记录来自英文维基百科，来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 ORWO 相纸的包装——东德老厂的相纸产品线：ORWO
   是德意志民主共和国（东德）的官方胶片与相纸品牌，照片与电影胶片在冷战时期是东德出口工业的一部分；包装上的品牌、面名与克重，是暗房里「选纸」的第一手资料，纸的身份从包装就开始。相纸的选择从包装上的品牌、面名与克重开始。相纸是输出的最后一环：光面、亚光、绒面、纤维基，各自不同的反差与质感；ORWO
@@ -104,6 +104,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 23 March 20
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1180
+image_bytes: 326849
+image_original_sha256: 28d6ccca13bf3e1a201b4adf6b87dfb1702f625a9ea891007160d5b8712f6ca0
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为23 March 2006 (original upload date)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

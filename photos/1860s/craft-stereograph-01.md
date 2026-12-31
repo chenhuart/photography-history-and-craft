@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1860s/craft-stereograph-01-8e282bc6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一组 1860 年代的立体照片视图卡照片：共九张，题材为马车、驿车与货运马车，藏于大都会艺术博物馆（编号 DP75416），记录署名作者不详，来源维基共享资源，CC0。立体照片是从左右两个略不同的角度拍摄的一对照片，贴在同一张卡纸上，经立体镜观看时两幅影像在大脑里融合成有深度的单幅影像——这是
   1850–1900 年最流行的家庭娱乐，相当于那个年代的「3D 电影」；一对照片必须基线一致、曝光一致，融合才不晕眩，制作是有技术门槛的手艺。马车题材正是当时交通场景的日常切片：驿车、运货马车与私人马车各司其职，立体效果让街道的纵深与车厢结构格外突出，看车如看景。
@@ -103,6 +103,18 @@ purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated 1860s date 
   related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 809
+image_bytes: 331641
+image_original_sha256: 3b3638b3eb6add6797e2242c0d56bc80d1f8cee4324a04c9f231a37bb9de65da
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件立体照片样本，年代著录为1860s date QS:P571,+1860-00-00T00:00:00Z/8 –80s，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![1860 年代立体照片组卡](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/-Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg/1920px--Group_of_9_Stereograph_Views_of_Carriages%2C_Stagecoaches%2C_and_Wagons-_MET_DP75416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

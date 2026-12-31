@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: HARNIK NATI
+  date_original: '1985-01-15 13:46:09'
+  source_year: 1985
+  license: CC BY-SA 3.0
+  object_name: Flickr - Government Press Office (GPO) - ETHIOPIAN OLIM CHILDREN
+  description: ETHIOPIAN OLIM CHILDREN WALKING TO RECEPTION FOR EDUCATION MINISTER NAVON AT THE SHILO SCHOOL IN GIVAT OLGA.
 ---
 
 ## 中文

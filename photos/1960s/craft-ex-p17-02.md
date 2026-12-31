@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Agfa%2C_logo_on_photographic_paper_used_for_postcards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1960s/craft-ex-p17-02-74d1de47.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Agfa%2C_logo_on_photographic_paper_used_for_postcards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张约 1965 年的明信片相纸照片：相纸背面印有 Agfa（阿克发）厂标，记录署名作者不详，来源维基共享资源，公有领域。画面呈现相纸的背面与标识——相纸的品牌与面名印在纸背，是制造商的出厂登记：品牌、面名（光面、绒面、亚光）与批次决定了印相的反差、色相与质感；选纸从认纸开始，暗房里每一盒相纸都有自己的脾气。试条练习是暗房的日常：用相纸小条测试曝光与显影时间，正式放大前先在试条上验证；明信片相纸上的厂标提醒你，相纸也是工业品，不同批次的反差可能不同——老相纸的乳剂会老化，新相纸的配方会调整。
 
@@ -100,6 +100,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated circa 1965 
   comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1600
+image_bytes: 132068
+image_original_sha256: 952ccd14ccb89803a3b3819feac656a38d152b434b5026ab310e76faed0ef183
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为circa 1965 date QS:P,+1965-00-00T00:00:00Z/9,P1480,Q5727902，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

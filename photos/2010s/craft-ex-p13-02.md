@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p13-02-31c9434b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Scales_of_a_moth_-_Macro_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 12 月 8 日拍摄的蛾翅鳞片微距照片，Maximilian Schönherr 摄，CC BY-SA 3.0 授权；源站题名即「蛾的鳞片——微距摄影」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-12-08, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1078
+image_height: 675
+image_bytes: 124657
+image_original_sha256: e2caa5d3c8449bdbf90e0c3fed80ab1bd33c721618acf92530e12b425986f5b0
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-12-08，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

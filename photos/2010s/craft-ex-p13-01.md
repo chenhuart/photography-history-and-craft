@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wasp_eye.jpg/1920px-Wasp_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p13-01-351a7f8d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Wasp_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2015 年 5 月 15 日拍摄的黄蜂复眼微距照片，Nunzio Santisi 摄，CC BY-SA 4.0 授权。
 
@@ -108,6 +108,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-05-15 11:43:53, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1063
+image_height: 1600
+image_bytes: 230917
+image_original_sha256: 1a0848e244b287665e835ff2584ad193299fa689441b232370fd8119167fb2f1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-05-15 11:43:53，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

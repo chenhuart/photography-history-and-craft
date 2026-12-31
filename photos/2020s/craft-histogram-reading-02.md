@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg/1920px-Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-histogram-reading-02-98b42948.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/02/Detailed_view_of_a_camera_flash_trigger_held_in_hand_with_settings_displayed_on_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 5 月 5 日下午拍摄的照片：手持引闪器的设置屏幕，Shixart1985 摄，CC BY 2.0 授权；源站题名即「手持相机闪光引闪器的细部，屏幕上显示设置」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-05-05 16:51:18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1068
+image_bytes: 181222
+image_original_sha256: 39f60d858a83297bdbc0bc2f541de55c0f5085f472ed8dbfb9ab0d254eaaaa05
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-05-05 16:51:18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

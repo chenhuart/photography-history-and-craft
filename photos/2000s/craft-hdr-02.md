@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Empire_State_Building_pano.jpg/1920px-Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-hdr-02-8036a6ff.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/45/Empire_State_Building_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: "一张 2008 年 5 月 26 日由 Daniel Schwen 拍摄的帝国大厦全景 HDR 拼接照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现帝国大厦的全景影像——多帧合成加全景接片：包围曝光序列压住高光与阴影，全景接片扩展视野，天空与地面同时压住是城市题材与日出日落的常用做法；单帧装不下的光比与视野，用「多帧」同时解决。高动态范围合成：单帧拍不全的光比，用包围曝光序列合成；但要小心光晕与噪点放大——天空与地面交界处的亮边是合成的破绽，HDR\
   \ 的痕迹往往在边缘最先暴露。\n\n HDR 先查光晕：好的 HDR 让光比消失得无痕，破绽就在边缘的亮圈；再看全景的接缝——拼接处的错位是另一种破绽；最后看整体——城市题材的 HDR 容易「假亮」，自然的影调才是合成成功。帝国大厦是纽约天际线的锚点，全景\
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-05-26, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 687
+image_height: 1600
+image_bytes: 286788
+image_original_sha256: 7397d676db3307c724d2bef6d5247423e6640487743a923f516d343332ec588a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-05-26，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

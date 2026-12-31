@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/craft-ex-p24-02-e44664d9.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1996 年 9 月哥伦布市弗兰克林顿社区委员会档案笔记本（第 12 页）的照片：记录署名 Adam, Kristi L 与弗兰克林顿社区委员会（Franklinton Area Commission），经数字公共图书馆（DPLA）收入维基共享资源，公有领域。画面呈现手写的时间表与名单——笔记本里是社区活动的计划：谁负责、何时开会、要办什么事；纸质计划的时代样本就是这种手写档案：它不完美，涂改与补页都在，但「当时怎么定的」全在里面，档案的诚实恰恰在于不修饰。手写档案的价值在于真实：没有排版的修饰，没有数字的可检索，每一页都是决策现场的切片——社区治理的记忆就存在这种笔记本里，多年后翻回去，连涂改都是历史。
 
@@ -102,6 +102,18 @@ purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated September 1
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1236
+image_height: 1600
+image_bytes: 323985
+image_original_sha256: 09e4c27339accb4dde3f1118505f75491be74e1435d4c8eb3ccd8e4978cf0f92
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为September 1996 date QS:P571,+1996-09-00T00:00:00Z/10，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![社区档案笔记本](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg/1920px-Franklinton_Area_Commission_Profile_Notebook_-_DPLA_-_edf7210d01a840ed3aacd4c32611f98f_%28page_12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

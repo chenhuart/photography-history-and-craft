@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Camera_technician.jpg/1920px-Camera_technician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-maintenance-01-96e8d093.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/Camera_technician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 4 月 3 日下午拍摄于加纳阿克拉的照片：工作台上的相机技师，Amuzujoe 摄，CC BY-SA 4.0 授权；源站题名即「相机技师」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-04-03 17:13:01, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 273646
+image_original_sha256: 293e68d53b491d2917fd69a381ab5c8f14417cc2df2bb86c903d2674a9725501
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-04-03 17:13:01，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

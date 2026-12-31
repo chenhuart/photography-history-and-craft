@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
@@ -137,7 +140,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
+![Maison de la Jeune fille à Merw (Turkêstan) / H\[enri\] Duval; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-6c5ad3f5-c17c4164.jpg)
 A black-and-white documentary photo from around 1900 to 1920 of a "Maison de la Jeune fille" (Maison de la Jeune fille) in Merv, Russian Turkestan (now Turkmenistan), signed Henri Duval (photograph) and Albert Cintract (1872–1954, photoprint), for the Société de Geografique (French Geographical Society) géographie), in the collection of the Bibliothèque nationale de France, in the public domain. Source site description indicates subject: Merv (archaeological site) in Russian Turkestan, collection PhoVerre2.
 Merv is one of the oldest oasis cities in Central Asia and the core of the ancient Margiana archaeological zone on the lower reaches of the Murgab River; at the turn of the century, the Russian army had conquered Turkmenistan, and the archeology and documentation of Russian Turkestan was promoted by societies and expeditions. This batch of images from the French Geographical Society is a dual product of academic publishing and geographical recording. Photo is in the public domain via Wikimedia Commons.
 When looking at this photo, first look for the shape of the building: the residential buildings and public buildings in the Central Asian oasis cities are the product of the intersection of desert civilization and nomadic tradition - the title of "Girl's House" itself is an exotic naming.

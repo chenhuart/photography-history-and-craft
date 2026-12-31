@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sekonic_L-308S_Flashmate_digital_light_meter.jpg/1920px-Sekonic_L-308S_Flashmate_digital_light_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-metering-modes-01-a44e9f49.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/1e/Sekonic_L-308S_Flashmate_digital_light_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 2 月 18 日拍摄的测光表照片：世光（Sekonic）L-308S 数字测光表，来自德国莫费尔德-瓦尔多夫的 Wolfgang Lonien 摄，CC BY-SA 2.0 授权；源站题名即「世光 L-308S
   数字测光表」。
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-02-18 09:48, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 324144
+image_original_sha256: 9b1cfebdc7c3d0cfe544959afdf652715d3fba9a09670ecc7605ac4d092459dd
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-02-18 09:48，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为大洋洲图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Aboriginal man, Bilin Bilin, sitting o](https://photo20c.chenhua.net/photos/1900s/auto-2fd0ef8a-850a6d32.jpg)
@@ -133,5 +136,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo from around 1900 of an Aboriginal man named Bilin Bilin sitting outside his tent at the Deebing Creek Aboriginal Mission. Record of the undocumented photographer, held in the John Oxley Library, State Library of Queensland, open via Wikimedia Commons, public domain.
-The source station records explain the background of the organization: Dibbin Creek Mission is a Christian missionary institution for Aboriginal people near Brisbane. It is part of the "protection-assimilation" policy across Australia from the late 19th century to the early 20th century - Aboriginal people were removed from their traditional lands and lived, worked and received religious education in the missionary church. This photo therefore exists in a dual context: on the one hand it is an individual (Bilin Bilin) ​​recorded, on the other hand it is the product of institutional viewing and governance. When reading such images today, one needs to see the dignity of the characters and the oppression of the system at the same time.
+The source station records explain the background of the organization: Dibbin Creek Mission is a Christian missionary institution for Aboriginal people near Brisbane. It is part of the "protection-assimilation" policy across Australia from the late 19th century to the early 20th century - Aboriginal people were removed from their traditional lands and lived, worked and received religious education in the missionary church. This photo therefore exists in a dual context: on the one hand it is an individual (Bilin Bilin) recorded, on the other hand it is the product of institutional viewing and governance. When reading such images today, one needs to see the dignity of the characters and the oppression of the system at the same time.
 When looking at this photo, first read the posture and clothing of the characters - how the traditional body and missionary clothing are juxtaposed; then think about the background of the tent: the daily space of a missionary church, which is also the site where policies are implemented.

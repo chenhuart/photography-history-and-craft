@@ -124,6 +124,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Diapositief glaspositief toverlantaarn](https://photo19c.chenhua.net/photos/1890s/auto-cc3f282a-a338b7bc.jpg)
@@ -136,6 +139,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A glass dry slide slide print from about 1890 to 1930: "De gelaarsde kat" series No. 3. The source record states that the size is 8.5 cm high and 10 cm wide. The original type is a slide slide (diapositief). It is a digital asset collected by the MAS Museum in the Netherlands. The author is unknown. It is open to the public through Wikimedia Commons, CC0.
+A glass dry slide print from about 1890 to 1930: "De gelaarsde kat" series No. 3. The source record states that the size is 8.5 cm high and 10 cm wide. The original type is a slide (diapositief). It is a digital asset collected by the MAS Museum in the Netherlands. The author is unknown. It is open to the public through Wikimedia Commons, CC0.
 "De gelaarsde kat" is the title of "Puss in Boots" - a widely circulated fairy tale. Slide films were the core carrier of family and community entertainment before the popularization of electric lighting: photographers or slide makers photographed the subject matter on a glass dry plate, paired it with a frame, and used a Magic Lantern (slide projector) to project it on a white wall, and the story was told by the light. The fact that fairy tales are made into a complete slide series (labeled No. 3 of the fourth edition) shows that this type of images is an assembly line product, oriented to the market and family entertainment market - before the advent of movies, slides were "moving pictures."
 When looking at this feature film, first pay attention to the texture of the glass and the traces of the frame on the edge: the small piece of glass that can be pinched with your fingers contains an entire fairy tale - before the screen era, the "picture" of the story was this material.

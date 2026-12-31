@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg/1920px-Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-output-sharpening-01-185b84e5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4d/Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 4 月 4 日中午拍摄的微距照片：白鸽羽毛羽轴的细部——羽枝平行排列、断口清晰，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名完整著录了放大倍率 3 倍与高分辨率输出。
 
@@ -108,6 +108,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-04-04 12:51:13, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 614283
+image_original_sha256: dc8fa6d95c6cc715a487a4288e2efa9efc651226ed4a0be65d5bc9e046f97bff
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-04-04 12:51:13，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![白羽羽轴微距](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg/1920px-Detail_of_white_dove_feather_-_rhachis_with_gap_between_barbs_-_DSG2101-1_-_2021-04-04_%28magnification_ratio_3x_-_HiRes%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

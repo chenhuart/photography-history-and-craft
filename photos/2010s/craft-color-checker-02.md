@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg/1920px-X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-color-checker-02-8e3f3cd2.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/19/X-Rite_ColorChecker_Passport_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 2 月 21 日由 Wolfgang Lonien from Moerfelden-Walldorf 拍摄的 X-Rite ColorChecker Passport 细部照片：记录来源维基共享资源，授权 CC
   BY-SA 2.0。画面呈现 ColorChecker Passport 的细部：色块排列与灰阶过渡——肉眼判色之前先让色卡说话；ColorChecker 色卡是色彩还原的物理基准：二十四块标准色块覆盖常见肤色与材质，拍一张、在软件里取样，白平衡与色彩曲线就有了锚点。没有基准的「准确」只是感觉，有了基准的偏差才能被量化修正；Passport
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-02-21 18:54, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1203
+image_bytes: 269950
+image_original_sha256: f9af90eaf06be69b97bcf8c06775632126e8fd7a0aba57eae53919cb5c936658
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-02-21 18:54，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

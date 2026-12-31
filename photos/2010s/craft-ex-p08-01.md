@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_%28239013123%29.jpeg/1920px-Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_%28239013123%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p08-01-58a4816b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Pedestrian_Crossing_New_York_Black_And_White_Street_Photography_%28239013123%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 11 月 25 日由 Giuseppe Milo 拍摄的纽约斑马线黑白街拍照片：记录来源维基共享资源，授权 CC BY 3.0。画面呈现纽约斑马线上的黑白街拍：构图先定、等人入位——决定性瞬间的老配方；黑白处理让画面回到形状与影调：伞、影子与行人的擦肩，关系在错身的半秒里发生，纽约的斑马线是街头摄影的「剧场」，每个人都是临时演员。街头时机练习：斑马线上的伞、影子与行人擦肩——关系在错身的半秒；街头摄影的核心是预判：在关系发生之前站好位，等它走进框里——好的街拍是「守株待兔」，兔子是关系。
 
@@ -102,6 +102,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 25 November 2017,
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 681
+image_bytes: 229021
+image_original_sha256: 245c2af32255550560e8f696e610c5b41654e9da535bf91535f005ce0f754c93
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为25 November 2017, 18:28:46 (UTC)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

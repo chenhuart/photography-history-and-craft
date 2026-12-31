@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Selby_Campground%2C_Selby_Rocks_from_Caliente_Range.jpg/1920px-Selby_Campground%2C_Selby_Rocks_from_Caliente_Range.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-ex-p10-01-c3e79880.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5c/Selby_Campground%2C_Selby_Rocks_from_Caliente_Range.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 10 月 21 日由 ManoSeca 拍摄的喀仑丁山脉（Caliente Range）岩群照片：记录题为「从喀仑丁山脉望向塞尔比营地」，来源维基共享资源，公有领域。画面呈现近处岩群与远处山脊——从塞尔比营地（Selby
   Campground）望向喀仑丁山脉：近处岩群是入口，远处山脊是目的地，前景替画面开门；低机位、近前景、远海天，三层纵深在一块石头里排好，前景是风光片里最容易被忽略的「开场白」。风光前景练习：近处岩群是入口，远处山脊是目的；前景决定画面的纵深，没有前景的风光只有一半——画面从近到远的距离感，全靠前景与远景的对比撑出来。
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-10-21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 597832
+image_original_sha256: c48b95541766cdd085b3c0edae671f3c9b4f9ef4871d09540428616da94706e7
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-10-21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

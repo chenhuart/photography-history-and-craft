@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Comparative dimensions of the Earth an](https://photo19c.chenhua.net/photos/1890s/auto-6c4aadaa-4a766520.jpg)

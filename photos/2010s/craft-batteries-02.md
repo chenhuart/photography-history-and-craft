@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/a/a7/Nikon_D700_with_AF-S_Nikkor_85mm_F1.4G_lens%2C_Lens_hood_and_Battery_grip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-batteries-02-82376962.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a7/Nikon_D700_with_AF-S_Nikkor_85mm_F1.4G_lens%2C_Lens_hood_and_Battery_grip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 9 月 19 日由 CHIN.DENG 拍摄的尼康 D700 装电池手柄照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现装电池手柄的尼康 D700：竖拍快门与双倍电量，手柄是长曝光与人像竖构图的续航方案；D700
   是全画幅经典机身，装上 MB-D80 手柄后竖拍握持与电量都翻倍，竖构图不再是「横过来将就看」。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——手柄的存在就是让「专业习惯」在竖拍时不打折。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-09-19 11:21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 900
+image_height: 675
+image_bytes: 79897
+image_original_sha256: 7d80a6e2be3d0f0cd5c5d50074328bde584d01e0cf9b423910b520b95b4c058c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-09-19 11:21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

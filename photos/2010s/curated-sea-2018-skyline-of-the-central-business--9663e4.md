@@ -146,8 +146,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Basile Morin
+  date_original: '2018-06-06 18:19:38'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Skyline of the Central Business District of Singapore with Esplanade Bridge in the evening
+  description: Skyline of the Central Business District of Singapore with the Esplanade Bridge and The Fullerton Hotel, in
+    the evening.
 ---
 
 ## 中文

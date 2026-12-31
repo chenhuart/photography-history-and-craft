@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/75/Melvyn_Douglas_vintage_1940s_studio_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1960s/craft-ex-p19-01-ee84db4d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/75/Melvyn_Douglas_vintage_1940s_studio_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1940 年代演员梅尔文·道格拉斯的影棚肖像照片：记录署名哥伦比亚影片公司（Columbia Pictures Corp.），藏于维基共享资源（记录年份标注约 1963），来源维基共享资源，公有领域。画面呈现影棚布光下的道格拉斯：银盐印相的暖褐基调——那个年代的调色就是药液配方：金调、铬调让照片偏棕，影调既显年代感又利于档案保存；好莱坞的明星照有完整的工业流程：影棚布光、选底、调色、发行，肖像就是明星的「官方脸」。调色对照练习：1940
   年代影棚肖像的棕调与中性灰对照，说明调色是情绪选择——同一张底片，棕调显年代、灰调显当代，对照让你看清调色的作用。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated c.1940s, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1200
+image_height: 1600
+image_bytes: 184976
+image_original_sha256: beb0c2608cd6f50a38e5ef18638cdcf5ac3e077067d4c35181f23d0540677622
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为c.1940s，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

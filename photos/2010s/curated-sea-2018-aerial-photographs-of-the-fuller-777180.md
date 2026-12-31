@@ -144,8 +144,13 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Basile Morin
+  date_original: '2018-06-10 19:30:43'
+  source_year: 2018
+  license: CC BY-SA 4.0
+  object_name: Aerial photographs of The Fullerton Hotel of Singapore at night
+  description: Photographs of The Fullerton Hotel of Singapore at night with colorful lights reflecting in the water (view
+    from the Marina Bay Sands observation deck)
 ---
 
 ## 中文

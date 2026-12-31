@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p11-02-63bd140b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/Vertical_lines_%2813921845034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 3 月 1 日拍摄于纽约的几何题材照片，作者为来自纽约的 Bosc d’Anjou，CC BY 2.0 授权；源站著录的题名就叫《垂直线》——这张照片本身就是命题作文。
 
@@ -111,6 +111,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-03-01 16:00, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 876
+image_bytes: 268466
+image_original_sha256: 9ac096f1601d0fc0936b70ea825f2864e00a14a6b09063bc40a748504c026d97
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-03-01 16:00，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

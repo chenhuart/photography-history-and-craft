@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/2/20/IR_HDR_%283053247687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-bracketing-01-446bae9b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/20/IR_HDR_%283053247687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 11 月 23 日由 David from Colorado Springs 拍摄的红外 HDR 山景照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现暗部天空与亮部山体同时保留细节的山景——多帧包围曝光合成的红外高动态范围影像：暗天空配亮植被，是红外
   HDR 的招牌影调；包围曝光加 HDR 合成的典型结果——单帧拍不全的光比，用包围曝光序列合成，天空与地面同时压住，一张里同时有暗部的云与亮部的雪。包围曝光：同一场景连拍数张不同曝光，后期合成高动态范围；红外摄影把可见光外的波段记录下来，天空与植被的呈现与肉眼完全不同——暗天空配亮植被，是红外摄影的标志性反差；看惯自然色的眼睛，第一次看红外都要惊一下。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-11-23 11:31, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1066
+image_bytes: 432268
+image_original_sha256: 33659e2820c78d04c1e1619f1c54e6306a95e544ea44786cfa1bc39a7b9c4bb3
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-11-23 11:31，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

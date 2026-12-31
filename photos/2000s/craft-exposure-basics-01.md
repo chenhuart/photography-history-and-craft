@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Eos-1D_Mark_III_Top_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-exposure-basics-01-578d4d88.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e1/Eos-1D_Mark_III_Top_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2007 年 6 月 3 日由 Nikonmadness 拍摄的佳能 EOS-1D Mark III 顶视图照片：记录来源维基共享资源，公有领域。画面呈现专业机身顶视图：快门、光圈与曝光补偿转盘布局一目了然，曝光三要素的分工在机身上就能读出来；专业机身的顶盖是「操作地图」：快门速度盘、光圈盘、曝光补偿与模式选择各就各位，摄影师不必看菜单就能调整曝光，战场上的手速就是布局的速度。曝光三角：快门、光圈、感光度三者联动，动一个角另外两个替你付账；机身顶盖的转盘布局就是这三要素的物理映射——熟悉布局，等于把曝光逻辑长在手上。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-06-03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1531
+image_height: 898
+image_bytes: 261102
+image_original_sha256: d0ac934aa52d38aa19024c988a459937df0aa64b2934164c251a749a9771e029
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2007-06-03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

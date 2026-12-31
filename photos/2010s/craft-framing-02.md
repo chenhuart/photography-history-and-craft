@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG/1920px-Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-framing-02-5a5a22a8.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5e/Amber_frame_with_florentine_mosaic_Taste_%28modern_reconstruction%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 6 月 20 日拍摄的画框照片：大尺寸的琥珀嵌花画框，Shakko 摄，CC BY-SA 4.0 授权；源站题名著录为佛罗伦萨马赛克「Taste」的现代复原件。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2012-06-20 12:13:29, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1043
+image_height: 1600
+image_bytes: 342366
+image_original_sha256: accce94353d22d9709383478aed6d918e81b3828046e8ec9880bdc560d5f53d1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2012-06-20 12:13:29，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

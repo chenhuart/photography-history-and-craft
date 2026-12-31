@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg/1920px-Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1890s/craft-wide-angle-01-da137cd1.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8c/Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张约 1890 至 1910 年间拍摄的塔斯马尼亚霍巴特港湾全景照片：记录题为「霍巴特港：港内船只与背后群山」，藏于荷兰的提尔曼斯基金（编号 RP-F-F01103-B），记录署名 John Watt Beattie，CC0。画面呈现港湾、船只与城镇的广角视野——广角镜头把大场景一并收入，港口的纵深、桅杆的密度与山形轮廓同时成立；19
   世纪末的霍巴特是澳洲最繁忙的港口之一，这类风景照既是城市名片也是殖民时代的地理档案，「一图看全城」的视觉传统从这类照片开始。摄影师 John Watt Beattie 是塔斯马尼亚的开创性摄影家，以大量记录塔州风物与人物著称，他的相册是塔州移民史的图像库。
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 大洋洲 sequence, dated circa 1890-1910, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 1190
+image_bytes: 335260
+image_original_sha256: 46014d94c762d9f0bd62e07ab3c946ed13f5166d21587e4ef0b00e24d3c16001
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件摄影样本，年代著录为circa 1890-1910，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![霍巴特港广角视图](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg/1920px-Gezicht_op_Hobart_met_schepen_in_de_haven_en_achterliggende_bergen_Hobart_from_the_Bay_%28titel_op_object%29%2C_RP-F-F01103-B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

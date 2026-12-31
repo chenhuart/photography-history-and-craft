@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg/1920px-Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1860s/craft-proofing-01-89252bc0.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/db/Sheet_no._101_%28proof_sheet_of_trade_cards_for_whiskey%29_LCCN2003654189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1864 年威士忌贸易卡片校样版的照片：题为「第 101 号版张」，是一整版商业贸易卡片的校样，源自美国国会图书馆藏（编号 LCCN2003654189），公有领域。贸易卡片是随商品附送或贴在店头的宣传小卡，19 世纪是酒商常用的广告载体；校样版则是正式印刷前打出的验证版——查颜色、查对版、查版式，确认无误才上机量产。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家自留的样张检查版本质量；试印的逻辑相同——正式印之前，先让颜色落在纸上看一眼。这张纸的价值在「-before」：一张校样把缺陷挡在版上，万张量产之后损失就要乘以万倍。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1864, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 1024
+image_bytes: 622676
+image_original_sha256: d481955415bfc2b0e60e441f43afea2ee47f6a013be84e953ccd0b7e169d4d1a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1864，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

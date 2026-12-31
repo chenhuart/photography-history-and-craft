@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gossen_Sixtar-7592.jpg/1920px-Gossen_Sixtar-7592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ettr-02-41ff31ba.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d3/Gossen_Sixtar-7592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）Sixtar 测光表，Raimond Spekking 摄，CC BY-SA 4.0 授权；源站编号含「Sixtar-7592」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2020-01-23, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1600
+image_bytes: 460208
+image_original_sha256: 76a784e04de819732d07507b5ccfc5a6bf601af0528a133e8b3ea50f8c4446ed
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2020-01-23，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

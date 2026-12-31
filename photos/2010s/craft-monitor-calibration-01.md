@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ColorHug2_-_03.jpg/1920px-ColorHug2_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-monitor-calibration-01-d79a16a5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/9d/ColorHug2_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 5 月 27 日拍摄的校色仪照片：ColorHug2 开源校色仪实拍，MathieuMD 摄，CC BY-SA 4.0 授权；源站题名即「ColorHug2」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-27 14:51, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1068
+image_bytes: 243911
+image_original_sha256: caaf1e3679ad4dc07e50137c70618069dd61efe4b15fe374c1b69774c18e4b60
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-05-27 14:51，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

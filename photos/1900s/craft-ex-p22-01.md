@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1900s/craft-ex-p22-01-03de961d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张约 1905 年的赠阅组合设计稿照片：为波士顿阿灵顿街教堂（Arlington Street Church）设计的「真福品」彩窗图稿，收录于设计组合册中，出自蒂芙尼工作室（Louis Comfort Tiffany / Frederick
   Wilson），藏于大都会艺术博物馆（编号 17l），CC0。画面呈现彩窗的设计图样——蒂芙尼工作室在世纪末为教堂设计大量彩窗，「赠阅组合册」是工作室把作品编册送客户与同行的做法：作品集的祖形，今天的设计提案册正是它的后代；一册在手，工作室的风格与产能一目了然。把作品编成册子送人，既是宣传也是存档：每一格图稿都是教堂窗的最终蓝本，从纸面玻璃的拼排到实际安装，中间隔着无数次修改。
@@ -106,6 +106,18 @@ purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated circa 1905 
   comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 800
+image_height: 634
+image_bytes: 94925
+image_original_sha256: 51d7ae1e92426c23df42b07cc79e42003b7f861d906b888844a5203a5648d06b
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为circa 1905 date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![赠阅组合里的设计稿](https://upload.wikimedia.org/wikipedia/commons/b/b1/Design_for_beatitude_window_in_presentation_portfolio_for_Arlington_Street_Church%2C_Boston%2C_Massachusetts_MET_17l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

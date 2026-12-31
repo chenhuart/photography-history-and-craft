@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg/1920px-Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1830s/craft-editioning-02-1feeecbc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1831 年的铜版画照片：宾夕法尼亚美术学院建筑，由美国雕刻师西法斯·格里尔·蔡尔德斯（1793–1871）刻制，源自美国国会图书馆藏（编号 LCCN2015650311），公有领域。铜版画是用刻刀在铜版上刻出图像再施墨印刷的工艺；版画时代靠刻版限量与签名控制印数——版随印刷磨损，印次越晚线条越淡，「越早越好」是内生的市场规则，藏家追早印本正如后世追初版书。今天的限量编号（如
   12/50 的铅笔编号版）是它的直接后代：都以稀缺性与可溯性保障图像价值。蔡尔德斯是 19 世纪前期美国重要的雕刻师，他的建筑铜版既是记录也是机构的宣传品：学院把建筑刻成版画，等于把「我们有像样的校舍」印给全国看。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1831, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 1226
+image_bytes: 366990
+image_original_sha256: d505ae28d05cdc204ffada9ff9881b043610285cd07e4d12e2eb5da520e79bdf
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1831，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![美术学院铜版画](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg/1920px-Pennsylvania_Academy_of_the_Fine_Arts_-_engd._by_C.G._Childs._LCCN2015650311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

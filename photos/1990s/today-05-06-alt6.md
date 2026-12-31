@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/319058_-_Bedford_%288959164642%29.jpg/1280px-319058_-_Bedford_%288959164642%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/today-05-06-alt6-2ba93f6d.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:319058_-_Bedford_(8959164642).jpg
@@ -83,6 +83,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 861
+image_bytes: 278461
+image_original_sha256: 0f276e552d77c976ac708fa1e3e7f3a1fb21af9c0667a76bf5448104fc8ff593
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

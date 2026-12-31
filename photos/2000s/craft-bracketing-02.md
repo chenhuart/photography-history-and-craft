@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/6/6b/Infrared_High_Dynamic_Range_%28IR_HDR%29_%283052003172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-bracketing-02-68806218.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6b/Infrared_High_Dynamic_Range_%28IR_HDR%29_%283052003172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 11 月 23 日由 David from Colorado Springs 拍摄的红外 HDR 合成示例照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现包围曝光序列中除中间曝光帧之外的暗部与亮部信息如何被保留进最终成片——同一场景连拍欠曝、正常、过曝数帧，后期合成一张「全动态」影像；红外波段让植被反射增强、天空变暗，HDR
   再把两端拉回可见细节，每张原始帧的贡献都被榨干。包围曝光：同一场景连拍数张不同曝光，后期合成高动态范围；红外摄影把可见光外的波段记录下来，天空与植被的呈现与肉眼完全不同——暗天空配亮植被，是红外 HDR 的招牌影调；红外与 HDR 的组合是「非自然色」的极致：眼睛没见过的世界被完整记录。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2008-11-23 03:21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1066
+image_bytes: 202618
+image_original_sha256: ae71f651b7eca12df109706464a86cac1067e9790c866478a7e130b6a90914f7
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2008-11-23 03:21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

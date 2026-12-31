@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Paiute indian funeral, showing a dog i](https://photo20c.chenhua.net/photos/1900s/auto-eeb24209-0c1f9c27.jpg)
@@ -140,6 +143,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo from about 1900 of a Paiute Indian funeral, with a dog in the foreground. Record signed C.C. Pierce (1861–1946), source Wikimedia Commons, public domain, number CHS-918; the source site record completely records the scene: about two dozen people - mostly women and children, mostly men and boys standing - gathered around a newly dug grave; the two graves are marked with crosses, and a wooden fence surrounds the grave area.
-The Paiute people were found in the Great Basin region of the United States (the area of ​​present-day Nevada and Utah); the funeral scene recorded in this photo—sitting and standing divisions, new graves, and crosses—represents the funeral scene of the Paiute community at the turn of the century. When looking at this photo, first look for the divisions of the crowd: the seated women and children and the standing men and boys represent the order of the funeral ceremony; then look at the tomb and fence: the newly dug tomb and the area enclosed by the wooden fence are the physical center of the funeral.
+The Paiute people were found in the Great Basin region of the United States (the area of present-day Nevada and Utah); the funeral scene recorded in this photo—sitting and standing divisions, new graves, and crosses—represents the funeral scene of the Paiute community at the turn of the century. When looking at this photo, first look for the divisions of the crowd: the seated women and children and the standing men and boys represent the order of the funeral ceremony; then look at the tomb and fence: the newly dug tomb and the area enclosed by the wooden fence are the physical center of the funeral.
 The source site records mark the region field as "South Asia", but the Paiute are in the southwestern United States - according to the description content and common sense, this is a misalignment at the metadata level. The text is based on the content of the picture and does not extend; the photo has been cataloged by the Historical Image Agency (CHS number) and is open to the public domain.
 When looking at this photo, first count the number of people: the scale of the funeral ceremony for more than 20 people; then look at the cross: the traces of two faith traditions in the same frame in this photo.

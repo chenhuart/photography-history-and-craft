@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg/1920px-Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-night-sky-01-f0bfef6d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d0/Stars_and_Milky_Way_over_%C3%85byfjorden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 10 月 29 日夜晚拍摄的银河照片：挪威 Åbyfjorden 上空的银河长曝，W.carter 摄，CC0 授权；源站题名即「Åbyfjorden 之上的星星与银河」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2019-10-29 19:03:21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 376686
+image_original_sha256: e1f072dc05a74362ffcf656816b4f8fc1badb03c891c8242e9ca1fcac28e2bc2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2019-10-29 19:03:21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1920px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-night-color-01-2a29bb4e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 6 月 6 日夜晚拍摄的东京新宿歌舞伎町街景照片，Basile Morin 摄，CC BY-SA 4.0 授权；源站题名即「新宿歌舞伎町 colorful 霓虹街牌」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2019-06-06 19:44:10, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 471332
+image_original_sha256: a2a1ba5b8ca100d2e318ed7ead5c2cc7969feebeaddb70ff066daa0ed62b7f02
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2019-06-06 19:44:10，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

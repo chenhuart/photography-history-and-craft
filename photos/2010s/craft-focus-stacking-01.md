@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg/1920px-Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-focus-stacking-01-88365478.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/ab/Aquilegia_vulgaris_-_2018-07-25_composite_of_23_images_via_focus_stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 7 月 25 日合成的耧斗菜照片：23 帧焦点堆栈（focus stacking）合成，Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名注明「23 张图片经焦点堆栈合成」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2018-07-25 12:30:28, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 179241
+image_original_sha256: 4b0b743a2d85f40dbec424fd4bc6c54112b0d7072d5deaed9708bf3424625725
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2018-07-25 12:30:28，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-preproduction-01-c1d9aeb7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/Storyboard_draft_rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2009 年 3 月 28 日由 DanaJill Photography 拍摄的手绘分镜草图照片：记录来源维基共享资源，公有领域。画面呈现一张手绘分镜草图——开拍前的画面预演：分镜草图是画面的预演，勘察队是现场的预演；前期准备把「拍什么」提前画出来，每一格对应一个镜头，景别、机位与内容都在纸上排好，纸上试错的成本是零，现场试错的成本是整天的行程。CRATER
   团队徒步勘察火山口，为的是行星模拟场的拍摄计划——好照片在按下快门之前就已经决定了一半；分镜不是限制创意，是给创意排序。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-03-28, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1500
+image_height: 1500
+image_bytes: 323539
+image_original_sha256: 1451405d6d08126ceab9f1e4224267dd06370ef612e0753b7db596e532666a6e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-03-28，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

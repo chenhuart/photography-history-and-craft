@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1890，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Elephant Hunting, Antique Glass Lanter](https://photo19c.chenhua.net/photos/1890s/auto-a9feae53-00dd05a9.jpg)
@@ -130,6 +133,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A circa 1890 glass slide slide showing an Elephant Hunting scene. The author of the record is unknown (the source site does not record it), it is open to the public domain through Wikimedia Commons; the source site only indicates "Antique Glass Lantern Slide" and the year, and there is no shooting location or character information.
+A circa 1890 glass slide showing an Elephant Hunting scene. The author of the record is unknown (the source site does not record it), it is open to the public domain through Wikimedia Commons; the source site only indicates "Antique Glass Lantern Slide" and the year, and there is no shooting location or character information.
 The glass lantern slide was a medium for domestic and public presentations at the end of the 19th century: a slide projector projected glass slides onto a white wall, and stories, landscapes and "exotic wonders" were magnified in the darkness. In the image context of the 19th century, the subject of elephant hunting mostly pointed to colonial hunts in South and Southeast Asia. Sport hunting of royal families and nobles was often recorded by accompanying professional photographers, and then made into slides for people to "see". The author of this frame is unknown and the location is unknown. This is the norm for such circulating slides: the images are copied in large numbers, but the names are obscured.
 When looking at this slide, first look for the relationship between the elephants and people in the picture: hunting, driving or shooting at close range, the action determines the nature of the scene; then look at the terrain and vegetation - hints of tropical jungle or grassland; finally, look for the edge of the glass plate: the cardboard frame and number are the ID of the slide as a commodity, and are also traces of its circulation history.

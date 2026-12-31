@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1890s/craft-x-ray-photography-01-33663672.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张历史上第一张医学 X 光照片：1895 年 12 月 22 日，威廉·伦琴拍摄其妻子安娜·贝莎·路德维希的手：记录来源维基共享资源，公有领域。画面中手掌骨骼清晰可见，指上的戒指也一览无余——伦琴在实验室里发现 X 射线后，第一时间用它拍下了妻子的手：软组织半透明、骨骼致密而白亮，戒指的金属环在骨头上形成实心圆环。这帧图是医学影像的起点：X
   光穿透软组织显示骨骼与异物，从此「看见身体内部」成为常规；伦琴因此获得 1901 年首届诺贝尔物理学奖，并把 X 光命名为「伦琴射线」以示发现权属于公共。
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 欧洲 sequence, dated 1895-12-22, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1113
+image_height: 1600
+image_bytes: 458474
+image_original_sha256: e599ca33315f6482ed9ea520d3309166dc1d99f0c7b714b7664b85c3b272cb46
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1895-12-22，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![伦琴夫人的手：史上首张医学 X 光](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/1920px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

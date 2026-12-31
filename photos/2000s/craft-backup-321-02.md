@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/2/20/Network_Attached_Storage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-backup-321-02-8e019edc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/20/Network_Attached_Storage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2007 年 3 月 18 日由 Hämmerle S 拍摄的网络存储设备（NAS）照片：记录来源维基共享资源，授权 CC BY-SA 2.5。画面呈现工作室级 NAS：多盘位机箱、指示灯与网络连接——多盘互备、可远程访问，是
   3-2-1 原则中异地副本的常见落点；NAS 的价值不在快，而在「一直在线的副本」：多块硬盘做 RAID 冗余，一块坏了数据不丢，远程访问让照片在外出时也能调取，家里的数据在旅途中也能用。3-2-1 备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2007-03-18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 286924
+image_original_sha256: e06b279204924f089dc128eb3e74b5b449230a9e09604705f45c8b8ed9909442
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2007-03-18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -66,13 +66,13 @@ audit:
 image: https://photo20c.chenhua.net/photos/1910s/auto-0eb13a59-c692d5a6.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Midnight_sun%2C_over_the_Ross_Sea%2C_Antarctic%2C_December_1910.jpg/960px-Midnight_sun%2C_over_the_Ross_Sea%2C_Antarctic%2C_December_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: ff553cccffbcab106fdc89ef36f224a2dc5620f84e17e084cd6fbda32574493d
-image_width: 960
-image_height: 671
-image_bytes: 176748
+image_width: 1600
+image_height: 1118
+image_bytes: 447758
 image_century: 20century
 image_repo: 20century
-image_original_sha256: 20d7356b8c9c7265b4971dc8a9b5465241cc61cffcbea524a8467210f0339897
-image_processing: long-edge-1600-q82
+image_original_sha256: c692d5a64b6160b2f8c2f1158dc4a193ca657d0b53ac6716be586182d4aff791
+image_processing: long-edge-1600-q85
 note: 一张 1910 年 12 月拍摄的纪实照片：南极罗斯海上空的午夜太阳，属于斯科特探险队 1910 至 1913 年南极远征的照片册，由 T. 格里菲思·泰勒注释，为明胶银盐印相，藏于新南威尔士州立图书馆。作者为赫伯特·庞廷，斯科特远征队的官方摄影师，来源为维基共享资源，声明为「无已知版权限制」。庞廷是当时少数携带电影摄影设备进入南极的摄影师之一，他的照片与影像后来被整理出版，成为南极探险史最重要的视觉档案。午夜太阳是南极夏季特有的现象：太阳在地平线附近不落下，天空持续明亮。看这张照片先找地平线与光线的关系——南极的「白天」没有明确的方向感，光从低角度扫过冰面；再看画面中是否有冰缝或雪屋的痕迹，那是远征队营地存在的证据。
 record_class: photograph
 record_class_basis: default curated photograph (not in event-group audit)
@@ -109,6 +109,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1910, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Midnight sun, over the Ross Sea, Antar](https://photo20c.chenhua.net/photos/1910s/auto-0eb13a59-20d7356b.jpg)

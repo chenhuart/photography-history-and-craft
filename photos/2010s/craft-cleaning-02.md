@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg/1920px-Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-cleaning-02-a493d634.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Giottos_Rocket_Blower_Sensor_Cleaning_Tool_%2845541985575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 12 月 16 日由 Tony Webster from Minneapolis 拍摄的 Giottos 火箭气吹照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现 Giottos 火箭气吹——传感器清洁的第一工具：非接触吹尘不动镀膜，比任何湿式清洁都先试；火箭气吹的火箭形储气腔能把空气挤干后喷出，比传统气吹风力更稳，是吹传感器与镜头颗粒的主力，「先吹」永远是对器材最温和的第一步。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹；传感器清洁同理，火箭气吹是入门第一件。买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
 
@@ -99,6 +99,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-12-16 21:10, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1184
+image_height: 1600
+image_bytes: 301950
+image_original_sha256: a0e13166532c9064ab83886b53c14f939b07cae32a02568afaf9b1d3972c66d2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-12-16 21:10，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

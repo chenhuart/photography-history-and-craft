@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1846，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Scots Guards at Edinburgh Castle](https://photo19c.chenhua.net/photos/1840s/cle-6dfde0ae-de3d7b76.jpg)
@@ -124,6 +127,6 @@ Hill 在 1840 年代不仅拍牧师群像，也为爱丁堡的公共生活留影
 
 ## English
 
-An 1846 photo: Source title "Scots Guards at Edinburgh Castle" - Scots Guards at Edinburgh Castle. Recorded as David Octavius ​​Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.17, same lot), open CC0.
+An 1846 photo: Source title "Scots Guards at Edinburgh Castle" - Scots Guards at Edinburgh Castle. Recorded as David Octavius Hill (British, 1802–1870), now in the collection of the Cleveland Museum of Art (no. 1997.17, same lot), open CC0.
 In the 1840s, Hill photographed not only clergymen but also public life in Edinburgh - the garrison and the castle being among them. Photographic exposures in 1846 were still measured in tens of seconds. If soldiers on guard wanted to remain clear in front of the camera, they had to practice a kind of "military stillness": this was closer to the original action of the photo than any staged shot, and it also explains why the characters in early images generally have a sculptural feel. The photos are in the documentary category, and Hill mostly used Daguerreotype daguerreotypes and early collodion wet plates in this issue.
 When looking at this photo, first count the details of the soldiers and uniforms in the picture, and then look at the stone walls of the castle: one plate simultaneously captures people, buildings and an everyday moment of the British army in 1846 - this kind of "daily" was no more common than battles at that time, but it just didn't have a name.

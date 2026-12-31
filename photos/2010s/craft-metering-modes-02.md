@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/8/83/SEKONIC_TWINMATE_L208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-metering-modes-02-1b1a2f7b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/83/SEKONIC_TWINMATE_L208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 4 月 24 日拍摄的测光表照片：世光（Sekonic）Twinmate L-208 指针式测光表，记录署名 Gisling，CC BY-SA 4.0 授权；源站题名即「SEKONIC TWINMATE L208」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-04-24 19:33:03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1435
+image_height: 1464
+image_bytes: 535398
+image_original_sha256: f1a2037052ec21d343028a04403be74b4adf20ea07b59eb966c042ad3ca3c888
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-04-24 19:33:03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -124,7 +136,7 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo of a light meter taken on April 24, 2017: Sekonic Twinmate L-208 analog light meter, signed Gisling, licensed under CC BY-SA 4.0; the title of the source site is "SEKONIC TWINMATE L208".
-The original note reads "the mode on the dial is clear at a glance": the two hands indicate the aperture and shutter combination respectively, and the difference in metering mode is clear on the dial. In the metering mode, the evaluation metering looks at the overall situation, the center-weighted metering looks at the center, and the spot metering looks at small areas; the analog dial draws the aperture and shutter values ​​directly on the dial, and the relationship between the readings and the mode is visible and tangible. If you choose the wrong mode, no matter how accurate the reading is, it will be in vain.
+The original note reads "the mode on the dial is clear at a glance": the two hands indicate the aperture and shutter combination respectively, and the difference in metering mode is clear on the dial. In the metering mode, the evaluation metering looks at the overall situation, the center-weighted metering looks at the center, and the spot metering looks at small areas; the analog dial draws the aperture and shutter values directly on the dial, and the relationship between the readings and the mode is visible and tangible. If you choose the wrong mode, no matter how accurate the reading is, it will be in vain.
 The analog light meter does not have a screen, and all readings rely on the dial - which is why it is intuitive.
 When looking at this dial, first look for the two pointers: one refers to the aperture and the other refers to the shutter. Which set of scales the two needles fall on is the reading of the current mode - reading in the correct mode will give you a logarithmic reading.
 The front of the dial faces the lens, and the details of the double hands and scale ring are clearly identifiable - the analog light meter draws all reading methods on the dial, and intuitiveness is its design language.

@@ -116,6 +116,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Interior of Church, Neemuch (recto, right); Grave of Dr. Falwasser, Ne](https://photo19c.chenhua.net/photos/1880s/cle-dcf9dc74-da66ed89.jpg)

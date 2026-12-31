@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2024，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Iss071e490546 (July 31, 2024) --- The Aurora Australis silhouettes the Soyuz MS-25 crew ship in this photograph from the International Space](https://photo21c.chenhua.net/photos/2020s/auto-e55c2b70-84915b0d.jpg)

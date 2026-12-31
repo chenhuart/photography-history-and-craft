@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件官方档案样本，年代著录为1944-06-06，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![「走进死亡之口」](https://photo20c.chenhua.net/photos/1940s/commons-1944-dday-0b0265f5.jpg)

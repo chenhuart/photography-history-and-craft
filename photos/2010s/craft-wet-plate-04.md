@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-wet-plate-04-3addbc5f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/Beautiful_early_1860s_wet_plate_collodion_portrait_of_lady_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 9 月 10 日夜间上传的照片：现代对 1860 年代早期湿版火棉胶工艺的复刻——glass plate 肖像，记录署名 whatsthatpicture，CC BY 2.0 授权；源站题名即「1860 年代早期湿版火棉胶女士肖像
   2」。
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2010-09-10 21:17:17, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1000
+image_height: 1249
+image_bytes: 369726
+image_original_sha256: b342dfac7c41cc26f4aeb60bb1c8e2150653fd83e406716d37bc7a8145e59d93
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2010-09-10 21:17:17，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -124,6 +124,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1936，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Dust bowl, Texas Panhandle, TX fsa.8b2](https://photo20c.chenhua.net/photos/1930s/auto-5a69c32f-28729109.jpg)
@@ -140,5 +143,5 @@ translation_method: google_translate_gtx_2026-12-30
 
 A 1936 documentary photo of an unidentified car driving on a road in the Texas Panhandle Dust Bowl as the sky fills with thick dust clouds - a typical phenomenon of the Dust Bowl. Photograph by Arthur Rothstein, Farm Security Administration (FSA), image number fsa.8b27276, Library of Congress. Open domain via Wikimedia Commons.
 The main body of the picture is cars and dust clouds: the road, the lone car, and the overwhelming dust storm constitute the scene; the scale contrast of the car in the dust storm is the core of the composition of this photo - the insignificance of man-made objects in front of the force of nature is a common narrative in FSA dust storm photos.
-In 1936, the Texas Panhandle was the core area of ​​the Great Dust Bowl; the Farm Security Administration systematically photographed the disaster. Rothstein's photo, with its juxtaposition of "cars and dust," became one of the representative visual archives of the Great Depression - the Dust Bowl was not just weather, but a disaster caused by farming methods and climate.
+In 1936, the Texas Panhandle was the core area of the Great Dust Bowl; the Farm Security Administration systematically photographed the disaster. Rothstein's photo, with its juxtaposition of "cars and dust," became one of the representative visual archives of the Great Depression - the Dust Bowl was not just weather, but a disaster caused by farming methods and climate.
 When looking at this photo, first look for the ratio of the car to the dust cloud—the scale of a solitary car in a dust storm; the car in a photo is the history of ordinary people’s movement during an ecological disaster.

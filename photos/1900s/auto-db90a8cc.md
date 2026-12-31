@@ -128,6 +128,9 @@ collection_tier: core
 purpose_zh: 为中亚图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr. reprod. par A. Cintract pour la\] Société de géographie](https://photo20c.chenhua.net/photos/1900s/auto-db90a8cc-a0723574.jpg)
@@ -142,7 +145,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval ; \[photogr.
+![Colonie française d'Askabad (Turkestan) / H\[enri\] Duval; \[photogr.
 A documentary photograph of the French colonial community in Achkhabad (now the capital of Turkmenistan) from 1900 to 1920, signed Henri Duval, plated by Albert Cintract for the Société de géographie, held by the Bibliothèque nationale de France, sourced from Wikimedia Commons, public domain.
 The source site description states the subject: French community in Ashgabat, Russian Turkestan. At the turn of the century, Central Asia was being reshaped by the expansion of Tsarist Russia: in 1881, the Russian army captured Ashgabat, and the city became the military and administrative center of Russian Central Asia; the photography project of the French Geographical Society (PhoVerre2) recorded various scenes on the Russian border for the use of society members and publications. When looking at this photo, first look for the buildings and people in the picture: images of communities in a colonial context often bring the photographer's perspective of sorting out foreign lands.
 This photograph, plated by Cintract and cataloged by the Bibliothèque nationale de France, is in the public domain; it is one of the images that help understand urban communities in Russian Central Asia.

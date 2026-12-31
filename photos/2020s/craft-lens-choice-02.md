@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg/1920px-Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-lens-choice-02-28caab44.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Owl_Photographer_Volha_Nikon_D850_Nikkor_200-400_%C5%81azienki_Kr%C3%B3lewskie_Warsaw_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 5 月 19 日傍晚拍摄的照片：华沙皇家浴场公园拍鸮的摄影师与 200-400 长焦，Siarhei V 摄，CC BY-SA 4.0 授权；源站题名完整著录了器材（尼康 D850 与尼科尔 200-400）与地点。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2026-05-19 19:34:36, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 900
+image_height: 1600
+image_bytes: 241357
+image_original_sha256: 911681c9eb98f788864fd25469a8d4a9990ff90e4b1577fe760ecea86ca32a8f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2026-05-19 19:34:36，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

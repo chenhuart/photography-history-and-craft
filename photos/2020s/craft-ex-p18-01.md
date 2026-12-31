@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg/1920px-D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p18-01-141f2f12.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5f/D%C3%BClmen%2C_Kirchspiel%2C_Felder_und_Wiesen_--_2021_--_7415_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 4 月 16 日下午拍摄的照片：杜尔门田野的黑白版，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「杜尔门、Kirchspiel，田野与草地 2024（黑白）」。
 
@@ -106,6 +106,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 16 April
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 430900
+image_original_sha256: 30ef72c11ddc854abf8f29065b7a7d4eaa06db5835cce0ca5fe5ffa795cecce5
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为Taken on 16 April 2021, 16:47，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

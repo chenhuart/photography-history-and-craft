@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg/1920px-Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-inkjet-02-fcfb447c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fc/Canon_imagePROGRAF_TX-5310_LARGE_FORMAT_PRINTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2023 年 2 月 24 日上午拍摄的照片：佳能 imagePROGRAF TX-5310 大幅面打印机，Dinkun Chen 摄，CC BY-SA 4.0 授权；源站题名即「佳能 imagePROGRAF TX-5310
   大幅面打印机」。
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2023-02-24 10:28:12, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 878
+image_bytes: 282600
+image_original_sha256: fa37efde16ddb9ab81e8e19fb35a6c8a93214c75f2a70850a9d635a922bbe69c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2023-02-24 10:28:12，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

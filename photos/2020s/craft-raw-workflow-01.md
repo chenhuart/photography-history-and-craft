@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg/1920px-8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-raw-workflow-01-ac43e6ad.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2a/8_gb_sandisk_SD_card_from_a_Nikon_coolpics_camera_during_data_transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 7 月 21 日中午拍摄的照片：从相机取出、正在传输数据的 SD 卡，Magpieturtle 摄，CC BY 4.0 授权；源站题名即「尼康 Coolpics 相机 8GB SanDisk SD 卡传输数据中」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2025-07-21 11:57:34, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 277889
+image_original_sha256: ec32c23f0b926ebe5ce37efbb5f62882d869194958e1836af72aab4017ffe211
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2025-07-21 11:57:34，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

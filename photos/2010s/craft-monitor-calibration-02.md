@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-monitor-calibration-02-a726187b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 10 月 31 日拍摄的显示器校准现场照片，Ra Boe 摄（署名自维基共享资源），CC BY-SA 3.0 de 授权；源站编号含「Monitor Calibration 2010-by-RaBoe-20」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-10-31, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1111
+image_height: 833
+image_bytes: 110213
+image_original_sha256: 45b490a10ba72ef960102c2bcb599b1c964be405ab24561932ba4a387790e7a2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-10-31，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![显示器校准现场](https://upload.wikimedia.org/wikipedia/commons/c/cb/Monitor_Calibration_2010-by-RaBoe-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg/1920px-Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/craft-culling-02-2e820e84.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f0/Contact_Sheet_Autumn_1993_-_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1993 年秋季米兰的接触印相照片：记录由 Infrogmation 上传，来源维基共享资源，授权 CC BY-SA 4.0。画面呈现黑白小样的网格——1993 年中欧旅行时用廉价东欧胶片拍下的米兰街景，胶片颗粒粗、反差怪，但照样能选出好照片；黑白小样里挑出能放大的帧，烂胶片照样能出好照片——选片的眼光比胶片的品质更重要，器材的缺陷挡不住会选片的人。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；旅行的意义在「拍过」，选片的意义在「留下」。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1993, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1376
+image_height: 1600
+image_bytes: 445753
+image_original_sha256: 34f4ad2583f153889b1d730a74eb5362d376978f5b1ca9dbfbe522d7ad7ff7e2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1993，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg/1920px-036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p05-01-1a487a84.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2022 年 8 月 1 日凌晨 2 时 18 分拍摄的照片：厄希嫩湖上空的英仙座流星雨银河，Giles Laurent 摄，CC BY-SA 4.0 授权；源站题名完整著录了时间、地点与主题。
 
@@ -106,6 +106,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 1 
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 875
+image_height: 1600
+image_bytes: 264589
+image_original_sha256: f2def2efe33a85b0b477317b1594cea66ce30c4bb0d1ab108e3fb6fd89d04dec
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 1 August 2022, 02:18:47，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

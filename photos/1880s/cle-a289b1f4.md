@@ -109,6 +109,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1882–87，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Civil officers at Jhansi (recto); Mr. William's House, Jhansi (verso)](https://photo19c.chenhua.net/photos/1880s/cle-a289b1f4-806cd6dd.jpg)
@@ -120,4 +123,4 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A multi-frame photo circa 1882-1887: the front shows a group photo of civil servants in Jhansi, and the back shows Mr. William’s House in Jhansi. Record signed as Raja Deen Dayal (1844–1905), now in the collection of the Cleveland Museum of Art (No. 2023.121.9), open to CC0.
-The front and back respectively carry people and buildings - the juxtaposition of civil servant groups and private residences, exactly showing two dimensions of the resident image: who the people are and where they live. Deen Dayal photographed the exteriors of residences for European residents as a business for keeping records in their customers' families; these architectural images, together with the city street scenes, reconstructed the townscape of Jhansi in the 1880s - the buildings are the skeleton of the community, and the images are the drawings of the skeleton. To look at this photo, first compare the front and back frames: the queue order of the character frame and the spatial depth of the architectural frame. The two image languages ​​complement each other on one page; the civil servant and the mansion are on the same page, implying the identity of the customer. The civil servants and the mansion are on the same page, implying the identity of the customer - the architectural image is the skeleton drawing of the community. Architecture is the skeleton of a community, and images are the drawings of the skeleton.
+The front and back respectively carry people and buildings - the juxtaposition of civil servant groups and private residences, exactly showing two dimensions of the resident image: who the people are and where they live. Deen Dayal photographed the exteriors of residences for European residents as a business for keeping records in their customers' families; these architectural images, together with the city street scenes, reconstructed the townscape of Jhansi in the 1880s - the buildings are the skeleton of the community, and the images are the drawings of the skeleton. To look at this photo, first compare the front and back frames: the queue order of the character frame and the spatial depth of the architectural frame. The two image languages complement each other on one page; the civil servant and the mansion are on the same page, implying the identity of the customer. The civil servants and the mansion are on the same page, implying the identity of the customer - the architectural image is the skeleton drawing of the community. Architecture is the skeleton of a community, and images are the drawings of the skeleton.

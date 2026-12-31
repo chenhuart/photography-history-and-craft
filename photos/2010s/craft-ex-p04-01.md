@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg/1920px-Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p04-01-e1169668.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8a/Man_On_Bike_Night_%2898372045%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 11 月 8 日由 Sascha Kohlmann 拍摄的夜骑者照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现夜里的骑车人：慢门把车轮与背景拉成光带，车架结构仍然清晰——运动与轨迹同框的教科书；夜骑的曝光通常在秒级：三脚架稳住相机，骑行者与光带同框，车架结构是凝固的点，光带是流动的线，「动」与「静」在同一帧里和解。慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框；夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法。
 
@@ -101,6 +101,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 Novemb
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 406443
+image_original_sha256: 95208d1fbc72ab978dbc6679d455d79a6c4c27f1cf4ed0cc373b32fd73e5e45a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为8 November 2014, 00:39:45 (UTC)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

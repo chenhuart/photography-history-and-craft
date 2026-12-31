@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg/1920px-1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/craft-culling-01-58a0e6d8.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/32/1994_contact_sheet_New_Orleans_by_Infrogmation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1994 年新奥尔良的彩色接触印相照片：记录由 Infrogmation of New Orleans 上传，来源维基共享资源，授权 CC BY 2.0。画面呈现一格一格的彩色小样排成网格——1994 年夏天的城市影像被接触印相成一版小样，选片就是在这张网上做判决；彩色胶片的接触印相保留了色相信息，选片时既能看构图也能看色彩，一版网格就是一天的「考试卷」。选片是摄影工作流里最被低估的环节：从几百帧里挑出能放大的十帧，靠的是接触印相的网格比较与果断放弃；烂胶片也值得印一版小样——废片里的构图教训比好片里的经验更直接；敢放弃是选片的第一技能。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 1994, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1533
+image_bytes: 576916
+image_original_sha256: f44bff01ddc4f7f9dacc84a0be9ff480984197b774885cef854502c9bc6cfb88
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为1994，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

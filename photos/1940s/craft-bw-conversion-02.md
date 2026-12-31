@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg/1920px-Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1940s/craft-bw-conversion-02-45a1ad2a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/94/Ansel_Adams_-_Farm_workers_and_Mt._Williamson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张安塞尔·亚当斯 1943 年拍摄的农工与威廉姆森山黑白照片：记录来源维基共享资源，公有领域。画面呈现内华达山脉威廉姆森山下的农工场景——亚当斯在 1940 年代为农业安全署（FSA 的视觉档案延伸）与个人项目拍摄了大量农业与劳工影像；从彩色场景到黑白影调的转换，本质是红绿蓝通道的加权重组：绿色植被在黑白里变暗、红黄暖色变亮，滤镜与通道权重决定「什么变亮什么变暗」。黑白不是去掉颜色，是重新分配影调：彩色场景转黑白时，红镜压暗天空、黄镜提亮皮肤、绿镜拉开植被——滤镜决定哪种颜色变亮哪种变暗。亚当斯的区域曝光法把黑白影调分级推到极致：从纯黑到纯白分十个区，每个区有独立的曝光与显影策略。
 
@@ -102,6 +102,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1943 date QS:P571
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1200
+image_bytes: 613084
+image_original_sha256: f8a87d0716ab48b1d91622a5b429c436e112e65095e76d602e8d406ba98225e5
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1943 date QS:P571,+1943-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

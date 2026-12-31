@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1972，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![NASA Apollo 17 Lunar Roving Vehicle](https://photo20c.chenhua.net/photos/1970s/auto-085ae81b-450ad0f3.jpg)

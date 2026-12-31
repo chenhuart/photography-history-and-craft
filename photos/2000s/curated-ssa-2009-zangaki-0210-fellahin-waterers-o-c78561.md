@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Boston Public Library
+  date_original: 2009-11-18 13:08
+  source_year: 2009
+  license: CC BY 2.0
+  object_name: Zangaki. 0210. Fellahin Waterers of Garden
+  description: 'BPLDC no.: 08_04_000198 Page Title: Fellahin Waterers of Garden Collection: William Vaughn Tupper Scrapbook
+    Collection Album: On the Nile. Cairo to Luxor. Call no.: 4098B.104 v31 (p.14) Creator: Tupper, William Vaughn Photographer:
+    Adelphoi'
 ---
 
 ## 中文

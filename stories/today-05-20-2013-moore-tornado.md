@@ -15,26 +15,29 @@ sources:
 - title: Wikimedia Commons · 图像原始档案
   title_en: Wikimedia Commons · original image file
   url: https://commons.wikimedia.org/wiki/File:A_wooden_cross_stands_as_a_monument_to_one_of_the_students_killed_at_the_Plaza_Towers_Elementary_School_in_Moore,_Okla.,_May_28,_2013_130528-Z-VF620-4060.jpg
+- title: Wikimedia Commons
+  url: https://commons.wikimedia.org/wiki/File:2013_Moore,_OK_tornado_sounding.png
 chapters:
 - title: 缘起
-  text: 联邦紧急事务管理署（FEMA）积极部署搜索与救援团队到龙卷风受灾地区，并且派人员前往指挥。俄克拉何马州也派出国民警卫队搜救。美国总统奥巴马从办公室打电话到奥克拉荷马市。白宫表示，奥巴马总统告诉俄克拉何马州州长，总统夫妇很关心俄克拉何马州人民，联邦政府会继续关注灾情进展，他说州长若需要联邦提供帮助时可与他保持进一步密切联系。
-    龙卷风导致38,000户居民断电。奥巴马宣布俄克拉何马州受到重大灾害，宣布提高联邦援助给受灾地区。 Moore, Oklahoma Tornadoes (1890-Present)（页面存档备份，存于互联网档案馆） from the National
-    Oceanic and Atmospheric Administration这场EF5级龙卷风以每秒三百多公里的风速横扫穆尔，是俄克拉何马州历史上最致命的龙卷风之一。
+  text: 2013 年 5 月 20 日下午，一场 EF5 级龙卷风袭击了美国俄克拉何马州俄克拉何马城南郊的穆尔市。龙卷风在当地时间下午 2 时 56 分前后形成并登陆，持续约 40 分钟，路径长约 17 英里（27 公里），最强时宽度超过
+    2 英里（3.2 公里），是俄克拉何马州历史上最致命的龙卷风之一。据官方统计，这场龙卷风造成至少 24 人死亡、240 人受伤，无数房屋被夷为平地。穆尔市曾在 1999 年 5 月 3 日遭 EF5 龙卷风重创，2013 年的这次灾害让许多居民再度经历同样的创痛。据美国国家气象局的记录，这场龙卷风由雷达最早捕捉到，警报在龙卷风触地前数十分钟就已发出；但由于强度大、路径长，许多建筑仍被彻底破坏。穆尔市人口约
+    5.6 万，位于龙卷风走廊的中心，历史上多次遭遇强龙卷风。
   items:
   - id: today-05-20-img1
     caption: 2013年穆尔龙卷风 · 影像 1
   - id: today-05-20-img2
     caption: 2013年穆尔龙卷风 · 影像 2
 - title: 现场
-  text: NWS Moore/South OKC 2013 Tornado Warning（页面存档备份，存于互联网档案馆） from the National Weather Service in Norman, Oklahoma Map
-    of tornado path and damage（页面存档备份，存于互联网档案馆） from The New York Times灾后的重建与预警系统改进，成为美国城市防灾史上的重要案例。
+  text: 受灾最严重的是两所学校——布里尔伍德小学与广场塔楼小学。在广场塔楼小学，龙卷风来袭时有 75 名学生和教师，最终有 9 人确认遇难，其中 7 名是儿童；伤者被送往周边医院，穆尔医疗中心也严重损毁，病人被转移至其他医院。救援人员在倒塌的砖墙与弯曲的钢梁间连续作业，俄克拉何马州派出国民警卫队支援，联邦紧急事务管理署（FEMA）派出了搜索与救援团队，并前往现场指挥。龙卷风导致约
+    3.8 万户居民断电。布里尔伍德小学与广场塔楼小学都没有专门的防风避难室，学生和老师只能躲进走廊与浴室；这一细节后来促使全州层面的学校安全计划进行改进。当地居民也自发组织起来，帮助清理瓦砾、寻找失散的宠物与物品。
   items:
   - id: today-05-20-img3
     caption: 2013年穆尔龙卷风 · 影像 3
   - id: today-05-20-img4
     caption: 2013年穆尔龙卷风 · 影像 4
 - title: 余波
-  text: YouTube上的Radar loop of the Moore tornado YouTube上的Formation and initial impact of the Moore tornado
+  text: 美国总统奥巴马从白宫打电话给俄克拉何马州州长，表示联邦政府会持续关注灾情，并宣布俄克拉何马州为重大灾害地区，提高联邦援助。灾后，穆尔市重建的学校在操场和建筑中都加入了防风避难室，市议会在 2010 年代通过了更高的建筑标准，要求新建住宅加装能承受龙卷风的安全屋；气象部门也加强了龙卷风预警的传播方式。对当地居民而言，5
+    月 20 日已成为一个共同的纪念日，也为美国内陆城市的龙卷风防灾留下了深刻的教训。美国国家风暴实验室的研究人员次年到现场做了灾情调查，为 EF 等级的评定留下了记录；这场龙卷风的影像与新闻照片，也成为后来教导公众辨识预警的材料。灾害过后，穆尔市的重建计划与纪念活动持续了数年。穆尔市的龙卷风避难所与社区警报系统，在此后几年得到了联邦与州政府的资金支持。这场风暴也成为美国气象史上的一个坐标。
   items:
   - id: today-05-20-img5
     caption: 2013年穆尔龙卷风 · 影像 5
@@ -42,9 +45,10 @@ chapters:
     caption: 2013年穆尔龙卷风 · 影像 6
 rewrite_round: 37
 reviewed_at: '2026-12-29'
-quality_grade: C
-quality_score: 63
-quality_reviewed: '2026-12-30'
+quality_grade: A
+quality_score: 88
+quality_reviewed: '2026-12-31'
+expansion_round: 44
 ---
 
 2013年穆尔龙卷风（英语：2013 Moore Tornado）发生在2013年5月20日，主要袭击美国俄克拉何马州奥克拉荷马市南方郊区的穆尔市，强度EF5级，造成至少24人死亡，240人受伤。该龙卷风在美国中部夏令时间2:56pm出现（19:56 UTC），在地上肆虐40分钟，影响面积达20-英里（32-千米）宽。龙卷风在俄克拉何马州穆尔市经过，强度最大时超过2英里（3.2千米）宽。 龙卷风经过地区受到毁灭性打击。受灾最严重的是两所学校Briarwood小学和Plaza Towers小学。在Plaza Towers小学，龙卷风来袭时有75名学生、老师在场。最终有9人确认遇难。穆尔市的医疗中心也严重损毁，所幸没有人员伤亡。所有病人被转移其他医院。

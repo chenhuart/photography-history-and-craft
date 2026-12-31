@@ -147,8 +147,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: David from Colorado Springs, United States
+  date_original: 2008-09-27 10:24
+  source_year: 2008
+  license: CC BY 2.0
+  object_name: Infrared St Michael's church Barton Turf Norfolk (2930913473)
+  description: IR HDR. IR converted Canon Rebel XTi. AEB +/-2 total of 3 exposures processed with Photomatix. High Dynamic
+    Range (HDR) High-dynamic-range imaging (HDRI) is a high dynamic range (HDR) technique used in imaging and photography
+    to reproduce a
 ---
 
 ## 中文

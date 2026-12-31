@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Photographers_Backpack_%28Unsplash%29.jpg/1920px-The_Photographers_Backpack_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-bags-01-9bbf5457.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c4/The_Photographers_Backpack_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 4 月 26 日由 Alexander Andrews 拍摄的摄影师背包照片：记录来自 Unsplash，来源维基共享资源，CC0。画面呈现一只装满器材的摄影背包——双机双镜加灯加电脑的家：背负系统的重心与取放顺序，决定一天拍摄的手感；包不只是容器，是「移动的暗房入口」：器材的取放顺序决定了你抓拍时会不会错过那半秒。摄影包的背负系统决定一天拍摄的手感：重心贴背、取放顺手、隔层缓冲，双机双镜加灯加电脑的重量全压在肩带上，好的分配让重量落在胯而不是肩——肩带是装饰，腰带才是承重结构。内胆包是包中之包，把机身与镜头分隔缓冲，大包里的秩序靠它维持。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-04-26, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1094
+image_bytes: 408621
+image_original_sha256: 7ade37390a37f14179aeebdb19d2a71d9ffbd8448b8fa41ffd4a8bdb9f45ba79
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-04-26，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

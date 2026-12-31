@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Traffic_light_trails_in_LA_%28Unsplash%29.jpg/1920px-Traffic_light_trails_in_LA_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p04-02-98adec4b.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f6/Traffic_light_trails_in_LA_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2016 年 11 月 17 日由 Kyle Murfin kwmurf 拍摄的洛杉矶车灯轨迹照片：记录来自 Unsplash，来源维基共享资源，CC0。画面呈现洛杉矶夜间的车灯轨迹：秒级快门把车流写成光的书法——静止的路面是骨骼，光带是笔迹；洛杉矶是车流摄影的经典现场：长曝光下，车灯拉成连续的光带，街道的几何与光的方向共同构成画面，城市在长曝光里变成一幅发光的抽象画。慢门运动练习：秒级快门把运动拉成光带，车架结构仍然清晰——运动与轨迹同框；夜骑者与洛杉矶车灯轨迹是两种形态：前者主体清晰背景成带，后者全画面成光的书法——同一技法，两种性格。
 
@@ -99,6 +99,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2016-11-17, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 313818
+image_original_sha256: 567623b0dbb0b778f7a0f41fcf23110b5963b90a3645ae37ba2ebae78db00730
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2016-11-17，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

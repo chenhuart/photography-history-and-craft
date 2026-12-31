@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizing_filter_%286979503930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-filters-02-670c7333.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/43/55mm_Tiffen_Polarizing_filter_%286979503930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 4 月 29 日拍摄的器材照片：Tiffen 55mm 圆偏振镜，来自美国 Olympia 的 teresatrimm 摄，CC BY-SA 2.0 授权；源站题名直接著录了口径与品牌。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-04-29 10:49, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1024
+image_height: 617
+image_bytes: 96970
+image_original_sha256: 44b030afe32a66286780d1c1db01f1495ad2c2875cbd4251e2bf2fde99926f5b
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-04-29 10:49，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

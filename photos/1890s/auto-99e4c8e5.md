@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1893，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Alaskan Village - Chicago World's Fair](https://photo19c.chenhua.net/photos/1890s/auto-99e4c8e5-03a23d51.jpg)
@@ -133,5 +136,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 An 1893 photo of Alaskan Village at the Chicago World's Fair. The author of the record is unknown (the source site is not recorded), it is open to the public domain through Wikimedia Commons; it is from a book published by the Historical Publishing Company in January 1894 and written by J. W. Buel - a book containing 300 photos of the World's Fair; this picture was borrowed by a friend and then uploaded and shared on Flickr, now signed Aussie~mobs.
-The "middle ground" and ethnic display area of ​​the 1893 World Expo moved "frontier peoples" into Chicago: Alaska had just been purchased from Russia in 1867 and was still a "new territory" when the World Expo opened. The Alaska Village displayed the lives of the "Northern Aboriginals" with Inuit/Yupik residences, ships and artifacts. It was a common "ethnological display" at World Expos: reality and performance coexisted, and the audience "watched the other" from a distance. This batch of 300 photos covers the entire World Expo, and Alaska Village is a page of its "Frontier Exhibition Area."
+The "middle ground" and ethnic display area of the 1893 World Expo moved "frontier peoples" into Chicago: Alaska had just been purchased from Russia in 1867 and was still a "new territory" when the World Expo opened. The Alaska Village displayed the lives of the "Northern Aboriginals" with Inuit/Yupik residences, ships and artifacts. It was a common "ethnological display" at World Expos: reality and performance coexisted, and the audience "watched the other" from a distance. This batch of 300 photos covers the entire World Expo, and Alaska Village is a page of its "Frontier Exhibition Area."
 When looking at this photo, first look for the shapes of residences and boats: igloos, kayaks and reindeer sleighs are the symbolic scenery of the "North"; then look at the clothes and movements of the characters - "daily life" in the scene is often choreographed; finally look for the interpretive sign or fence, which is the boundary of "being watched".

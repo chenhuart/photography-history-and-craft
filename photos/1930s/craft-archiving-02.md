@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1930s/craft-archiving-02-f2d11d5e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonio_Gramsci_-_Archive_documents_and_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张安东尼奥·葛兰西档案文献与照片的混存现场照片，1938 年前：记录署名作者不详，来源维基共享资源，公有领域。画面呈现文献与照片并置的档案状态——葛兰西是意大利共产党创始人，1926 年起被法西斯政权监禁，其手稿与照片在狱中与转移中散失，这批档案的存留本身就是历史的一部分；名人档案中的文献与照片混存，是机构档案的常态。档案保存讲究载体分类与环境控制，照片档案同样怕光、怕潮、怕酸；档案保存的核心是环境与制度：温度湿度受控的库房、避光防尘的盒柜、可检索的编号体系，三者缺一都会让载体慢慢坏掉。照片等银盐载体还怕酸与残留硫，现代档案多用无酸盒与聚酯套。
 
@@ -101,6 +101,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated before 1938 date 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 800
+image_height: 200
+image_bytes: 58437
+image_original_sha256: 56794ab31bdbbfea620142c38d2bf107c339c2a2090bea680c073d452ea7a1cd
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为before 1938 date QS:P,+1938-00-00T00:00:00Z/7,P1326,+1938-00，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

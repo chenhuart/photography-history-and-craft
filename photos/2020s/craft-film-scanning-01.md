@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Diapositive_impuret%C3%A9es.jpg/1920px-Diapositive_impuret%C3%A9es.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-film-scanning-01-f0a86a0d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7a/Diapositive_impuret%C3%A9es.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 1 月 22 日下午拍摄的照片：带尘垢与划痕的幻灯片，PixelBrûlé 摄，CC BY-SA 4.0 授权；源站题名即「不洁的幻灯片」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-01-22 14:11:22, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1200
+image_height: 1600
+image_bytes: 434882
+image_original_sha256: 84ee70c85a7823db082e8a4707275a6bfeb9b8b3e54fa0d0484c33ee323c3a30
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2024-01-22 14:11:22，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

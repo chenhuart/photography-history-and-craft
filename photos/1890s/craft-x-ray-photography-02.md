@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/5/5a/X-Ray_of_a_hand_injured_by_shot-gun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1890s/craft-x-ray-photography-02-98a09be8.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5a/X-Ray_of_a_hand_injured_by_shot-gun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1896 年 3 月 2 日由米哈伊洛·普平拍摄的霰弹枪伤手 X 光照片：记录来源维基共享资源，公有领域。画面呈现手部骨骼与散落的弹丸阴影——X 光发现次年即被用于临床诊断：普平用新射线检查枪伤患者，弹丸在软组织中的位置第一次可以不切开身体而确定，外科医生由此获得「透视眼」。这帧图是医学影像从演示走向应用的标志性一步：伦琴的
   X 光最初只是新奇现象，普平的弹丸片证明它能改变治疗决策；X 光穿透软组织显示骨骼与异物，医学影像的起点，也是摄影记录不可见世界的起点。
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1896-03-02, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1049
+image_height: 1600
+image_bytes: 173504
+image_original_sha256: 4f31c62834e0400b7c00280ab4514c8519b9b91869164ed38fb919bb1161460e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1896-03-02，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

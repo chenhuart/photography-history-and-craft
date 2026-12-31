@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CompactFlash_SecureDigital_Adapter.jpg/1920px-CompactFlash_SecureDigital_Adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-memory-cards-02-5ec6b1a3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/ec/CompactFlash_SecureDigital_Adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2009 年 5 月 4 日由 Afrank99 拍摄的 CompactFlash 转 SD 适配器照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 CF 卡转 SD 卡的适配器——卡口规格的更替期，适配器是过渡期的桥：老机身用
   CF 卡，新设备用 SD 卡，适配器让两种规格互相兼容，物理接口的统一总是慢于设备的更替，适配器就是慢出来的那段时间里的桥。存储卡是消耗件也是瓶颈：速度决定连拍与视频上限，容量决定带多少帧出门；从 8MB CF 卡到 CFexpress，卡口规格更替期适配器是过渡的桥——但别把适配器当常态，它多一个故障点；能直插就别转接。
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2009-05-04 16:02, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1036
+image_bytes: 200149
+image_original_sha256: b5184f3bc4bbf1d511a234e031d3a3b0bdb38e20217e520e167a3b8ba81e11fc
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2009-05-04 16:02，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -116,6 +116,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件纪实照片样本，年代著录为1961，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Mercury Project (6100319)](https://photo20c.chenhua.net/photos/1960s/auto-d2a85d06-b9c46186.jpg)

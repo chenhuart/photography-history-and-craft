@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Passe-Partout_-_2013-04-21_at_15-52-17.jpg/1920px-Passe-Partout_-_2013-04-21_at_15-52-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-matting-01-4f626473.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Passe-Partout_-_2013-04-21_at_15-52-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 4 月 21 日拍摄的卡纸装裱作品照片，Kjetil Ree 摄，CC BY-SA 3.0 授权；源站题名用英语写着「Passe-Partout」（卡纸装裱）。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-04-21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1066
+image_bytes: 264848
+image_original_sha256: 3977f91982d5ad1694e82b3fe5968c8f5b1e21ee1c1f6337b39ce72197dac387
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2013-04-21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ambrose_Burnside.jpg/1920px-Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1860s/craft-wet-plate-01-88100cd5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/42/Ambrose_Burnside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张联邦军将领安布罗斯·伯恩赛德的湿版火棉胶肖像，摄于 1860 至 1865 年间：记录署名马修·布雷迪（Brady 工作室负责人），来源维基共享资源，公有领域。画面中伯恩赛德以标志性的阔鬓须与军装入镜——他的发型后来甚至得了一种以他命名的称呼；布雷迪工作室是内战时期美国最大的摄影机构，为大批将领留下了标准像。湿版火棉胶是
   1850–1900 年代的主流工艺：从在玻璃版上浇涂火棉胶与银盐、入银槽感光，到曝光、显影，全程必须在版干涸前完成（约十分钟），所以叫「湿版」；战地摄影师甚至把暗房帐篷支在前线。玻璃干版是湿版的改进版，可预先制备保存，但早期干版仍沿用了湿版时代的影调与表面特征。
@@ -104,6 +104,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1860 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1054
+image_height: 1600
+image_bytes: 225516
+image_original_sha256: 99e41c88d42d645126b3e541967d33b61075152886e47d6658fe394d75aa0fd6
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为between 1860 and 1865 date QS:P,+1860-00-00T00:00:00Z/8,P131，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

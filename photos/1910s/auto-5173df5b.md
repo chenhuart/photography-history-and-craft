@@ -117,6 +117,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为1915，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Children's playground and wading pool in Volunteer Park, ca. 1915 - DPLA - 43940abe3b7fbb5fd779118b01024e44 (page 1)](https://photo20c.chenhua.net/photos/1910s/auto-5173df5b-b576f52f.jpg)

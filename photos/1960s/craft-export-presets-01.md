@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/c/cd/HypertextEditingSystemConsoleBrownUniv1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1960s/craft-export-presets-01-f76ff5b3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cd/HypertextEditingSystemConsoleBrownUniv1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1969 年 10 月布朗大学超文本编辑系统控制台的照片：记录署名 Gregory Lloyd，来源维基共享资源，授权 CC BY 2.0。画面呈现早期超文本编辑系统的控制台——按键、指示灯与输入输出设备排成一行；早期编辑机器把参数与操作固化成流程：预设的概念比图形界面早了三十年——编辑者不拖动滑块，而是录入指令与参数，系统按既定流程执行；「预设」的本质是把人的经验写成机器的流程。预设与导出：把重复的调整存下来，下次一键调用；今天的导出预设同理，但预设是起点不是终点——每张光况不同，导出前仍要肉眼过一遍；固化的是流程，不能固化的是判断。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 1969-10, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1428
+image_height: 1098
+image_bytes: 273997
+image_original_sha256: 2720d2662f7e80965cea8453cd45206532b205d451bb2abbf002040a2fa276ef
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为1969-10，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -113,4 +125,4 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo of the Hypertext Editing System console at Brown University in October 1969: Recorded attribution to Gregory Lloyd, via Wikimedia Commons, licensed under CC BY 2.0. The screen shows the console of an early hypertext editing system - buttons, indicator lights and input and output devices are lined up; early editing machines solidified parameters and operations into processes: the concept of presets is thirty years earlier than the graphical interface - editors do not drag sliders, but enter instructions and parameters, and the system executes according to the established process; the essence of "presets" is to write human experience into machine processes. Presets and export: Save repeated adjustments and call them up with one click next time; today’s export presets are the same, but the presets are the starting point and not the end point - the light conditions of each picture are different, and you still need to go through it with the naked eye before exporting; what is solidified is the process, what cannot be solidified is the judgment.
-In this photo, we first look at the control panel: what operation each button corresponds to - physical evidence of the solidification process; then look at the input and output area - what "human-computer interaction" looked like in 1969. The idea of ​​a hypertext editing system later came to fruition in the era of the World Wide Web - the idea of ​​"links and nodes" was twenty years earlier than it was implemented.
+In this photo, we first look at the control panel: what operation each button corresponds to - physical evidence of the solidification process; then look at the input and output area - what "human-computer interaction" looked like in 1969. The idea of a hypertext editing system later came to fruition in the era of the World Wide Web - the idea of "links and nodes" was twenty years earlier than it was implemented.

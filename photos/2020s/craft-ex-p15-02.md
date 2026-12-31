@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%28Night_Fog%29_-_Flickr_-_Tero_Karppinen.jpg/1920px-%28Night_Fog%29_-_Flickr_-_Tero_Karppinen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p15-02-a0355dd3.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/%28Night_Fog%29_-_Flickr_-_Tero_Karppinen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 6 月 16 日凌晨 2 时 24 分拍摄的夜雾照片，来自芬兰的 Tero Karppinen 摄，CC BY 2.0 授权；源站题名即「夜雾」。
 
@@ -106,6 +106,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 16 June 
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 681
+image_bytes: 280111
+image_original_sha256: e6c5207caa4affcc85caa8615df595d240390097be75965530b3f7cafe7b4a92
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为Taken on 16 June 2024, 02:24，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

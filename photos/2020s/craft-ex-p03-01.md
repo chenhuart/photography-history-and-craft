@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Bumble_Bee_at_the_Bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p03-01-6aed6745.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/8e/Bumble_Bee_at_the_Bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 9 月 10 日上午拍摄的生态照片：熊蜂停在一朵花上，Kmarshall512 摄，CC BY 4.0 授权；源站题名即「花上的熊蜂」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-09-10 09:14:00, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1066
+image_height: 1600
+image_bytes: 201985
+image_original_sha256: 890342fb57f2be5fdf2da36b2a2b937ea6051cc4b368e3861db39f8b4b06a0f2
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2025-09-10 09:14:00，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

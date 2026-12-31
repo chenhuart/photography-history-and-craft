@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg/1920px-Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1960s/craft-telephoto-01-dc220dbc.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d6/Camera%2C_plate_%28AM_1966.222-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1966 年 10 月 20 日登记的 Telephoto Cycle 长焦自行车相机照片：澳大利亚博物馆藏（编号 AM 1966.222-6），记录署名 Rochester Optical & Camera Co，来源维基共享资源，授权
   CC BY 4.0。画面呈现装在自行车上的长焦相机——把长焦镜头固定在自行车前叉或车把上，骑行者边骑边拍，用于运动与野生动物拍摄；这种「运动相机」的原始形态出现在 1966 年，比 GoPro 早了近半个世纪：机械固定加手动对焦，是运动摄影的史前史。长焦镜头压缩空间、夸张背景：同一距离，长焦把远处拉近、把前后景压扁；135mm、200mm
@@ -104,6 +104,18 @@ purpose_en: Adds a 彩色照片 sample to the 大洋洲 sequence, dated 20 Oct 1
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 488
+image_bytes: 171175
+image_original_sha256: 8e9ea924117d25c248d471b383776f64740c4498cb667faa939e372308b49a25
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为大洋洲图像序列补充一件彩色照片样本，年代著录为20 Oct 1966; (1902); 1966，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Desk_Setup_%28Unsplash%29.jpg/1920px-Desk_Setup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-file-naming-01-acffa12e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/cc/Desk_Setup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 10 月 30 日发布的桌面工作区照片，Luke Chesser 摄，CC0 授权，经维基共享资源以 Unsplash 来源上传——Unsplash 是 free 图片平台，CC0 意味着可自由使用。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-10-30, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 186903
+image_original_sha256: b98b6588afd3326c1f90eef6367e77eb76604f48bc9d947aa03e10207de1c512
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-10-30，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -125,4 +137,4 @@ translation_method: google_translate_gtx_2026-12-30
 A photo of a desktop workspace posted on October 30, 2014, by Luke Chesser, licensed CC0, uploaded via Unsplash via Wikimedia Commons - Unsplash is a free image platform, CC0 means free to use.
 The original note uses it to talk about file management: in the organized desktop workspace, file naming is like desktop organization - fixed location and fixed format. Only when you can find it can you talk about management. Date prefix plus subject keywords is the minimum feasible solution; a confusingly named file library equals no file library. The physical order of the desktop and the digital order of files are essentially the same thing: retrieval.
 The value of this photo is to turn the abstract "organizing habit" into a visible picture - everything on the desktop has a fixed place, and the same goes for files.
-When looking at this photo, first pay attention to the placement of the objects, and then compare it with your own file library: whether the date prefix is ​​consistent and whether the keywords are in the file name - a file that cannot be found means that it does not exist. Naming is the first lesson in management.
+When looking at this photo, first pay attention to the placement of the objects, and then compare it with your own file library: whether the date prefix is consistent and whether the keywords are in the file name - a file that cannot be found means that it does not exist. Naming is the first lesson in management.

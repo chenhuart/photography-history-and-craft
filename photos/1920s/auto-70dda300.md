@@ -67,13 +67,13 @@ audit:
 image: https://photo20c.chenhua.net/photos/1920s/auto-70dda300-1f8f10e8.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/In_farthest_Burma_-_the_record_of_an_arduous_journey_of_exploration_and_research_through_the_unknown_frontier_territory_of_Burma_and_Tibet_%281921%29_%2814784336365%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7bbedf2f48cdf43116d9545ef089e26bcd690d02ba536404cd1002c72f36be59
-image_width: 960
-image_height: 627
-image_bytes: 202974
+image_width: 1600
+image_height: 1045
+image_bytes: 634239
 image_century: 20century
 image_repo: 20century
-image_original_sha256: 3ad75fc8ca59011ad5d52e56b419981ca744a211160533d21d97e4a78ae5e691
-image_processing: long-edge-1600-q82
+image_original_sha256: 1f8f10e88310209d03158c287dd3337b67b8820bb37668f7705e776acad161e6
+image_processing: long-edge-1600-q85
 note: '一张 1921 年的照片：喜马拉雅山东缘考察记录。记录署名 Francis Kingdon Ward（1885–1958，英国植物采集家与探险家），刊于伦敦 Seeley, Service 出版社著作，出自公有领域扫描，无已知版权限制。
 
 
@@ -118,6 +118,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 中国 sequence, dated 1921, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![喜马拉雅东缘考察记录](https://photo20c.chenhua.net/photos/1920s/auto-70dda300-3ad75fc8.jpg)

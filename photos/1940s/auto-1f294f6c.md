@@ -119,6 +119,9 @@ collection_tier: core
 purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Near Urakami Cathedral in Naka-machi, Nagasaki city - 10 August 1945 - Yamahata Yōsuke](https://photo20c.chenhua.net/photos/1940s/auto-1f294f6c-15509574.png)
@@ -131,6 +134,6 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A documentary photo of Nagasaki on August 10, 1945: a street scene in the Nakamachi area of ​​Nagasaki City and Urakami Cathedral, with the post-disaster neighborhoods extending through the lens. The record is signed by Yamahata Yōsuke, and the source is quoted from Iwanami Shoten's "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5). The image is open to the public domain through Wikimedia Commons.
+A documentary photo of Nagasaki on August 10, 1945: a street scene in the Nakamachi area of Nagasaki City and Urakami Cathedral, with the post-disaster neighborhoods extending through the lens. The record is signed by Yamahata Yōsuke, and the source is quoted from Iwanami Shoten's "Japanese Photographer 23 Yamahata Yōsuke" (July 28, 1998, ISBN 4-00-008363-5). The image is open to the public domain through Wikimedia Commons.
 Urakami Cathedral is a landmark in Nagasaki and one of the oldest Gothic churches in Japan. It is surrounded by the core of the Catholic community; after the atomic bomb explosion on August 9, the church area was severely damaged. Yamahata Yusuke walked into the city to record the day after the bombing. This photo is from that batch - the frame of a church in ruins. It is one of the most frequently cited scenes in Nagasaki images: the state of a faith building after the explosion is itself a testimony to the disaster.
 When looking at this photo, first look for the remains of the church: what is left of the tower and walls, and the extent of damage to the surrounding buildings - the Gothic skeleton standing in the ruins is the most eye-catching part of this photo.

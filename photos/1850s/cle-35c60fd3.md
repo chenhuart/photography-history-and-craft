@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1850s，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Untitled (Farm Animals)](https://photo19c.chenhua.net/photos/1850s/cle-35c60fd3-5c36bd81.jpg)

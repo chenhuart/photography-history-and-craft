@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Fujifilm_X-E4_top_dial.jpg/1920px-Fujifilm_X-E4_top_dial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-exposure-basics-02-e4a46725.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/00/Fujifilm_X-E4_top_dial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 3 月 19 日下午拍摄的照片：富士 X-E4 顶部拨盘特写，金琛玮摄，CC BY-SA 4.0 授权；源站题名即「富士 X-E4 顶部拨盘」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2021-03-19 16:56:18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 202387
+image_original_sha256: 45e552b90cdf3da3577e3df6d5068c0922b56a8ed051c829c03793f15dda4185
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2021-03-19 16:56:18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-inkjet-01-cda9d382.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 4 月 27 日在印度加尔各答拍摄的机器照片：广告标识展（MediaExpo）上的佳能 imagePROGRAF iPF8300 颜料墨大幅面打印机，Biswarup Ganguly 摄，CC BY 3.0 授权；源站题名完整著录了机型、颜料墨与展会信息。
 
@@ -110,6 +110,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated 2013-04-27 16:39:32, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1064
+image_bytes: 371394
+image_original_sha256: 040b2eaeb6095d4d0e97b580f14029c72a5efa1850e96f63d4a72e52f96af8de
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为2013-04-27 16:39:32，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![颜料墨大幅面打印机](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG/1920px-Canon_imagePROGRAF_iPF8300_-_Pigment_Inkjet_Printer_-_MediaExpo_2013_-_Milan_Mela_Complex_-_Kolkata_2013-04-27_6464.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

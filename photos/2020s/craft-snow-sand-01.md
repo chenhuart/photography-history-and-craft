@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Winter_in_Tatry_Mountains_-_Poland.jpg/1920px-Winter_in_Tatry_Mountains_-_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-snow-sand-01-cc74e64a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4e/Winter_in_Tatry_Mountains_-_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 1 月 15 日上午拍摄的照片：波兰塔特拉山冬景，Radek Kucharski 摄，CC BY 4.0 授权；源站题名即「波兰塔特拉山的冬天」。
 
@@ -106,6 +106,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 15
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 900
+image_bytes: 293391
+image_original_sha256: f96fc5d33c9b15e1d6706e56eebcc2b9fc761356c6ed3864d1eccdaf0e724aac
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 15 January 2026, 09:47:22，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -122,6 +134,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo taken on the morning of January 15, 2026: Winter scenery in the Tatra Mountains of Poland, photographed by Radek Kucharski, licensed under CC BY 4.0; the title of the source site is "Winter in the Tatra Mountains of Poland".
-The original note reads "Snow Exposure Compensation": The large area of ​​reflection tricks the light meter into "middle gray", so exposure compensation must be added when shooting in snow. Large areas of reflection will trick the light meter into "middle gray": the reflectivity of snow and beach is much higher than that of medium gray, and the camera's metering will underexpose; when shooting in the snow, you must add exposure compensation (+1 to +2 stops), or use incident metering - white does not mean wrong exposure.
-When looking at this winter scene, first think about the pitfalls of metering: the snow pushes the reflectivity to "middle gray", and the camera body will be underexposed - white does not mean wrong exposure, and compensation is a required course in snow; the winter scene in the Tatra Mountains brings extreme cases of snow reflection into the picture - in the face of a large area of ​​white, the "middle gray" assumption of body metering will inevitably fail, and compensation is the only correction.
-The mountains are covered with snow, the sky is clear, and the brightness reflected by the snow dominates the main body of the picture. In front of a large area of ​​white, the test of the "middle gray" assumption of the light meter is directly placed in the picture.
+The original note reads "Snow Exposure Compensation": The large area of reflection tricks the light meter into "middle gray", so exposure compensation must be added when shooting in snow. Large areas of reflection will trick the light meter into "middle gray": the reflectivity of snow and beach is much higher than that of medium gray, and the camera's metering will underexpose; when shooting in the snow, you must add exposure compensation (+1 to +2 stops), or use incident metering - white does not mean wrong exposure.
+When looking at this winter scene, first think about the pitfalls of metering: the snow pushes the reflectivity to "middle gray", and the camera body will be underexposed - white does not mean wrong exposure, and compensation is a required course in snow; the winter scene in the Tatra Mountains brings extreme cases of snow reflection into the picture - in the face of a large area of white, the "middle gray" assumption of body metering will inevitably fail, and compensation is the only correction.
+The mountains are covered with snow, the sky is clear, and the brightness reflected by the snow dominates the main body of the picture. In front of a large area of white, the test of the "middle gray" assumption of the light meter is directly placed in the picture.

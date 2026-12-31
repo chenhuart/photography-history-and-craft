@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-matting-02-8a706a12.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0f/Lev_Matusovsky%E2%80%99s_passe-partout_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 7 月 11 日夜间拍摄的卡纸装裱照片，作者未著录（记录署名 na），公有领域；源站题名注明这是摄影师 Lev Matusovsky 的卡纸装裱作品（裁切版）。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2013-07-11 22:31:42, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1125
+image_height: 738
+image_bytes: 158376
+image_original_sha256: 369b2803c95fc0ccd1c37c2616e2645f38ccfadb1931b944d236456552744d08
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2013-07-11 22:31:42，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

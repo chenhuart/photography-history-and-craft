@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/X-rite_ColorChecker_Passport.jpg/1920px-X-rite_ColorChecker_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-white-balance-01-e2e47985.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/69/X-rite_ColorChecker_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 10 月 26 日早晨拍摄的色卡照片：X-Rite ColorChecker Passport 实拍，MrDerrik 摄，CC BY-SA 4.0 授权；源站题名即「X-Rite ColorChecker Passport」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2014-10-26 08:21:18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1068
+image_bytes: 197259
+image_original_sha256: 8b5acc65ba1c14f53a434662a241236147ee09821091062f9bc0dd13d655a31c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2014-10-26 08:21:18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

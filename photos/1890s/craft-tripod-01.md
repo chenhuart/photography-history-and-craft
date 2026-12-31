@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/1/17/Photographing_Goldi_shaman_on_the_Amur_River%2C_north_of_Khabarovsk_LCCN2004708128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1890s/craft-tripod-01-f6ac786e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/17/Photographing_Goldi_shaman_on_the_Amur_River%2C_north_of_Khabarovsk_LCCN2004708128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1895 年由美国摄影家威廉·亨利·杰克逊在阿穆尔河（黑龙江）畔拍摄的野外作业现场照片：记录题为「在哈巴罗夫斯克以北的阿穆尔河上拍摄戈尔德人萨满」，来源维基共享资源，公有领域。画面呈现三脚架与相机的架设现场——19 世纪末的野外摄影没有便携相机：玻璃湿版要求浇版后十分钟内完成曝光，摄影师必须带着暗帐篷、药液与座机在野外搭起临时暗房，三脚架不是配件而是整个工艺的支点。杰克逊是美国西部勘测摄影的健将，这帧图把「野外如何拍一张照片」的过程本身记录了下来：架机、对焦、遮布、曝光——每一个动作都在与时间赛跑。
 
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 东亚 sequence, dated 1895, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1536
+image_height: 1202
+image_bytes: 210562
+image_original_sha256: b370c5c7eb904f6382571a8f0533d4fc9cf3c23ad7f19ce9f95e13ce92f9eb1a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件纪实照片样本，年代著录为1895，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![阿穆尔河野外拍摄现场](https://upload.wikimedia.org/wikipedia/commons/1/17/Photographing_Goldi_shaman_on_the_Amur_River%2C_north_of_Khabarovsk_LCCN2004708128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

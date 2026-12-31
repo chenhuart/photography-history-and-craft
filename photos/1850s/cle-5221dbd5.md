@@ -111,6 +111,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为c. 1853，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Fountain of Notre-Dame at Saint-Brieuc, Brittany](https://photo19c.chenhua.net/photos/1850s/cle-5221dbd5-2fca728d.jpg)
@@ -124,5 +127,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photograph from around 1853, titled "Fountain of Notre-Dame at Saint-Brieuc, Brittany" - the Fountain of Notre-Dame at Saint-Brieuc, Brittany. Recorded signed Louis-Rémy Robert (French, 1811–1882), now in the collection of the Cleveland Museum of Art (no. 1984.17), open CC0.
-Saint-Brieuc is a city in Brittany, and the Fountain of Our Lady is a local public monument: the fountain is both a municipal facility and a symbol of faith. Photographers in the 19th century often photographed such "town public spaces" as archives. Robert's photography covers a wide range of subjects, ranging from artworks to urban landscapes; this photo of a fountain in Brittany belongs to the type of "local archive" - ​​a photo that leaves an image of public life in a small town. The photos are documentary photos, and the specific printing process is not documented on the source site.
+Saint-Brieuc is a city in Brittany, and the Fountain of Our Lady is a local public monument: the fountain is both a municipal facility and a symbol of faith. Photographers in the 19th century often photographed such "town public spaces" as archives. Robert's photography covers a wide range of subjects, ranging from artworks to urban landscapes; this photo of a fountain in Brittany belongs to the type of "local archive" - a photo that leaves an image of public life in a small town. The photos are documentary photos, and the specific printing process is not documented on the source site.
 When looking at this photo, first look for the sculpture and architectural background of the fountain: the image of a fountain is equivalent to a record of "town public life" - water, stones, statues and people passing by. In this way, the small town of Brittany in 1853 was included in the archives in one frame; the fountain is the heart of the city, and the photo has preserved its heartbeat.

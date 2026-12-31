@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg/1920px-Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-batteries-01-f5afda85.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/ce/Sony_NP-FZ100_camera_battery_pack_with_BC-QZ1_battery_charger_%2834514009901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 5 月 7 日由 Tinh tế Photo 拍摄的索尼 NP-FZ100 电池与 BC-QZ1 充电器照片：记录来源维基共享资源，CC0。画面呈现 NP-FZ100 电池与 BC-QZ1 充电器——无反相机耗电大，备电数量与充电排班是外拍的基本功；无反的光学取景器与连拍马达都是电老虎，一块电池的容量决定你一天能拍多久，电量管理从「出门前」就开始。电池是摄影系统的消耗件：低温掉电快、长期满电或空电都伤寿命；手柄的意义不止多装一块电池——竖拍快门、对焦拨盘与配重都按专业习惯设计；出门前满电备用、触点清洁，是最便宜的保养——电池的健康是「用出来」的，不是「省出来」的。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2017-05-07 19:09, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 567422
+image_original_sha256: f466303ee37c296c86c63d69497241f1b5f20668c4d0379c173e20c7380a367d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2017-05-07 19:09，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

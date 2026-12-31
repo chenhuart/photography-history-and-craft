@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gossen_Sixtar-7593.jpg/1920px-Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-spot-meter-01-b49888dd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/Gossen_Sixtar-7593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 1 月 23 日拍摄的测光表照片：高森（Gossen）Sixtar 测光表，Raimond Spekking 摄，CC BY-SA 4.0 授权；源站编号含「Sixtar-7593」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-23, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 204181
+image_original_sha256: 8958ed4b22f8faed0b1556f0dfa0b55dbe0c47868b76ec9633f8447301aa2fdf
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-23，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -121,6 +133,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photo of a light meter taken on January 23, 2020: Gossen Sixtar light meter, photographed by Raimond Spekking, licensed under CC BY-SA 4.0; the source site number contains "Sixtar-7593".
-The original note reads "all-purpose form": a classic model from the 1960s, with an incident light mask and a reflective metering window on the watch body. Spot metering allows you to read a small area of ​​the screen: 1% or 5% of the spot metering area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light mask and reflective metering window coexisting is the all-round form of the light meter - one meter can read "falling light" and "bounced light" at the same time.
+The original note reads "all-purpose form": a classic model from the 1960s, with an incident light mask and a reflective metering window on the watch body. Spot metering allows you to read a small area of the screen: 1% or 5% of the spot metering area, allowing you to accurately expose faces under backlight or protagonists on the stage; the design of the incident light mask and reflective metering window coexisting is the all-round form of the light meter - one meter can read "falling light" and "bounced light" at the same time.
 Determine which spot you want to read first in spot testing: 1% spot testing on faces, 5% spot testing on scenes - the accuracy of spot testing comes from how small you make the aperture. The coexistence of the incident cover and the reflective window is its omnipotence: the white dome reads the incident, the window reads the reflection, and one watch covers both readings - Sixtar, as a classic model in the 1960s, is the representative of this all-round form.
 The incident cover and reflective window of the watch body coexist and are clearly visible in the picture - a watch has an all-round form covering two reading methods, which can be directly confirmed from the equipment photo.

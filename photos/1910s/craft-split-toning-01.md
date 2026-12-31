@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg/1920px-George_Washington_Carver_c1910_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1910s/craft-split-toning-01-e039bde1.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张乔治·华盛顿·卡弗肖像的棕调修复版照片，约 1910 年拍摄，记录署名 Adam Cuerden（修复者），来源维基共享资源，公有领域。画面中卡弗以正装、手杖与温和目光入镜——他是阿拉巴马理工的非裔农学教授，因花生与大豆研究闻名，是美国科学史与民权史上最具公众形象的研究者之一。修复版呈现暗部偏冷、亮部偏暖的双色调处理，是分离调色在历史影像上的直观样例：分离调色让暗部与亮部用不同色调——暗部偏冷、亮部偏暖，或反过来；棕调是银盐照片的经典气质。卡弗肖像的棕调修复版与卡尔雅为雨果拍的肖像，都在说同一件事：色调是情绪，不是装饰——修复者调什么色，就是在替历史决定它的情绪。
 
@@ -102,6 +102,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated circa 1910 date Q
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1278
+image_height: 1600
+image_bytes: 401787
+image_original_sha256: de25ff3cb9b7c0e1c8a69d4ed35f75f814be0da3c0406574a07cad0821f44c8e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为circa 1910 date QS:P,+1910-00-00T00:00:00Z/9,P1480,Q5727902，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

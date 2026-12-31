@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg/1920px-Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-metadata-01-83ba3104.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/64/Sony_Cyber-shot_DSC-S650_face_2010-09-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 9 月 13 日拍摄的相机照片：索尼 Cyber-shot DSC-S650 正面，来自新西兰达尼丁的 Alistair Paterson 摄，CC BY-SA 2.0 授权；源站题名即「Sony Cyber-shot
   DSC-S650 face」。
@@ -110,6 +110,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2010-09-13 15:25, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 263130
+image_original_sha256: f6a1ac873402f700ca8d8d3deb5344402d678e3a376500922592c41d1a4f36d1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2010-09-13 15:25，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -128,7 +140,7 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A camera photo taken on September 13, 2010: the front of the Sony Cyber-shot DSC-S650, taken by Alistair Paterson from Dunedin, New Zealand, licensed under CC BY-SA 2.0; the title of the source site is "Sony Cyber-shot DSC-S650 face".
-The original note reads it as a visual entrance to metadata: the shooting parameters on the camera screen are the visual entrance to metadata - EXIF ​​records shutter, aperture, ISO and time. Metadata lives in the file header: shooting parameters, time, location, copyright information; without metadata, the time and location of the photo are all guesswork. The screen is the first place to read it. File renaming and EXIF ​​cleaning will cause it to be lost.
+The original note reads it as a visual entrance to metadata: the shooting parameters on the camera screen are the visual entrance to metadata - EXIF records shutter, aperture, ISO and time. Metadata lives in the file header: shooting parameters, time, location, copyright information; without metadata, the time and location of the photo are all guesswork. The screen is the first place to read it. File renaming and EXIF cleaning will cause it to be lost.
 The screen of this consumer-grade card machine is the first place where ordinary people come into contact with EXIF.
 When looking at this frontal photo, first look for the parameter display on the screen, and then think about the file header: shooting parameters, time, copyright - metadata is the identity file of the photo. If you lose it, the photo will become anonymous.
-The frontal composition of the card camera gives a clear view of the screen and button layout - the interface of consumer-grade cameras is dense with information, which is where ordinary people come into contact with EXIF ​​readings for the first time.
+The frontal composition of the card camera gives a clear view of the screen and button layout - the interface of consumer-grade cameras is dense with information, which is where ordinary people come into contact with EXIF readings for the first time.

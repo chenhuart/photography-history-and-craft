@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1900s/craft-delivery-01-dafc1178.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Packaging_department%2C_Borzhom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1905 至 1915 年间由谢尔盖·普罗库丁-戈尔斯基拍摄的博尔若姆包装车间照片：记录来源维基共享资源，公有领域。画面呈现工人包装与打箱的劳动场景——博尔若姆是高加索地区的重要工业城镇，普罗库丁-戈尔斯基在俄国各地拍摄了数万张玻璃底片，记录帝国境内的工厂、市集与民族志场景；包装与发运是商品的最后一公里，车间里的每一箱都对应着运输与签收。交付环节常被忽视：包装、寄送、签收，每一步都决定作品能否完好到达——易碎品的包装讲究缓冲与固定，玻璃底片更是怕震怕潮；交付不是拍摄后的琐事，是作品生命的一部分。
 
@@ -100,6 +100,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated between 1905 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 912
+image_height: 737
+image_bytes: 130488
+image_original_sha256: e54c749af319670d06588be78f6469cfa82e892010ab3348625a7600e486e029
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为between 1905 and 1915 date QS:P,+1950-00-00T00:00:00Z/7,P131，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

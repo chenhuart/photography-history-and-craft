@@ -125,6 +125,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1880，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Miami and Erie Canal Lock photographs - DPLA - 02d6f9c193ca64978e408b5e50a34a5d (page 2)](https://photo19c.chenhua.net/photos/1880s/auto-cbf75041-05c70ab3.jpg)

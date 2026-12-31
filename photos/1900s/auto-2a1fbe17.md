@@ -67,13 +67,13 @@ audit:
 image: https://photo20c.chenhua.net/photos/1900s/auto-2a1fbe17-95b3e489.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Vardebygging_p%C3%A5_nordspissen_av_Axel_Heiberg_Land%2C_1900_%2815616355253%29.jpg/960px-Vardebygging_p%C3%A5_nordspissen_av_Axel_Heiberg_Land%2C_1900_%2815616355253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: bd8ede5a68c526cba925fd1e4f02fba86ec843e6beead37b87e15b40617b32cf
-image_width: 960
-image_height: 722
-image_bytes: 170988
+image_width: 1600
+image_height: 1203
+image_bytes: 530396
 image_century: 20century
 image_repo: 20century
-image_original_sha256: 2704ef429b4af81dfeb77953b96c4c6c6eb90343e46ccdd60b49537aa2276d83
-image_processing: long-edge-1600-q82
+image_original_sha256: 95b3e489034510457ea45cbc841b052619674e29994c978e6b7b559d3c939eb7
+image_processing: long-edge-1600-q85
 note: '一张 1900 年 5 月拍摄的纪实照片：在加拿大努纳武特地区斯瓦尔巴德群岛（Sverdrup Islands）的 Axel Heiberg 岛北端搭建的石堆地标（vardebygging，一种北极导航用的石标）。记录出自挪威国家图书馆，属「第二次
   Fram 探险」影像集——1898 至 1902 年间对格陵兰西北与加拿大北极群岛的调查，经维基共享资源开放，无已知的版权限制。
 
@@ -119,6 +119,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 极地 sequence, dated 1900, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Vardebygging på nordspissen av Axel He](https://photo20c.chenhua.net/photos/1900s/auto-2a1fbe17-2704ef42.jpg)

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg/1920px-Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p18-02-84921614.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Norderney%2C_Promenade%2C_Wegbeleuchtung_--_2025_--_9013_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 8 月 24 日傍晚拍摄的照片：诺德奈海滨步道的黑白夜景，Dietmar Rabich 摄，CC BY-SA 4.0 授权；源站题名即「诺德奈、Promenade，步道照明 2025（黑白）」。
 
@@ -106,6 +106,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated Taken on 24 Augus
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1067
+image_height: 1600
+image_bytes: 92156
+image_original_sha256: cbe4b478a68139de2ef75d22c2afec0f94bd438bd9b7dbb796231b89c1da548c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为Taken on 24 August 2025, 19:23，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

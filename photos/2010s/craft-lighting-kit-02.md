@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg/1920px-Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-lighting-kit-02-b2bb2142.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/33/Studio_Lighting_Equipment_WMDE_IMG_3227_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 5 月 12 日拍摄的影室灯光设备照片，Christoph Braun 摄，CC0 授权；源站题名含「WMDE」（西德意志展览公司展会的场馆缩写）——这是展会上拍摄的器材实拍。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-05-12, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1120
+image_bytes: 258370
+image_original_sha256: 7c3c2a41a95f318feaf1ca713a31f8789e3f4467e4a5dc913735d2f8a09de77d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-05-12，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

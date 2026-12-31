@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_with_sketches_and_notes_MET_DP802756.jpg/1920px-Notebook_with_sketches_and_notes_MET_DP802756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-postmortem-01-3e46d887.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/88/Notebook_with_sketches_and_notes_MET_DP802756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2017 年 7 月 11 日拍摄的素描本照片：大都会艺术博物馆藏画家罗普（Félicien Rops）的笔记素描本，CC0 授权；源站编号 DP802756 为馆藏号。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 2017-07-11 17:34:29, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1308
+image_height: 1600
+image_bytes: 478903
+image_original_sha256: 22741e7b3eab192230749639e0ee63501a9e6f31900fa22eb90a7207b2aaffb5
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为2017-07-11 17:34:29，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为大洋洲图像序列补充一件明信片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Aboriginal Australian women and childr](https://photo20c.chenhua.net/photos/1900s/auto-98c73fe3-ed9af2eb.jpg)

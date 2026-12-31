@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg/1920px-San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1880s/craft-vignetting-01-ad56cafd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/90/San_Carlos_Apache_woman_%28F24259_DPLW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张圣卡洛斯（San Carlos）Apache 女性的工作室肖像，约 1883 至 1888 年间拍摄：记录署名 A. Frank Randall，来源维基共享资源，公有领域，原图说明明确标注为晕影（vignette）肖像。画面中女性身着传统与殖民时期混合的服饰，面对镜头——这类工作室肖像是
   19 世纪末美国西部对原住民的「记录」，既有民族志意图也有肖像生意；被摄者坐在临时搭起的工作室里，照片既是档案也是商品。晕影是画面边缘的自然变暗：19 世纪肖像的柔边晕影既是当时镜头与工艺的特性，也是审美选择——把视线引向中心，柔边让面孔成为唯一清晰的存在；圣卡洛斯
@@ -107,6 +107,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1883 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 987
+image_height: 1600
+image_bytes: 298387
+image_original_sha256: ed4fe56469c885b96440cc60037af90821db8a555ed2fd89bd72237f36e42150
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为between 1883 and 1888 date QS:P,+1883-00-00T00:00:00Z/8,P131，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

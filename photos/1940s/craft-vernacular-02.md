@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg/1920px-1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1940s/craft-vernacular-02-c0365ae5.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/eb/1947-07-24a_vykort_Helsingborg_Terrassen_och_K%C3%A4rnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1947 年 7 月邮戳的瑞典赫尔辛堡明信片照片：内容为 Terrassen 与 Kärnan 塔的街景，记录署名作者不详，来源维基共享资源，公有领域。画面呈现赫尔辛堡海滨景观——Kärnan 是中世纪塔楼，Terrassen
   是海滨浴场与休闲区，明信片的正面印着城市风景，背面留给寄信人书写；明信片是 20 世纪前期最典型的民用影像载体：印好的风景加手写的几行字，从小镇寄往大城市，图与信各占一半，是最早的「大众图像通讯」。民间摄影（vernacular photography）是非艺术意图的记录——服务站旁的红杉树、明信片里的海滨浴场：这些照片没有作者署名、没有参展意图，却是时代日常最诚实的证据；明信片上的风景就是被批量生产的「民间摄影」。
@@ -105,6 +105,18 @@ purpose_en: Adds a 明信片 sample to the 欧洲 sequence, dated before July 19
   comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1036
+image_bytes: 438431
+image_original_sha256: 267ce10fe9f097efe12493a93f65d18d10cf84a108982ea512d30a2fdd62fd4d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件明信片样本，年代著录为before July 1947 date QS:P,+1947-07-00T00:00:00Z/7,P1326,+19，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

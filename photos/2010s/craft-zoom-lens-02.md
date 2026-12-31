@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Olympus_lens_EZ1122.jpg/1920px-Olympus_lens_EZ1122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-zoom-lens-02-cd103846.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/b/b8/Olympus_lens_EZ1122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 9 月 18 日拍摄的镜头器材照片：Olympus 11-22mm 超广角变焦镜头，记录署名 Kreuzschnabel，CC BY-SA 3.0 授权；源站题名即「Olympus lens EZ1122」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2012-09-18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 270410
+image_original_sha256: 352bd3071650916b137a0a88c0a1f9ec58b4167f85629b89b4dff4f7bd261440
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2012-09-18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Negative_Positive-Picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/craft-ex-p20-02-270961d7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0c/Negative_Positive-Picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2006 年 1 月 8 日由 Lozère（推定）拍摄的负片与正片对照照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现彩色负片与正片的并排对照——扫描的输出端就是对照表的右边：左边是负像（橙色片基包裹的彩色负片），右边是反转后的正像；黑白场定了，右边才成立——负片的橙色是片基颜色不是影像颜色，扫描反转后才会还原真色。底片扫描练习：彩色负片的橙色系片基包裹银影，扫描的第一课是把负像读回正像；负片与正片对照让你理解扫描的反转逻辑——橙色片基是彩色负片的身份证。
 
@@ -103,6 +103,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 Januar
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 462
+image_bytes: 123800
+image_original_sha256: 141474b5c2cb30e5d1442e482b6e5acb7500e2320701b5451149106fd418394c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为8 January 2006 (original upload date)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

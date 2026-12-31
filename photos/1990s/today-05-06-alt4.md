@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/3015_at_Calais_Frethun.jpg/1280px-3015_at_Calais_Frethun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/today-05-06-alt4-2239bcd8.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:3015_at_Calais_Frethun.jpg
@@ -84,6 +84,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-05-06, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 959
+image_bytes: 298302
+image_original_sha256: d5f40e1bf618a64bebd9d00aee6b72b82fb1a4cbc624133de33769fceef3d528
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-05-06，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「英法海底隧道」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

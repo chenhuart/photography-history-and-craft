@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Still_life_with_strawberries_in_a_crystal_bowl.jpg/1920px-Still_life_with_strawberries_in_a_crystal_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p12-01-4801a695.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/1f/Still_life_with_strawberries_in_a_crystal_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 6 月 15 日傍晚拍摄的静物照片：玻璃碗盛草莓的静物，W.carter 摄，CC BY-SA 4.0 授权；源站题名即「水晶碗里的草莓静物」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-06-15 18:13:04, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 560611
+image_original_sha256: bad793f780c6c95709b3c0bdaa3c47ba2bac6dad0480f43b2cdcd59be2c7ecdf
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-06-15 18:13:04，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

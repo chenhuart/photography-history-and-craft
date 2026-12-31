@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/8/83/A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_%28Big_Pine%29_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1980s/craft-ex-p17-01-aac3ca76.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/8/83/A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_%28Big_Pine%29_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1983 年 10 月 23 日洪都拉斯 Ahuas Tara II（Big Pine）行动期间，美国驻当地领事馆实验室内摄影师用放大机印相的照片：记录来自美国国防部（编号 DOD 1994），经数字公共图书馆（DPLA）收入维基共享资源，公有领域。画面呈现实验室里用放大机印相的摄影师——试条就放在手边：放大曝光从试条开始，这是暗房的铁律；领事馆实验室的印相条件有限，摄影师在临时空间里完成从底片到照片的全流程，条件再简，流程不能省。试条练习的意义在于试错成本最低：一张小纸条试出曝光与显影时间，正式放大时就不会浪费整张相纸；试条是暗房的「草稿纸」，省下的每一张都是预算。
 
@@ -107,6 +107,18 @@ purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 23 October 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1016
+image_height: 1600
+image_bytes: 276569
+image_original_sha256: feae62775d349e6f93ba7738a038c1b02555d3aeaa78173ba50002f01d12d169
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为23 October 1983 date QS:P571,+1983-10-23T00:00:00Z/11，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![实验室里的放大机操作](https://upload.wikimedia.org/wikipedia/commons/8/83/A_photographer_uses_a_print_enlarger_while_processing_film_inside_a_lab_at_the_American_Consulate_during_the_Ahuas_Tara_II_%28Big_Pine%29_operation_-_DPLA_-_debcbfcbd9a9b0848113bf584ada760d.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

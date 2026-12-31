@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2020s/craft-shot-list-02-c8592b01.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 12 月 10 日拍摄的手绘故事板照片，Iván López Fuente 摄，CC BY-SA 4.0 授权；源站题名即「故事板——Iván López Fuente」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2021-12-10, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1122
+image_bytes: 167462
+image_original_sha256: f4fb33b83ce2a9a791ef9d96b417b654860b3882ffbc1e75b131d395e6b04069
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2021-12-10，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

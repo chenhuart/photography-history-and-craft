@@ -124,6 +124,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
@@ -138,7 +141,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-![Mosquée de Paris, le café, au fond le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
+![Mosquée de Paris, le café, au fond le fourneau: \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-b2bea56f-fa645af1.jpg)
 A press photo from April 1927: a café scene inside the Grand Mosque in Paris, with a fourneau visible in the background. The image was taken by the French Rol news agency (Agence Rol). It belongs to the press photo archive of the French National Library (No. Rol 118080, part of the Pho20Rol collection). It is open to the public domain through Wikimedia Commons.
 The picture is distinguished by its depth: a cafe in the foreground and a stove in the background, two functional areas registered in the same shot; this set of three Rol News Agency photos (café, stove, market) together complete an image survey of the commercial space of the Grand Mosque in Paris.
 In the 1920s, the Paris media used pictures with oriental themes, and the commercial space in the mosque was recorded by the camera as a spectacle; the "objective" recording of the photo and the consumption of "spectacle" overlapped here, and one photo served two gazes.

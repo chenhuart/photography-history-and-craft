@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1943，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Poston, Arizona. Adobe factory. Women workers carrying adobe to the mixing table.](https://photo20c.chenhua.net/photos/1940s/auto-3d1f1c9e-b0a39c9a.jpg)

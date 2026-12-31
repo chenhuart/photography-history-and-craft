@@ -121,6 +121,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1945，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Graffiti inside the ruins of the Germa](https://photo20c.chenhua.net/photos/1940s/auto-ccac2df7-3a30b70d.jpg)
@@ -135,4 +138,4 @@ translation_method: google_translate_gtx_2026-12-30
 
 A documentary photo of Berlin in 1945: Inside the ruins of the Reichstag, graffiti left by Soviet soldiers covers the columns; a British soldier stands in the ruins, looking up at the writing on the columns. Sources record that in Berlin on July 3, 1945 (some say it was taken on June 4), the interior of the Reichstag building was covered with Soviet graffiti. Record signed by Sergeant Hewitt, 5th Army Film and Photography Unit, British Army. Image is from the collection of the Imperial War Museum (No. BU 8582) and is in the public domain via Wikimedia Commons.
 The Reichstag was captured by the Soviet army during the Battle of Berlin, and the interior of the building became a "check-in" for the victors: Soviet soldiers left messages and signatures on the broken columns. The British Army Photography Team recorded this scene - a British soldier looked at the Soviet graffiti. The picture showed the posture of the winner, and also the two armies looking at each other in front of the same ruins.
-When looking at this photo, first look at the graffiti and characters: the writing on the pillars, the looking-up gestures of the British soldiers - in the ruins of an empire, messages in two languages ​​coexist.
+When looking at this photo, first look at the graffiti and characters: the writing on the pillars, the looking-up gestures of the British soldiers - in the ruins of an empire, messages in two languages coexist.

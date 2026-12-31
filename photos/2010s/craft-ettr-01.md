@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jack_and_the_light_meter_%285659601382%29.jpg/1920px-Jack_and_the_light_meter_%285659601382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ettr-01-b2915e5c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Jack_and_the_light_meter_%285659601382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2011 年 4 月 23 日由 marsupium photography 拍摄的手持测光表实拍照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现摄影师手持测光表读数为拍摄做曝光计划——向右曝光（ETTR）的核心就是先看测光与直方图，再决定整体曝光量；测光表读的是光量，直方图读的是分布，两者结合才能决定「往哪边曝」，测光表是计划的起点，直方图是计划的校对。向右曝光（ETTR，Expose
   To The Right）：在不过曝的前提下尽量让直方图靠右，最大化信噪比——暗部细节被更多光子记录，后期压暗时噪声最小；入射式测光表不反光测光，暗场景与逆光下比反射式更稳——它读的是照向被摄体的光，不是反射回来的光；「向右」不是「过曝」，红线是高光不溢出。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2011-04-23 16:35:23, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 281168
+image_original_sha256: 7f9ae47015db1a8d56e29902da5cea0a55ad4306346c3c034f15606158b1c413
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2011-04-23 16:35:23，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Albi-cathedral-silhouette-people-sun.jpg/1920px-Albi-cathedral-silhouette-people-sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-high-contrast-01-d6858c4d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Albi-cathedral-silhouette-people-sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 8 月 23 日傍晚拍摄的照片：阿尔比大教堂的剪影，Marc-Julien-Photography 摄，CC0 授权；源站题名即「阿尔比大教堂剪影、人物与太阳」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2025-08-23 17:49:46, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1067
+image_height: 1600
+image_bytes: 135950
+image_original_sha256: 9c970805502bccc0789f1defaf23ae92d8e678cee85d587b8f56013926600cdb
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2025-08-23 17:49:46，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

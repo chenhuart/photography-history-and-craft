@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1944，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![80-G-285176- Normandy Invasion, Mulber](https://photo20c.chenhua.net/photos/1940s/auto-41669dcf-032a8948.png)
@@ -133,5 +136,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo of Normandy in June 1944: USS LST-543 became the first landing ship to unload at the Loebnitz dock on the coast of Normandy, a component of the American "Mulberry" artificial harbor. Record from Official U.S. Navy Photography (No. 80-G-285176), public domain via Wikimedia Commons.
-There was no large port in Normandy for direct use, so the Allies built two "mulberry" artificial ports: concrete breakwaters and pontoon piers (Phoenix components) assembled on the seabed, allowing ships to unload directly on the prefabricated piers. Loebnitz Marina is one such unit. The record significance of this photo lies in the "first ship": from the beach battle to the unloading at the dock, the Allied logistics chain extended to the artificial port within a few days after D-Day, and the pontoon dock continued to be spliced ​​and extended between tides.
+There was no large port in Normandy for direct use, so the Allies built two "mulberry" artificial ports: concrete breakwaters and pontoon piers (Phoenix components) assembled on the seabed, allowing ships to unload directly on the prefabricated piers. Loebnitz Marina is one such unit. The record significance of this photo lies in the "first ship": from the beach battle to the unloading at the dock, the Allied logistics chain extended to the artificial port within a few days after D-Day, and the pontoon dock continued to be spliced and extended between tides.
 Looking at this photo, first look for the pier structure: how the pontoon dock is put together on the sea, and the berthing posture of the LST - the birth of a man-made port, just in this photo - without a pier, no matter how many troops are landed, they will still be piled on the beach.

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Felipe_Moran_%28Arriero_Moran%29.jpg/1920px-Felipe_Moran_%28Arriero_Moran%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p09-01-3cda2971.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/40/Felipe_Moran_%28Arriero_Moran%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2019 年 8 月 23 日由 Arriero Moran 拍摄的哥伦比亚骡夫费利佩·莫兰照片：记录来源维基共享资源，授权 CC BY-SA 4.0。画面呈现哥伦比亚的骡夫费利佩·莫兰：一张纪实肖像背后是一条赶骡路——纪实序列里的人，各有来处；「Arriero」就是西班牙语「赶骡人」：莫兰的日常工作是赶骡队运输货物，肖像里的绳索、骡具与衣着都是职业的证据，一个人的职业史写在他的装备上。纪实序列练习：一张纪实肖像背后是一条赶骡路，一场婚礼有仪式、人群与细节各一个层次；纪实不是单张，是序列——人物各有来处，场景各有节奏；单张照片是「点」，序列才是「线」。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2019-08-23, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1146
+image_height: 1600
+image_bytes: 228279
+image_original_sha256: 6b0bd9b6ded43b67dcd19f6c33e723244d76e1e2b68aa73e277ec8b38bd3951f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2019-08-23，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Oklahoma_Gov._Mary_Fallin%2C_second_from_right%2C_stands_with_a_family_that_survived_the_May_20%2C_2013%2C_tornado_in_Moore%2C_Okla.%2C_May_28%2C_2013_130528-Z-VF620-4765.jpg/1280px-Oklahoma_Gov._Mary_Fallin%2C_second_from_right%2C_stands_with_a_family_that_survived_the_May_20%2C_2013%2C_tornado_in_Moore%2C_Okla.%2C_May_28%2C_2013_130528-Z-VF620-4765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/today-05-20-alt4-c6651cfa.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Oklahoma_Gov._Mary_Fallin,_second_from_right,_stands_with_a_family_that_survived_the_May_20,_2013,_tornado_in_Moore,_Okla.,_May_28,_2013_130528-Z-VF620-4765.jpg
@@ -84,6 +84,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2013-05-20, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1280
+image_height: 839
+image_bytes: 306739
+image_original_sha256: c29fd5ed9b139a78b8029ed361c86dba510d34ed67596065c363d466e3499d3a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2013-05-20，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

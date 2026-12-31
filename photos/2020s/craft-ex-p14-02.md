@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg/1920px-DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p14-02-5cc94538.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 11 月 19 日深夜拍摄的照片：夜里发红的酒吧门面，PattayaPatrol 摄，CC BY-SA 4.0 授权；源站题名完整著录：昏暗人行道上亮着红色灯光的小酒吧，顾客坐在吧台，彩色灯与旗帜挂在遮阳篷下。
 
@@ -110,6 +110,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2024-11-19 22:37:01, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 276957
+image_original_sha256: 6118360b9f06fef6c77261ed54d51254d55ff0183fb582c083e42ad67132660c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2024-11-19 22:37:01，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![红色酒吧门面的夜巷](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg/1920px-DSC_7686_A_dimly_lit_sidewalk_at_night_with_a_small_bar_glowing_red_patrons_seated_at_the_counter_and_colorful_lights_and_flags_hanging_from_the_awning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

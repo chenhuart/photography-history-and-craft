@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-backup-body-01-b10ddfe6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_EOS-1D_X_body.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 5 月 27 日由 decltype 拍摄的佳能 EOS-1D X 机身照片：记录来源维基共享资源，授权 CC BY-SA 3.0。画面呈现 EOS-1D X 专业机身——体育与新闻机的标杆，备份机身的经典答案：同卡口同操作，坏了换上不重新学；专业机身的设计哲学是「可靠性优先」：密封、双卡槽、手柄一体化，全部为高强度连续作业设计，体育记者的机器要在泥地、雨里、闪光灯下连续工作一整天。备份机身不是买更贵的，是买一模一样的：同卡口、同按键布局、同菜单逻辑，故障时换上不用重新学；体育与新闻机之所以常备双机，就是因为它把「换机成本」压到最低——操作肌肉记忆比参数更重要，换机不是换设备，是换「手」。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-05-27 17:00:05, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1400
+image_height: 1418
+image_bytes: 304846
+image_original_sha256: a08e8344c7f4940e9d9d76ff67e816f8a84745a99be901bb722d0a91e9862911
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-05-27 17:00:05，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2015_04_08_009_Analogfilme.jpg/1920px-2015_04_08_009_Analogfilme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-film-scanning-02-bb045a08.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/c/c0/2015_04_08_009_Analogfilme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2015 年 4 月 8 日早晨拍摄的胶片照片，Friedrich Haag 摄，CC BY-SA 4.0 授权；源站题名用德语写着「Analogfilme」——胶片。
 
@@ -108,6 +108,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 8 
   across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1110
+image_bytes: 248908
+image_original_sha256: d618eba01b3426e152ad9322a72acaea501671fdb9a3856afcc87823df659a6d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 8 April 2015, 08:31:46，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Odilon_Redon_-_Portrait_of_Bonnard_%28Artist%27s_Proof%29_-_Google_Art_Project.jpg/1920px-Odilon_Redon_-_Portrait_of_Bonnard_%28Artist%27s_Proof%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1900s/craft-proofing-02-ff69436f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/fe/Odilon_Redon_-_Portrait_of_Bonnard_%28Artist%27s_Proof%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '画面呈现博纳尔的肖像素描或版画肖像，标注为艺术家自留样张（艺术家试印，artist proof）——雷东是法国象征主义画家，博纳尔是他同时代的画家兼朋友；版画工坊里，艺术家自留的样张用于核对版本质量：试印与样张是正式印刷前的验证环节，工坊惯例是正式版之外的少量留样供艺术家比对与签署。校样是正式输出前的验证：印刷校样检查颜色与版式，艺术家的自留样张检查版本质量；试印就是出厂前的软打样——正式印之前，先让颜色落在纸上看一眼。
 
@@ -101,6 +101,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated 1902 date QS:P571
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1557
+image_height: 1600
+image_bytes: 515729
+image_original_sha256: 04ec6d331c80763b566d66a04345290990b4f06b7f7334a5770e1d15d3537d0a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为1902 date QS:P571,+1902-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

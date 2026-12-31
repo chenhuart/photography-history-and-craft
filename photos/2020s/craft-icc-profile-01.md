@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/35mm_IT8_Calibration_Target_LaserSoft.jpg/1920px-35mm_IT8_Calibration_Target_LaserSoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-icc-profile-01-9b010fb4.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/57/35mm_IT8_Calibration_Target_LaserSoft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 7 月 3 日上午拍摄的照片：35 毫米 IT8 校准目标片，记录署名 DYVER，CC BY-SA 4.0 授权；源站题名即「35mm IT8 校准目标片 LaserSoft」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2026-07-03 08:52:28, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 155821
+image_original_sha256: 7f9939e305d208ce4961c34db4ba697c70dd18c7285d0f1499ee402a009ce08b
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2026-07-03 08:52:28，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

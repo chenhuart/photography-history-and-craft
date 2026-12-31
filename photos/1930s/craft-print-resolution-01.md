@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington%2C_D.C.%2C_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush%2C_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1930s/craft-print-resolution-01-521f9c2c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/49/Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington%2C_D.C.%2C_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush%2C_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1939 年 11 月 8 日美国雕刻印刷局为圣诞季加班的照片：记录署名哈里斯-尤因摄影室，藏于美国国会图书馆（编号 LCCN2016876575），公有领域。画面呈现印刷局为应对圣诞高峰而加班的印相场景——雕刻印刷局承担钞票、邮票与政府债券的印制，圣诞季是「礼品与邮票」的旺季，机器与人力同时满负荷；分辨率与密度的概念就是从这类活计里长出来的：钞票的雕刻线条与邮票的网点密度，都是工业印相的精度标杆。印刷分辨率决定成品的细腻程度：明信片印刷机时代的分辨率有限，数字时代
   300dpi 是底线，但分辨率不是唯一——相纸、墨水、观察距离共同决定「够不够清晰」。
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 北美 sequence, dated 1939, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1277
+image_height: 1600
+image_bytes: 307952
+image_original_sha256: 11266c6c31197a2b0d68cc131b193ad7bcff73be7c77d0d41f8219f84199a870
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为1939，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![雕刻印刷局的圣诞加班](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Christmas_%27spirits%27_rush_hits_Bureau_of_Engraving_and_Printing._Washington%2C_D.C.%2C_Nov._8._In_anticipation_of_an_unusual_Christmas_%27spirits%27_rush%2C_the_U.S._Bureau_of_Engraving_and_Printing_is_LCCN2016876575.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

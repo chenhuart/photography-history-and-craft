@@ -144,8 +144,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Charles J. Sharp
+  date_original: '2017-12-21 15:19:32'
+  source_year: 2017
+  license: CC BY-SA 4.0
+  object_name: Pied kingfisher (Ceryle rudis rudis) female 2
+  description: Pied kingfisher ( Ceryle rudis rudis ) female, Lake Awassa, Ethiopia
 ---
 
 ## 中文

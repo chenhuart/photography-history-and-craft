@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Balancing_Stones_by_the_Stormy_Shore.jpg/1920px-Balancing_Stones_by_the_Stormy_Shore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p10-02-5f65deba.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/5/5a/Balancing_Stones_by_the_Stormy_Shore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 6 月 6 日上午拍摄的照片（依 EXIF 数据著录）：风暴岸边的人手叠石，Derk29 摄，CC BY-SA 4.0 授权；源站题名即「风暴岸边平衡的石头」。
 
@@ -107,6 +107,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1200
+image_height: 1600
+image_bytes: 281924
+image_original_sha256: 5fc70681805a15a019e668375f4027e4bd6fc55b9751021d60b9e989c76f8f98
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 6 June 2025, 11:22:55 (according to Exif data)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -122,7 +134,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A photo taken on the morning of June 6, 2025 (recorded according to EXIF ​​data): Hands stacking stones on the shore of a storm, taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "Balanced Stones on the Shore of a Storm".
+A photo taken on the morning of June 6, 2025 (recorded according to EXIF data): Hands stacking stones on the shore of a storm, taken by Derk29, licensed under CC BY-SA 4.0; the title of the source site is "Balanced Stones on the Shore of a Storm".
 The reading of the original note is "three depths": low camera position, near foreground, distant sea and sky - three depths arranged in one stone. The key points of scenery and foreground exercises are here: the nearby rocks are the entrance, and the distant ridges are the destination; the foreground determines the depth of the picture, and the scenery without the foreground is only half. The stacked rocks are the protagonist in the foreground, the stormy shore is the environment, and the sea and sky are the distant views—the three layers are all within the frame, and only the depth can stand.
 The stacked rocks are the protagonist in the foreground, the shore of the storm is the environment, and the sea and sky are the distant views - all three layers are in the frame, so the depth can stand; the foreground determines the depth of the picture, and the scenery without the foreground is only half.
 When looking at this photo, first count the depth: the close-up rocks, the mid-ground coastline, and the distant sea and sky. The three layers are all in the frame - if the foreground collapses, the depth will be gone; a low camera position is the prerequisite for arranging these three layers.

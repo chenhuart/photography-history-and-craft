@@ -118,6 +118,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件明信片样本，年代著录为1920，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Dobbs Ferry station 1920 postcard](https://photo20c.chenhua.net/photos/1920s/auto-cfd9f08e-f4cd4202.jpg)

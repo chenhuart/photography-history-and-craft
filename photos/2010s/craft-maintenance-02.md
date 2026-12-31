@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg/1920px-LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-maintenance-02-acb39a28.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/a/a9/LSST_2016_Camera_Workshop_Group_Photo_%28rubin-camera-team-2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2016 年上传的合影照片（记录日期著录为 2018 年 5 月 8 日）：LSST 巡天相机工作组——记录署名 NOIRLab／薇拉·鲁宾天文台／NSF／AURA，CC BY 4.0 授权。
 
@@ -107,6 +107,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 8 May 20
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 775
+image_bytes: 350171
+image_original_sha256: 9a4f9df6cf4fd82c99676d55edc1b6bbe65424b98548d5750581c902e7d1e621
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为8 May 2018 (upload date)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

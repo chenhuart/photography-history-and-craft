@@ -145,8 +145,12 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Didier Descouens
+  date_original: Taken on 21 May 2021
+  source_year: 2021
+  license: Public domain
+  object_name: (Albi) Portrait de ma soeur Madeleine (1888) Emile Bernard MTL.inv.mod.64
+  description: ''
 ---
 
 ## 中文

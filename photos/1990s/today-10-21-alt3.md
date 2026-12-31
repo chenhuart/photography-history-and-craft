@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Claude_Monet._The_Palazzo_Ducale%2C_Seen_from_San_Giorgio_Maggiore_%28Le_Palais_Ducal_vu_de_Saint-Georges_Majeur%29%2C_1908_%2848813686101%29.jpg/1280px-Claude_Monet._The_Palazzo_Ducale%2C_Seen_from_San_Giorgio_Maggiore_%28Le_Palais_Ducal_vu_de_Saint-Georges_Majeur%29%2C_1908_%2848813686101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/today-10-21-alt3-6abf32f7.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg
@@ -83,6 +83,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1994-10-21, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1280
+image_height: 817
+image_bytes: 317068
+image_original_sha256: 31834c205cc32515efbfdf8fb07c7f32dac0c94cb5225c273e137613492b64ad
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1994-10-21，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「所羅門·古根漢美術館」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

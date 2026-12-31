@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/d/df/Tintype_photographic_portrait_of_young_man%2C_likely_Edwin_Brown%2C_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1860s/craft-tintype-03-27feb70f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/d/df/Tintype_photographic_portrait_of_young_man%2C_likely_Edwin_Brown%2C_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张约 1860 年代的锡版小照照片：一位青年男子的肖像，画面仅约 1.5×1 英寸，记录标题提示被摄者可能是埃德温·布朗；记录署名作者不详，经数字公共图书馆（DPLA）收入维基共享资源，公有领域。这种小型化锡版是工艺普及的产物：铁板越小成本越低，可以装进钱包或作为信物随身——小尺寸与低价格正是锡版普及的原因；「随身照」的需求让肖像从墙面走进衣袋。锡版在铁皮上涂湿版火棉胶，当场感光、曝光、显影，正像直接可见、无需底片，影面带有银灰的金属光泽；拍摄时人物要在数秒曝光里保持静止，小画幅反而放大了这种静止的郑重。
 
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 锡版 sample to the 跨地域 sequence, dated ca 1860s, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1174
+image_height: 1600
+image_bytes: 200303
+image_original_sha256: af078df0fb256a823cde72e82391a7ce40bfec377bfc193f66aabee8deedd72f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件锡版样本，年代著录为ca 1860s，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![青年男子锡版小照](https://upload.wikimedia.org/wikipedia/commons/d/df/Tintype_photographic_portrait_of_young_man%2C_likely_Edwin_Brown%2C_ca_1860s_-_DPLA_-_9cf403975edf7e1439483780d84002ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

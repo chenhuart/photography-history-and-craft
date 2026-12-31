@@ -116,6 +116,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为1998-12，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Rendezvous with Zarya - GPN-2000-001043](https://photo20c.chenhua.net/photos/1990s/auto-be12fb13-54e355f6.jpg)
@@ -130,6 +133,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A space image from December 1998: With thick clouds as the background, the Russian-made FGB (Zayar) is approaching the space shuttle Endeavor and the American Node 1 "Unity" in the foreground, STS-88 mission, number GPN-2000-001043, record signature NASA, public domain. The source standing record states: The crew in the Endeavor cabin is preparing the robotic arm to capture the Dawn, waiting for a carefully choreographed rendezvous "dance".
-The clouds were used as a backdrop: the rendezvous occurred in a daytime orbit, and the sea of ​​clouds became the spacecraft's only reference. This image was taken "before rendezvous" - the two modules are in the same sky as the orbiter, but have not yet become the same structure. Every step of the space assembly is treated as a "choreography": position, speed, posture, all have to be calculated in advance.
+The clouds were used as a backdrop: the rendezvous occurred in a daytime orbit, and the sea of clouds became the spacecraft's only reference. This image was taken "before rendezvous" - the two modules are in the same sky as the orbiter, but have not yet become the same structure. Every step of the space assembly is treated as a "choreography": position, speed, posture, all have to be calculated in advance.
 When looking at this image, first look for the layers of clouds and capsules: in the foreground is the Unity spacecraft, and in the distance is the Dawn spacecraft - two spaceflight relays lined up in one photo.
-Supplement: In the picture, the sea of ​​clouds is at the bottom, Dawn and Unity are in tandem, and the orbiter is in the foreground; frame number GPN-2000-001043, from NASA archive images.
+Supplement: In the picture, the sea of clouds is at the bottom, Dawn and Unity are in tandem, and the orbiter is in the foreground; frame number GPN-2000-001043, from NASA archive images.

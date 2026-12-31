@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
-image: https://upload.wikimedia.org/wikipedia/commons/b/b3/Adam_Air_Boeing_737-4Q8_PK-KKW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2000s/today-01-01-alt5-4fdaa161.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Adam_Air_Boeing_737-4Q8_PK-KKW.jpg
@@ -91,6 +91,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2007-01-01, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 894
+image_height: 450
+image_bytes: 74785
+image_original_sha256: b8c50ae99be1c6c9650255af9331cd6ef7f98c83dc0f50dd35efff990f4860a1
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2007-01-01，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「亞當航空574號班機空難」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

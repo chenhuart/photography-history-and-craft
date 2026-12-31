@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/3/37/Dowager_Empress_Maria_Fyodorovna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo19c.chenhua.net/photos/1890s/craft-vignetting-03-d685637f.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/37/Dowager_Empress_Maria_Fyodorovna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张俄罗斯摄政皇太后玛丽亚·费奥多罗夫娜的肖像照片，约 1898 年由圣彼得堡摄影师 A. Pasetti 拍摄：记录来源维基共享资源，公有领域。画面中皇太后身着华服、佩戴饰件，仪态端正——宫廷肖像是沙俄时代最正式的图像类型：服饰、珠宝与姿态都是身份的编码，工作室里的肖像必须「像」一个头衔而不只是一个人；这类照片流入民间，就是帝国的「形象工程」。19
   世纪末的肖像风尚同样影响宫廷摄影：柔边晕影让边缘自然变暗，把视线引向中心——面孔成为画面里唯一清晰的存在，圣卡洛斯 Apache 女性和林肯的 CDV 都受此影响，柔边是当时所有阶层的共同语法。
@@ -104,6 +104,18 @@ purpose_en: Adds a 摄影 sample to the 欧洲 sequence, dated circa 1898 date Q
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1023
+image_height: 1500
+image_bytes: 174913
+image_original_sha256: f4992e70feac9131915fe772876bf4df6ae2668a54e50ec5284177659803d20c
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件摄影样本，年代著录为circa 1898 date QS:P571,+1898-00-00T00:00:00Z/9,P1480,Q57279，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

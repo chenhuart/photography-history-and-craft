@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Green_River%2C_in_Browns_Hole_Daggett_County%2C_Utah_1870_%28Stereoscopic_view%29_%2830464449182%29.jpg/1920px-Green_River%2C_in_Browns_Hole_Daggett_County%2C_Utah_1870_%28Stereoscopic_view%29_%2830464449182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1870s/craft-stereograph-03-830bb387.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7e/Green_River%2C_in_Browns_Hole_Daggett_County%2C_Utah_1870_%28Stereoscopic_view%29_%2830464449182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1870 年拍摄的犹他州达格特县布朗斯霍洛绿河立体照片：记录署名美国地质勘测局（U.S. Geological Survey），来源维基共享资源，公有领域。画面呈现河谷、岩壁与河道走向——这类照片出自美国西部的勘测摄影传统：地质勘测队与勘察摄影队用照片为偏远地区建档，立体版本让这些档案获得深度信息，供观看者「走进」峡谷；对东部的读者，立体照片里的西部比平面图更接近「实地」。立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像，是
   19 世纪最流行的居家观图设备——玻璃负片立体蛋白照片，是那个年代的「3D 电影」。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 立体照片 sample to the 北美 sequence, dated Taken in 1870, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1600
+image_height: 940
+image_bytes: 390451
+image_original_sha256: a7b18406de2f25f81474e57cc9263daafdf636184dbe529e17915081fcbb8d07
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件立体照片样本，年代著录为Taken in 1870，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

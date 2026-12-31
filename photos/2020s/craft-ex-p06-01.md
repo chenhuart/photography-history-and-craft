@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg/1920px-Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p06-01-f792507d.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/79/Flash_shutter_dragging_with_a_tortoiseshell_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2026 年 8 月 27 日下午拍摄的照片：闪灯加慢门拖影的玳瑁猫，Yoshyoshyoshyosh 摄，CC0 授权；源站题名即「闪灯慢门拖影与一只玳瑁猫」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2026-08-27 15:14:48, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1062
+image_bytes: 344532
+image_original_sha256: ad3c299915abca6062c0a90753cdfee391fc333b659e3b643c330f03faa09a27
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2026-08-27 15:14:48，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -120,7 +132,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A photo taken on the afternoon of August 27, 2026: a tortoiseshell cat with flash and slow shutter shadow, taken by Yoshyoshyoshyosh, licensed under CC0; the title of the source site is "Flash, slow shutter shutter and a tortoiseshell cat".
+A photo taken on the afternoon of August 27, 2026: a tortoiseshell cat with flash and slow shutter shadow, taken by Yoshyoshyoshyosh, licensed under CC0; the title of the source site is "Flash, slow shutter and a tortoiseshell cat".
 The reading of the original note is "a demonstration of fill light and smear in the same frame": the subject is frozen by the flash, and the environment is recorded by the slow door - flash plus slow door smear, the subject is frozen by the flash, and the environment is pulled into a strip of light by the slow door. Front curtain synchronization and rear curtain synchronization determine whether the smear is in front or behind the subject; the built-in flash trigger is the smallest unit of the flash system. The tortoiseshell cat is a common test subject for this technique: its restlessness makes the contrast between solidification and smearing particularly noticeable.
 The tortoiseshell cat is a common test subject for this technique: its active movement makes the contrast between freezing and smearing particularly obvious - the subject is frozen by the flash, the environment is stretched into a strip of light by the slow shutter speed, and the two exposures are superimposed in the same frame.
 When looking at this photo, first look for the boundary between "freezing" and "smear": the edges of the cat are clear (flash freezing), and there is a light band in the background (slow shutter recording) - the two exposures are superimposed in the same frame.

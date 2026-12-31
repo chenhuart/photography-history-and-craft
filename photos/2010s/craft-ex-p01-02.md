@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p01-02-a46836c2.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/76/Nikon_camera_top_angle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2015 年 3 月 12 日由 Paxtons Camera Video Digital 拍摄的尼康相机顶视图照片：记录来源维基共享资源，授权 CC BY 2.0。画面呈现尼康机顶俯视图：模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，是盲操曝光的第一步；尼康机顶的布局是胶片时代延续下来的「机械秩序」：模式转盘、快门速度盘、曝光补偿盘各占一个位置，手指不用看就能摸到。曝光三角练习：快门、光圈、感光度三者的联动关系是摄影曝光的基础；尼康机顶俯视图里，模式转盘、曝光补偿与快门速度各就各位——熟悉顶盖布局，等于把曝光逻辑长在手上。练习时先固定一个角，观察另外两个角如何替你付账。
 
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2015-03-12, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 960
+image_height: 720
+image_bytes: 49764
+image_original_sha256: e4b4d141a5082370650e3a6e22fc0ec5ccd8e3b15d23c2d593e7d18d85e0063e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2015-03-12，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_%28165248943%29.jpeg/1920px-Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_%28165248943%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-compositing-01-a2dbea43.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/7b/Double_Exposure_Splitzer_Taipei_Taiwan_Fujifi_%28165248943%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2016 年 7 月 28 日前由 Toomore Chiang 拍摄的台北双重曝光照片：记录来源维基共享资源，授权 CC BY 3.0。画面呈现用 Splitzer 半遮幅在同张底片上两次曝光的台北街景——双重曝光实验：合成不是加滤镜，而是让两个现场共用一次显影；Splitzer
   是装在镜头前的半遮幅附件，遮住一半画面拍一张、转个方向再拍一张，两次曝光叠在同一格底片上。双重曝光与有意相机移动（ICM）是「一次曝光、多次记录」的两种玩法：前者用 Splitzer 半遮幅分次曝光，后者在慢门中移动相机把清晰主体与流动背景叠在一起；合成不是造假，是把时间压缩进一张照片。
@@ -104,6 +104,18 @@ purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated before 28 J
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1061
+image_bytes: 255096
+image_original_sha256: de4865e21996d6678560020a7cbec203425a70a986f31c273aec8dd9b2c8aa4e
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为before 28 July 2016, 15:22:53 (UTC)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

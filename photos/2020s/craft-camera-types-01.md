@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Camera-comparison.jpg/1920px-Camera-comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-camera-types-01-8f18f5dd.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6b/Camera-comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2020 年 1 月 9 日拍摄的对比照片：各类相机并排对比——单反、无反、旁轴、中画幅各占一行，MikeRun 摄，CC BY-SA 4.0 授权；源站题名即「相机对比」。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2020-01-09, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 436
+image_bytes: 118835
+image_original_sha256: 4eaf8d6b0750ff1eef30d11b13a3011b90be45fee0a96f40e72f6dbe77cd5e64
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2020-01-09，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

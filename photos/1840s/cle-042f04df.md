@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件盐纸样本，年代著录为1849–50，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Vue générale prise à l'angle sud-ouest, Philoe](https://photo19c.chenhua.net/photos/1840s/cle-042f04df-9366b969.jpg)

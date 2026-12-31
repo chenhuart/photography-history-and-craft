@@ -60,7 +60,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg/1920px-Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1860s/craft-tintype-02-b056dbca.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_de_Sarah_Bernhardt_%281844-1923%29%2C_PH9023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张法国女演员莎拉·伯恩哈特（1844–1923）的锡版肖像，摄于 1865 至 1870 年间：记录署名匿名摄影师，来源维基共享资源，CC0。伯恩哈特当时已是巴黎剧坛的新星，顶级演员的肖像以锡版与名片式肖像（CDV）两种形式大量流通，粉丝与戏迷集卡成风，演员肖像是「明星周边」的最早形态之一；她的肖像在当时的巴黎几乎人手一张，明星效应从印刷品开始。锡版是铁皮上的湿版火棉胶正像，便宜、耐用、可直接观看而无底片，是让肖像走进平民家庭的工艺——同一位演员的锡版像在沙龙与平民口袋里同时流通，这是摄影民主化的侧面。
 
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 锡版 sample to the 欧洲 sequence, dated Entre 1865 et 1870, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 1318
+image_height: 1600
+image_bytes: 268290
+image_original_sha256: 8400f56b5f59875aff428b81877f269554a6f61a8ba6b952659c55c439857fd3
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件锡版样本，年代著录为Entre 1865 et 1870，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

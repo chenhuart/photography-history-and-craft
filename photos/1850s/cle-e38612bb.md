@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1857，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![The Miners' Bridge, on the Llugwy, North Wales](https://photo19c.chenhua.net/photos/1850s/cle-e38612bb-061af3bd.jpg)
@@ -125,5 +128,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 An 1857 photo: titled “The Miners’ Bridge, on the Llugwy, North Wales”, the subject of the picture is a bridge on the Llugwy River in northern Wales. Attributed to Roger Fenton (1819–1869), British photographer, now in the collection of the Cleveland Museum of Art, no. 1990.33, open to CC0.
-Fenton's name is best known for his images of the Crimean War (1855, recognized as the earliest war photography project), but his subject matter before and after the war was extremely wide: landscapes, monuments and industrial sites in Wales, Scotland and northern England were all captured in his lenses. The Lugwi River is located in the mountainous area of ​​Camarden County. The title of "Miner's Bridge" reminds that there were mining activities in the area - the image of the bridge therefore has the dual mood of landscape and industrial archeology. In 1857, Fenton was already a signature figure in the British photography world. His landscape photos focused on the completeness of the composition and the layering of tones.
+Fenton's name is best known for his images of the Crimean War (1855, recognized as the earliest war photography project), but his subject matter before and after the war was extremely wide: landscapes, monuments and industrial sites in Wales, Scotland and northern England were all captured in his lenses. The Lugwi River is located in the mountainous area of Camarden County. The title of "Miner's Bridge" reminds that there were mining activities in the area - the image of the bridge therefore has the dual mood of landscape and industrial archeology. In 1857, Fenton was already a signature figure in the British photography world. His landscape photos focused on the completeness of the composition and the layering of tones.
 When looking at this photo, first look for the relationship between the span of the bridge and the water surface: Fenton's lens captures "engineering" into "nature" - the bridge is the human scale, the canyon is the time scale, and the two scales dialogue in one frame.

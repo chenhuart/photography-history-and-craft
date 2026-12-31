@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo21c.chenhua.net/photos/2010s/craft-tilt-shift-01-62fd355a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_Peak_Tilt_Shift_Lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2012 年 12 月 26 日拍摄于香港的风景照片：维多利亚峰景，移轴镜头未做 shift——Christian Schröder 摄，CC BY-SA 3.0 授权；源站题名即「香港的移轴镜头」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 东亚 sequence, dated 2012-12-26, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 199141
+image_original_sha256: c26f1d6af9e649849a581609c96a5b4a4811351ce03df68c16e7b222c20b356a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为东亚图像序列补充一件彩色照片样本，年代著录为2012-12-26，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

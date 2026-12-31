@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L0
 rights_status: 公有领域
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Shown_here_May_22%2C_2013%2C_is_an_aerial_view_of_homes_destroyed_by_a_tornado_in_Moore%2C_Okla_130522-F-IE715-379.jpg/1280px-Shown_here_May_22%2C_2013%2C_is_an_aerial_view_of_homes_destroyed_by_a_tornado_in_Moore%2C_Okla_130522-F-IE715-379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/today-05-20-alt2-504c60bb.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Shown_here_May_22,_2013,_is_an_aerial_view_of_homes_destroyed_by_a_tornado_in_Moore,_Okla_130522-F-IE715-379.jpg
@@ -84,6 +84,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2013-05-20, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1280
+image_height: 788
+image_bytes: 527325
+image_original_sha256: 050e5bc671337755441c712e0838306d0b36e6a7ed2c542d6a9a0ff20edeaf26
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2013-05-20，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「2013年穆尔龙卷风」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

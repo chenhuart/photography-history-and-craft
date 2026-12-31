@@ -110,6 +110,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纪实照片样本，年代著录为c. 1861–65，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Civil War soldier with painted bivouac background](https://photo19c.chenhua.net/photos/1860s/cle-ee829b86-bb5c7cfc.jpg)

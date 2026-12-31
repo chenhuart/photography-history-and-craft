@@ -123,6 +123,9 @@ collection_tier: core
 purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Yard of a tenement at Park Ave. LOC de](https://photo20c.chenhua.net/photos/1900s/auto-f54a3e93-9ebc1987.jpg)
@@ -138,6 +141,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo, circa 1900, of the backyard of an apartment building at Park Avenue and East 107th Street in New York City. The record is signed by Detroit Publishing Co., sourced from Wikimedia Commons, public domain, and stored in the Library of Congress (no. det. 4a28182); the source website notes that the scene is a yard of a tenement.
-At the turn of the century in New York, Park Avenue was an area of ​​rapid urbanization: tenements and later high-end residential buildings appeared alternately; what this photo records is the backyard of the apartment—a private space for laundry lines, sundries, and neighborhood life. The Detroit Publishing Company photographed a large number of urban social scenes. These "backyard" photos and its main street photos constitute two sides of urban life: the front street is the facade, and the backyard is daily life. Looking at this photo, first look for the layout of the backyard: the location of clotheslines, potted plants and sundries; then look at the rear facade of the building - a completely different expression from the front facade on the street.
+At the turn of the century in New York, Park Avenue was an area of rapid urbanization: tenements and later high-end residential buildings appeared alternately; what this photo records is the backyard of the apartment—a private space for laundry lines, sundries, and neighborhood life. The Detroit Publishing Company photographed a large number of urban social scenes. These "backyard" photos and its main street photos constitute two sides of urban life: the front street is the facade, and the backyard is daily life. Looking at this photo, first look for the layout of the backyard: the location of clotheslines, potted plants and sundries; then look at the rear facade of the building - a completely different expression from the front facade on the street.
 New York in 1900 was experiencing an influx of immigrants and housing stress; this photo is cataloged by the Library of Congress and is in the public domain.
 Looking at this photo, first look for clotheslines and laundry: everyday evidence of backyard life; then look at building density—the crowding of apartment backyards is a footnote to urban housing pressure.

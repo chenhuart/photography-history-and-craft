@@ -144,8 +144,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: dpu-ucl
+  date_original: '2019-04-28 16:30:40'
+  source_year: 2019
+  license: CC BY 2.0
+  object_name: 20190428 163040 Yangon Myanmar
+  description: MSc Building & Urban Design in Development Yangon, Myanmar Children play with a toy gun around a makeshift
+    bridge, as family members sit outside their self-built house-cum-store on a street side. - Housing Project Pan Thazin,
+    Yangoon, Myanm
 ---
 
 ## 中文

@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/USB-Hard-Drive.jpg/1920px-USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-backup-321-01-4a1a8b44.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f1/USB-Hard-Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2010 年 10 月 29 日由 Evan-Amos 拍摄的外接 USB 机械硬盘照片：记录来自英文维基百科，来源维基共享资源，公有领域。画面呈现一只外接 USB 机械硬盘——3-2-1 备份原则里的本地副本：容量大价钱低，但要防摔防潮，不能当永久保险；机械硬盘的便宜大碗让它成为本地副本的主力，但它怕摔、怕潮、怕长期不通电——机械结构的老化与震动都是风险，「放在抽屉里」不等于「安全」。3-2-1
   备份原则：三份副本、两种介质、一份异地；机械硬盘便宜大碗但怕摔怕潮，NAS 多盘互备可远程访问，云端解决异地；任何单一介质都不是保险——副本的意义在于让任何一场事故都只损失一份。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2010-10-29, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 985
+image_bytes: 120445
+image_original_sha256: 5964d0a6c1f67e036865cf9e28165b44f09c39757c43614bab6a8ed28cf1f51f
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2010-10-29，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

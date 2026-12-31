@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg/1920px-Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-grading-01-f73f5252.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/34/Editatona_Mujeres_en_el_cine_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2016 年 10 月 15 日夜晚拍摄的影像编辑工作坊照片，ProtoplasmaKid 摄，CC BY-SA 4.0 授权；源站题名含「Editatona Mujeres en el cine」——一场电影领域的影像编辑工作坊。
 
@@ -107,6 +107,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2016-10-15 22:55:37, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 338674
+image_original_sha256: ed508dd1504f748c18dc59643d32f44e7240baaa04e07a1e8112f08cdc1b0c8a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2016-10-15 22:55:37，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

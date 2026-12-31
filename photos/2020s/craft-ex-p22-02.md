@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p22-02-90a062a7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2024 年 2 月 16 日拍摄的照片：圣加仑修道院档案馆与前州档案馆前厅的展览布置，Jules Verne Times Two 摄，CC BY-SA 4.0 授权；源站题名完整著录了地点：瑞士圣加仑。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 2024-02-16, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1109
+image_bytes: 389606
+image_original_sha256: 0d3845564e351d5d0ce5242898ce856a957414d78fa80084231b47e6a7e34b02
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为2024-02-16，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![档案馆前厅展陈](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg/1920px-Exhibition_display_in_the_foyer%2C_Stiftsarchiv_and_Staatsarchiv_St._Gallen%2C_St._Gallen%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

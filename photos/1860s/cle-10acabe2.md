@@ -113,6 +113,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为1863–70，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter](https://photo19c.chenhua.net/photos/1860s/cle-10acabe2-f4b8bfd7.jpg)
@@ -127,6 +130,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A photograph from 1863–70: Shimla: looking west towards the church from Jaco Hill, with part of the paddock in the foreground (winter). Recorded as Samuel Bourne (1834–1912), Cleveland Museum of Art (No. 2024.5.10), open CC0. There is no description attached to the source site, and the picture is based on the title.
-Shimla was the mountainous summer capital of British India. Churches, clubs and malls formed the core of the colonial town; the highlight of this photo is the season - the title indicates winter. The winter scenery in the Himalayas is completely different from the summer summer scene. The woods are sparse and the roofs are likely to be covered with snow. Bohn's collection of mountain scenes allow the same locations to reappear from season to season.
+Shimla was the mountainous summer capital of British India. Churches, clubs and malls formed the core of the colonial town; the highlight of this photo is the season - the title indicates winter. The winter scenery in the Himalayas is completely different from the summer scene. The woods are sparse and the roofs are likely to be covered with snow. Bohn's collection of mountain scenes allow the same locations to reappear from season to season.
 When looking at this photo, first look for the winter state of the terrain and vegetation: the same line of sight (looking west towards the church) presents two Shimla in seasonal differences - this is where the "continuous record" value of landscape photography in the 19th century lies.
 Supplement: The picture shows the winter church and paddock in Shimla, with the snow scene and the church forming the main body. When viewing, first look for the location of the church, and then look at the arrangement of the paddock.

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Photographic_papers._Whitening_and_toning_photos.jpg/1920px-Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/craft-toning-02-da7ccf85.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/09/Photographic_papers._Whitening_and_toning_photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1995 年由 Dmitry Makeev 拍摄的相纸漂白与调色工艺样张页照片：记录题为「相纸：漂白与调色照片」，藏于维基共享资源，授权 CC BY-SA 4.0。画面呈现处理前后的照片对照——漂白与调色的样张页：同一张印相经不同药液处理，色相从棕到蓝到硒灰各成一格；调色在定影前后都有做法，金、硒、铁系配方各给出不同色相，样张页就是暗房的「调色词典」。调色（toning）是把银影转化成更耐久的色调——棕调（sepia）、蓝调、硒调：调色不只为了美观，还为了档案保存，硒调银盐照片的耐光年限翻倍；卡尔雅
   1876 年为雨果拍的肖像，棕调气质是那个年代的签名——色调的选择就是性格的选择。
@@ -100,6 +100,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 1995, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1009
+image_height: 1600
+image_bytes: 345716
+image_original_sha256: b09618864413d9019a99af768c3368de719672b3a5eedfddc90ba594d1278090
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为1995，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

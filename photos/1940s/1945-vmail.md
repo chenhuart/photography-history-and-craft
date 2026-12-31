@@ -117,6 +117,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件纸品实物样本，年代著录为1945-02-13，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![一封 V-Mail 航空信纸](https://photo20c.chenhua.net/photos/1940s/1945-vmail-785d7dd6.jpg)

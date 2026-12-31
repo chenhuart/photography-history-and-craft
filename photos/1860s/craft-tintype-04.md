@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://openaccess-cdn.clevelandart.org/2003.303/2003.303_web.jpg
+image: https://photo19c.chenhua.net/photos/1860s/craft-tintype-04-9749cb49.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2003.303/2003.303_full.tif
 note: '一张约 1860 年两名男子在影室摆拍斗殴的锡版照片：记录署名作者不详，克利夫兰艺术博物馆藏（编号 2003.303），CC0。画面里两名男子在影室中摆出打斗姿势——这类虚构场景照是锡版时代的流行样式：摄影师摆布动作，两人演一场假斗殴，成品既是肖像也是娱乐；当时的观众买照片如同买戏剧海报，看的是「演」的趣味。锡版是铁皮上的湿版火棉胶正像，便宜、耐用、可直接观看而无底片，是
   1850–1900 年代的大众肖像工艺，「平民的湿版」；摆拍场景照说明当时的摄影不只记录现实，也制造景观——摄影从诞生之日起就有「导演」的一翼。
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 锡版 sample to the 北美 sequence, dated c. 1860, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 767
+image_height: 900
+image_bytes: 203229
+image_original_sha256: 9425e5b96cfa564f0f935d972dec8781524c35b376bb933b13e1a18a48943b44
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件锡版样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

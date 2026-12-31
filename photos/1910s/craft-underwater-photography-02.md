@@ -63,7 +63,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://photo20c.chenhua.net/photos/1910s/craft-underwater-photography-02-73eeebb6.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1910 年由雅各布·埃尔斯沃思·赖哈德设计的 water glass 水下观察装置照片：装置为水杯式镜头外壳，用于水下观察或拍摄，盖子在图中左侧示出，来源维基共享资源，公有领域。画面呈现这个玻璃圆筒装置——赖哈德把它设计成可手持的水下「窗」：相机镜头伸入水中玻璃筒内，玻璃平面隔开水与镜头，光线经平面折射后成像畸变小，比直接在水下拍照清晰得多。这个看似简单的装置是水下摄影的关键发明：平面玻璃界面消除了球面镜头在水中的折射问题，后来的防水壳与半球窗（dome
   port）都沿袭这一思路。
@@ -108,6 +108,18 @@ purpose_en: Adds a 纪实照片 sample to the 北美 sequence, dated 1910 date Q
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 885
+image_height: 539
+image_bytes: 51632
+image_original_sha256: 5c1eb79bb395c0833a72b3949dead55dcd9a96a048574f6b8497d57987960677
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件纪实照片样本，年代著录为1910 date QS:P571,+1910-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Reighard 水下观察水罐](https://upload.wikimedia.org/wikipedia/commons/4/41/FMIB_42273_Water_glass_designedto_be_used_for_observation_or_photography_of_objects_under_water_The_cover_is_shown_at_the_left.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

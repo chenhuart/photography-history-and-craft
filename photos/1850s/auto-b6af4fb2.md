@@ -116,6 +116,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件银版样本，年代著录为1850，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Lorichon Daguerreotype ca. 1850](https://photo19c.chenhua.net/photos/1850s/auto-b6af4fb2-019d8141.jpg)
@@ -129,5 +132,5 @@ Lorichón 是 19 世纪西班牙早期摄影界的名字之一：摄影术 1839 
 ## English
 
 A daguerreotype portrait circa 1850, original title "Lorichon Daguerreotype ca. 1850": author unknown, subject unknown; recorded as photographer Enrique Lorichón (real name Henri Lorichon Jompy, circa 1798–1861). Source cited and cited in Publio López Mondéjar, 150 Years of Photography in Spain (1999, p. 25); image is in the public domain via Wikimedia Commons.
-Lorichón was one of the names in early Spanish photography in the 19th century: after photography was introduced to Spain in 1839, the first photography studios soon appeared in Madrid and Barcelona, ​​and Lorichón was one of its practitioners. This daguerreotype from about 1850 therefore belongs to the earliest objects in the history of Spanish photography - the daguerreotype was the only commercial process at that time. Each copper plate is a unique product, and the picture is reversed according to the angle.
+Lorichón was one of the names in early Spanish photography in the 19th century: after photography was introduced to Spain in 1839, the first photography studios soon appeared in Madrid and Barcelona, and Lorichón was one of its practitioners. This daguerreotype from about 1850 therefore belongs to the earliest objects in the history of Spanish photography - the daguerreotype was the only commercial process at that time. Each copper plate is a unique product, and the picture is reversed according to the angle.
 When looking at this photo, first look for the era characteristics of the daguerreotype: copper plate, glass cover, and outer casing. A daguerreotype in Spain around 1850 is already a cultural relic in the "first echelon of the history of photography". It is no longer possible to determine who the person in the picture is, but the light on the plate is real, and so is the light in the studio. The people in the photo may be ordinary, but the person who can sit in the lens of the daguerreotype was no longer unusual in Spain in 1850.

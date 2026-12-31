@@ -114,6 +114,9 @@ collection_tier: core
 purpose_zh: 为南亚图像序列补充一件纪实照片样本，年代著录为c. 1890–1910，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![India. Calcutta. Upper Chitpore Road (A), after photo by Dr. Kurt Boec](https://photo19c.chenhua.net/photos/1890s/cle-5e2e2e24-dbf7e08b.jpg)
@@ -127,5 +130,5 @@ Photoglob 以光刻彩色工艺把世界城市的街景做成出版画片，这�
 ## English
 
 A photograph circa 1890-1910: "India. Calcutta. Upper Chitpore Road" - Upper Chitpore Road, Calcutta, India, based on Dr. Kurt Bock's original photograph. Recorded by Photoglob GmbH, Zurich, Cleveland Museum of Art, no. 2019.187, open under CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
-Photoglob uses photolithographic color technology to create published pictures of street scenes in cities around the world. These photos "produced based on original photos" indicate that the original photos were taken by Dr. Bock, indicating that Photoglob acts as a publisher rather than a photographer. The Chitpore Road area was the commercial and residential area of ​​Calcutta at the end of the century. The street images belong to common categories in colonial city archives - roads, shops, pedestrians, and carriages, forming a daily aspect of the capital of British India.
+Photoglob uses photolithographic color technology to create published pictures of street scenes in cities around the world. These photos "produced based on original photos" indicate that the original photos were taken by Dr. Bock, indicating that Photoglob acts as a publisher rather than a photographer. The Chitpore Road area was the commercial and residential area of Calcutta at the end of the century. The street images belong to common categories in colonial city archives - roads, shops, pedestrians, and carriages, forming a daily aspect of the capital of British India.
 When looking at this photo, first pay attention to the depth of the street and the facades on both sides: street scenes in colonial cities often use one-point perspective to describe roads. The value of the photo lies in making this road that has disappeared or been renamed again walkable - this picture is evidence of its former existence.

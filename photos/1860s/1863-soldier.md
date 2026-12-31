@@ -61,14 +61,14 @@ audit:
   checks_applicable: 9
 image: https://photo19c.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg
 source_image: https://ids.si.edu/ids/deliveryService?id=SAAM-2000.47.31_1
-image_sha256: 1d32710e7d18830f9886fc94772e244386f9d8819cb04a8d8822cb8c3b3f1843
+image_sha256: 7f820e6d7e3ef3474b9f2a011381c3ebe55ba2845eb6c85628951462e9107e2f
 image_width: 900
 image_height: 505
-image_bytes: 78155
+image_bytes: 81538
 image_century: 19century
 image_repo: 19century
 image_original_sha256: 49ec9415d7378d3223863fb4d68936dbae4630b44b924b0f4385fe73eac47896
-image_processing: long-edge-1600-q82
+image_processing: long-edge-1600-q85
 note: '一张约 1863 年的美国内战照片：馆藏题名《躺着的士兵》，画面主体是一名躺卧的士兵。记录未署作者，现藏史密森尼美国艺术博物馆，以 CC0 开放；源站未附著录，画面信息以题名为据。
 
 
@@ -113,6 +113,11 @@ related:
 purpose_en: Adds a 官方档案 sample to the 北美 sequence, dated 约 1863, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件官方档案样本，年代著录为约 1863，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![躺着的士兵](https://photo19c.chenhua.net/photos/1860s/1863-soldier-49ec9415.jpg)

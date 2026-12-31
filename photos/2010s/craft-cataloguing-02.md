@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Namaka_-_Contact_sheet_art_photography.jpg/1920px-Namaka_-_Contact_sheet_art_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-cataloguing-02-7823fdbe.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6d/Namaka_-_Contact_sheet_art_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 7 月 21 日由 Alexandre Dulaunoy 拍摄的艺术摄影接触印相照片：记录来源维基共享资源，授权 CC BY-SA 2.0。画面呈现一版多帧的接触印相页——当代艺术摄影的接触印相：一版多帧的排布方便比较取舍，编目时记录版次与状态，数码时代依然沿用这套逻辑；数码文件可以无限复制，但「比较与取舍」这个动作没有变——网格是摄影亘古不变的编辑界面。接触印相是底片的「目录页」：一版多帧缩略排成网格，候选与废弃一目了然。编目的纪律体现在编号与排序上：机构藏品的接触印相册按序装订、编页归档，找帧靠编号不靠记忆；数码时代我们有了缩略图与关键词，但网格比较的直觉没有变——眼睛还是最快的检索器。
 
@@ -101,6 +101,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-07-21 15:16:46, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 153181
+image_original_sha256: 2bf7f8bcef93c0929bab71b289b8db9bf3483e70e8caba4951483d423d8441af
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-07-21 15:16:46，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

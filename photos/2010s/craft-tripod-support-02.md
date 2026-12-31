@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg/1920px-Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-tripod-support-02-60454b17.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 9 月 17 日上午拍摄的照片：携带相机与三脚架的摄影师，ShenandoahNPS（美国国家公园管理局）摄，公有领域；源站题名即「摄影师与相机、三脚架」。
 
@@ -104,6 +104,18 @@ purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated Taken on
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 281294
+image_original_sha256: d10293a885582aba3d90044198b9d88bd196574b1ad5eac5954c9918e7923e33
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为Taken on 17 September 2014, 11:59:22，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

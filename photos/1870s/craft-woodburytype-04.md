@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg/1920px-Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo19c.chenhua.net/photos/1870s/craft-woodburytype-04-61a913a7.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/3/3f/Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1879 年演员亨利·欧文爵士的 woodburytype 肖像：记录署名 Lock & Whitfield 工作室、摄影师不详，藏于惠康收藏（编号 Wellcome V0027563），来源维基共享资源，授权 CC BY
   4.0。画面中欧文以戏装或正装入镜、神态自若——他是维多利亚时代英国最红的舞台演员，肖像在当时的名人画廊系列里大量流通；名人肖像的批量发行，让「明星」第一次成为大众消费品，演员的脸与作家的脸在同一个系列的架子上并排。Lock & Whitfield
@@ -104,6 +104,18 @@ purpose_en: Adds a 印刷品 sample to the 欧洲 sequence, dated 1879 date QS:P
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 849
+image_height: 1600
+image_bytes: 355419
+image_original_sha256: d27de5b2c25f606aa61c8ab7724097975344c7a52407cacd169bdc8c007a4b4b
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件印刷品样本，年代著录为1879 date QS:P571,+1879-00-00T00:00:00Z/9，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Henry Irving woodburytype 肖像](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg/1920px-Sir_Henry_Irving._Woodburytype%2C_1879._Wellcome_V0027563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

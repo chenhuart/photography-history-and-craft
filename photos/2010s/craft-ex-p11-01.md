@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg/1920px-Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-ex-p11-01-60eb2a86.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/7/72/Wien%2C_Volksgarten%2C_Theseustempel_--_2018_--_3128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 6 月 14 日傍晚拍摄的建筑照片：维也纳人民公园的忒修斯神庙，Dietmar Rabich 摄，CC BY-SA 4.0 授权，原片编号即按「维也纳、人民公园、忒修斯神庙、2018」著录。
 
@@ -107,6 +107,18 @@ purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated Taken on 14
   periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 244973
+image_original_sha256: d3989b5fb40071c1990fc8bbcc162af6f547379eaf6587a614ba5a4d1a2e6c75
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为Taken on 14 June 2018, 19:39，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

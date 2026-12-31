@@ -112,6 +112,9 @@ collection_tier: core
 purpose_zh: 为跨地域图像序列补充一件蛋白印相样本，年代著录为1878–80，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![The Khan of Lalpura and Officers](https://photo19c.chenhua.net/photos/1870s/cle-178ec7b9-bed777a9.jpg)
@@ -126,4 +129,4 @@ translation_method: google_translate_gtx_2026-12-30
 
 An albumen print from 1878–80: "The Khan of Lalpura and Officers" - The Khan of Lalpura with his officers. Recorded signed as John Burke (Irish, 1845–1915), from Cleveland Museum of Art, Collection No. 2024.6.dd, open to CC0 1.0. The source station is recorded in a simplified form, and the pictures are described in accordance with the title and the conventions of this batch of images.
 Most of these photos are records of the march of the British Indian Army in the northwest frontier between 1878 and 1880: Lalpura is a village and fortress in the Khyber Pass area. The British army dealt with local forces in this area. The photos with the local leaders are "diplomatic records" - the juxtaposition of characters and correct postures. The photos themselves are physical evidence of the relationship between the two parties. Albumen printing was the mainstream process for photo reproduction at that time: it was printed in contact with egg white and salt-toned photosensitive paper, which was suitable for batch circulation. The picture showed a warm silver-brown tone, and the difference in the fabrics of military uniforms and turbans could still be distinguished in the tone. Burke's signature indicates that most of these photos are related to the military photography team, and the specific identity of the photographers is subject to the collection records.
-Looking at this photo, first look at the seating and standing positions: how the positional relationship between the British military officers and the local leaders is arranged - the composition of the photo is a diplomatic composition; then look at the details of the clothing: the badges of the military uniforms and the local headscarves and accessories are the juxtaposition of two languages ​​of power.
+Looking at this photo, first look at the seating and standing positions: how the positional relationship between the British military officers and the local leaders is arranged - the composition of the photo is a diplomatic composition; then look at the details of the clothing: the badges of the military uniforms and the local headscarves and accessories are the juxtaposition of two languages of power.

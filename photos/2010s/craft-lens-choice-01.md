@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/My_growing_lens_collection._%2840429205344%29.jpg/1920px-My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-lens-choice-01-4f3cc544.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/27/My_growing_lens_collection._%2840429205344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2018 年 3 月 28 日深夜拍摄的器材照片：不断增长的镜头收藏，来自美国马里兰州 Rockville 的 John Brighenti 摄，CC BY 2.0 授权；源站题名即「我不断增长的镜头收藏」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2018-03-28 23:46, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 947
+image_bytes: 440491
+image_original_sha256: 4316462814aecfd23a768ccb5e661417e0af2be3d3232b54a9e82effe4fde1ca
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2018-03-28 23:46，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

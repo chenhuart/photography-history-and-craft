@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gov%27t._Printing_Office%2C_postal_card_printing_machine_LOC_hec.14451.jpg/1920px-Gov%27t._Printing_Office%2C_postal_card_printing_machine_LOC_hec.14451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1900s/craft-print-resolution-02-487502d9.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/60/Gov%27t._Printing_Office%2C_postal_card_printing_machine_LOC_hec.14451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1905 至 1915 年间由政府印刷局明信片印刷机的工作照片：记录署名哈里斯-尤因（Harris & Ewing）摄影集，藏于美国国会图书馆（编号 LOC hec.14451），公有领域。画面呈现印刷机流水线作业的场景——政府印刷局承担邮票、钞票与明信片等官方印件，明信片是最早的大众化印刷品之一；机器以惊人的速度印出成品，印速与精度在流水线上同时被推到极限。输出分辨率决定成品的细腻程度：明信片印刷机时代的分辨率有限，网点与线条的密度就是当时的「像素」；数字时代
   300dpi 是底线，但分辨率不是唯一——相纸、墨水、观察距离共同决定「够不够清晰」。
@@ -103,6 +103,18 @@ purpose_en: Adds a 摄影 sample to the 北美 sequence, dated between 1905 and 
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1289
+image_bytes: 398993
+image_original_sha256: 869666f4ec1eb39d0c3484608fb45f3318999c0d428906763588a15b712239c8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件摄影样本，年代著录为between 1905 and 1945 date QS:P,+1950-00-00T00:00:00Z/7,P131，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

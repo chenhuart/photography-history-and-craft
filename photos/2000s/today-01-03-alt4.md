@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/145eb_-_Flash_Airlines_Boeing_737-3Q8%2C_SU-ZCF%40CDG%2C11.08.2001_-_Flickr_-_Aero_Icarus.jpg/1280px-145eb_-_Flash_Airlines_Boeing_737-3Q8%2C_SU-ZCF%40CDG%2C11.08.2001_-_Flickr_-_Aero_Icarus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/today-01-03-alt4-ee66d4d5.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:145eb_-_Flash_Airlines_Boeing_737-3Q8,_SU-ZCF@CDG,11.08.2001_-_Flickr_-_Aero_Icarus.jpg
@@ -91,6 +91,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 2004-01-03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1280
+image_height: 866
+image_bytes: 233716
+image_original_sha256: 7bd727029e202beeccb7dba7d07dabdf4209f0f72ab0599e6959aa284052af71
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为2004-01-03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「Flash Airlines Flight 604」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

@@ -26,7 +26,7 @@ fetched_at: '2026-11-16'
 tier: L1
 rights_status: CC 授权
 commercial_ok: true
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mart%C3%ADn_Torrijos.jpg/1280px-Mart%C3%ADn_Torrijos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1990s/today-11-18-alt5-a2023753.jpg
 evidence:
   source: Wikimedia Commons
   file_page: https://commons.wikimedia.org/wiki/File:Martín_Torrijos.jpg
@@ -91,6 +91,18 @@ related:
 purpose_en: Adds a 摄影 sample to the 世界 sequence, dated 1999-11-18, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1184
+image_height: 1600
+image_bytes: 275398
+image_original_sha256: fa962949da0a371f001ef3a1e0ab455eb8ce34840b7d707033c22f5250a57849
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为世界图像序列补充一件摄影样本，年代著录为1999-11-18，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 与「得克萨斯农工大学」相关的历史影像。来源：Wikimedia Commons。第二主题：同一天的另一条历史线索。

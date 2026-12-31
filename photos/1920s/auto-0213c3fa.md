@@ -121,6 +121,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1927，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
@@ -133,7 +136,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-![Mosquée de Paris, la salle du café et le fourneau : \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
+![Mosquée de Paris, la salle du café et le fourneau: \[photographie de presse\] / \[Agence Rol\]](https://photo20c.chenhua.net/photos/1920s/auto-0213c3fa-66b1adb1.jpg)
 A press photo from April 1927: the café lobby and fourneau area inside the Mosquée de Paris. Record attribution Agence Rol Photojournalism Agency, Bibliothèque Nationale de France (No. Rol, 118078), public domain; subject heading: Cafés and Mosques of Paris.
 Completed in 1926, the Paris Mosque is the center of religious and social life for the North African immigrant community in France; the café and hookah area inside the temple are social places for male visitors. The interior scene photos taken by ROL Photo Agency for the newspaper record how the building simultaneously serves as a religious, leisure and community function - a mosque cafe that is the fulcrum of life for the immigrant community in a foreign country.
 Source Rol Image Archive of the Bibliotheque Nationale de France, public domain. When looking at this photo, first pay attention to the elements of space decoration: the arrangement of ceramic tiles, arches and hookah seats, indicating that this is the transplantation of North African architectural traditions in Paris - a photo of a cafe, which captures the public living side of a mosque; pay attention to the position and posture of customers, which is the daily use of social space.

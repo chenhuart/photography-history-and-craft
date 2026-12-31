@@ -66,13 +66,13 @@ audit:
 image: https://photo20c.chenhua.net/photos/1900s/auto-5e1cd991-8b8be04f.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Northampton_General_Hospital%2C_Grafton_Ward%2C_Men%27s_Surgical.jpg/960px-Northampton_General_Hospital%2C_Grafton_Ward%2C_Men%27s_Surgical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 7dbc6a2f64aafe0bec75b34c68ff1510064389fee65b6fdd4abf7cc1aa7f6300
-image_width: 960
-image_height: 617
-image_bytes: 137677
+image_width: 1600
+image_height: 1029
+image_bytes: 334463
 image_century: 20century
 image_repo: 20century
-image_original_sha256: d41d8434f735693e0f8aee68bd91bdfd6bb666f1ce87cf2c52d7e473957b8cdc
-image_processing: long-edge-1600-q82
+image_original_sha256: 8b8be04f2d9c055f70fa62c0cc4618d8914dab93595037a3df1672263a8801f6
+image_processing: long-edge-1600-q85
 title_original: 'Northampton General Hospital, Grafton '
 title_note: 按源站描述补全题名
 note: '一张约 1900 至 1910 年的黑白纪实照片：北安普敦综合医院（Northampton General Hospital）的 Grafton 病房男外科病房，出自美国国家医学图书馆医学史影像集（IHM），收藏者 Michael
@@ -122,6 +122,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1905, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Northampton General Hospital, Grafton Ward, Men's Surgical](https://photo20c.chenhua.net/photos/1900s/auto-5e1cd991-d41d8434.jpg)

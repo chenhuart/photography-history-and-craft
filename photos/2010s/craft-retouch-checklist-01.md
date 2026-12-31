@@ -61,7 +61,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg/1920px-Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-retouch-checklist-01-3c2f7475.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2014 年 4 月 3 日拍摄的修图前后对照照片，Joe Mabel 摄，CC BY-SA 3.0 授权；源站题名即「DEC PDP-10 主机照片的大面积修版前后对照」。
 
@@ -108,6 +108,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2014-04-03, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1249
+image_height: 1600
+image_bytes: 295583
+image_original_sha256: 01f91ad28b5b61d57cce920c0f377d537aa4b5bd12dd7e4a550b8d7ed23e027a
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2014-04-03，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![修图前后对照](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg/1920px-Before-and-after_image_of_extensive_photo_retouche_on_picture_of_a_DEC_PDP-10_%28DECsystem_10%29_mainframe_computer_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)

@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lens_Cleaning_Kit.jpg/1920px-Lens_Cleaning_Kit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2000s/craft-cleaning-01-5bb2f263.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/9/95/Lens_Cleaning_Kit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2008 年 2 月 29 日由 CMBJ 拍摄的镜头清洁套装照片：记录来源维基共享资源，授权 CC BY-SA 2.5。画面呈现气吹、清洁液、镜头纸与签子——镜头清洁套装的各件工具各司其职：气吹吹走颗粒，清洁液加镜头纸处理指纹油污，棉签清理边缘与缝隙；套装的意义在于「齐全」，缺任何一件都会让人用手或衣角凑合，而那是镀膜的头号杀手。镜头清洁的铁律是先吹后擦：气吹带走颗粒，镜头纸加少量清洁液处理指纹油污；干擦等于用颗粒打磨镀膜——镀膜比玻璃软，一次粗心就是一道细纹。传感器清洁同理，火箭气吹是入门第一件；买清洁套装先看齐全度：气吹、清洁液、镜头纸、棉签四件缺一不可，缺哪件都会逼你用手或衣角凑合——那正是镀膜杀手。
 
@@ -99,6 +99,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2008-02-29, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1200
+image_bytes: 521383
+image_original_sha256: fa59562c69a321e2d2956ea38d166f822446b2c4eb9fa910d0219ec8ae49b6b8
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2008-02-29，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

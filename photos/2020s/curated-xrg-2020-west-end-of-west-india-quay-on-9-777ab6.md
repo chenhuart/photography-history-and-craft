@@ -146,8 +146,14 @@ audit:
 commons_verification:
   checked_at: '2026-12-30'
   method: commons_api_extmetadata
-  status: source_title_not_returned
-  note: Commons API did not return this file title; flagged for manual check
+  artist: Chris McKenna
+  date_original: Taken on 9 June 2020, 14:44:34
+  source_year: 2020
+  license: CC BY-SA 4.0
+  object_name: West end of West India Quay on 9 June 2020 - view from south 01
+  description: The west end of en:West India Quay North Dock in on 9 June 2020. The statue of en:Robert Milligan outside the
+    en:Museum of London Docklands has been covered by a rug or blanket and is holding a cardboard sign saying "Black Lives
+    Matter"
 ---
 
 ## 中文

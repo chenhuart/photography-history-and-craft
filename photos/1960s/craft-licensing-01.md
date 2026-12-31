@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg/1920px-541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo20c.chenhua.net/photos/1960s/craft-licensing-01-f375322c.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/11/541_Cameron_reviewing_contract_documents_-_USACE-p15141coll5-15675.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1968 年 1 月美国陆军工兵队审阅合同文件的照片：记录署名 Cameron, Harry F.，藏于美国陆军工兵队影像档案（编号 USACE-p15141coll5-15675），来源维基共享资源，公有领域。画面呈现项目代表审阅合同文件的场景——签字前的最后一页，报价与授权落在纸面才作数；摄影授权与版税写在合同与书页之间：署名、用途、期限、地域，四个维度决定一张照片能怎么用。没有授权条款的作品，流通全靠信任——口头承诺在商业世界里等于零，白纸黑字才是图像的「通行证」。看授权先问四个问题：署名给谁、用在哪、用多久、在哪些地区——四个答案决定一张照片的商业生命；这四个问题同样适用于你自己发出的每一张授权。
 
@@ -102,6 +102,18 @@ purpose_en: Adds a 彩色照片 sample to the 亚洲 sequence, dated January 196
   with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 20century
+image_repo: 20century
+image_width: 1600
+image_height: 1138
+image_bytes: 256736
+image_original_sha256: 1fec226f4c3e92ff69d1bb43f1771fddd00f6af3f1e2ae0345ad87ab8be6b58d
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为亚洲图像序列补充一件彩色照片样本，年代著录为January 1968 date QS:P571,+1968-01-00T00:00:00Z/10，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

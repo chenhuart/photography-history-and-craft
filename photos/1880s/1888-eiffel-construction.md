@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件官方档案样本，年代著录为1888，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![铁塔长到一半的时候](https://photo19c.chenhua.net/photos/1880s/1888-eiffel-construction-7bc167a0.jpg)

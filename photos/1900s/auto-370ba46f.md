@@ -65,13 +65,13 @@ audit:
 image: https://photo20c.chenhua.net/photos/1900s/auto-370ba46f-d7c94041.jpg
 source_image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Portrait_of_Mrs._Gertrude_Steindl_and_baby%2C_ca.1900_%284585009947%29.jpg/960px-Portrait_of_Mrs._Gertrude_Steindl_and_baby%2C_ca.1900_%284585009947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 image_sha256: 24e55db063be81b507791b743511b6e353f96f0fee20f9c504e0fe8ac10f8a74
-image_width: 960
-image_height: 1334
-image_bytes: 223145
+image_width: 1151
+image_height: 1600
+image_bytes: 330910
 image_century: 20century
 image_repo: 20century
-image_original_sha256: 1094ae4b77ebfbbec224c4c75e52d2797938661c306afff3de94e2ddfbb2f222
-image_processing: long-edge-1600-q82
+image_original_sha256: d7c94041aa2e1dc319b6ab2c5a05dfc001fbb27e862c8c66a8fd3ff27e0a7b85
+image_processing: long-edge-1600-q85
 title_original: 'Portrait of Mrs. Gertrude Steindl and '
 title_note: 按源站描述补全题名
 note: '一张约 1900 年的纪实照片：格特鲁德·施泰德尔夫人（Mrs. Gertrude Steindl，娘家姓布伦南 Brennan）与婴儿的肖像。记录出自澳大利亚昆士兰州立图书馆，摄影者为马里巴勒（Maryborough）的奥莱森与斯特朗照相馆（Olesen
@@ -121,6 +121,9 @@ related:
 purpose_en: Adds a 纪实照片 sample to the 跨地域 sequence, dated 1900, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Portrait of Mrs. Gertrude Steindl and baby, ca.1900 (4585009947)](https://photo20c.chenhua.net/photos/1900s/auto-370ba46f-1094ae4b.jpg)

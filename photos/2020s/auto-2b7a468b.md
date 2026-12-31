@@ -120,6 +120,9 @@ collection_tier: core
 purpose_zh: 为太空图像序列补充一件航天影像样本，年代著录为2022，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Webb's First Deep Field](https://photo21c.chenhua.net/photos/2020s/auto-2b7a468b-99ef2ae6.jpg)
@@ -134,6 +137,6 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 An image from 2022: the first deep field of the Webb Space Telescope - the SMACS 0723-73 galaxy cluster. The source record states that this is the deepest and clearest infrared image of the far universe so far. There are thousands of galaxies in the picture, including the faintest objects observed in the infrared band. The record is signed by NASA, ESA, CSA and STScI, public domain.
-Deep field is Webb's "self-introduction": pointing the telescope at a small area of ​​the sky and exposing it for a long time to reveal the early history of the universe. SMACS 0723 The gravitational lensing effect of the galaxy cluster pulls the more distant galaxies into arcs - the deep field is therefore not just "deep", but "twice as deep as a magnifying glass." Compared with Hubble's 1995 deep field, Webb's infrared view takes the universe a step further.
+Deep field is Webb's "self-introduction": pointing the telescope at a small area of the sky and exposing it for a long time to reveal the early history of the universe. SMACS 0723 The gravitational lensing effect of the galaxy cluster pulls the more distant galaxies into arcs - the deep field is therefore not just "deep", but "twice as deep as a magnifying glass." Compared with Hubble's 1995 deep field, Webb's infrared view takes the universe a step further.
 When looking at this image, first look for the distorted arc light: that is gravitational lensing - the mass of the galaxy cluster is "focusing" the telescope.
 Supplement: There are thousands of galaxies in the picture, and the faintest celestial objects are visible; when viewing, first find the center of the galaxy cluster, and then look at the distribution and stretched shape of the surrounding galaxies - each frame of the deep-field image is a slice of time.

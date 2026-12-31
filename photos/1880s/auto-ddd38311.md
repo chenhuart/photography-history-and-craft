@@ -133,6 +133,9 @@ collection_tier: core
 purpose_zh: 为欧洲图像序列补充一件纪实照片样本，年代著录为1888-09-14，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12](https://photo19c.chenhua.net/photos/1880s/auto-ddd38311-301f0106.jpg)
@@ -148,6 +151,6 @@ album 印相是 19 世纪档案照片的标准工艺，影调细腻、便于成�
 ## English
 
 Photographic image of the Eiffel Tower construction site in Paris' 7th arrondissement, September 14, 1888, documented by Théophile Féau (1839–1895); Source: Wikimedia Commons, CC0.
-The source station records explain the carrier and inscription: album photo album (Album) album album (tirage sur papier albuminé), the photo has a handwritten inscription "14 septembre 1888"; Fio was a Parisian photographer who left a series of dated records for the Eiffel Tower in 1888, and this is one of them. In September 1888, the construction of the tower's superstructure and tower top platform was in progress, and it would be completed at the end of March 1889 with the World Exposition.
+The source station records explain the carrier and inscription: album photo album (Album) album (tirage sur papier albuminé), the photo has a handwritten inscription "14 septembre 1888"; Fio was a Parisian photographer who left a series of dated records for the Eiffel Tower in 1888, and this is one of them. In September 1888, the construction of the tower's superstructure and tower top platform was in progress, and it would be completed at the end of March 1889 with the World Exposition.
 Album printing was the standard process for archival photographs in the 19th century, providing fine tones and ease of use in albums.
 When looking at this photo, first look at the height of the tower and the state of construction on the top, and then look for details on the construction site - the date inscription indicates that it is a record filed in chronological order. The date inscription indicates that it is a chronologically archived record and is part of the Feo series. Albumen album prints have fine tones and are suitable for preservation in volumes. The date and carrier information together form the archival identity of this photograph.

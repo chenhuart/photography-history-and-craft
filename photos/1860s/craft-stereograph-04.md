@@ -59,7 +59,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://openaccess-cdn.clevelandart.org/2019.71/2019.71_web.jpg
+image: https://photo19c.chenhua.net/photos/1860s/craft-stereograph-04-379f447c.jpg
 source_image: https://openaccess-cdn.clevelandart.org/2019.71/2019.71_full.tif
 note: '一张约 1860 年南印度泰米尔纳德邦寺门（gopura）的玻璃负片立体蛋白照片：记录署名作者不详，克利夫兰艺术博物馆藏（编号 2019.71），CC0。gopura 是南印度神庙的入口门塔，通常比主殿还高，塔身层层叠满雕刻，是
   19 世纪到访南印度的摄影者绕不开的题材；对当时的欧洲观众，这类照片是「异教建筑」的异域证据，也是殖民时代知识采集的一部分。立体照片从略微不同的角度拍摄两张，经立体镜观看融合成有深度的影像——玻璃负片立体蛋白印相正是那个年代立体照片的商业标准配置，对当时的观看者而言，这是足不出户「参观」远方神庙的方式。
@@ -102,6 +102,18 @@ related:
 purpose_en: Adds a 蛋白印相 sample to the 南亚 sequence, dated c. 1860, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 19century
+image_repo: 19century
+image_width: 900
+image_height: 458
+image_bytes: 108094
+image_original_sha256: 1ba2976ac4fcac0d5f135757e9b8c3a85e41379da07a53d18227b4645d5feae4
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为南亚图像序列补充一件蛋白印相样本，年代著录为c. 1860，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

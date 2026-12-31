@@ -119,6 +119,9 @@ collection_tier: core
 purpose_zh: 为西亚·北非图像序列补充一件纪实照片样本，年代著录为1900，便于与同地区及跨时段条目对照阅读。
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![Armenian Patriarch of Jerusalem 1900](https://photo20c.chenhua.net/photos/1900s/auto-da5f9560-af503d7c.jpg)
@@ -132,5 +135,5 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 A documentary photo from 1900: Armenian Patriarch of Jerusalem. Record author unknown, source Wikimedia Commons, public domain, held by the Library of Congress (no. ppmsca.13193). The source site records completely record the scene: Patriarch Harootiun Vehabedian is sitting in front, wearing a hooded vestment, with a cross and other medals on his chest, and holding a rosary in his hand.
-The Armenian Apostolic Church is one of the oldest traditions of Christianity, and the Patriarch of Jerusalem is its leader in the Holy Land. In the Near East in 1900, the Armenian community was experiencing an era of reform and turmoil in the Ottoman Empire; a portrait of the patriarch sitting upright was not only a record of the church's authority, but also an image of the minority's presence in the Holy Land. Looking at this photo, first look at the details of the chasuble: hood, cross and medal - every decoration is a symbol of office; then look at the rosary: ​​prayer is a part of the Patriarch's daily life.
+The Armenian Apostolic Church is one of the oldest traditions of Christianity, and the Patriarch of Jerusalem is its leader in the Holy Land. In the Near East in 1900, the Armenian community was experiencing an era of reform and turmoil in the Ottoman Empire; a portrait of the patriarch sitting upright was not only a record of the church's authority, but also an image of the minority's presence in the Holy Land. Looking at this photo, first look at the details of the chasuble: hood, cross and medal - every decoration is a symbol of office; then look at the rosary: prayer is a part of the Patriarch's daily life.
 A Library of Congress number and digital scan put the photo into the public archives; public domain means it can be used freely. When looking at this photo, first look for the crosses and medals on the chest: their number and style mark the position of the patriarch; then look at the line of sight and posture - sitting upright is the solemn grammar of the portrait.

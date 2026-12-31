@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikolaes_Heinsius_the_Elder%2C_Poemata_%28Elzevier_1653%29%2C_Druckermarke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+image: https://pre19century.chenhua.net/photos/1650s/craft-color-management-01-031cb373.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikolaes_Heinsius_the_Elder%2C_Poemata_%28Elzevier_1653%29%2C_Druckermarke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 1653 年书籍印刷商印记（Druckermarke）的彩色照片：出自老尼古拉斯·海修斯诗集《Poemata》，由埃爾澤維爾印刷所（Officina Elseviriorum）印制；扫描件署名 Aristeas（Roman
   Eisele），来源维基共享资源，公有领域。印刷商印记是近代早期出版行的商标：盖在书名页上，既是署名也是广告——埃爾澤維爾家族是 17 世纪欧洲最知名的出版品牌之一，以小开本、便携版与严格的品质控制著称，印记在书业流通里就是正身凭证，读者认印记如同今日认厂牌。从活字印刷到数字印刷，「同一画面在不同设备上输出一致」一直是复制链路的核心问题，色彩管理是它的当代形态——1653
@@ -103,6 +103,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 欧洲 sequence, dated 1653, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: pre19century
+image_repo: pre19century
+image_width: 1531
+image_height: 1158
+image_bytes: 485522
+image_original_sha256: 97ceeda8c56c723d0f9b6ba4a9383a33697be046e6ffe433f14ae599d9844c91
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为欧洲图像序列补充一件彩色照片样本，年代著录为1653，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![印刷商印记（1653）](https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikolaes_Heinsius_the_Elder%2C_Poemata_%28Elzevier_1653%29%2C_Druckermarke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)

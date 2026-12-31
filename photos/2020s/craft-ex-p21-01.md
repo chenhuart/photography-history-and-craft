@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p21-01-0361096e.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 3 月 13 日晚间发布的档案照片：国家档案馆密集架区的档案盒，记录署名美国总务管理局国家档案馆与记录服务处教育项目办公室，公有领域；源站题名即「国家档案馆密集架区使用的档案盒照片」。
 
@@ -104,6 +104,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 2021-03-13 21:18:24, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 900
+image_bytes: 191124
+image_original_sha256: 3a89e93e722a6615ae44a8b556d220ffdd87f3f9cc9254b1c37d3072c666c9ce
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为2021-03-13 21:18:24，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![国家档案馆的密集架](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg/1920px-Photograph_of_Storage_Boxes%2C_Used_in_National_Archives_Stack_Area_-_DPLA_-_b2200ed66f97530c2610fe2621cadad4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
@@ -118,7 +130,7 @@ translation_method: google_translate_gtx_2026-12-30
 
 ## English
 
-A file photo released on the evening of March 13, 2021: a record box in the high-shelf area of ​​the National Archives. The record is signed by the Office of Education Programs, National Archives and Records Service, U.S. General Services Administration. It is in the public domain; the title of the source is "Photograph of an archival box used in the high-shelf area of ​​the National Archives."
+A file photo released on the evening of March 13, 2021: a record box in the high-shelf area of the National Archives. The record is signed by the Office of Education Programs, National Archives and Records Service, U.S. General Services Administration. It is in the public domain; the title of the source is "Photograph of an archival box used in the high-shelf area of the National Archives."
 The original note reads "Organizational model for archive-level preservation": numbering, shelving and positioning table - the numbering system of the archive box is the retrieval system. Compact shelving (compact shelving) stores file boxes compactly in rows. Each position has a corresponding number, and there are records of retrieval and return. This set of numbers and the rules of the position table are the physical basis for "findable" file preservation, and is the same as the principle of file naming.
 Compact racks store file boxes compactly in rows. Each position has a corresponding number, and there are records of retrieval and return. This set of numbering and positioning rules is the physical basis for "findable" file preservation.
 When looking at this row of file boxes, first look for the numbering and positioning table: the number of each box corresponds to which grid of the rack - the order of the files is written in the corresponding relationship between the number and the rack.

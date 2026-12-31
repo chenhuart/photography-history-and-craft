@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sony_Alpha_7R_IV_rear_view_from_elevated_position%2C_display_extended.jpg/1920px-Sony_Alpha_7R_IV_rear_view_from_elevated_position%2C_display_extended.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-histogram-reading-01-1262f9cb.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/6/66/Sony_Alpha_7R_IV_rear_view_from_elevated_position%2C_display_extended.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2021 年 2 月 19 日下午拍摄的照片：索尼 A7R IV 背面视图，翻转屏展开——Franz van Duns 摄，CC BY-SA 4.0 授权；源站题名即「A7R IV 抬高俯视的背面视图，屏幕展开」。
 
@@ -105,6 +105,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2021-02-19 15:23:40, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1068
+image_bytes: 213420
+image_original_sha256: 7e6c57f539715cb661653551b1e57504125e3fe220393db96ea41ecfe2c155ce
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2021-02-19 15:23:40，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 

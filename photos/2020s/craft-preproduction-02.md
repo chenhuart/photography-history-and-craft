@@ -58,7 +58,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Location_Scouting_%28crater-052025-loiacono-2854%29.jpg/1920px-Location_Scouting_%28crater-052025-loiacono-2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-preproduction-02-3826de16.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/f/f4/Location_Scouting_%28crater-052025-loiacono-2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 11 月 6 日上传的照片：CRATER 团队在哥斯达黎加徒步勘察火山口场地，NASA／Milan Loiacono 摄，公有领域；源站题名即「场地勘察（crater-052025-loiacono-2854）」。
 
@@ -105,6 +105,18 @@ purpose_en: Adds a 彩色照片 sample to the 北美 sequence, dated 6 November 
   works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 454331
+image_original_sha256: a2970237011090d2834eedf32f36d791b2669864714a983450ac6aef850a71c0
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为北美图像序列补充一件彩色照片样本，年代著录为6 November 2025, 20:36:14 (upload date)，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -123,4 +135,4 @@ translation_method: google_translate_gtx_2026-12-30
 A photo uploaded on November 6, 2025: The CRATER team was hiking to survey the crater site in Costa Rica, photographed by NASA/Milan Loiacono, public domain; the title of the source site is "Site Survey (crater-052025-loiacono-2854)".
 The reading of the original note is "the scientific research version of the preliminary preparation": selecting observation points for atmospheric research - the on-site visit is the scientific research version of the preliminary preparation for shooting. In the early stage, prepare what you will shoot in advance: the storyboard sketch is a preview of the picture, and the survey team is a preview of the scene; the CRATER team hikes to survey the crater for the shooting plan of the planetary simulation site - a good photo is half decided before the shutter is pressed.
 Look at the storyboards and prioritize first: which frames must be shot and which frames can be discarded - the list is not a restriction, it is to sort the ideas in advance so that there is room for surprises on site; the survey team took this path of rehearsal.
-The survey team marched in the rock crust area of ​​the volcano, and the undulations of the terrain and the distribution of vegetation were captured in the mirror - the on-site feeling of the on-site visit was directly recorded, and the scientific research version prepared in the early stage had a picture correspondence.
+The survey team marched in the rock crust area of the volcano, and the undulations of the terrain and the distribution of vegetation were captured in the mirror - the on-site feeling of the on-site visit was directly recorded, and the scientific research version prepared in the early stage had a picture correspondence.

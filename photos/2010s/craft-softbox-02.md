@@ -57,7 +57,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Digital_studio_flash%2C_Mount_softbox.jpg/1920px-Digital_studio_flash%2C_Mount_softbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2010s/craft-softbox-02-cde5ee5a.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Digital_studio_flash%2C_Mount_softbox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2013 年 3 月 26 日拍摄的器材照片：相机热靴上的外接闪光灯装着小型柔光箱，Dmitry Makeev 摄，CC BY-SA 4.0 授权；源站题名即「数码影室闪光、装柔光箱」。
 
@@ -106,6 +106,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2013-03-26 17:22:53, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1563
+image_height: 1600
+image_bytes: 346514
+image_original_sha256: d411af3495c657ec26bfd07f912e59ef55c7a1b926e5f5e5bc32b6f7753a5156
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2013-03-26 17:22:53，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 
@@ -124,7 +136,7 @@ translation_method: google_translate_gtx_2026-12-30
 ## English
 
 An equipment photo taken on March 26, 2013: an external flash on the camera’s hot shoe with a small softbox, photographed by Dmitry Makeev, licensed under CC BY-SA 4.0; the title of the source site is “Digital Studio Flash, Softbox Installed”.
-The original note reads "the most common portable connection method of a softbox": a hot shoe flash and a small softbox, showing how the softbox can be moved from a small studio to an outdoor shooting location. The soft light box turns the hard light of the flash into a large area of ​​soft light: the larger the light source area, the softer the shadow; the round light-emitting surface forms a round eye light in the eye, and the square light-emitting surface forms a square eye light.
+The original note reads "the most common portable connection method of a softbox": a hot shoe flash and a small softbox, showing how the softbox can be moved from a small studio to an outdoor shooting location. The soft light box turns the hard light of the flash into a large area of soft light: the larger the light source area, the softer the shadow; the round light-emitting surface forms a round eye light in the eye, and the square light-emitting surface forms a square eye light.
 The hot shoe flash is the smallest unit of the flash system, and together with the softbox, it is the lightest studio.
 Looking at this equipment photo, first find out the connection between the light surface and the hot shoe: How to block the top flash of a small soft box - the key to the portable connection method is to let the soft box follow the flash.
 The small soft box is stuck on the hot shoe flash, and the connection method and box volume are clearly visible - the key details of the portable connection method are directly recorded, and the shape of the lightest studio is visible.

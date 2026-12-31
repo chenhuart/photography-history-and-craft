@@ -62,7 +62,7 @@ audit:
   reason: 全部适用的交叉校验通过（4 项）
   checks_passed: 4
   checks_applicable: 4
-image: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg/1920px-DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image: https://photo21c.chenhua.net/photos/2020s/craft-ex-p14-01-803c19fa.jpg
 source_image: https://upload.wikimedia.org/wikipedia/commons/1/13/DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 note: '一张 2025 年 10 月 14 日傍晚拍摄的照片：黄昏里的粉蓝公寓楼，PattayaPatrol 摄，CC BY-SA 4.0 授权；源站题名完整著录：彩色粉蓝公寓楼沿安静街道排开，黄昏中一辆带边斗的摩托车驶过，路灯亮起。
 
@@ -109,6 +109,18 @@ related:
 purpose_en: Adds a 彩色照片 sample to the 跨地域 sequence, dated 2025-10-14 18:00:32, for comparison with related works across periods.
 translation_status: full_en
 translation_method: google_translate_gtx_2026-12-30
+image_century: 21century
+image_repo: 21century
+image_width: 1600
+image_height: 1067
+image_bytes: 402166
+image_original_sha256: b325563ce9adb6ca619cf9898afa2e6131723380bcb5711823ba8e47aca210b3
+image_processing: long-edge-1600-q85
+collection_tier: core
+purpose_zh: 为跨地域图像序列补充一件彩色照片样本，年代著录为2025-10-14 18:00:32，便于与同地区及跨时段条目对照阅读。
+translation_review_round: 44
+translation_review_date: '2026-12-31'
+translation_review_status: automated_qc_pass
 ---
 
 ![黄昏的粉蓝公寓](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg/1920px-DFC_2247_A_colorful_pink-and-blue_apartment_building_lines_a_quiet_street_at_dusk_as_a_motorcycle_with_a_sidecar_rides_past_under_glowing_streetlights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
